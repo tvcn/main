@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15142A" media="(prefers-color-scheme: dark)">
+<title>全站搜索 · TVCN</title>
+<meta name="description" content="搜索 TVCN 全站：学视频、看视频直播与短剧、AI 做视频、影像史与免费素材来源。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="canonical" href="https://tvcn.org/search/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="website">
+<meta property="og:title" content="全站搜索 · TVCN">
+<meta property="og:description" content="搜索 TVCN 全站：学视频、看视频直播与短剧、AI 做视频、影像史与免费素材来源。">
+<meta property="og:url" content="https://tvcn.org/search/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+
+</head>
+<body class="v5-page v5-standalone v5-site-main ">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../" aria-label="TVCN 首页">
+      <span class="v5-brand-badge" aria-hidden="true">☀</span>
+      <span class="v5-brand-text">TVCN<small>一个入口，看懂视频、学会拍片、玩转 AI 与影像史</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="../search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap">
+<section class="v5-search-hero">
+  <p class="v5-eyebrow">全站搜索 · SEARCH</p>
+  <h1>搜一下，小光帮你找</h1>
+  <p class="v5-hero-deck">覆盖学视频 626 组中文主题（含英文页）、AI 做视频、影像史、看视频直播与短剧、素材来源，共 <b>1631</b> 条。支持按分站筛选；快捷键按 <kbd>/</kbd> 直接输入。</p>
+  <form class="v5-search-box" action="./" method="get" role="search">
+    <input type="search" name="q" id="q" data-v5-page-search placeholder="搜：对白 / 调色 / 奇幻 / NASA / 免署名字体 / 7 天第一条片…" autocomplete="off" autofocus>
+    <button class="v5-btn v5-btn-primary" type="submit">搜索</button>
+  </form>
+  <div class="v5-filter-bar" role="group" aria-label="按分站筛选">
+    <button class="v5-chip is-active" type="button" data-site-filter="all" aria-pressed="true">全部 1631</button>
+    <button class="v5-chip" type="button" data-site-filter="learn" aria-pressed="false">🎓 学视频 1252</button>
+    <button class="v5-chip" type="button" data-site-filter="watch" aria-pressed="false">📺 看视频 77</button>
+    <button class="v5-chip" type="button" data-site-filter="ai" aria-pressed="false">🤖 AI 做视频 86</button>
+    <button class="v5-chip" type="button" data-site-filter="his" aria-pressed="false">🏛️ 影像史 152</button>
+    <button class="v5-chip" type="button" data-site-filter="res" aria-pressed="false">🧩 素材 64</button>
+  </div>
+  <p class="v5-small v5-muted" id="search-status" aria-live="polite">输入关键词开始搜索；留空时会显示编辑推荐入口。</p>
+</section>
+<section class="v5-section">
+  <div class="v5-search-results" id="results"></div>
+  <div id="more-wrap" hidden style="margin-top:16px;text-align:center"><button class="v5-btn" type="button" id="more-btn">加载更多</button></div>
+  <noscript><p class="v5-note">全站搜索需要启用 JavaScript。你也可以直接去 <a href="https://learn.tvcn.org/articles/">学视频文章索引</a> 或 <a href="https://res.tvcn.org/sources/">素材来源列表</a> 浏览。</p></noscript>
+</section>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">☀</span><span>TVCN · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">一个入口，看懂视频、学会拍片、玩转 AI 与影像史</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://github.com/tvcn/free-video-resources/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab is-active" href="../" aria-current="page"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/"><b aria-hidden="true">🤖</b><span>AI 做视频</span></a><button class="v5-tab" type="button" data-v5-more aria-controls="v5-more-sheet" aria-expanded="false"><b aria-hidden="true">⋯</b><span>更多</span></button></nav>
+<div id="v5-more-sheet" class="v5-more-sheet" hidden>
+  <div class="v5-more-panel" role="dialog" aria-modal="true" aria-label="更多入口">
+    <div class="v5-more-head"><strong>更多好去处</strong><button class="v5-more-close" type="button" aria-label="关闭">×</button></div>
+    <div class="v5-more-grid">
+      <a class="v5-more-item" href="https://his.tvcn.org/"><b aria-hidden="true">🏛️</b>影像史</a>
+      <a class="v5-more-item" href="https://res.tvcn.org/"><b aria-hidden="true">🧩</b>素材库</a>
+      <a class="v5-more-item" href="https://tvcn.org/search/"><b aria-hidden="true">🔍</b>全站搜索</a>
+      <a class="v5-more-item" href="https://tvcn.org/about/"><b aria-hidden="true">📖</b>关于本站</a>
+    </div>
+  </div>
+</div>
+<script src="../assets/v5.js" defer></script>
+<script>
+(function(){
+  var input=document.getElementById('q');var results=document.getElementById('results');var status=document.getElementById('search-status');
+  var moreWrap=document.getElementById('more-wrap');var moreBtn=document.getElementById('more-btn');
+  var siteBtns=[].slice.call(document.querySelectorAll('[data-site-filter]'));
+  var state={q:'',site:'all',page:1,size:24};var index=null;var loading=false;
+  var SITE_CLASS={main:'v5-tag-yellow',learn:'v5-tag-yellow',watch:'v5-tag',ai:'v5-tag-grape',his:'v5-tag-mint',res:'v5-tag-mint'};
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function load(cb){if(index){cb();return;}if(loading)return;loading=true;fetch('../search-index-v5.json').then(function(r){return r.json()}).then(function(d){index=d;loading=false;status.textContent='已加载 '+d.total+' 条可搜索内容。';cb();}).catch(function(){loading=false;status.textContent='索引加载失败，请刷新重试。';});}
+  function score(it,tokens,q){
+    var hay=(it.title+' '+it.summary+' '+it.siteName+' '+it.typeName+' '+(it.tags||[]).join(' ')).toLowerCase();
+    for(var i=0;i<tokens.length;i++){if(hay.indexOf(tokens[i])===-1)return -1;}
+    var s=1;var t=it.title.toLowerCase();
+    if(q&&t===q)s+=40;else if(q&&t.indexOf(q)===0)s+=18;else if(q&&t.indexOf(q)!==-1)s+=10;
+    for(var j=0;j<tokens.length;j++){if(t.indexOf(tokens[j])!==-1)s+=4;}
+    if(it.type==='path'||it.type==='ai'||it.type==='resource'||it.type==='short'||it.type==='live')s+=2;
+    if(it.lang==='zh')s+=1;
+    return s;
+  }
+  function matched(){
+    if(!index)return [];
+    var q=state.q.trim().toLowerCase();var tokens=q?q.split(/\s+/).filter(Boolean):[];
+    var list=[];
+    for(var i=0;i<index.items.length;i++){
+      var it=index.items[i];
+      if(state.site!=='all'&&it.site!==state.site)continue;
+      if(!tokens.length){list.push({it:it,s:1,order:i});continue;}
+      var sc=score(it,tokens,q);if(sc>=0)list.push({it:it,s:sc,order:i});
+    }
+    if(tokens.length)list.sort(function(a,b){return b.s-a.s||a.order-b.order;});
+    else list.sort(function(a,b){var w={path:0,ai:1,resource:2,short:3,live:4};var wa=(a.it.lang==='zh'?0:10)+(w[a.it.type]!==undefined?w[a.it.type]:5);var wb=(b.it.lang==='zh'?0:10)+(w[b.it.type]!==undefined?w[b.it.type]:5);return wa-wb||a.order-b.order;});
+    return list;
+  }
+  function render(){
+    var list=matched();var total=list.length;var end=state.page*state.size;var slice=list.slice(0,end);
+    if(!state.q.trim()&&state.site==='all'&&!list.length){results.innerHTML='<p class="v5-note">还没有索引数据。</p>';return;}
+    if(!slice.length){
+      results.innerHTML='<div class="v5-note"><strong>没有找到匹配内容。</strong> 试试更短的关键词，比如把「免署名可商用字体」拆成「字体」；或切换上方分站筛选。</div>';
+      status.textContent='共 0 条结果';moreWrap.hidden=true;return;
+    }
+    results.innerHTML=slice.map(function(x){var it=x.it;return '<a class="v5-search-result" href="'+esc(it.url)+'"><h3>'+esc(it.title)+'</h3><p>'+esc(it.summary)+'</p><div class="v5-res-meta"><span class="v5-tag '+ (SITE_CLASS[it.site]||'') +'">'+esc(it.siteName)+'</span><span class="v5-tag">'+esc(it.typeName)+'</span>'+(it.lang==='en'?'<span class="v5-tag v5-tag-blue">EN</span>':'')+'</div></a>';}).join('');
+    status.textContent=state.q.trim()?'找到 '+total+' 条结果，已显示 '+slice.length+' 条。':'编辑推荐入口：共 '+total+' 条，已显示 '+slice.length+' 条。';
+    moreWrap.hidden=slice.length>=total;
+  }
+  function applyFromInput(){state.q=input.value||'';state.page=1;render();}
+  if(input){input.addEventListener('input',function(){clearTimeout(applyFromInput._t);applyFromInput._t=setTimeout(applyFromInput,110);});}
+  siteBtns.forEach(function(b){b.addEventListener('click',function(){state.site=b.getAttribute('data-site-filter');state.page=1;siteBtns.forEach(function(x){var on=x===b;x.classList.toggle('is-active',on);x.setAttribute('aria-pressed',on?'true':'false');});render();});});
+  if(moreBtn)moreBtn.addEventListener('click',function(){state.page++;render();});
+  var params=new URLSearchParams(location.search);if(params.get('q')){input.value=params.get('q');state.q=params.get('q');}
+  load(function(){render();});
+})();
+</script>
+</body>
+</html>
