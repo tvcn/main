@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-17",
-  "total": 1631,
+  "total": 1635,
   "items": [
     {
       "title": "职业与接单",
@@ -21609,6 +21609,20 @@
       ]
     },
     {
+      "title": "Wan / LTX / Hunyuan: choosing a local model for long shots and 4K",
+      "summary": "There is no single local video model that solves everything. Match the model to the shot: fast drafts, social clips, long takes, 4K or a cinematic look.",
+      "url": "https://ai.tvcn.org/en/models/wan-ltx/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
       "title": "Music Video &amp; Experimental",
       "summary": "Music Video &amp; Experimental: Performance-led and experimental music video workflows: beat maps, visual concepts and repeatable setups.",
       "url": "https://ai.tvcn.org/en/music-video/",
@@ -21777,6 +21791,20 @@
       ]
     },
     {
+      "title": "AI auto-editing: it removes the grunt work, not the director",
+      "summary": "Auto-editing can transcribe, assemble a rough cut, generate subtitles, split clips and mark beats. It cannot tell which performance is best, build narrative or mix your soundtrack.",
+      "url": "https://ai.tvcn.org/en/tools/auto-edit/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
       "title": "ComfyUI for video: install order, first 5s, and when to stop",
       "summary": "ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If you have less than 16GB VRAM, do not start here.",
       "url": "https://ai.tvcn.org/en/tools/comfyui/",
@@ -21808,6 +21836,34 @@
       "title": "Travel &amp; Wedding Video",
       "summary": "Travel &amp; Wedding Video: Travel, wedding and event films: lightweight kits, shot lists and reliable delivery.",
       "url": "https://ai.tvcn.org/en/travel/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "December 2026 Update",
+      "summary": "AI Video December 2026 update: 75 guides moved to open Markdown and the V5 design system.",
+      "url": "https://ai.tvcn.org/en/updates/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "Projects, assets, versions and backups: find anything in 10 minutes",
+      "summary": "A short drama is not one file — it is footage, references, versions and licenses. Without naming rules and backups you will be opening twenty “final” folders by day three.",
+      "url": "https://ai.tvcn.org/en/workflow/",
       "site": "ai",
       "siteName": "AI 做视频",
       "type": "ai",
