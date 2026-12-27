@@ -46,18 +46,18 @@
 <section class="v5-search-hero">
   <p class="v5-eyebrow">SITE SEARCH · SEARCH</p>
   <h1>Search all of TVCN</h1>
-  <p class="v5-hero-deck">Search across Learn Video (Chinese + English), AI Video, Image History, Watch live &amp; short dramas and Free Resources — <b>1792</b> entries. Filter by site; press <kbd>/</kbd> to jump into the search box.</p>
+  <p class="v5-hero-deck">Search across Learn Video (Chinese + English), AI Video, Image History, Watch English live TV &amp; international short dramas and Free Resources — <b>2548</b> entries. Filter by site; press <kbd>/</kbd> to jump into the search box.</p>
   <form class="v5-search-box" action="./" method="get" role="search">
     <input type="search" name="q" id="q" data-v5-page-search placeholder="Search: dialogue / color / fantasy / NASA / fonts / first film…" aria-label="Search TVCN" autocomplete="off" autofocus>
     <button class="v5-btn v5-btn-primary" type="submit">Search</button>
   </form>
   <div class="v5-filter-bar" role="group" aria-label="Filter by site">
-    <button class="v5-chip is-active" type="button" data-site-filter="all" aria-pressed="true">All 1792</button>
-    <button class="v5-chip" type="button" data-site-filter="learn" aria-pressed="false">🎓 Learn 1272</button>
-    <button class="v5-chip" type="button" data-site-filter="watch" aria-pressed="false">📺 Watch 125</button>
-    <button class="v5-chip" type="button" data-site-filter="ai" aria-pressed="false">🤖 AI Video 90</button>
-    <button class="v5-chip" type="button" data-site-filter="his" aria-pressed="false">🏛️ History 200</button>
-    <button class="v5-chip" type="button" data-site-filter="res" aria-pressed="false">🧩 Resources 105</button>
+    <button class="v5-chip is-active" type="button" data-site-filter="all" aria-pressed="true">All 2548</button>
+    <button class="v5-chip" type="button" data-site-filter="learn" aria-pressed="false">🎓 Learn 1370</button>
+    <button class="v5-chip" type="button" data-site-filter="watch" aria-pressed="false">📺 Watch 284</button>
+    <button class="v5-chip" type="button" data-site-filter="ai" aria-pressed="false">🤖 AI Video 130</button>
+    <button class="v5-chip" type="button" data-site-filter="his" aria-pressed="false">🏛️ History 286</button>
+    <button class="v5-chip" type="button" data-site-filter="res" aria-pressed="false">🧩 Resources 324</button>
   </div>
   <p class="v5-small v5-muted" id="search-status" aria-live="polite">Type a keyword to start; showing editor picks when empty.</p>
 </section>
@@ -111,16 +111,40 @@
   var siteBtns=[].slice.call(document.querySelectorAll('[data-site-filter]'));
   var state={q:'',site:'all',page:1,size:24};var index=null;var loading=false;
   var SITE_EN={main:'TVCN',learn:'Learn',watch:'Watch',ai:'AI Video',his:'History',res:'Resources'};
-  var TYPE_EN={article:'Article',path:'Learning path',template:'Template',tool:'Tool',case:'Case study',playbook:'Playbook',history:'History',literacy:'Literacy',calculator:'Calculator',ai:'AI page',live:'Live entry',short:'Short drama',resource:'Resource'};
+  var TYPE_EN={article:'Article',path:'Learning path',template:'Template',tool:'Tool',case:'Case study',playbook:'Playbook',history:'History',literacy:'Literacy',calculator:'Calculator',ai:'AI page',live:'Live entry',short:'Short drama',resource:'Resource',topic:'Cross-site topic'};
   var SITE_CLASS={main:'v5-tag-yellow',learn:'v5-tag-yellow',watch:'v5-tag',ai:'v5-tag-grape',his:'v5-tag-mint',res:'v5-tag-mint'};
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  var SYN=[
+    {k:['local ai','local-ai','local deployment','local model','local models','local video','ollama','comfyui','wan','quantiz'],e:['local','studio','pipeline','workflow','ollama','comfyui','wan','quantization','model','route','path']},
+    {k:['asset pack','asset packs','32-second','32 second','32s','attribute','attribution','credit'],e:['asset','pack','packs','guide','guides','attribution','credits','32','short','story','music','sfx']},
+    {k:['short drama','short dramas','micro drama','microdrama','micro-drama','short-drama','vertical drama'],e:['short','drama','dramas','microdrama','guide','guides','charts','genre','vertical']},
+    {k:['asset pack','asset packs','asset list','shot list'],e:['asset','pack','packs','guide','guides','attribution','credits','short','story','music','sfx']},
+    {k:['talking head','talking-head','interview','piece to camera'],e:['talking','head','interview','sound','consent','dialogue']},
+    {k:['color grading','color','lut','cinematic'],e:['color','grading','lut','node','delivery']},
+    {k:['wedding','wedding film','wedding video'],e:['wedding','highlight','ceremony','crew','consent']},
+    {k:['documentary','mini doc','micro documentary'],e:['documentary','doc','ethics','interview','pitch']},
+    {k:['brand film','brand video','product ad','advertising'],e:['brand','film','product','ad','claim','proof','font']},
+    {k:['travel vlog','travel','vlog'],e:['travel','vlog','structure','shot','pack']},
+    {k:['course video','explainer','knowledge video'],e:['course','lesson','explainer','subtitle','animation']},
+    {k:['live tv','live','news live','sports live'],e:['live','official','news','time','zone','schedule','guide']},
+    {k:['free assets','commercial use','licence','license'],e:['asset','assets','license','licence','commercial','cc0','cc','attribution','level']},
+    {k:['first film','beginner','short film'],e:['film','path','first','beginner','template','checklist']}
+  ];
+  function synExpand(q){var qn=String(q).replace(/\s+/g,' ');var out=[];for(var i=0;i<SYN.length;i++){var g=SYN[i];var hit=false;for(var j=0;j<g.k.length;j++){if(qn.indexOf(g.k[j])!==-1){hit=true;break;}}if(hit)out=out.concat(g.e);}return out;}
+  function synHits(hay,extra){var c=0;if(!extra)return 0;for(var i=0;i<extra.length;i++){if(hay.indexOf(extra[i])!==-1)c++;}return c;}
   function load(cb){if(index){cb();return;}if(loading)return;loading=true;fetch('../../search-index-v5.json').then(function(r){return r.json()}).then(function(d){index=d;loading=false;status.textContent='Loaded '+d.total+' searchable entries.';cb();}).catch(function(){loading=false;status.textContent='Could not load the index. Please refresh.';});}
-  function score(it,tokens,q){
+  function score(it,tokens,q,extra){
     var hay=(it.title+' '+it.summary+' '+(SITE_EN[it.site]||it.siteName)+' '+(TYPE_EN[it.type]||it.typeName)+' '+(it.tags||[]).join(' ')).toLowerCase();
-    for(var i=0;i<tokens.length;i++){if(hay.indexOf(tokens[i])===-1)return -1;}
-    var s=1;var t=it.title.toLowerCase();
+    var rawSq=1;for(var i=0;i<tokens.length;i++){if(hay.indexOf(tokens[i])===-1){rawSq=-1;break;}}
+    var sh=synHits(hay,extra);
+    if(rawSq<0){
+      if(extra&&extra.length&&sh>=2)return sh*2;
+      return -1;
+    }
+    var s=rawSq;var t=it.title.toLowerCase();
     if(q&&t===q)s+=40;else if(q&&t.indexOf(q)===0)s+=18;else if(q&&t.indexOf(q)!==-1)s+=10;
     for(var j=0;j<tokens.length;j++){if(t.indexOf(tokens[j])!==-1)s+=4;}
+    s+=sh*3;
     if(it.type==='path'||it.type==='ai'||it.type==='resource'||it.type==='short'||it.type==='live')s+=2;
     if(it.lang==='en')s+=2;
     return s;
@@ -128,12 +152,13 @@
   function matched(){
     if(!index)return [];
     var q=state.q.trim().toLowerCase();var tokens=q?q.split(/\s+/).filter(Boolean):[];
+    var extra=tokens.length?synExpand(q):[];
     var list=[];
     for(var i=0;i<index.items.length;i++){
       var it=index.items[i];
       if(state.site!=='all'&&it.site!==state.site)continue;
       if(!tokens.length){list.push({it:it,s:1,order:i});continue;}
-      var sc=score(it,tokens,q);if(sc>=0)list.push({it:it,s:sc,order:i});
+      var sc=score(it,tokens,q,extra);if(sc>=0)list.push({it:it,s:sc,order:i});
     }
     if(tokens.length)list.sort(function(a,b){return b.s-a.s||a.order-b.order;});
     else list.sort(function(a,b){var w={path:0,ai:1,resource:2,short:3,live:4};var wa=(a.it.lang==='zh'?10:0)+(w[a.it.type]!==undefined?w[a.it.type]:5);var wb=(b.it.lang==='zh'?10:0)+(w[b.it.type]!==undefined?w[b.it.type]:5);return wa-wb||a.order-b.order;});

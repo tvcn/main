@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| AI-generated shots in ads: a three-check label and rights trail step 1: List AI shots: number every generated or AI-edited shot in the cut, lo drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| AI-generated shots in ads: a three-check label and rights trail step 2: Check rights and sources: confirm model terms allow commercial adverti drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: List AI shots | number every generated or AI-edited shot in the cut, logging duration, share of runtime, and whether it contains a real face or brand mark. | Example result: completed, logged, checked |
+| Step 2: Check rights and sources | confirm model terms allow commercial advertising, style references and input images are licensed, and no copyrighted character or celebrity likeness is used as reference. | Example result: completed, logged, checked |
+| Step 3: Apply a visible label | follow market and platform rules, add an AI-generated label in frame or end card, keep it readable for at least two seconds and never cover real product information. | Example result: completed, logged, checked |
+| Step 4: Archive the trail | keep prompts, seeds, generation dates, human edit notes and final exports in one folder for at least the campaign's live period. | Example result: completed, logged, checked |

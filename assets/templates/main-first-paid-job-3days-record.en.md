@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| First paid commercial job: scheduling three days solo with one camera step 1: Day one morning: do a two-hour recce, take three environment photos, c drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| First paid commercial job: scheduling three days solo with one camera step 2: Day two shoot: work through a six-shot safety list, at least two takes drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Day one morning | do a two-hour recce, take three environment photos, confirm power, noise and shooting windows, then send script and shot list for client sign-off in the afternoon. | Example result: completed, logged, checked |
+| Step 2: Day two shoot | work through a six-shot safety list, at least two takes each, three shots before lunch and three after, recording to a backup card. | Example result: completed, logged, checked |
+| Step 3: Day three morning | rough-cut a three-minute version, lock story order before music and send a timecoded review link. | Example result: completed, logged, checked |
+| Step 4: Day three afternoon | take one consolidated client note sheet, fine-cut, deliver 1080p plus one vertical version and hand over source files as contracted. | Example result: completed, logged, checked |

@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Outdoor wind protection: when three layers still fail step 1: Read the wind: use your body or a reflector between mic and wind, poin drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Outdoor wind protection: when three layers still fail step 2: Stack three layers: foam then furry cover on lavs, an 80-120Hz low cut drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Read the wind | use your body or a reflector between mic and wind, point the shotgun at the source but out of the gust and hide lav mics on the leeward side of a collar. | Example result: completed, logged, checked |
+| Step 2: Stack three layers | foam then furry cover on lavs, an 80-120Hz low cut on the recorder, monitoring ten seconds after each layer for noise change. | Example result: completed, logged, checked |
+| Step 3: Upgrade at force 4 | when gusts move trees or low rumble hits the mic, swap the shotgun to a blimp with another furry layer; stop and reposition if distortion remains. | Example result: completed, logged, checked |
+| Step 4: Plan a backup | record one close safety take of key lines, and listen to 30 seconds before wrap to confirm no clipping or constant wind roar. | Example result: completed, logged, checked |

@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| The first five pages of a short: making the audience know whom to follow in 90 seconds step 1: Page one establishes character: introduce the lead through one concret drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| The first five pages of a short: making the audience know whom to follow in 90 seconds step 2: Pages two and three raise the obstacle: put a specific person, object  drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Page one establishes character | introduce the lead through one concrete action, such as checking the same key repeatedly at dawn, not a biography. | Example result: completed, logged, checked |
+| Step 2: Pages two and three raise the obstacle | put a specific person, object or deadline in the way so the problem is clear within two pages. | Example result: completed, logged, checked |
+| Step 3: Pages four and five choose | under pressure the lead makes a first clear choice and the cost is shown through action, not narration. | Example result: completed, logged, checked |
+| Step 4: Time a read | at about one minute of screen time per page, five pages is about five minutes; for a 90-second short, cut one more page. | Example result: completed, logged, checked |

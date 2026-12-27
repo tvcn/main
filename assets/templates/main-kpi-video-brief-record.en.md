@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Video briefs: turning make it premium into four testable criteria step 1: Unpack adjectives: ask the client for one reference clip each, log tim drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Video briefs: turning make it premium into four testable criteria step 2: Set four metrics: average shot length in seconds, such as four; wide,  drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Unpack adjectives | ask the client for one reference clip each, log timecodes and mark whether premium means longer shots, emptier framing or slower music. | Example result: completed, logged, checked |
+| Step 2: Set four metrics | average shot length in seconds, such as four; wide, medium and close ratios in percent; warm or cool colour and saturation direction; music BPM range. | Example result: completed, logged, checked |
+| Step 3: Write the brief | one page lists four metrics, three references and exclusions, signed by the client as acceptance basis. | Example result: completed, logged, checked |
+| Step 4: Read back before shooting | restate four metrics to director, DP and editor; if anyone differs, return to the brief and correct it. | Example result: completed, logged, checked |

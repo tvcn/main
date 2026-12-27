@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Ninety-second news video: four segments for one fact chain step 1: Write the finding: use 15 seconds to say what happened, when and where drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Ninety-second news video: four segments for one fact chain step 2: Show scene evidence: 35 seconds of original pictures with time and pla drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Write the finding | use 15 seconds to say what happened, when and where, only verified facts without guessing causes. | Example result: completed, logged, checked |
+| Step 2: Show scene evidence | 35 seconds of original pictures with time and place captions and location sound, not an emotional montage. | Example result: completed, logged, checked |
+| Step 3: Add a second source | 25 seconds from an official notice, institution or second independent witness, labelled with name and date. | Example result: completed, logged, checked |
+| Step 4: List known and unknown | the final 15 seconds state two confirmed items and one pending item, without repeating the finding, with verification captions. | Example result: completed, logged, checked |

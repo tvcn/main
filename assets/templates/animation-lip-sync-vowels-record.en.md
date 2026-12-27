@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Lip sync: how eight mouth shapes cover 90% of dialogue step 1: Break into phonemes: mark ten seconds of dialogue by vowel and consona drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Lip sync: how eight mouth shapes cover 90% of dialogue step 2: Draw eight base shapes: each changes only three mouth parts, opening s drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Break into phonemes | mark ten seconds of dialogue by vowel and consonant, group into eight shapes and mark pauses and stress. | Example result: completed, logged, checked |
+| Step 2: Draw eight base shapes | each changes only three mouth parts, opening size, lip roundness and visible teeth. | Example result: completed, logged, checked |
+| Step 3: Lay out timing | place one shape per four to six phonemes per second, hold each two to four frames and lead plosives by two to three frames. | Example result: completed, logged, checked |
+| Step 4: Check against audio | export ten seconds with original sound and watch three passes, focusing on M and F lip closure and rounded O. | Example result: completed, logged, checked |

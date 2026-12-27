@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Street shooting and location permits: three site types and their written consent level step 1: List every location: write address, owner or manager, fee and time win drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Street shooting and location permits: three site types and their written consent level step 2: Set consent level: follow public order rules in open streets, get a co drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: List every location | write address, owner or manager, fee and time window, marking each as public street, commercial site or private home. | Example result: completed, logged, checked |
+| Step 2: Set consent level | follow public order rules in open streets, get a commercial location release seven days ahead and obtain written owner or tenant consent for private homes. | Example result: completed, logged, checked |
+| Step 3: Check special shoots | verify drone airspace and no-fly zones, seek municipal or traffic approval for closures and builds, and add institutional consent for schools or hospitals. | Example result: completed, logged, checked |
+| Step 4: Carry documents | bring printed permits, contact numbers and the shot list, stop and talk if a manager objects instead of arguing and continuing. | Example result: completed, logged, checked |

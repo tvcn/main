@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Do not over-denoise: three parameter ceilings that protect the voice step 1: Listen first: identify whether noise is air-conditioning low end, elec drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Do not over-denoise: three parameter ceilings that protect the voice step 2: Separate low end and hiss: high-pass below 80Hz for air conditioning,  drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Listen first | identify whether noise is air-conditioning low end, electrical hiss or room reverb; each needs a different tool, not one magic plug-in. | Example result: completed, logged, checked |
+| Step 2: Separate low end and hiss | high-pass below 80Hz for air conditioning, then broadband reduction of at most 6dB and repair at most 3dB of high end. | Example result: completed, logged, checked |
+| Step 3: Gate last | set the noise gate threshold no higher than -45dB and close only in pauses so line tails are not cut. | Example result: completed, logged, checked |
+| Step 4: A/B each move | toggle between processed and original for ten seconds after every change and step back if the voice sounds dull or watery. | Example result: completed, logged, checked |

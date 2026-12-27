@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Production gear insurance: three common exclusions and how to avoid them step 1: Check the schedule: match serial numbers of bodies, lenses and lights  drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Production gear insurance: three common exclusions and how to avoid them step 2: Read three exclusions: check unattended theft, misuse, territory and n drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Check the schedule | match serial numbers of bodies, lenses and lights to the policy schedule; add cover or leave unlisted gear at home. | Example result: completed, logged, checked |
+| Step 2: Read three exclusions | check unattended theft, misuse, territory and natural events; buy a short-term extension when the job needs it. | Example result: completed, logged, checked |
+| Step 3: Protect on set | keep gear in sight, hide it in parked cars, assign someone to the vehicle on moves and use rain covers while logging weather. | Example result: completed, logged, checked |
+| Step 4: Document a claim | take the five claim photos, keep serials and witness details, report within 24 hours and note the deductible. | Example result: completed, logged, checked |

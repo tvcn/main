@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Client kickoff in seven questions: pinning the brief in 30 minutes step 1: Ask the first three: who is the audience, what should they do after wa drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Client kickoff in seven questions: pinning the brief in 30 minutes step 2: Ask four delivery questions: runtime and version count, platforms and  drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Ask the first three | who is the audience, what should they do after watching and what is the biggest current problem; write the answers as one goal sentence. | Example result: completed, logged, checked |
+| Step 2: Ask four delivery questions | runtime and version count, platforms and aspect ratios, draft and final dates, budget ceiling and payment milestones, each with a number. | Example result: completed, logged, checked |
+| Step 3: Confirm the approver | identify who signs off and how many people review, preventing every department from sending notes. | Example result: completed, logged, checked |
+| Step 4: Send a one-page memo | within 30 minutes list seven answers and three open items, email it the same day and lock the brief once the client replies confirmed. | Example result: completed, logged, checked |

@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Window light plus practicals: colour temperature and ratio in one afternoon step 1: Measure two temperatures: meter window daylight and the room bulb, log drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Window light plus practicals: colour temperature and ratio in one afternoon step 2: Pick the key colour: let the light on the face lead, usually 5,600K wi drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Measure two temperatures | meter window daylight and the room bulb, logging values and gap, such as 5,600K versus 3,000K, about 2,600K apart. | Example result: completed, logged, checked |
+| Step 2: Pick the key colour | let the light on the face lead, usually 5,600K window light, and lock white balance there or 500-300K warmer. | Example result: completed, logged, checked |
+| Step 3: Handle practicals | gel any in-frame lamp that hits the face with CTB toward 5,600K; lamps used only as background accents stay warm but two stops below key. | Example result: completed, logged, checked |
+| Step 4: Check ratio and skin | read the lit and shadow sides of the face at 2:1 to 3:1, confirm skin is neither yellow nor blue, then roll. | Example result: completed, logged, checked |

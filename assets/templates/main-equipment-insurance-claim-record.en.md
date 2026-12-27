@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Gear damage claims: five photos to take on set before wrapping step 1: Shoot the damage: take one wide and one close shot of the same spot; i drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Gear damage claims: five photos to take on set before wrapping step 2: Shoot identity and scene: capture body and lens serial numbers plus th drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Shoot the damage | take one wide and one close shot of the same spot; if it powers on, capture the error code, if not, shoot exterior and ports. | Example result: completed, logged, checked |
+| Step 2: Shoot identity and scene | capture body and lens serial numbers plus the ground or water involved, then include one photo with the phone's date and time visible. | Example result: completed, logged, checked |
+| Step 3: Preserve and quarantine | keep originals uncropped and unfiltered, bag and tag the damaged item and record names and numbers of two witnesses. | Example result: completed, logged, checked |
+| Step 4: Report and follow up | submit five photos, an incident note and witness details to insurer or rental house within 24 hours, keep the claim number and track assessment. | Example result: completed, logged, checked |

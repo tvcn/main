@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Adjusting actors with verbs: three notes better than be more natural step 1: Ask the goal: one minute before rolling, ask what the actor wants in t drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Adjusting actors with verbs: three notes better than be more natural step 2: Give verb notes: avoid natural, relaxed or more real; say lean forward drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Ask the goal | one minute before rolling, ask what the actor wants in the scene and write the answer as one verb or short phrase. | Example result: completed, logged, checked |
+| Step 2: Give verb notes | avoid natural, relaxed or more real; say lean forward, stop your hand on that line or hold her eyes for two seconds before speaking. | Example result: completed, logged, checked |
+| Step 3: Change one thing | give one physical adjustment per note and shoot two takes for comparison instead of changing lines, blocking and emotion at once. | Example result: completed, logged, checked |
+| Step 4: Watch playback together | review two takes with the actor, ask which is closer to their goal and use their choice for the next take. | Example result: completed, logged, checked |

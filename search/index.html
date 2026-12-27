@@ -46,18 +46,18 @@
 <section class="v5-search-hero">
   <p class="v5-eyebrow">全站搜索 · SEARCH</p>
   <h1>搜一下，小光帮你找</h1>
-  <p class="v5-hero-deck">覆盖学视频 626 组中文主题（含英文页）、AI 做视频、影像史、看视频直播与短剧、素材来源，共 <b>1792</b> 条。支持按分站筛选；快捷键按 <kbd>/</kbd> 直接输入。</p>
+  <p class="v5-hero-deck">覆盖学视频 675 组中文主题（含英文页）、AI 做视频、影像史、看视频直播与短剧、素材来源，共 <b>2548</b> 条。支持按分站筛选；快捷键按 <kbd>/</kbd> 直接输入。</p>
   <form class="v5-search-box" action="./" method="get" role="search">
     <input type="search" name="q" id="q" data-v5-page-search placeholder="搜：对白 / 调色 / 奇幻 / NASA / 免署名字体 / 7 天第一条片…" autocomplete="off" autofocus>
     <button class="v5-btn v5-btn-primary" type="submit">搜索</button>
   </form>
   <div class="v5-filter-bar" role="group" aria-label="按分站筛选">
-    <button class="v5-chip is-active" type="button" data-site-filter="all" aria-pressed="true">全部 1792</button>
-    <button class="v5-chip" type="button" data-site-filter="learn" aria-pressed="false">🎓 学视频 1272</button>
-    <button class="v5-chip" type="button" data-site-filter="watch" aria-pressed="false">📺 看视频 125</button>
-    <button class="v5-chip" type="button" data-site-filter="ai" aria-pressed="false">🤖 AI 做视频 90</button>
-    <button class="v5-chip" type="button" data-site-filter="his" aria-pressed="false">🏛️ 影像史 200</button>
-    <button class="v5-chip" type="button" data-site-filter="res" aria-pressed="false">🧩 素材 105</button>
+    <button class="v5-chip is-active" type="button" data-site-filter="all" aria-pressed="true">全部 2548</button>
+    <button class="v5-chip" type="button" data-site-filter="learn" aria-pressed="false">🎓 学视频 1370</button>
+    <button class="v5-chip" type="button" data-site-filter="watch" aria-pressed="false">📺 看视频 284</button>
+    <button class="v5-chip" type="button" data-site-filter="ai" aria-pressed="false">🤖 AI 做视频 130</button>
+    <button class="v5-chip" type="button" data-site-filter="his" aria-pressed="false">🏛️ 影像史 286</button>
+    <button class="v5-chip" type="button" data-site-filter="res" aria-pressed="false">🧩 素材 324</button>
   </div>
   <p class="v5-small v5-muted" id="search-status" aria-live="polite">输入关键词开始搜索；留空时会显示编辑推荐入口。</p>
 </section>
@@ -112,13 +112,37 @@
   var state={q:'',site:'all',page:1,size:24};var index=null;var loading=false;
   var SITE_CLASS={main:'v5-tag-yellow',learn:'v5-tag-yellow',watch:'v5-tag',ai:'v5-tag-grape',his:'v5-tag-mint',res:'v5-tag-mint'};
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  var SYN=[
+    {k:['本地ai出片','本地ai','本地部署','本地模型','本地出片','ai出片','ollama','comfyui','wan','量化'],e:['本地','本地部署','出片','片场','studio','实战','路径','教程','ollama','comfyui','wan','量化','模型']},
+    {k:['素材包','32秒短片素材','32秒短片','短片素材','32秒','署名生成器','署名'],e:['素材包','指南','署名','attribution','guides','32','短片','素材','配乐','音效']},
+    {k:['短剧推荐','微短剧','竖屏短剧','短剧'],e:['短剧','微短剧','短剧推荐','指南','榜单','题材','短剧榜','竖屏']},
+    {k:['素材包','素材清单','片单','道具单'],e:['素材包','指南','署名','attribution','guides','短片','素材','配乐','音效']},
+    {k:['口播','口播视频','talking head','对镜头说话'],e:['口播','talking','head','声音','采访','短视频']},
+    {k:['调色','lut','电影感','颜色'],e:['调色','lut','色彩','节点','交付']},
+    {k:['婚礼','婚礼视频','婚礼摄像'],e:['婚礼','快剪','高光','仪式','团队']},
+    {k:['纪录片','微纪录','纪录短片'],e:['纪录','纪录片','微纪录','访谈','伦理']},
+    {k:['品牌广告','品牌片','产品广告','广告片'],e:['品牌','广告','产品','主张','证据','字体']},
+    {k:['旅行vlog','旅拍','vlog','旅行'],e:['旅行','vlog','旅拍','镜头','结构','素材包']},
+    {k:['课程视频','知识视频','教程视频'],e:['课程','知识','解说','教学','字幕','动画']},
+    {k:['直播','看直播','全球直播','新闻直播'],e:['直播','官方','新闻','时区','排期','指南']},
+    {k:['素材','免费素材','可商用素材','免商用素材'],e:['素材','许可','商用','cc0','cc','署名','分级']},
+    {k:['短片','拍片','做视频','新手','零基础'],e:['短片','路径','第一条','入门','模板','清单']}
+  ];
+  function synExpand(q){var qn=String(q).replace(/\s+/g,'');var out=[];for(var i=0;i<SYN.length;i++){var g=SYN[i];var hit=false;for(var j=0;j<g.k.length;j++){if(qn.indexOf(g.k[j])!==-1){hit=true;break;}}if(hit)out=out.concat(g.e);}return out;}
+  function synHits(hay,extra){var c=0;if(!extra)return 0;for(var i=0;i<extra.length;i++){if(hay.indexOf(extra[i])!==-1)c++;}return c;}
   function load(cb){if(index){cb();return;}if(loading)return;loading=true;fetch('../search-index-v5.json').then(function(r){return r.json()}).then(function(d){index=d;loading=false;status.textContent='已加载 '+d.total+' 条可搜索内容。';cb();}).catch(function(){loading=false;status.textContent='索引加载失败，请刷新重试。';});}
-  function score(it,tokens,q){
+  function score(it,tokens,q,extra){
     var hay=(it.title+' '+it.summary+' '+it.siteName+' '+it.typeName+' '+(it.tags||[]).join(' ')).toLowerCase();
-    for(var i=0;i<tokens.length;i++){if(hay.indexOf(tokens[i])===-1)return -1;}
-    var s=1;var t=it.title.toLowerCase();
+    var rawSq=1;for(var i=0;i<tokens.length;i++){if(hay.indexOf(tokens[i])===-1){rawSq=-1;break;}}
+    var sh=synHits(hay,extra);
+    if(rawSq<0){
+      if(extra&&extra.length&&sh>=2)return sh*2;
+      return -1;
+    }
+    var s=rawSq;var t=it.title.toLowerCase();
     if(q&&t===q)s+=40;else if(q&&t.indexOf(q)===0)s+=18;else if(q&&t.indexOf(q)!==-1)s+=10;
     for(var j=0;j<tokens.length;j++){if(t.indexOf(tokens[j])!==-1)s+=4;}
+    s+=sh*3;
     if(it.type==='path'||it.type==='ai'||it.type==='resource'||it.type==='short'||it.type==='live')s+=2;
     if(it.lang==='zh')s+=1;
     return s;
@@ -126,12 +150,13 @@
   function matched(){
     if(!index)return [];
     var q=state.q.trim().toLowerCase();var tokens=q?q.split(/\s+/).filter(Boolean):[];
+    var extra=tokens.length?synExpand(q):[];
     var list=[];
     for(var i=0;i<index.items.length;i++){
       var it=index.items[i];
       if(state.site!=='all'&&it.site!==state.site)continue;
       if(!tokens.length){list.push({it:it,s:1,order:i});continue;}
-      var sc=score(it,tokens,q);if(sc>=0)list.push({it:it,s:sc,order:i});
+      var sc=score(it,tokens,q,extra);if(sc>=0)list.push({it:it,s:sc,order:i});
     }
     if(tokens.length)list.sort(function(a,b){return b.s-a.s||a.order-b.order;});
     else list.sort(function(a,b){var w={path:0,ai:1,resource:2,short:3,live:4};var wa=(a.it.lang==='zh'?0:10)+(w[a.it.type]!==undefined?w[a.it.type]:5);var wb=(b.it.lang==='zh'?0:10)+(w[b.it.type]!==undefined?w[b.it.type]:5);return wa-wb||a.order-b.order;});

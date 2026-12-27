@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Keyframe spacing: three spacings that change the speed of one action step 1: Set start and end: draw the first and last frames of the action and ma drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Keyframe spacing: three spacings that change the speed of one action step 2: Make the even version: place in-betweens at equal spacing between ends drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Set start and end | draw the first and last frames of the action and mark total frames, such as eight drawings for one wave. | Example result: completed, logged, checked |
+| Step 2: Make the even version | place in-betweens at equal spacing between ends for a linear baseline. | Example result: completed, logged, checked |
+| Step 3: Make ease in and out | gather in-betweens toward the middle of the move, leaving two open frames at each end to slow start and finish. | Example result: completed, logged, checked |
+| Step 4: Make acceleration | spread middle frames while tightening both ends, play all three side by side and log the speed difference. | Example result: completed, logged, checked |

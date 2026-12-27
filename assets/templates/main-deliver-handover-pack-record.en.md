@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Delivery pack checklist: the six files a client needs beyond the cut step 1: List masters: export horizontal 1080p, vertical 1080x1920 and one high drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Delivery pack checklist: the six files a client needs beyond the cut step 2: Add captions and covers: export one sidecar SRT and one cover each at  drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: List masters | export horizontal 1080p, vertical 1080x1920 and one high-bitrate master per platform, with platform and date in filenames. | Example result: completed, logged, checked |
+| Step 2: Add captions and covers | export one sidecar SRT and one cover each at 16:9, 1:1 and 9:16. | Example result: completed, logged, checked |
+| Step 3: Write rights and notes | the rights list names every music, font, footage and AI shot source; a one-page note lists version changes and contacts. | Example result: completed, logged, checked |
+| Step 4: Build the archive index | list file tree, sizes and checksums, zip everything into one package, and send source links only after receipt is confirmed. | Example result: completed, logged, checked |

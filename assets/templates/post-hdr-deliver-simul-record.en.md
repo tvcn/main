@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Simultaneous HDR and SDR delivery: four checks from one timeline step 1: Lock the master: finish grading in the HDR timeline, check scopes and  drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Simultaneous HDR and SDR delivery: four checks from one timeline step 2: Build the transform: convert HDR to SDR through project colour managem drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Lock the master | finish grading in the HDR timeline, check scopes and confirm highlight peaks stay within the delivery cap, such as a 1,000-nit master limit. | Example result: completed, logged, checked |
+| Step 2: Build the transform | convert HDR to SDR through project colour management or an official LUT targeting Rec.709 gamma 2.4 instead of manually crushing contrast. | Example result: completed, logged, checked |
+| Step 3: Review shot by shot | inspect windows, lamps and skin tones, checking clipped highlights in SDR and washed-out shadows in HDR. | Example result: completed, logged, checked |
+| Step 4: Compare both versions | export one HDR and one SDR file, log peak nits, average luminance and subtitle white level, and play both through. | Example result: completed, logged, checked |

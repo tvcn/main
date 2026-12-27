@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Fact-checking news video: four time and source anchors before publishing step 1: Find the original: trace upload, original device or institutional rele drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Fact-checking news video: four time and source anchors before publishing step 2: Cross-check time and place: match street signs, weather, buildings or  drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Find the original | trace upload, original device or institutional release page, saving URL, publish time and page screenshot. | Example result: completed, logged, checked |
+| Step 2: Cross-check time and place | match street signs, weather, buildings or a second angle from different footage, logging at least two independent clues. | Example result: completed, logged, checked |
+| Step 3: Verify people | name only identities confirmed by public role, reporter contact or the person themselves, never by appearance or unlicensed face matching. | Example result: completed, logged, checked |
+| Step 4: Write the check sheet | list the four anchors with evidence links, mark anything unconfirmed as unable to verify independently, and have a second person review before publishing. | Example result: completed, logged, checked |

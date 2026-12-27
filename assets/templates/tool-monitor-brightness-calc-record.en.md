@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Monitor brightness: choosing 1,000 or 2,000 nits from ambient light step 1: Measure ambient: use a phone lux meter or camera meter to log lux in s drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Monitor brightness: choosing 1,000 or 2,000 nits from ambient light step 2: Pick nits: below 10,000 lux choose 1,000 nits; from 10,000 to 50,000 c drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Measure ambient | use a phone lux meter or camera meter to log lux in shade, backlight and noon sun, at three spots. | Example result: completed, logged, checked |
+| Step 2: Pick nits | below 10,000 lux choose 1,000 nits; from 10,000 to 50,000 choose 1,500 nits with a hood; above 50,000 choose 2,000 nits. | Example result: completed, logged, checked |
+| Step 3: Budget power | read monitor wattage; if 2,000-nit mode adds 8W over 1,000, recompute runtime from usable battery Wh divided by total load. | Example result: completed, logged, checked |
+| Step 4: Check on site | stand where the camera stands, confirm shadow detail stays visible without clipping, then lock brightness so it does not drop with battery sag. | Example result: completed, logged, checked |

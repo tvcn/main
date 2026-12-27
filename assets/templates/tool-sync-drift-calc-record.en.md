@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Sync drift math: how many frames 24fps and 23.976fps drift apart step 1: Check project frame rate: confirm the sequence frame rate matches the  drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Sync drift math: how many frames 24fps and 23.976fps drift apart step 2: Compute expected drift: duration in seconds x frame rate x 0.001 gives drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Check project frame rate | confirm the sequence frame rate matches the camera; never mix 24 and 23.976 in one sequence. | Example result: completed, logged, checked |
+| Step 2: Compute expected drift | duration in seconds x frame rate x 0.001 gives drifted frames; ten minutes at 24fps is 600 x 24 x 0.001 = 14.4 frames. | Example result: completed, logged, checked |
+| Step 3: Clap-check head and tail | clap once at the start and again near nine minutes, then compare waveform or lip sync against the predicted drift. | Example result: completed, logged, checked |
+| Step 4: Correct or relink | if drift exceeds one and a half frames, reinterpret footage at the correct frame rate or regenerate matching proxies and relink. | Example result: completed, logged, checked |

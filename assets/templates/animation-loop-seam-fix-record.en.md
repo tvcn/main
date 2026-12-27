@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Loop seams: three fixes that hide the first and last frame step 1: Mark one cycle: set loop length and frame count, such as 48 frames per drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Loop seams: three fixes that hide the first and last frame step 2: Lock start and end poses: copy frame one's pose to the final frame and drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Mark one cycle | set loop length and frame count, such as 48 frames per cycle, and decide whether export includes the first frame and excludes a duplicate last frame or keeps identical ends with a note. | Example result: completed, logged, checked |
+| Step 2: Lock start and end poses | copy frame one's pose to the final frame and confirm position, rotation and scale match exactly. | Example result: completed, logged, checked |
+| Step 3: Match velocity tangents | set the first and last keyframe tangents to the same slope in the graph editor, or give both ends identical ease. | Example result: completed, logged, checked |
+| Step 4: Check cyclic elements | make particle or pattern cycles whole numbers, such as two waves per second over a two-second loop gives exactly four waves, then play three loops. | Example result: completed, logged, checked |

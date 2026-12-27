@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| On-set lens spots: three places to check in two minutes step 1: Shoot comparisons: frame a white wall or sky at f/2.8 and f/16, two fr drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| On-set lens spots: three places to check in two minutes step 2: Check front element and filter: blow off the front element, unscrew th drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Shoot comparisons | frame a white wall or sky at f/2.8 and f/16, two frames, and compare spot size and sharpness. | Example result: completed, logged, checked |
+| Step 2: Check front element and filter | blow off the front element, unscrew the filter and shoot the same target once to see whether the spot disappears. | Example result: completed, logged, checked |
+| Step 3: Check the sensor | lock the mirror or power off, gently blow inside the mount instead of wiping directly and take one more frame. | Example result: completed, logged, checked |
+| Step 4: Log and clean | note location, aperture and action, wipe lenses only from centre outward and recheck with two frames after cleaning. | Example result: completed, logged, checked |

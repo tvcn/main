@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Two-person interview with two cameras: staging without crossing the line step 1: Set seats: angle the two chairs about 30 degrees toward each other and drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Two-person interview with two cameras: staging without crossing the line step 2: Place cameras: main camera front-centre for an over-shoulder pair, sec drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Set seats | angle the two chairs about 30 degrees toward each other and slightly to camera, not parallel facing the lens, avoiding permanent profiles. | Example result: completed, logged, checked |
+| Step 2: Place cameras | main camera front-centre for an over-shoulder pair, second 30-45 degrees to its right for speaker close-ups, both staying on the same side of the line. | Example result: completed, logged, checked |
+| Step 3: Capture audio | give each person a lav recorded to separate tracks plus one shotgun for ambience so overlapping speech stays intelligible. | Example result: completed, logged, checked |
+| Step 4: Cut the exchange | favour speaker close-ups and use the main camera for listener reactions, cutting between question and answer rather than away mid-line. | Example result: completed, logged, checked |

@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Vlog turn design: one real change inside three minutes of daily life step 1: Set expectation: the first 20 seconds state what you intend to finish  drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Vlog turn design: one real change inside three minutes of daily life step 2: Keep three prep actions in 70 seconds, each 15-25 seconds, cutting tra drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Set expectation | the first 20 seconds state what you intend to finish today and one verifiable result, such as reaching the summit before 10. | Example result: completed, logged, checked |
+| Step 2: Step 2 | Keep three prep actions in 70 seconds, each 15-25 seconds, cutting travel and repeated talk so viewers know where the difficulty is. | Example result: completed, logged, checked |
+| Step 3: Step 3 | Place one real change near second 90, such as a closed road or rain; show reaction and next choice instead of narrating a judgement. | Example result: completed, logged, checked |
+| Step 4: Answer the opening | the last 30 seconds compare the result with the stated goal, show evidence if done or say where you redirected, then export 180 seconds. | Example result: completed, logged, checked |

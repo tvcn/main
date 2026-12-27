@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| A three-project portfolio: four numbers for every project step 1: Pick three: choose jobs that represent the work you want, leaving extr drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| A three-project portfolio: four numbers for every project step 2: Write four numbers: runtime in seconds, schedule in days, crew size an drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Pick three | choose jobs that represent the work you want, leaving extras behind a secondary link rather than the first screen. | Example result: completed, logged, checked |
+| Step 2: Write four numbers | runtime in seconds, schedule in days, crew size and one outcome such as views, conversions or deliverables. | Example result: completed, logged, checked |
+| Step 3: State ownership | one paragraph names two or three things you did, such as shooting, editing or grading, avoiding vague participated in production. | Example result: completed, logged, checked |
+| Step 4: Add cover and link | one cover and one playable link per project, ordered across three, with titles readable on a 390-pixel phone screen. | Example result: completed, logged, checked |

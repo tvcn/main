@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Crowdfunding film rewards and rights: whether backers get a copy or a credit step 1: Set reward tiers: 30 yuan for a digital link, 100 for an end-credit th drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Crowdfunding film rewards and rights: whether backers get a copy or a credit step 2: State rights terms: producers retain copyright, backers get a personal drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Set reward tiers | 30 yuan for a digital link, 100 for an end-credit thank-you and 300 for merchandise plus credit, each with a delivery date. | Example result: completed, logged, checked |
+| Step 2: State rights terms | producers retain copyright, backers get a personal viewing licence and may not resell, screen publicly or use commercially. | Example result: completed, logged, checked |
+| Step 3: State refunds and changes | say whether delays or failure trigger refunds, whether rewards can change and give one contact channel. | Example result: completed, logged, checked |
+| Step 4: Log promises | save page screenshots, tier descriptions and backer records, fulfil each tier by the list and never add verbal extras. | Example result: completed, logged, checked |

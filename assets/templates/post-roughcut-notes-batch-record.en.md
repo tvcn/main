@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Rough-cut feedback: turning 50 notes into ten decisions step 1: Collect notes: require every comment in one shared sheet with timecode drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Rough-cut feedback: turning 50 notes into ten decisions step 2: Sort and deduplicate: group into content, pace, picture, sound and del drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Collect notes | require every comment in one shared sheet with timecode, problem and desired result, rejecting scattered voice messages. | Example result: completed, logged, checked |
+| Step 2: Sort and deduplicate | group into content, pace, picture, sound and delivery; merge notes on the same moment into one line and record who asked. | Example result: completed, logged, checked |
+| Step 3: Convert to decisions | write change or decline, action, runtime impact and cost per item, cap at ten decisions and confirm priorities with the client if more. | Example result: completed, logged, checked |
+| Step 4: Reply after editing | work from cheapest to costliest and answer every item with outcome, version number and reason for anything declined. | Example result: completed, logged, checked |

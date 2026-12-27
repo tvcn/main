@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Card recording time: how long 128GB lasts at 200Mbps step 1: Check bitrate: confirm the actual recording Mbps in the camera menu fo drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Card recording time: how long 128GB lasts at 200Mbps step 2: Convert speed: Mbps / 8 = MB/s, then estimate usable capacity at 93% o drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Check bitrate | confirm the actual recording Mbps in the camera menu for that codec and frame rate, not just resolution. | Example result: completed, logged, checked |
+| Step 2: Convert speed | Mbps / 8 = MB/s, then estimate usable capacity at 93% of the nominal card size. | Example result: completed, logged, checked |
+| Step 3: Compute runtime | usable GiB x 1024 / MB/s gives seconds, divide by 60 for minutes and multiply by a 0.9 safety factor. | Example result: completed, logged, checked |
+| Step 4: Apply backup policy | with simultaneous dual-card recording count only one card as editable capacity; for two cameras add both runtimes and check remaining space per operator. | Example result: completed, logged, checked |

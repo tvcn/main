@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Five-minute mini documentary: one character, two locations, three time points step 1: Pick character and trouble: cast one person who can explain their situ drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Five-minute mini documentary: one character, two locations, three time points step 2: Choose two locations: one main location carries 80% of interview and a drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Pick character and trouble | cast one person who can explain their situation on camera and write one present-tense problem showable in 30 seconds. | Example result: completed, logged, checked |
+| Step 2: Choose two locations | one main location carries 80% of interview and action, one contrasting location holds evidence of change, with a single move between them. | Example result: completed, logged, checked |
+| Step 3: Lay out three time points | past, turn and present get 70 seconds each, one sync sound bite and one visible object per beat. | Example result: completed, logged, checked |
+| Step 4: Return to the opening | shoot the last 60 seconds from the same camera position in the original location, answer the opening question through visible change and export exactly five minutes. | Example result: completed, logged, checked |

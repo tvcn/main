@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Shoot-day meals and breaks: scheduling a ten-hour call without burning the crew step 1: Set call time: budget eight net shooting hours plus one hour meal and  drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Shoot-day meals and breaks: scheduling a ten-hour call without burning the crew step 2: Fix break windows: give 15 minutes every three afternoon hours, rotati drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Set call time | budget eight net shooting hours plus one hour meal and one hour moves and wrap, write a ten-hour call and place the meal at hour five after call. | Example result: completed, logged, checked |
+| Step 2: Fix break windows | give 15 minutes every three afternoon hours, rotating people while the camera keeps rolling and prioritising boom and handheld operators. | Example result: completed, logged, checked |
+| Step 3: Stock water and snacks | bring two cases of water and high-energy snacks, electrolytes in summer, never squeezing lunch into a 20-minute box meal. | Example result: completed, logged, checked |
+| Step 4: Overtime plan | warn the client one hour before passing ten hours, bill at the contract overtime rate and never default to free extension. | Example result: completed, logged, checked |

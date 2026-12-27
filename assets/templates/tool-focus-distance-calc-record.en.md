@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Focus distance and depth of field: how deep 85mm at f/2 is at three meters step 1: Confirm parameters: record focal length in millimeters, f-number, focu drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Focus distance and depth of field: how deep 85mm at f/2 is at three meters step 2: Estimate depth: total depth is roughly 2 x N x c x d squared divided b drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Confirm parameters | record focal length in millimeters, f-number, focus distance in meters and sensor circle of confusion, 0.03mm for full-frame 35mm. | Example result: completed, logged, checked |
+| Step 2: Estimate depth | total depth is roughly 2 x N x c x d squared divided by f squared, with N the f-number, c the circle, d distance and f focal length all in millimeters. | Example result: completed, logged, checked |
+| Step 3: Mark near and far limits | place two tape marks on the floor around the subject and measure the acceptable range with a tape measure. | Example result: completed, logged, checked |
+| Step 4: Check on set | have the subject step half a pace forward and back, shoot one take each and zoom in on eye sharpness; stop down or back off if outside the range. | Example result: completed, logged, checked |

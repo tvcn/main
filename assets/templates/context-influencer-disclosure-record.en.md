@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Influencer disclosure: three ad labels for short video step 1: List the facts: record the brand, payment or free product, commission  drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Influencer disclosure: three ad labels for short video step 2: Use two signals: say in the first five seconds that the video is in pa drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: List the facts | record the brand, payment or free product, commission and exclusivity request to judge whether it is advertising. | Example result: completed, logged, checked |
+| Step 2: Use two signals | say in the first five seconds that the video is in partnership with the brand, while showing an on-screen label or the platform ad tag throughout. | Example result: completed, logged, checked |
+| Step 3: Check placement | keep the on-screen label visible for at least five seconds without covering product facts, and speak the disclosure at normal speed. | Example result: completed, logged, checked |
+| Step 4: Keep proof after posting | save the contract, tag-setting screenshot and final video; if a dispute arises, add a label or edit the caption within 24 hours. | Example result: completed, logged, checked |

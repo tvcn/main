@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Edit crash recovery: autosave, proxies and backup as three layers step 1: Set autosave: change interval to ten minutes, keep 20 versions and sto drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Edit crash recovery: autosave, proxies and backup as three layers step 2: Separate proxies: keep software and cache on the system drive, project drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Set autosave | change interval to ten minutes, keep 20 versions and store them in a dedicated folder on the project drive. | Example result: completed, logged, checked |
+| Step 2: Separate proxies | keep software and cache on the system drive, project and proxies on separate SSDs and raw footage on a third drive or NAS so one failure does not take everything. | Example result: completed, logged, checked |
+| Step 3: Run incremental backups | at wrap each day sync the project folder to an independent drive, keeping seven daily versions. | Example result: completed, logged, checked |
+| Step 4: Rehearse recovery | create a test project, simulate power loss and restore once from autosave and once from backup, logging restore time and lost clips. | Example result: completed, logged, checked |

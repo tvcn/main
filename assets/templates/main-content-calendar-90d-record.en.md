@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Ninety-day content calendar: keeping a small team publishing without gaps step 1: Set cadence: publish two videos a week on Tuesday and Friday, schedule drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Ninety-day content calendar: keeping a small team publishing without gaps step 2: Batch shoot: shoot four videos in one day at month start and two in a  drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Set cadence | publish two videos a week on Tuesday and Friday, schedule 26 topics over 90 days and keep two evergreen backups ready to post. | Example result: completed, logged, checked |
+| Step 2: Batch shoot | shoot four videos in one day at month start and two in a half day mid-month, lighting one set for several videos to cut setup time. | Example result: completed, logged, checked |
+| Step 3: Schedule production | give each video one day of rough cut and half a day for captions and cover, finish review three days before publish and keep one day for platform checks or title changes. | Example result: completed, logged, checked |
+| Step 4: Watch the inventory sheet | every Sunday update published, queued and reserve counts; below three reserve videos triggers an extra shoot instead of waiting for a gap. | Example result: completed, logged, checked |

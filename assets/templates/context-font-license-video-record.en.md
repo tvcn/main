@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Commercial font licensing: the cost of the wrong title font step 1: Name fonts: list every font in the project with source, including titl drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Commercial font licensing: the cost of the wrong title font step 2: Read the licence: find the official EULA or licence page and confirm c drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Name fonts | list every font in the project with source, including titles, chart numerals and captions. | Example result: completed, logged, checked |
+| Step 2: Read the licence | find the official EULA or licence page and confirm commercial video, advertising, modification and embedding rights. | Example result: completed, logged, checked |
+| Step 3: Check four terms | licensee as person or company, platform count, term and sublicensing, each against the current job. | Example result: completed, logged, checked |
+| Step 4: Archive or replace | keep licence screenshots and order numbers; if unclear, replace with an open commercial-use font and recheck spacing and line breaks. | Example result: completed, logged, checked |

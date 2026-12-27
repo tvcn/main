@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Ninety-minute rehearsal: splitting read, block and lock step 1: Read for 20 minutes: actors read once seated; the director asks only t drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Ninety-minute rehearsal: splitting read, block and lock step 2: Block for 40 minutes: tape furniture and doors, have actors walk their drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Read for 20 minutes | actors read once seated; the director asks only three questions, what the character wants, fears and when they change their mind. | Example result: completed, logged, checked |
+| Step 2: Block for 40 minutes | tape furniture and doors, have actors walk their objectives three times and record the most natural path and prop handoffs. | Example result: completed, logged, checked |
+| Step 3: Run through for 30 minutes | walk the full scene in order without stopping while an assistant logs timing and stuck points. | Example result: completed, logged, checked |
+| Step 4: Close with three fixes | use the last five minutes to agree three changes and the next rehearsal goal, and let actors keep their blocking notes. | Example result: completed, logged, checked |

@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Lav mic concealment: three collar types and the rub test step 1: Classify the collar: on an open shirt clip 15 centimeters up the insid drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Lav mic concealment: three collar types and the rub test step 2: Leave a strain loop: form a 2-centimeter loop under the clip and tape  drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Classify the collar | on an open shirt clip 15 centimeters up the inside placket, on a sweater thread the cable from the hem to the button band, on a T-shirt clip 3 centimeters below the collar with medical tape. | Example result: completed, logged, checked |
+| Step 2: Leave a strain loop | form a 2-centimeter loop under the clip and tape the cable so a pull cannot drag the capsule out. | Example result: completed, logged, checked |
+| Step 3: Test three moves | record 30 seconds of turning, looking down and walking while listening for clothing rub, breath and necklace clicks. | Example result: completed, logged, checked |
+| Step 4: Compare levels | if rustle peaks approach speech peaks, move the mic or add a foam windscreen, then photograph the final cable route and clip. | Example result: completed, logged, checked |

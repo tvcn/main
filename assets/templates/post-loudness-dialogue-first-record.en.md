@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Dialogue-first mixing: making music and effects yield at -16 LUFS step 1: Set dialogue: solo the dialogue track, bring average loudness near -16 drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Dialogue-first mixing: making music and effects yield at -16 LUFS step 2: Duck music: add sidechain compression to music, cutting 6dB under spee drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Set dialogue | solo the dialogue track, bring average loudness near -16 LUFS and verify true peak stays below -3dBTP. | Example result: completed, logged, checked |
+| Step 2: Duck music | add sidechain compression to music, cutting 6dB under speech with a 50ms attack and 300ms release so the bed does not pump. | Example result: completed, logged, checked |
+| Step 3: Place effects | keep at most one accent effect per scene, separate its band from speech and leave 100ms before and after key lines. | Example result: completed, logged, checked |
+| Step 4: Measure the mix | after export measure integrated loudness, true peak and intelligibility, and check every line once on a phone speaker. | Example result: completed, logged, checked |

@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Multicam colour management: bringing three cameras into one timeline step 1: Identify inputs: log each camera's colour mode, gamut, gamma and frame drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Multicam colour management: bringing three cameras into one timeline step 2: Build one timeline: choose a working space such as DaVinci Wide Gamut  drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Identify inputs | log each camera's colour mode, gamut, gamma and frame rate, and interpret clips with the matching input transform instead of assuming Rec.709. | Example result: completed, logged, checked |
+| Step 2: Build one timeline | choose a working space such as DaVinci Wide Gamut or ACES, convert all three cameras into it and render one test shot. | Example result: completed, logged, checked |
+| Step 3: Match with a chart | shoot five seconds of a colour chart on each camera, align white balance and saturation on the vectorscope and exposure on the 18% grey patch. | Example result: completed, logged, checked |
+| Step 4: Trim skin per shot | set the main camera as skin reference, match secondaries with offset or curves and check skin shifts at cut points stay below a visible threshold. | Example result: completed, logged, checked |

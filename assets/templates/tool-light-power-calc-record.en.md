@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Light power and circuits: whether one 10A outlet carries three 300W lamps step 1: Read nameplates: record rated watts and volts for every lamp; add 10-1 drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Light power and circuits: whether one 10A outlet carries three 300W lamps step 2: Total the load: sum lamps, hazer and monitors on the same outlet run,  drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Read nameplates | record rated watts and volts for every lamp; add 10-15% for ballast or dimmer losses. | Example result: completed, logged, checked |
+| Step 2: Total the load | sum lamps, hazer and monitors on the same outlet run, excluding unrelated high-power appliances. | Example result: completed, logged, checked |
+| Step 3: Convert to current with margin | I = P / V, multiply by 1.2 and compare with the outlet or breaker rating, staying at or below 80%. | Example result: completed, logged, checked |
+| Step 4: Check cable and earth | extension cords must exceed the calculated current, stay uncoiled and clear of door gaps, and use residual-current protection on damp sets. | Example result: completed, logged, checked |

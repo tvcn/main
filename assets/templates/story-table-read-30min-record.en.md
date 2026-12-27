@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Thirty-minute table read: four segments that surface script problems step 1: Assign parts and prepare: send the script one day ahead, spend five mi drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Thirty-minute table read: four segments that surface script problems step 2: Full read: read through in order for 15 minutes without stopping for d drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Assign parts and prepare | send the script one day ahead, spend five minutes confirming character names and narrator parts, and let the writer listen without explaining. | Example result: completed, logged, checked |
+| Step 2: Full read | read through in order for 15 minutes without stopping for discussion; each reader marks lines they stumble on or do not understand. | Example result: completed, logged, checked |
+| Step 3: Mark problems | for five minutes each person names one clearest pause or confusion, recording a list without defending the script. | Example result: completed, logged, checked |
+| Step 4: Pick three fixes | spend five minutes merging the list into the three highest-priority changes with an owner and deadline, leaving the rest for the next draft. | Example result: completed, logged, checked |

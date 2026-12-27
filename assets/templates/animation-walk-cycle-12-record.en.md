@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| A 12-frame walk cycle: ordering the four key poses step 1: Draw contact: both feet touch down, front heel landing and rear toe li drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| A 12-frame walk cycle: ordering the four key poses step 2: Draw down and passing: three frames after contact the body is lowest a drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Draw contact | both feet touch down, front heel landing and rear toe lifting, locking ground contact points. | Example result: completed, logged, checked |
+| Step 2: Draw down and passing | three frames after contact the body is lowest at down, three more bring the support leg straight and the other passing through. | Example result: completed, logged, checked |
+| Step 3: Draw up and mirror | three frames rise to the highest point, completing the half cycle, then mirror horizontally for the other 12 frames. | Example result: completed, logged, checked |
+| Step 4: Check the loop | play 24 frames end to end three times and check foot sliding and side-to-side weight shift. | Example result: completed, logged, checked |

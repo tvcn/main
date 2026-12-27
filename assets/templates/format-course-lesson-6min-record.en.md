@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Course lessons: a four-part structure for six-minute lessons step 1: Open with a problem: show one wrong result or common stuck point in th drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Course lessons: a four-part structure for six-minute lessons step 2: Teach one concept: give one definition and one test in 90 seconds with drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Open with a problem | show one wrong result or common stuck point in the first 30 seconds and state the specific problem the lesson solves. | Example result: completed, logged, checked |
+| Step 2: Teach one concept | give one definition and one test in 90 seconds with a single diagram, adding no second concept. | Example result: completed, logged, checked |
+| Step 3: Demonstrate | spend 180 seconds on one complete operation in three steps of 60 seconds each, zooming in and numbering key actions. | Example result: completed, logged, checked |
+| Step 4: Assign practice | the last 60 seconds give one five-minute exercise and three self-checks, closing by repeating the core conclusion once. | Example result: completed, logged, checked |

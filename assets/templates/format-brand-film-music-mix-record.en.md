@@ -29,5 +29,7 @@
 
 | Item | Filled value | Result |
 |---|---|---|
-| Brand film music selection: aligning 30 seconds of shots to the beat step 1: Set the 30-second skeleton: mark three picture events first, opening a drifts off target | Stop at step 1, check inputs and logged evidence before continuing | Redo step 1 and record one recomputable result |
-| Brand film music selection: aligning 30 seconds of shots to the beat step 2: Count beats: BPM x 30 / 60 gives total beats, 60 at 120BPM and 50 at 1 drifts off target | Stop at step 2, check inputs and logged evidence before continuing | Redo step 2 and record one recomputable result |
+| Step 1: Set the 30-second skeleton | mark three picture events first, opening at zero, product reveal and logo in the last four seconds, before choosing music. | Example result: completed, logged, checked |
+| Step 2: Count beats | BPM x 30 / 60 gives total beats, 60 at 120BPM and 50 at 100BPM; place cuts by beat length. | Example result: completed, logged, checked |
+| Step 3: Choose music | find a track at the same BPM with a short intro and clear accents, auditioning whether the peak lands between 26 and 30 seconds. | Example result: completed, logged, checked |
+| Step 4: Edit to beats | put the product reveal on the first strong beat, align transitions to drum hits and hold the last four beats for logo and one tagline. | Example result: completed, logged, checked |
