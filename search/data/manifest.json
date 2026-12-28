@@ -1,0 +1,212 @@
+{
+  "generatedAt": "2026-12-28",
+  "total": 2548,
+  "langs": {
+    "zh": {
+      "total": 1388,
+      "sites": {
+        "main": 77,
+        "watch": 256,
+        "learn": 685,
+        "ai": 65,
+        "his": 143,
+        "res": 162
+      }
+    },
+    "en": {
+      "total": 1160,
+      "sites": {
+        "main": 77,
+        "watch": 28,
+        "learn": 685,
+        "ai": 65,
+        "his": 143,
+        "res": 162
+      }
+    }
+  },
+  "picks": {
+    "zh": [
+      {
+        "title": "7 天第一条片",
+        "summary": "把第一条片拆成七天：用手机或轻便相机完成定题、八格分镜、拍摄、粗剪与交付；附 75 秒计划例子、拍摄记录模板和逐项验收。",
+        "url": "https://learn.tvcn.org/article/first-film/",
+        "site": "learn",
+        "siteName": "学视频",
+        "type": "path",
+        "typeName": "学习路径",
+        "lang": "zh",
+        "tags": [
+          "first-film",
+          "start",
+          "入门友好"
+        ]
+      },
+      {
+        "title": "实战片场 Studio：本地 AI 出片工作流总入口（50 秒横屏主样片《渡口的灯》）",
+        "summary": "实战片场 Studio 是 AI 做视频的第三套内容：固定项目《渡口的灯》、10 个工位、本地部署本地出片。覆盖系统与显存选择、Ollama 与 ComfyUI 安装、Qwen-Image 2512 横屏关键帧、LTX-2.5 横屏视频、Qwen3-TTS 与 ACE-Step 声音、FFmpeg 剪辑导出与许可台账；含 2026-12-27 参考机 10 站实跑记录、50 秒横屏主样片《渡口的灯》与可下载样例包。",
+        "url": "https://ai.tvcn.org/studio/",
+        "site": "ai",
+        "siteName": "AI 做视频",
+        "type": "ai",
+        "typeName": "AI 页面",
+        "lang": "zh",
+        "tags": [
+          "AI",
+          "视频"
+        ]
+      },
+      {
+        "title": "热播短剧推荐",
+        "summary": "按奇幻脑洞、玄幻仙侠、古装权谋、情感恋爱等 10 类整理 80 部热播短剧，直达官方来源观看。",
+        "url": "https://watch.tvcn.org/shorts/",
+        "site": "watch",
+        "siteName": "看视频",
+        "type": "watch",
+        "typeName": "看视频",
+        "lang": "zh",
+        "tags": [
+          "watch",
+          "zh",
+          "shorts"
+        ]
+      },
+      {
+        "title": "素材包与指南：按成片类型配齐素材",
+        "summary": "10 个按成片类型整理的素材包与 6 篇字体、音乐、公共领域、CC 署名与图库条款指南，附署名文案生成器。",
+        "url": "https://res.tvcn.org/guides/",
+        "site": "res",
+        "siteName": "素材",
+        "type": "resource",
+        "typeName": "素材",
+        "lang": "zh",
+        "tags": [
+          "res",
+          "zh",
+          "guides"
+        ]
+      },
+      {
+        "title": "中国影像史专题 · 从定军山到 AI 影像",
+        "summary": "中国影像史专题：14 篇中英双语深度文章与时间线，覆盖早期电影、上海影业、左翼电影、新中国电影、电视、第五代、纪录片与中国动画学派。",
+        "url": "https://his.tvcn.org/china/",
+        "site": "his",
+        "siteName": "影像史",
+        "type": "page",
+        "typeName": "影像史",
+        "lang": "zh",
+        "tags": [
+          "his",
+          "zh",
+          "china"
+        ]
+      },
+      {
+        "title": "学习路径",
+        "summary": "TVCN 4 条跨站学习路线：7 天第一条片、14 天真人短片、纪录片作者路径、职业与接单。",
+        "url": "https://tvcn.org/paths/",
+        "site": "main",
+        "siteName": "TVCN 主站",
+        "type": "page",
+        "typeName": "主站页面",
+        "lang": "zh",
+        "tags": [
+          "main",
+          "zh",
+          "paths"
+        ]
+      }
+    ],
+    "en": [
+      {
+        "title": "Your First Film in 7 Days",
+        "summary": "Plan and finish a 60–90 second film in seven days with a phone or small camera, including a 75-second schedule, production record, decision gates and delivery checks.",
+        "url": "https://learn.tvcn.org/en/article/first-film/",
+        "site": "learn",
+        "siteName": "学视频",
+        "type": "path",
+        "typeName": "学习路径",
+        "lang": "en",
+        "tags": [
+          "first-film",
+          "start",
+          "入门友好"
+        ]
+      },
+      {
+        "title": "Studio: the local AI filmmaking workflow hub (50 s landscape main sample, The Ferry Lamp)",
+        "summary": "Studio is the third AI Video track: one fixed project (The Ferry Lamp), ten stations and a local-first workflow. Pick a system and VRAM tier, install ComfyUI, build landscape keyframes with Qwen-Image 2512, shoot shots with LTX-2.5, add voice, score and effects, finish in FFmpeg and keep a licence ledger. Includes the 2026-12-27 ten-station reference-machine run, the 50 s landscape main sample The Ferry Lamp and a downloadable sample kit.",
+        "url": "https://ai.tvcn.org/en/studio/",
+        "site": "ai",
+        "siteName": "AI 做视频",
+        "type": "ai",
+        "typeName": "AI · EN",
+        "lang": "en",
+        "tags": [
+          "AI",
+          "视频"
+        ]
+      },
+      {
+        "title": "Watch · English Live TV & International Short Dramas",
+        "summary": "English-language edition of TVCN Watch: 42 official English live streams and 8 official international short-drama platforms with English websites.",
+        "url": "https://watch.tvcn.org/en/",
+        "site": "watch",
+        "siteName": "Watch",
+        "type": "watch",
+        "typeName": "Watch · EN",
+        "lang": "en",
+        "tags": [
+          "watch",
+          "en"
+        ]
+      },
+      {
+        "title": "Packs & Guides: source assets by video format",
+        "summary": "10 packs by finished format plus 6 licence and credit guides, with a credit generator.",
+        "url": "https://res.tvcn.org/en/guides/",
+        "site": "res",
+        "siteName": "Resources",
+        "type": "resource",
+        "typeName": "Resources · EN",
+        "lang": "en",
+        "tags": [
+          "res",
+          "en",
+          "guides"
+        ]
+      },
+      {
+        "title": "China on Screen · Special Timeline",
+        "summary": "China on Screen special: 14 bilingual in-depth articles and a timeline covering early cinema, Shanghai studios, left-wing film, New China cinema, TV, the Fifth Generation, documentary and Chinese animation.",
+        "url": "https://his.tvcn.org/en/china/",
+        "site": "his",
+        "siteName": "History",
+        "type": "page",
+        "typeName": "Hub page · EN",
+        "lang": "en",
+        "tags": [
+          "his",
+          "en",
+          "china"
+        ]
+      },
+      {
+        "title": "Learning Paths",
+        "summary": "Four cross-site TVCN learning routes in English: first film, live-action short, documentary and career.",
+        "url": "https://tvcn.org/en/paths/",
+        "site": "main",
+        "siteName": "TVCN Main",
+        "type": "page",
+        "typeName": "Main page",
+        "lang": "en",
+        "tags": [
+          "main",
+          "en",
+          "paths"
+        ]
+      }
+    ]
+  },
+  "shardTemplate": "{lang}-{site}.json"
+}

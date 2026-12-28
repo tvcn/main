@@ -1,0 +1,1259 @@
+{
+  "generatedAt": "2026-12-28",
+  "lang": "zh",
+  "site": "main",
+  "total": 77,
+  "items": [
+    {
+      "title": "专题：从零做短剧",
+      "summary": "竖屏短剧不是“把长片拍短”：它要在 30 秒内立住人物、给出钩子，还能在多集里持续翻转。这一页把学视频的剧本与后期、影像史的产业来路、素材站的竖屏素材包和看视频的短剧指南串成一条可执行路线。",
+      "url": "https://tvcn.org/topic/short-drama/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "topic",
+      "typeName": "跨站专题",
+      "lang": "zh",
+      "tags": [
+        "专题",
+        "跨站",
+        "short-drama",
+        "从零做短剧",
+        "学视频",
+        "影像史",
+        "素材",
+        "看视频"
+      ]
+    },
+    {
+      "title": "专题：本地 AI 出片",
+      "summary": "在自己的电脑上把 AI 视频做成可交付的成片：先补齐镜头与剪辑的底子，再按显存和预算选路线、排工期、做一致性与授权核对。云端付费只作卡点补位。",
+      "url": "https://tvcn.org/topic/local-ai/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "topic",
+      "typeName": "跨站专题",
+      "lang": "zh",
+      "tags": [
+        "专题",
+        "跨站",
+        "local-ai",
+        "本地 AI 出片",
+        "学视频",
+        "影像史",
+        "素材",
+        "看视频"
+      ]
+    },
+    {
+      "title": "专题：采访与口播",
+      "summary": "一个人对着镜头把观点讲清，或者用一场采访让受访者自己成立。两条路线共用声音、提问、授权与后期清理的手艺。",
+      "url": "https://tvcn.org/topic/interview-talking-head/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "topic",
+      "typeName": "跨站专题",
+      "lang": "zh",
+      "tags": [
+        "专题",
+        "跨站",
+        "interview-talking-head",
+        "采访与口播",
+        "学视频",
+        "影像史",
+        "素材",
+        "看视频"
+      ]
+    },
+    {
+      "title": "专题：婚礼视频",
+      "summary": "婚礼不能补拍：先保仪式流程与关键瞬间，再谈风格与音乐。从团队分工、三机位到 5 天快剪交付，一页串起。",
+      "url": "https://tvcn.org/topic/wedding-video/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "topic",
+      "typeName": "跨站专题",
+      "lang": "zh",
+      "tags": [
+        "专题",
+        "跨站",
+        "wedding-video",
+        "婚礼视频",
+        "学视频",
+        "影像史",
+        "素材",
+        "看视频"
+      ]
+    },
+    {
+      "title": "专题：纪录片",
+      "summary": "纪录片不是“拍到就好”：要找到一个人、一件事、一个变化，还要在伦理、授权与素材量之间做取舍。从提案 10 天到 5 分钟粗剪，这里把路径、史论与素材包放在一起。",
+      "url": "https://tvcn.org/topic/documentary/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "topic",
+      "typeName": "跨站专题",
+      "lang": "zh",
+      "tags": [
+        "专题",
+        "跨站",
+        "documentary",
+        "纪录片",
+        "学视频",
+        "影像史",
+        "素材",
+        "看视频"
+      ]
+    },
+    {
+      "title": "专题：品牌与广告视频",
+      "summary": "把一句主张变成 15–90 秒可信的片子：先有证据，再有节奏，最后才是音乐和字幕。这里集合品牌片、产品广告、电商路径，以及广告史、广告法与素材许可。",
+      "url": "https://tvcn.org/topic/brand-advertising/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "topic",
+      "typeName": "跨站专题",
+      "lang": "zh",
+      "tags": [
+        "专题",
+        "跨站",
+        "brand-advertising",
+        "品牌与广告视频",
+        "学视频",
+        "影像史",
+        "素材",
+        "看视频"
+      ]
+    },
+    {
+      "title": "专题：旅行 Vlog",
+      "summary": "旅行 Vlog 的难点不是“拍到风景”，而是给一个地方一个理由、给 3 分钟一个真实变化。这里把结构、镜头清单、竖屏漫游与旅行素材包连起来。",
+      "url": "https://tvcn.org/topic/travel-vlog/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "topic",
+      "typeName": "跨站专题",
+      "lang": "zh",
+      "tags": [
+        "专题",
+        "跨站",
+        "travel-vlog",
+        "旅行 Vlog",
+        "学视频",
+        "影像史",
+        "素材",
+        "看视频"
+      ]
+    },
+    {
+      "title": "专题：课程与知识视频",
+      "summary": "课程视频的目标不是“讲完”，而是“让观众学会”。从 6 分钟一节课的四段结构、动画解说、信息图到字幕与交付，这一页串起课程片的方法、案例与素材。",
+      "url": "https://tvcn.org/topic/course-video/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "topic",
+      "typeName": "跨站专题",
+      "lang": "zh",
+      "tags": [
+        "专题",
+        "跨站",
+        "course-video",
+        "课程与知识视频",
+        "学视频",
+        "影像史",
+        "素材",
+        "看视频"
+      ]
+    },
+    {
+      "title": "关于与编辑标准",
+      "summary": "TVCN 怎么写、怎么复核、怎么标注经验、怎么更正，以及 AI 的使用边界。",
+      "url": "https://tvcn.org/about/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "about"
+      ]
+    },
+    {
+      "title": "创作工具箱",
+      "summary": "TVCN 创作工具箱：拍摄、后期、故事、AI 视频常用工具与模板入口，完整工具库在学视频。",
+      "url": "https://tvcn.org/app/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "app"
+      ]
+    },
+    {
+      "title": "内容入口 · 全部栏目",
+      "summary": "TVCN 全部内容栏目入口：学视频 7 栏、影像史 3 栏、AI 做视频与看视频、素材。",
+      "url": "https://tvcn.org/articles/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "articles"
+      ]
+    },
+    {
+      "title": "AI 影像术语",
+      "summary": "AI 影像的 11 条影像制作术语：可执行定义、30 秒动作、易混项和相关指南链接。",
+      "url": "https://tvcn.org/glossary/ai/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "glossary",
+        "ai"
+      ]
+    },
+    {
+      "title": "动画术语",
+      "summary": "动画的 23 条影像制作术语：可执行定义、30 秒动作、易混项和相关指南链接。",
+      "url": "https://tvcn.org/glossary/animation/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "glossary",
+        "animation"
+      ]
+    },
+    {
+      "title": "影像史与素养术语",
+      "summary": "影像史与素养的 21 条影像制作术语：可执行定义、30 秒动作、易混项和相关指南链接。",
+      "url": "https://tvcn.org/glossary/context/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "glossary",
+        "context"
+      ]
+    },
+    {
+      "title": "片型术语",
+      "summary": "片型的 21 条影像制作术语：可执行定义、30 秒动作、易混项和相关指南链接。",
+      "url": "https://tvcn.org/glossary/formats/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "glossary",
+        "formats"
+      ]
+    },
+    {
+      "title": "影像制作术语表",
+      "summary": "220 条影像制作术语，按站点分组，每条给一句可执行定义、30 秒动作、易混项和相关指南链接。",
+      "url": "https://tvcn.org/glossary/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "glossary"
+      ]
+    },
+    {
+      "title": "主站术语",
+      "summary": "主站的 5 条影像制作术语：可执行定义、30 秒动作、易混项和相关指南链接。",
+      "url": "https://tvcn.org/glossary/main/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "glossary"
+      ]
+    },
+    {
+      "title": "后期术语",
+      "summary": "后期的 45 条影像制作术语：可执行定义、30 秒动作、易混项和相关指南链接。",
+      "url": "https://tvcn.org/glossary/post/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "glossary",
+        "post"
+      ]
+    },
+    {
+      "title": "拍摄术语",
+      "summary": "拍摄的 36 条影像制作术语：可执行定义、30 秒动作、易混项和相关指南链接。",
+      "url": "https://tvcn.org/glossary/shoot/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "glossary",
+        "shoot"
+      ]
+    },
+    {
+      "title": "故事与编剧术语",
+      "summary": "故事与编剧的 24 条影像制作术语：可执行定义、30 秒动作、易混项和相关指南链接。",
+      "url": "https://tvcn.org/glossary/story/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "glossary",
+        "story"
+      ]
+    },
+    {
+      "title": "工具术语",
+      "summary": "工具的 34 条影像制作术语：可执行定义、30 秒动作、易混项和相关指南链接。",
+      "url": "https://tvcn.org/glossary/tools/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "glossary",
+        "tools"
+      ]
+    },
+    {
+      "title": "图片来源与许可（第 10/14 页）",
+      "summary": "第 10/14 页：TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名、来源与纠错说明。",
+      "url": "https://tvcn.org/image-credits/10/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "image-credits",
+        "10"
+      ]
+    },
+    {
+      "title": "图片来源与许可（第 11/14 页）",
+      "summary": "第 11/14 页：TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名、来源与纠错说明。",
+      "url": "https://tvcn.org/image-credits/11/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "image-credits",
+        "11"
+      ]
+    },
+    {
+      "title": "图片来源与许可（第 12/14 页）",
+      "summary": "第 12/14 页：TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名、来源与纠错说明。",
+      "url": "https://tvcn.org/image-credits/12/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "image-credits",
+        "12"
+      ]
+    },
+    {
+      "title": "图片来源与许可（第 13/14 页）",
+      "summary": "第 13/14 页：TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名、来源与纠错说明。",
+      "url": "https://tvcn.org/image-credits/13/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "image-credits",
+        "13"
+      ]
+    },
+    {
+      "title": "图片来源与许可（第 14/14 页）",
+      "summary": "第 14/14 页：TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名、来源与纠错说明。",
+      "url": "https://tvcn.org/image-credits/14/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "image-credits",
+        "14"
+      ]
+    },
+    {
+      "title": "图片来源与许可（第 2/14 页）",
+      "summary": "第 2/14 页：TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名、来源与纠错说明。",
+      "url": "https://tvcn.org/image-credits/2/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "image-credits",
+        "2"
+      ]
+    },
+    {
+      "title": "图片来源与许可（第 3/14 页）",
+      "summary": "第 3/14 页：TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名、来源与纠错说明。",
+      "url": "https://tvcn.org/image-credits/3/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "image-credits",
+        "3"
+      ]
+    },
+    {
+      "title": "图片来源与许可（第 4/14 页）",
+      "summary": "第 4/14 页：TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名、来源与纠错说明。",
+      "url": "https://tvcn.org/image-credits/4/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "image-credits",
+        "4"
+      ]
+    },
+    {
+      "title": "图片来源与许可（第 5/14 页）",
+      "summary": "第 5/14 页：TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名、来源与纠错说明。",
+      "url": "https://tvcn.org/image-credits/5/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "image-credits",
+        "5"
+      ]
+    },
+    {
+      "title": "图片来源与许可（第 6/14 页）",
+      "summary": "第 6/14 页：TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名、来源与纠错说明。",
+      "url": "https://tvcn.org/image-credits/6/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "image-credits",
+        "6"
+      ]
+    },
+    {
+      "title": "图片来源与许可（第 7/14 页）",
+      "summary": "第 7/14 页：TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名、来源与纠错说明。",
+      "url": "https://tvcn.org/image-credits/7/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "image-credits",
+        "7"
+      ]
+    },
+    {
+      "title": "图片来源与许可（第 8/14 页）",
+      "summary": "第 8/14 页：TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名、来源与纠错说明。",
+      "url": "https://tvcn.org/image-credits/8/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "image-credits",
+        "8"
+      ]
+    },
+    {
+      "title": "图片来源与许可（第 9/14 页）",
+      "summary": "第 9/14 页：TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名、来源与纠错说明。",
+      "url": "https://tvcn.org/image-credits/9/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "image-credits",
+        "9"
+      ]
+    },
+    {
+      "title": "图片来源与许可（第 1/14 页）",
+      "summary": "第 1/14 页：TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名、来源与纠错说明。",
+      "url": "https://tvcn.org/image-credits/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "image-credits"
+      ]
+    },
+    {
+      "title": "TVCN · 看视频、学视频、AI 做视频、影像史与素材",
+      "summary": "TVCN 视频知识门户：看视频（全球直播+热播短剧，英文版独立选材）、学视频（675 组中英双语主题）、AI 做视频（实战片场 V2《渡口的灯》10 工位本地出片）、影像史、免费可商用素材站，五个分站一个入口。",
+      "url": "https://tvcn.org/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh"
+      ]
+    },
+    {
+      "title": "学习路径",
+      "summary": "TVCN 4 条跨站学习路线：7 天第一条片、14 天真人短片、纪录片作者路径、职业与接单。",
+      "url": "https://tvcn.org/paths/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "paths"
+      ]
+    },
+    {
+      "title": "真实图片库与版权台账",
+      "summary": "TVCN 真实图片库：119 张逐张核验的可商用真实照片，记录作者、来源、许可、核验日期与文件校验值，全部本地托管。",
+      "url": "https://tvcn.org/photos/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "photos"
+      ]
+    },
+    {
+      "title": "最近更新",
+      "summary": "按最后核对日期排序的 TVCN 最新 50 篇中英双语指南。",
+      "url": "https://tvcn.org/recent/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "recent"
+      ]
+    },
+    {
+      "title": "全站搜索",
+      "summary": "搜索 TVCN 全站：学视频、看视频直播与短剧、AI 做视频、影像史与免费素材来源。",
+      "url": "https://tvcn.org/search/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "search"
+      ]
+    },
+    {
+      "title": "二维动画",
+      "summary": "原画、口型、循环与时间感：两张原画之间，决定动作的重量。",
+      "url": "https://tvcn.org/topics/animation-2d/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "animation-2d"
+      ]
+    },
+    {
+      "title": "三维与管线",
+      "summary": "绑定、材质、渲染、合成与管线：先锁资产，再谈镜头；先算时间，再谈质量。",
+      "url": "https://tvcn.org/topics/animation-3d/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "animation-3d"
+      ]
+    },
+    {
+      "title": "动作与表演",
+      "summary": "姿势、时间间距、口型与表演：动画的可信度来自动作里的意图，不是软件。",
+      "url": "https://tvcn.org/topics/animation-motion/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "animation-motion"
+      ]
+    },
+    {
+      "title": "动画原理",
+      "summary": "关键帧间距、预备动作、挤压拉伸、走路循环与口型：动作的重量藏在帧与帧之间。",
+      "url": "https://tvcn.org/topics/animation-principles/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "animation-principles"
+      ]
+    },
+    {
+      "title": "AI 与披露",
+      "summary": "AI 生成、合成标识、模型授权与数据隐私：先让观众知道画面从哪里来，再谈效率。",
+      "url": "https://tvcn.org/topics/context-ai/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "context-ai"
+      ]
+    },
+    {
+      "title": "影像史主题",
+      "summary": "摄影、电影、动画与电视的技术史：今天的工具不是凭空来的，每个限制都留下过痕迹。",
+      "url": "https://tvcn.org/topics/context-history/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "context-history"
+      ]
+    },
+    {
+      "title": "版权与合规",
+      "summary": "合同、授权、肖像与音乐许可：先写清权利范围，再谈创作和交付。",
+      "url": "https://tvcn.org/topics/context-law/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "context-law"
+      ]
+    },
+    {
+      "title": "媒介与伦理",
+      "summary": "媒介、伦理、法律与算法：看懂画面，也看懂画面背后的条件、权力与责任。",
+      "url": "https://tvcn.org/topics/context-literacy/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "context-literacy"
+      ]
+    },
+    {
+      "title": "广告与品牌",
+      "summary": "产品广告、品牌片、企业宣传：三秒问题、十秒证明，最后落回一句可相信的话。",
+      "url": "https://tvcn.org/topics/formats-brand/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "formats-brand"
+      ]
+    },
+    {
+      "title": "纪录与活动",
+      "summary": "纪录、访谈、活动与婚礼：先保现场，再谈风格；先让人物成立，再让流程好看。",
+      "url": "https://tvcn.org/topics/formats-doc/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "formats-doc"
+      ]
+    },
+    {
+      "title": "产品与带货",
+      "summary": "产品广告、开箱与带货短片：先给使用场景，再给证据，最后才给购买理由。",
+      "url": "https://tvcn.org/topics/formats-product/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "formats-product"
+      ]
+    },
+    {
+      "title": "短视频与直播",
+      "summary": "竖屏短剧、Vlog、教程、直播与播客：前三秒先给理由，后面才有停留。",
+      "url": "https://tvcn.org/topics/formats-social/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "formats-social"
+      ]
+    },
+    {
+      "title": "主题索引",
+      "summary": "36 个主题把 9 个站的文章重新编组：按问题找，不按栏目找，每个主题给阅读顺序。",
+      "url": "https://tvcn.org/topics/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics"
+      ]
+    },
+    {
+      "title": "业务与交付",
+      "summary": "报价、合同、授权、保险与跨境交付：把范围写清，把改动计价，把风险留在合同里。",
+      "url": "https://tvcn.org/topics/main-business/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "main-business"
+      ]
+    },
+    {
+      "title": "客户与项目交付",
+      "summary": "启动会、排期、交接包与 KPI：把“拍片”拆成客户能确认的节点和可验收的文件。",
+      "url": "https://tvcn.org/topics/main-client/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "main-client"
+      ]
+    },
+    {
+      "title": "手艺与判断",
+      "summary": "从定义问题到验收交付：先判断这片子要解决什么，再选方法，最后用可检查的结果收尾。",
+      "url": "https://tvcn.org/topics/main-craft/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "main-craft"
+      ]
+    },
+    {
+      "title": "第一次拍片",
+      "summary": "从第一条片开始：把范围缩小到一个人、一个地点、一个能拍完的成片。",
+      "url": "https://tvcn.org/topics/main-firstfilm/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "main-firstfilm"
+      ]
+    },
+    {
+      "title": "声音后期与字幕",
+      "summary": "降噪、混音、字幕与交付：先修可修的，再谈氛围；字幕是读的，不是抄的。",
+      "url": "https://tvcn.org/topics/post-audio/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "post-audio"
+      ]
+    },
+    {
+      "title": "调色与合成",
+      "summary": "先统一，再风格；合成先让两层信同一种光，再谈特效。",
+      "url": "https://tvcn.org/topics/post-color/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "post-color"
+      ]
+    },
+    {
+      "title": "交付与质检",
+      "summary": "导出、命名、平台规格与母版检查：成片能不能发、能不能重做，看这一步。",
+      "url": "https://tvcn.org/topics/post-delivery/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "post-delivery"
+      ]
+    },
+    {
+      "title": "剪辑与节奏",
+      "summary": "剪辑点、节奏、J-cut 与 L-cut：让观众在下一句之前就想听。",
+      "url": "https://tvcn.org/topics/post-edit/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "post-edit"
+      ]
+    },
+    {
+      "title": "后期流程与归档",
+      "summary": "代理、色彩管理、崩溃恢复与归档校验：工程能重开，交付才算完成。",
+      "url": "https://tvcn.org/topics/post-workflow/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "post-workflow"
+      ]
+    },
+    {
+      "title": "曝光与构图",
+      "summary": "曝光、构图、机位与运镜：先保证每条都能剪，再谈镜头风格。",
+      "url": "https://tvcn.org/topics/shoot-exposure/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "shoot-exposure"
+      ]
+    },
+    {
+      "title": "现场应变",
+      "summary": "窗光、稳定器、防风、夜景与双机采访：现场条件变了，镜头还要能剪。",
+      "url": "https://tvcn.org/topics/shoot-field/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "shoot-field"
+      ]
+    },
+    {
+      "title": "采访拍摄",
+      "summary": "采访的机位、视线、灯光与收音：先让人说清楚，再让画面不添乱。",
+      "url": "https://tvcn.org/topics/shoot-interview/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "shoot-interview"
+      ]
+    },
+    {
+      "title": "灯光",
+      "summary": "一扇窗、一盏灯、一块反光板：先有方向，再谈氛围；先保肤色，再谈造型。",
+      "url": "https://tvcn.org/topics/shoot-light/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "shoot-light"
+      ]
+    },
+    {
+      "title": "现场声音",
+      "summary": "话筒位置、环境声、无线与备份：声音坏了，画面很难救回来。",
+      "url": "https://tvcn.org/topics/shoot-sound/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "shoot-sound"
+      ]
+    },
+    {
+      "title": "对白与潜台词",
+      "summary": "台词、潜台词与停顿：人物说出口的越少，观众听见的越多。",
+      "url": "https://tvcn.org/topics/story-dialogue/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "story-dialogue"
+      ]
+    },
+    {
+      "title": "结构与分镜",
+      "summary": "开场、场景、转折、节奏与分镜：观众先知道跟谁走，镜头才知道该看什么。",
+      "url": "https://tvcn.org/topics/story-structure/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "story-structure"
+      ]
+    },
+    {
+      "title": "编剧与人物",
+      "summary": "人物想要什么、被什么挡住、对白怎么不解释；先让冲突成立，再谈台词漂亮。",
+      "url": "https://tvcn.org/topics/story-writing/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "story-writing"
+      ]
+    },
+    {
+      "title": "选购与预算",
+      "summary": "买机身、镜头、灯和存储前先算任务与总成本；参数漂亮不等于适合你。",
+      "url": "https://tvcn.org/topics/tools-buy/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "tools-buy"
+      ]
+    },
+    {
+      "title": "现场计算器",
+      "summary": "电池、功率、ND、存储与码率：先在纸上算清，再花现场时间试错。",
+      "url": "https://tvcn.org/topics/tools-calc/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "tools-calc"
+      ]
+    },
+    {
+      "title": "机身与镜头",
+      "summary": "机身、镜头、取景与稳定：先问拍什么，再问买什么；参数不等于画面。",
+      "url": "https://tvcn.org/topics/tools-camera/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "tools-camera"
+      ]
+    },
+    {
+      "title": "灯光与录音",
+      "summary": "LED、柔光、无线麦与录音机：先解决方向与距离，再谈功率与品牌。",
+      "url": "https://tvcn.org/topics/tools-light-audio/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "tools-light-audio"
+      ]
+    },
+    {
+      "title": "导出与软件",
+      "summary": "编码、导出、软件与交付：先问平台和用途，再选参数；先能重做，再谈一键。",
+      "url": "https://tvcn.org/topics/tools-post/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "tools-post"
+      ]
+    },
+    {
+      "title": "存储与备份",
+      "summary": "卡、硬盘、NAS 与 3-2-1：先算容量与时长，再谈速度；先能恢复，再谈便宜。",
+      "url": "https://tvcn.org/topics/tools-storage/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "tools-storage"
+      ]
+    },
+    {
+      "title": "支撑与稳定",
+      "summary": "三脚架、云台、肩托与移动：稳定不是配件，是镜头能成立的前提。",
+      "url": "https://tvcn.org/topics/tools-support/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "tools-support"
+      ]
+    }
+  ]
+}

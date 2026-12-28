@@ -1,0 +1,918 @@
+{
+  "generatedAt": "2026-12-28",
+  "lang": "zh",
+  "site": "ai",
+  "total": 65,
+  "items": [
+    {
+      "title": "关于与编辑标准",
+      "summary": "TVCN AI 视频工作库怎么写、怎么复核、AI 使用边界和更正规则。",
+      "url": "https://ai.tvcn.org/about/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "全部页面",
+      "summary": "按任务线分组的全部 AI 视频页面。",
+      "url": "https://ai.tvcn.org/articles/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "品牌/氛围片：空镜、B-roll、统一色调",
+      "summary": "没有对白，没有人物，只有 5–8 个空镜和一条音乐。看起来最简单，实际上最考验&quot;统一&quot;：色调、运镜、质感、节奏，缺一个就像素材拼盘。",
+      "url": "https://ai.tvcn.org/brand/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "导出/平台规格/QC：能上传，才算完成",
+      "summary": "成片在剪辑软件里好看没用，要能上传、手机外放清楚、字幕不挡脸、码率不被平台压糊。导出前跑 12 项 QC，不要直接传原始文件。",
+      "url": "https://ai.tvcn.org/deliver/export/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "交付与导出",
+      "summary": "AI 视频交付与导出入口：导出检查、排障、工具与完整工作流。",
+      "url": "https://ai.tvcn.org/deliver/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "配音、口型、音效：先对白，后音乐",
+      "summary": "观众能忍受画面糊，不能忍受声音不对。先做对白轨，再做口型，再加环境声/动作音，最后才加音乐。顺序反了，全部重做。",
+      "url": "https://ai.tvcn.org/drama/audio/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "角色圣经：6–10 张参考，锁住同一张脸",
+      "summary": "生成一百张脸不难，难的是第 100 张还像同一个人。角色卡不是一句&quot;短发冷脸&quot;，是正面、3/4 侧、侧面、全身、两种表情、两套服装，加上固定描述和授权记录。",
+      "url": "https://ai.tvcn.org/drama/character/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "角色与场景连续性核对表：不让第 7 镜换一张脸",
+      "summary": "短剧生成到中段最容易出现衣服变款、发型跳变、光线方向反了。用一张 6 栏连续性表逐镜核对，先把参考图、光向和道具位置写死。",
+      "url": "https://ai.tvcn.org/drama/continuity-check/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "剪辑：16 条素材，剪成 90 秒",
+      "summary": "剪辑不是把 16 条按顺序拼起来。先粗剪定节奏，再精剪反应/空镜，最后字幕、混音、导出。能硬切就硬切，别用花哨转场掩盖坏镜头。",
+      "url": "https://ai.tvcn.org/drama/edit/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "短剧总览：90 秒一集，16 个镜头",
+      "summary": "短剧不是&quot;把长视频剪短&quot;，是每 15 秒给一个新信息、每集留一个未解问题。首版毕业作品：90 秒、16 镜头、2 个角色、1080p 9:16。",
+      "url": "https://ai.tvcn.org/drama/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "剧本：一句 logline，五段 90 秒",
+      "summary": "剧本不是文学，是拍摄指令。完成标准不是&quot;写完了&quot;，而是 5 个节拍、16 个镜头、90 秒和每条台词都能交给分镜，不需要再猜剧情。",
+      "url": "https://ai.tvcn.org/drama/script/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "镜头生成：按镜头选模型，三遍法选条",
+      "summary": "不要用一个模型硬扛 16 个镜头。对话、动作、空镜、产品、4K 各有更适合的模型；先用 480p 草稿，再 720p 选中，最后 1080p 终版。",
+      "url": "https://ai.tvcn.org/drama/shots/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "分镜：16 镜头 Shot List，别边生成边想",
+      "summary": "分镜不是画得漂亮，是把已验收剧本变成唯一执行表：16 行、15 字段、90 秒；每行都能判断谁出镜、怎么拍、参考什么、失败后怎么改。",
+      "url": "https://ai.tvcn.org/drama/storyboard/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "竖屏短剧前 3 秒钩子：先给冲突，再交代人",
+      "summary": "竖屏观众可能在第 2 秒划走。不要先放片名和空镜，用一个可见冲突、一个反常动作或一句有代价的台词开场，再在 4–8 秒内补人物关系。",
+      "url": "https://ai.tvcn.org/drama/vertical-hook/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "教程/解说：录屏 + AI 插入 + 旁白",
+      "summary": "教程片的主角是信息，不是画面。录屏保证准确，AI 只做插入镜头和比喻画面，旁白和字幕保证可懂。",
+      "url": "https://ai.tvcn.org/explainer/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "压缩与平台二次压糊：先找原因再导出",
+      "summary": "导出后发糊，可能是码率太低、关键帧间隔太长、锐化过度或平台二次压缩。用一张 5 项排查表定位，再决定是重导、补光还是改运动。",
+      "url": "https://ai.tvcn.org/fix/compression/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "修复：手、脸、闪烁、文字、音画不同步",
+      "summary": "不要一看到崩就重装/重生成整片。先按症状定位：是提示词、参考图、镜头设计、模型，还是后期能修。80% 的问题，改一个变量就能解决。",
+      "url": "https://ai.tvcn.org/fix/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "水印、版权与素材溯源排障：先把来源找回来",
+      "summary": "成片出现陌生水印、素材授权过期或客户要求证明来源时，不要先擦水印。按来源链、许可链、生成记录和替换方案四步排查，留下可审计记录。",
+      "url": "https://ai.tvcn.org/fix/watermark-license/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "AI 做视频 · 把 AI 视频做成能交付的作品",
+      "summary": "TVCN AI 做视频：122 篇中英 Markdown 页面（61 中文 + 61 英文），覆盖基础知识、系统课程与实战片场 Studio：路线预算、短剧、短视频、模型与工具、本地部署出片与交付。",
+      "url": "https://ai.tvcn.org/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "AI 配音与声音克隆边界：什么能商用，什么别碰",
+      "summary": "AI 配音可以省掉录音棚，但口播情绪、专有名词读音和克隆授权都要单独核对。先分清 TTS、预设音色和真人克隆三类，再选工具。",
+      "url": "https://ai.tvcn.org/knowledge/ai-voice/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "AI 字幕与翻译交付：自动生成后还要校 5 项",
+      "summary": "自动字幕能省八成听写时间，但数字、专名、断句和阅读速度仍要人工校。按“听写—断句—译文—样式—导出”五步交付 SRT 与 VTT。",
+      "url": "https://ai.tvcn.org/knowledge/subtitles/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "AI 实验室：3 条 Demo 配方 + 10 秒选工具",
+      "summary": "Demo 不是一支假成片，而是一张能照着跑的镜头表。这里把短剧、产品、口播拆成时间轴，再用四个问题给出工具组合。没有真实素材，就不放装饰图。",
+      "url": "https://ai.tvcn.org/lab/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "MiniMax H3：5–15 秒、原生音频、云 2K / 本地 768p",
+      "summary": "H3 是少数开放权重、能本地跑、还带原生音频的视频模型。但它不是&quot;全能&quot;：单段 5–15 秒，本地只 768p，2K 在云，许可有地区/商用限制。",
+      "url": "https://ai.tvcn.org/models/h3/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "模型矩阵：按镜头选，不按排行榜选",
+      "summary": "没有&quot;最强模型&quot;，只有&quot;在这个镜头、这个条件、这个预算下最适合&quot;。13 张视频卡 + 6 张图像卡，按镜头/条件/质量档筛。",
+      "url": "https://ai.tvcn.org/models/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "Seedance 2.5 / Kling 4.0：30 秒、动作、角色怎么选",
+      "summary": "Seedance 强在 4–30 秒、多参考、可编辑；Kling 强在动作、人物、4K 模式和口型。不要问&quot;谁更强&quot;，问&quot;这个镜头谁更稳&quot;。",
+      "url": "https://ai.tvcn.org/models/seedance-kling/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "Wan / LTX / Hunyuan：本地、长镜头、4K 怎么选",
+      "summary": "本地视频不是&quot;一个模型解决所有&quot;。Wan 2.2 5B 适合入门，14B 适合社媒，Wan 3.0 云补 30 秒，LTX-2.5 做 4K/长镜头，Hunyuan 1.5 做本地电影感。",
+      "url": "https://ai.tvcn.org/models/wan-ltx/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "MV/概念片：节拍、风格、转场",
+      "summary": "MV 不是&quot;给视频配一首歌&quot;，是画面跟着节拍走。先做 beat map，再做 4–8 个镜头；每个切点都要有音乐理由。",
+      "url": "https://ai.tvcn.org/music-video/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "搜索 AI 课程",
+      "summary": "搜索 TVCN AI 做视频全部课程页。",
+      "url": "https://ai.tvcn.org/search/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "第一条 15 秒：3 个镜头，3 秒钩子",
+      "summary": "今天的毕业作品不是&quot;学会所有模型&quot;，是发出一条 9:16、15 秒、3 个镜头、有钩子、有字幕的片。2 小时内做完，不追求完美。",
+      "url": "https://ai.tvcn.org/short/15s/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "美妆产品短片：质地、手部与合规用词",
+      "summary": "美妆片的核心不是漂亮模特，而是让观众看清质地、用量和上脸变化。用 3 个质地镜头加 2 个手部动作完成 15 秒，同时避开绝对化功效词。",
+      "url": "https://ai.tvcn.org/short/beauty-product/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "餐饮菜品短片：蒸汽、色泽与菜单一致性",
+      "summary": "菜品视频最容易拍得比实物好看太多，导致顾客到店落差。用 20 秒讲清菜品名、分量、关键动作和真实色泽，4 个镜头足够。",
+      "url": "https://ai.tvcn.org/short/food-menu/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "短视频总览：15 秒、产品、口播",
+      "summary": "不是所有短视频都要 90 秒。15 秒卖一个钩子，15 秒卖一个产品，30–60 秒卖一个观点。先选子目标，再选工具。",
+      "url": "https://ai.tvcn.org/short/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "产品广告：瓶型、标签、材质都不许变形",
+      "summary": "任务结论：产品片的放行标准不是&quot;高级感&quot;，而是观众仍能认出同一件产品。先建立产品真值，再生成；包装字不准时回到干净底片贴字，不能用字幕盖住乱码。",
+      "url": "https://ai.tvcn.org/short/product/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "口播数字人：先授权，再像；先写稿，再做脸",
+      "summary": "任务结论：口播片不是&quot;换一张会动的脸&quot;。授权、稿长、声音、口型、字幕和平台声明六项全部通过，才算完成；形象相似不能替代任何一项。",
+      "url": "https://ai.tvcn.org/short/talking-head/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "硬件与预算：云、本地、混合，哪条更划算",
+      "summary": "不要用&quot;显卡价格&quot;做预算。用&quot;成片秒数 × 单价 × 重试 + 订阅 + 人工&quot;算总账。这一页给你三套配置和一条回本公式。",
+      "url": "https://ai.tvcn.org/start/budget/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "客户 Brief 拆解：一页纸决定交付物",
+      "summary": "客户说“先做个酷的”时，先别打开生成工具。把一句需求拆成交付物、平台、时长、禁用项和验收人五个格子，填不满就先问清楚，再谈模型和预算。",
+      "url": "https://ai.tvcn.org/start/client-brief/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "AI 视频商用与授权核对：发布前先过 6 项",
+      "summary": "工具能生成，不等于能商用。发布前把账号套餐、模型条款、参考素材、音乐配音、人物肖像和平台规则 6 项逐一打勾，任何一项写“不确定”都先停。",
+      "url": "https://ai.tvcn.org/start/rights-clearance/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "路线与条件：先判断你该走云还是本地",
+      "summary": "不要先问&quot;哪个模型最强&quot;。先回答四个问题：想做什么、手里有什么、能花多少、多久要交。答案决定你该走云、本地，还是混合。",
+      "url": "https://ai.tvcn.org/start/route/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "本机基准与质量对比：《渡口的灯》50 秒横屏主样片端到端实测",
+      "summary": "实战片场基准页：2026-12-27 在 RTX 5090 Laptop 24GB 参考机上实测 50 秒横屏主样片《渡口的灯》全流程——Qwen-Image 2512 跑 19 个任务（157.8 秒，峰值 23,678 MiB）、Qwen3-TTS 15 条 take（245.9 秒）+ ACE-Step 1.5 两条 BGM（20.3 秒）、LTX-2.5 跑 25 条 1280×704 take（1,566.1 秒，峰值 23,936 MiB）、FFmpeg 剪辑 14.4 秒 / 终版编码 22.09 秒 / loudnorm 两遍、成片 −14.23 LUFS / TP −1.29 dBTP / LRA 6.40、QC 7/7。附逐阶段实测表、同类对比口径与把数据写回 bench.jsonl 的方法。",
+      "url": "https://ai.tvcn.org/studio/benchmarks/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "工位 00 立项：30 分钟把 Brief、硬件与授权钉死",
+      "summary": "实战片场第 0 站：用一页 Brief 固定交付规格、范围红线、验收口径与预算，用只读自检脚本拿到硬件读数，用 license-ledger.csv 先登记软件、权重与声音。2026-12-27 主样片《渡口的灯》就是从这里立项：50 秒横屏、10 镜 × 5 秒、2 个角色、1 盏煤油灯；先把三张纸写清，后面 9 个工位少一半返工。",
+      "url": "https://ai.tvcn.org/studio/brief/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "系统与硬件选择器：5 步拿到你的本地 AI 推荐栈",
+      "summary": "按操作系统、显卡、显存、内存、磁盘和创作目标，5 步选出你的本地 AI 推荐栈：Qwen2.5 + Qwen-Image 2512 + LTX-2.5 / Wan 2.2 5B 兜底 + Qwen3-TTS 0.6B CustomVoice + ACE-Step 1.5 + faster-whisper。附 9 条规则、只读检测方法和不登录不上传的本地计算说明；新项目按“完全免费商用无限制优先，限额免费商用须登记，非商用/研究许可禁用”过门槛。",
+      "url": "https://ai.tvcn.org/studio/choose/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "工位 09 交付与归档：6 件交付物、SHA-256 清单与许可台账",
+      "summary": "实战片场第 9 站：把《渡口的灯》装进可验收、可复现、可商用的交付包。目录按 00–09 十层归档：剧本/分镜/关键帧/声音/25 条 raw take 与 10 条 good/粗剪与成片/日志/交付；核心 6 件交付物是 final.mp4、final.srt、cover.png、poster、timeline.json、qc 报告；每个文件写字节数与 SHA-256，许可台账逐项登记模型、字体、音乐、音效。附实测压缩包清单与验收清单。",
+      "url": "https://ai.tvcn.org/studio/deliver/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "下载与资料包：模板、脚本、工作流、基准数据与《渡口的灯》样例一次拿全",
+      "summary": "实战片场的资料下载页：local-ai-film-pack.zip（v2.2.0）内含 24 个模板（中英各 12）、2 个只读自检脚本与 4 个 Node 生产脚本（run-comfy-workflow / render-cut / mix-audio / qc-report）、4 个 ComfyUI API 工作流与 models.json 许可清单、50 秒《渡口的灯》timeline.json 时间线真源、V2 端到端实测数据和 38 张原创 SVG 图解；另附主样片《渡口的灯》参考机实跑轻量样例包 ferry-lamp-sample-kit.zip（77 个文件 / 30.16 MiB：480p 预览、3 条精选 5 秒 take、10 张终稿首帧与 5 张角色/场景板、音频分轨与真实日志）。全部模板、工作流、图解与基准已统一为 10 镜 × 5 秒的《渡口的灯》V2 口径，旧竖屏教学例已删除。",
+      "url": "https://ai.tvcn.org/studio/downloads/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "工位 07 剪辑：用 FFmpeg 脚本把 10 条镜头拼成 50 秒粗剪",
+      "summary": "实战片场第 7 站：纯命令行剪辑路线。单一时间线真源 timeline.json 定好 10 镜 × 5 秒的切点（0/5/…/50），render-cut.mjs 自动把 10 条 good 镜头等比铺满 1920×1080、统一 24fps、逐镜静音并硬切成 50.000 秒粗剪 edit_v1.mp4，同时输出日志。DaVinci Resolve / Kdenlive 只作可选。",
+      "url": "https://ai.tvcn.org/studio/edit/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "工位 08 字幕、混音与导出：一条命令拿到 final.mp4、final.srt 和 qc.md",
+      "summary": "实战片场第 8 站：mix-audio.mjs 按 timeline.json 把 5 句旁白、BGM、动态环境声与 10 个动作音效摆位混成 50 秒 48kHz/24bit 立体声；FFmpeg loudnorm 两遍校到 −14 LUFS、真峰值 ≤ −1 dBTP；再按 1920×1080 / 24fps、H.264 High 10–14 Mbps、AAC 192k/48k 导出 final.mp4，做冷青暖黄调色、片头标题与 5 条字幕；qc-report.mjs 一次跑完 7 项 QC。含实测数据与验收清单。",
+      "url": "https://ai.tvcn.org/studio/finish/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "实战片场 Studio：本地 AI 出片工作流总入口（50 秒横屏主样片《渡口的灯》）",
+      "summary": "实战片场 Studio 是 AI 做视频的第三套内容：固定项目《渡口的灯》、10 个工位、本地部署本地出片。覆盖系统与显存选择、Ollama 与 ComfyUI 安装、Qwen-Image 2512 横屏关键帧、LTX-2.5 横屏视频、Qwen3-TTS 与 ACE-Step 声音、FFmpeg 剪辑导出与许可台账；含 2026-12-27 参考机 10 站实跑记录、50 秒横屏主样片《渡口的灯》与可下载样例包。",
+      "url": "https://ai.tvcn.org/studio/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "工位 04 定妆与关键帧：先锁老周、阿海和渡口，再出 10 张首帧",
+      "summary": "实战片场第 4 站：用 ComfyUI + Qwen-Image 2512（Apache-2.0）先出 5 张角色/场景板——老周三视图两版、阿海三视图、黄昏渡口、暴雨渡口——再逐镜生成 10 张 1280×720 首帧，身份或构图不稳的 S03/S04/S05/S10 二选一重出。含提示词、负面词、锚点一致性核对、19 个任务参考机实测与验收清单。",
+      "url": "https://ai.tvcn.org/studio/keyframes/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "《渡口的灯》：50 秒横屏主样片项目拆解",
+      "summary": "实战片场主样片《渡口的灯》：50 秒横屏 16:9、1920×1080、24fps、10 镜 × 5 秒、5 句旁白、零对白，2 个主要角色（老周、阿海）、1 个渡口码头、1 盏黄铜煤油防风灯；含三幕十拍故事、十镜分镜表、5 句旁白、目录结构与完成标准，10 个工位围着它转。",
+      "url": "https://ai.tvcn.org/studio/project/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "参考机实跑记录：《渡口的灯》50 秒横屏主样片从 00 到 09",
+      "summary": "RTX 5090 Laptop 24GB 参考机按 10 个工位重做横屏主样片《渡口的灯》：16:9 / 1920×1080 / 24fps / 50 秒 / 10 镜 × 5 秒 / 5 句旁白。Qwen-Image 2512 跑 19 个横屏任务（首轮 15 + q2 重跑 4）出 5 张参考板与 10 张终稿首帧、Qwen3-TTS 15 条 take 选 5、ACE-Step 1.5 两条 50 秒配乐、自制 50 秒动态环境声 + 10 个音效、LTX-2.5 出 25 条 1280×704 take（24 条首轮 + S03 无人物重跑 1 条）、FFmpeg 混音两遍 loudnorm + 调色 + 开源字体片头/字幕 + QC 7 项。成片、字幕、关键帧、分轨、日志与样例包可下载。",
+      "url": "https://ai.tvcn.org/studio/run/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "工位 02 剧本：把十拍写成三场、5 句旁白时间码与 5 张字幕卡",
+      "summary": "实战片场第 2 站：把十拍故事落成可拍的剧本与旁白表——三场戏（黄昏渡口 / 暴雨夜 / 清晨）、5 句旁白实测时间码、5 张后期字幕卡、零对白与写作红线。可用本地 Qwen2.5 出初稿再人工定稿；含 3 条可复制提示词、完整代入例《渡口的灯》和验收清单。",
+      "url": "https://ai.tvcn.org/studio/script/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "本地硬件与系统：三档配置、三系统差异与只读检测",
+      "summary": "本地 AI 出片的硬件与系统底盘：A / B / C 三档配置、Windows / macOS / Linux 差异、显存与可跑模型对照（Qwen-Image 2512 峰值 23,678 MiB、LTX-2.5 峰值 23,936 MiB、ACE-Step 1.5 峰值 14,600 MiB、Wan 2.2 5B 作为无限制兜底）、只读检测命令，以及 RTX 5090 Laptop 24GB 参考机的真实检测与《渡口的灯》实测记录（2026-12-27）。",
+      "url": "https://ai.tvcn.org/studio/stack/hardware/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "安装与联调：8 个检查点，从零装好本地 AI 出片环境",
+      "summary": "本地 AI 出片环境的安装顺序与 8 个联调检查点：显卡驱动、FFmpeg、Node/Python、ComfyUI、图像模型 Qwen-Image 2512（Apache-2.0）、视频模型 Wan 2.2 5B（Apache-2.0 无限制）或 LTX-2.5（本片实跑，限额条款）、旁白 Qwen3-TTS 0.6B CustomVoice 与 faster-whisper（MIT）、剪辑混音 QC 脚本。附可直接提交的横屏 API 工作流、统一 runner、只读自检脚本与参考机实测读数。",
+      "url": "https://ai.tvcn.org/studio/stack/install/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "许可与合规：模型、字体、音乐、音效四本台账怎么记",
+      "summary": "本地 AI 出片的许可与合规操作页：先过“完全免费商用、无使用限制优先”硬门槛，再按四类分级（无限制 / 限额 / 地域排除 / 非商用）。逐条写清 LTX-2.5 约年营收 &lt;US$10M 免费商用且不得直接竞争、MiniMax H3 仅本地对照不入成片、FLUX.1 dev / FLUX.2 klein 9B / Qwen-Image 2.1 等非商用或研究许可禁用；附《渡口的灯》逐项台账、可直接填写的 license-ledger.csv 模板与发布前复核清单。",
+      "url": "https://ai.tvcn.org/studio/stack/licenses/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "本地模型与许可矩阵：先过免费商用门槛，再按质量选",
+      "summary": "本地 AI 出片选型矩阵（2026-12-27 口径）：第一关是许可——完全免费商用、无使用限制优先（Apache-2.0 / MIT / CC0），限额免费商用如实登记，非商用/研究许可禁用；过门槛后质量优先、同质量选限制更少。视频 Wan 2.2 5B（无限制兜底）与 LTX-2.5（本片实跑、限额条款）；图像 Qwen-Image 2512；旁白 Qwen3-TTS 0.6B CustomVoice；配乐 ACE-Step 1.5；字幕 faster-whisper；附 24GB 参考机实测耗时、显存与禁用名单。",
+      "url": "https://ai.tvcn.org/studio/stack/models/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "工位 01 故事：用十拍和三幕把 50 秒立住",
+      "summary": "实战片场第 1 站：先用一页 Brief 定好“谁、要什么、挡着什么、最后交出去什么”，再把 50 秒拆成十拍与 5 句旁白。含可直接复制的本地 LLM 故事提示词、参数（温度 0.6、记录 seed）、好坏产出对照，以及主样片《渡口的灯》的完整代入例：三幕「守 → 灯 → 交」、10 拍 × 5 秒、5 句旁白。",
+      "url": "https://ai.tvcn.org/studio/story/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "工位 03 分镜：10 行 × 11 列的分镜表，别边生成边想",
+      "summary": "实战片场第 3 站：把三场剧本落成 10 行 × 11 列的 shotlist.csv（镜号、起止秒、景别、运镜、拍点、首帧、take 配额、关键画面、旁白）。每镜固定 5 秒、切点 0/5/…/50；首轮 24 条 take 外加 S03 重跑 1 条，合计 25 条。含列定义、拆镜规则、可复制提示词、完整代入例《渡口的灯》和一个能直接用的 CSV 模板。",
+      "url": "https://ai.tvcn.org/studio/storyboard/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "工位 06 镜头生成：10 镜 × 2–3 条 take，先合规再选片",
+      "summary": "实战片场第 6 站：按“完全免费商用 / 宽松许可 → 质量最高 → 同质量限制更少”选视频模型。《渡口的灯》用 LTX-2.5 横屏工作流（1280×704 / 121 帧 / 24fps）首轮出 24 条 take，S03 因人物漂移重跑 1 条，共 25 条；逐镜抽帧选 10 条，淘汰原因全部留档。MiniMax H3 只做本地对照不公开，Wan 2.2 5B（Apache-2.0）做无限制兜底。",
+      "url": "https://ai.tvcn.org/studio/video/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效",
+      "summary": "实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。",
+      "url": "https://ai.tvcn.org/studio/voice/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "AI 自动剪辑：能省粗活，不能替导演",
+      "summary": "自动剪辑能做转写、粗剪、字幕、拆条、踩点；不能判断哪条表演最好、不能建立叙事、不能替你做混音。正确用法是&quot;AI 粗剪 → 人选条 → 人精剪&quot;。",
+      "url": "https://ai.tvcn.org/tools/auto-edit/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "ComfyUI 安装 + 第一条 5 秒：从 0 到能跑的本地工作流",
+      "summary": "不要一上来就装 20 个节点、下 5 个模型。只装一个前端、一个 Manager、一套 Wan 2.2 5B，先跑 480p 5 秒，再谈 720p。",
+      "url": "https://ai.tvcn.org/tools/comfyui/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "工具全景：每一步用什么软件",
+      "summary": "工具不是按&quot;最强&quot;排，是按&quot;这一步要什么&quot;选。先看任务，再看工具；先跑通，再订阅；先一个前端，再全家桶。",
+      "url": "https://ai.tvcn.org/tools/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "旅拍/空间：场景板、光线、空间不跳",
+      "summary": "旅拍 AI 片最容易被识破的不是人脸，是空间：门朝向变了、窗户外景不对、家具位置跳。先做场景板，再谈美。",
+      "url": "https://ai.tvcn.org/travel/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "2026-12 更新",
+      "summary": "AI 做视频站 2026-12 更新：122 个内容页以开源 Markdown 收录进独立内容仓 local-ai-video-production，接入 V5 全站导航与轻快童趣设计系统。",
+      "url": "https://ai.tvcn.org/updates/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "项目/素材/版本/备份：10 分钟找到任何东西",
+      "summary": "短剧不是一条片，是一堆素材、参考、版本、授权。没有命名和备份，第三天你就会打开 20 个&quot;最终版&quot;。",
+      "url": "https://ai.tvcn.org/workflow/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    },
+    {
+      "title": "小团队审片与版本命名：30 分钟改完一轮",
+      "summary": "审片最怕“我觉得差点意思”。给每轮审片设 3 个固定问题、时间码批注和唯一版本号，让修改意见能落到具体镜头，而不是重新讨论一遍方向。",
+      "url": "https://ai.tvcn.org/workflow/team-review/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ]
+    }
+  ]
+}

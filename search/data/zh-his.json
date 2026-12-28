@@ -1,0 +1,2155 @@
+{
+  "generatedAt": "2026-12-28",
+  "lang": "zh",
+  "site": "his",
+  "total": 143,
+  "items": [
+    {
+      "title": "从赛璐珞到数码上色：动画制作流程的 3 次迁移",
+      "summary": "用制作流程视角梳理赛璐珞、扫描上色与全数码 3 个阶段：看每个阶段如何改变分层、检查与交付方式。",
+      "url": "https://his.tvcn.org/article/history-cel-to-digital/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "history-cel-to-digital",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "定格动画技术演进：从逐帧摆拍到数字合成",
+      "summary": "梳理定格动画 3 个技术阶段：手工逐帧、机械与电子控制、数字拍摄合成；说明每个阶段如何影响帧率与检查方式。",
+      "url": "https://his.tvcn.org/article/history-stop-motion-evolution/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "history-stop-motion-evolution",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "AI 动画风格与授权边界：交付前要查的 3 层证据",
+      "summary": "用 3 层证据检查 AI 动画项目的风格与授权：输入素材、生成工具条款、输出相似度，避免把风格参考当成可商用授权。",
+      "url": "https://his.tvcn.org/article/literacy-ai-animation-rights/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "literacy-ai-animation-rights",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "动画演示里的夸大识别：3 个问题拆穿效果示意",
+      "summary": "面对“3 秒变专业”“一键生成电影感”的动画演示，用 3 个问题检查画面来源、时间范围和失败样例。",
+      "url": "https://his.tvcn.org/article/literacy-animation-claim/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "literacy-animation-claim",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "10 天档案纪录片学习路径",
+      "summary": "用 10 天、1 台电脑和公开档案素材走完 3 分钟档案纪录片：选题、素材授权、解说稿、粗剪和交付 5 个阶段。",
+      "url": "https://his.tvcn.org/article/path-archive-doc/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "path",
+      "typeName": "学习路径",
+      "lang": "zh",
+      "tags": [
+        "path-archive-doc",
+        "history",
+        "入门友好"
+      ]
+    },
+    {
+      "title": "7 天校园媒体项目合规路径",
+      "summary": "用 7 天走完校园媒体项目的 4 个合规关卡：选题核实、场地与肖像授权、音乐版权、发布前复核，每关交 1 份文件。",
+      "url": "https://his.tvcn.org/article/path-media-project/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "path",
+      "typeName": "学习路径",
+      "lang": "zh",
+      "tags": [
+        "path-media-project",
+        "literacy",
+        "入门友好"
+      ]
+    },
+    {
+      "title": "AI 生成镜头进广告：3 道标识与授权核对怎么留痕",
+      "summary": "广告里用 AI 生成镜头，上线前做 3 道核对：画面是否合成标注、训练与风格来源授权、平台 AI 标识字段；每次导出留 1 份素材说明与提示词记录。",
+      "url": "https://his.tvcn.org/article/context-ai-label-workflow/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "context-ai-label-workflow",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "项目归档保留：原始素材、工程与成片各留多久怎么定",
+      "summary": "归档期限按用途分 3 档：成片与授权文件随合同期、工程文件 3 年、原始素材按客户约定或 1 年；到期前 30 天确认删除或续存，不默认永久保存。",
+      "url": "https://his.tvcn.org/article/context-archive-retention/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "context-archive-retention",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "改片条款：合同里 2 轮修改怎么写清不扯皮",
+      "summary": "改片争议多半来自范围没写清：合同写清 2 轮修改、每轮反馈合并为 1 份、超出按小时或按次计价，并约定确认时限与超时视为通过。",
+      "url": "https://his.tvcn.org/article/context-contract-revisions/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "context-contract-revisions",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "众筹短片回报与版权：支持者要成片还是署名怎么约定",
+      "summary": "众筹短片回报写清 3 类：数字成片观看权、片尾鸣谢或署名、实体周边；版权仍归制作方，支持者不自动获得商用授权或收益分成。",
+      "url": "https://his.tvcn.org/article/context-crowdfunding-rights/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "context-crowdfunding-rights",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "拍摄素材里的个人信息：车牌、门牌与屏幕怎么打码",
+      "summary": "公开成片里的个人信息按最小必要处理：车牌、门牌、门禁屏幕和旁观人脸 4 类默认打码或避开构图，确实需要保留时记录理由与期限。",
+      "url": "https://his.tvcn.org/article/context-data-privacy-footage/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "context-data-privacy-footage",
+        "literacy",
+        "进阶"
+      ]
+    },
+    {
+      "title": "新闻视频事实核对：发布前 4 个时间与来源锚点",
+      "summary": "新闻视频发布前做 4 个锚点核对：画面拍摄时间、地点、人物身份与原始出处，每条都要有 1 个可追溯链接或原始文件，不靠二次转发截图。",
+      "url": "https://his.tvcn.org/article/context-fact-check-video/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "context-fact-check-video",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "字体商用授权：片头标题用错字体怎么赔",
+      "summary": "片头字幕用商用字体先查授权范围：免费个人版不能用于商业视频，按“制作人/投放平台/年限/嵌入方式”4 项核对，拿不准就换开源可商用字体。",
+      "url": "https://his.tvcn.org/article/context-font-license-video/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "context-font-license-video",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "品牌合作披露：短视频里 3 种广告标识怎么写",
+      "summary": "品牌合作视频必须让观众一眼看出商业关系：口播说明、画面角标或平台官方标签 3 种方式至少用 2 种，标识出现在开头或全程，不能只埋在文案末尾。",
+      "url": "https://his.tvcn.org/article/context-influencer-disclosure/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "context-influencer-disclosure",
+        "literacy",
+        "进阶"
+      ]
+    },
+    {
+      "title": "拍摄器材保险：3 类常见不赔情形怎么提前避开",
+      "summary": "器材保险不是什么都赔：无人看管被盗、使用不当进水、超出承保地域 3 类常不赔；出工前核对承保清单、加防盗措施并保留使用记录。",
+      "url": "https://his.tvcn.org/article/context-insurance-coverage/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "context-insurance-coverage",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "街拍与场地许可：3 种场地要哪一级书面同意",
+      "summary": "街拍不等于随意拍：公共街道、商业场所与私人住宅 3 类场地分别要口头告知、场地许可或书面产权同意，涉及无人机和封路另向主管部门申请。",
+      "url": "https://his.tvcn.org/article/context-location-permit-guerilla/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "context-location-permit-guerilla",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "未成年人出镜授权：监护人同意书要写清的 5 个字段",
+      "summary": "未成年人出镜：监护人同意书必须写清拍摄内容、用途、地域、期限与撤回方式 5 个字段，并留监护人身份与签字日期，缺一项就不要开机。",
+      "url": "https://his.tvcn.org/article/context-model-release-minor/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "context-model-release-minor",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "配乐买断与同步权：1 首曲子 3 种授权范围怎么区分",
+      "summary": "商用配乐先分清 3 层权利：录音版权、词曲版权与同步权；买断只买某一层，广告投放、改编和地域期限仍要逐项写进合同。",
+      "url": "https://his.tvcn.org/article/context-music-sync-buyout/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "context-music-sync-buyout",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "画面里的商标与品牌：3 种处理不侵权也不失真",
+      "summary": "拍到背景商标有 3 种处理：无关品牌优先移机位避开、必须出现时保留原样不丑化、配合广告暗示代言则打码或取得书面许可；不要随手把标识 P 掉当没事。",
+      "url": "https://his.tvcn.org/article/context-trademark-background/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "context-trademark-background",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "档案伦理：修复、删改与署名",
+      "summary": "档案不是中性素材；修复、删改和署名都在改写历史，必须留下原件、范围和授权记录。",
+      "url": "https://his.tvcn.org/article/deep-archive-ethics/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "deep-archive-ethics",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "平台史：从频道到推荐流",
+      "summary": "平台不是中立容器；从频道到推荐流，入口、注意力和时长变了，影像语法也跟着变。",
+      "url": "https://his.tvcn.org/article/deep-platform-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "deep-platform-history",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "AI 合规：标识、深伪、数据",
+      "summary": "AI 合规不是加一行免责声明；标识、深伪和数据来源要一起过。",
+      "url": "https://his.tvcn.org/article/deep-ai-regulation/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "deep-ai-regulation",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "版权链：版权、合同、音乐",
+      "summary": "版权不是一句“已授权”；版权、合同和音乐许可要能对上使用场景、期限和地域。",
+      "url": "https://his.tvcn.org/article/deep-copyright-chain/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "deep-copyright-chain",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "影像史：1839、1895、摄影史",
+      "summary": "影像史不是年份表；1839、1895 和摄影史放在一起，才看得出“记录”如何变成“叙事”。",
+      "url": "https://his.tvcn.org/article/deep-image-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "deep-image-history",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "媒介素养：素养、来源、算法",
+      "summary": "媒介素养不是“别信网上的”；来源、算法和情绪触发要拆成可检查的步骤。",
+      "url": "https://his.tvcn.org/article/deep-media-literacy/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "deep-media-literacy",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "动画史：从赛璐珞到 3D",
+      "summary": "用时间线、史料类型和制作迁移表解释动画工具变化，再以48帧落球演算练习关键姿势与间距，附决策表、7类失败修复和史料记录表。",
+      "url": "https://his.tvcn.org/article/animation-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "animation-history",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "1895：把电影史变成可执行的制作检查",
+      "summary": "用时间线、史料类型和制作迁移表，判断1895年改变了什么，并把固定机位、完整动作和观众场景变成今天的拍摄步骤。",
+      "url": "https://his.tvcn.org/article/1895/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "1895",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "从银版到手机：摄影的五次转身",
+      "summary": "1839 年要坐着不动几十秒，1888 年柯达把相机交给普通人，1975 年传感器把光变成文件，2007 年手机让拍照变成默认动作。",
+      "url": "https://his.tvcn.org/article/photo-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "photo-history",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "AI 内容标识：技术标识、平台披露与地区法律",
+      "summary": "把文件里的技术标识、用户可见标识和平台发布声明分开核对；中国大陆与欧盟规则分别判断，不以一地规则替代全球合规。",
+      "url": "https://his.tvcn.org/article/ai-label-law/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "ai-label-law",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "合同范围：把“再改一版”写进价格之前",
+      "summary": "影视合同最常见的争议不是付款，是范围。交付物、修改轮次、素材版权、验收标准、终止条件没写清，最后都会变成免费加班。",
+      "url": "https://his.tvcn.org/article/contract-scope/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "contract-scope",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "器材与制作保险：按保单核对，不猜赔付",
+      "summary": "用保单字段、除外责任、器材价值和理赔记录逐项核对；把缺口交经纪人或保险公司确认，不把险种名称当赔付承诺。",
+      "url": "https://his.tvcn.org/article/insurance-equipment/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "insurance-equipment",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "跨境制作发票与税务：合同、发票、代扣代缴",
+      "summary": "跨境项目最容易在“发票”上卡住：客户要的形式发票不是税务发票；服务发生地、收款主体、常设机构、代扣代缴决定税负。先让财税确认路径，再报价。",
+      "url": "https://his.tvcn.org/article/invoice-tax-cross-border/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "invoice-tax-cross-border",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "音乐授权：同步权、表演权与平台曲库",
+      "summary": "“买了这首歌”不等于“能商用”。影视项目至少要区分同步权（把歌录进片子）、表演权（公开播放）、机械复制权（复制音频）和录音制作者权。",
+      "url": "https://his.tvcn.org/article/music-license/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "music-license",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "肖像、场地与未成年人授权：一张 Release 要写什么",
+      "summary": "拍摄同意不等于商用同意。肖像权、场地物权、未成年人监护人同意、AI 换脸/合成，是四份不同的授权；一张“同意拍摄”纸条救不了广告投放。",
+      "url": "https://his.tvcn.org/article/portrait-rights/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "portrait-rights",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "媒介素养：一条视频的五个问题",
+      "summary": "把来源、证据、情绪框架与转发链分开核查；先限定可证明的说法，再决定采用、附披露还是暂停转发。",
+      "url": "https://his.tvcn.org/article/media-literacy/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "media-literacy",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "版权核查：把地区、期限和证据写进发布决定",
+      "summary": "以中国大陆为核查示例，按画面、音乐、字体、肖像、场地和AI参与逐项核对地区、生效日期、用途、期限与披露；这是一份工作清单，不是法律意见。",
+      "url": "https://his.tvcn.org/article/copyright/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "copyright",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "屏幕尺寸与观看距离：先算，再定景别",
+      "summary": "用像素密度、物理画面尺寸、观看距离和 UI 可见区计算主体视角与裁切风险；屏幕大小和像素密度都不等于画质。",
+      "url": "https://his.tvcn.org/article/screen-size/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "screen-size",
+        "literacy",
+        "进阶"
+      ]
+    },
+    {
+      "title": "发布前版权与授权自检表：12 项逐条过",
+      "summary": "把发布前要查的肖像、场地、音乐、字体、素材、字幕和 AI 标注拆成 12 项，逐条留证据再点发布。",
+      "url": "https://his.tvcn.org/article/tool-release-check/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "tool",
+      "typeName": "工具",
+      "lang": "zh",
+      "tags": [
+        "tool-release-check",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "案例拆解：社区口述史短片的 4 份授权与档案交接",
+      "summary": "教学复合复盘：用 2 天拍摄 3 位社区老人的口述史短片，如何取得 4 份授权并把素材、字幕和档案编号交接给图书馆。",
+      "url": "https://his.tvcn.org/article/case-community-oral-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "case",
+      "typeName": "案例",
+      "lang": "zh",
+      "tags": [
+        "case-community-oral-history",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "案例拆解：众筹纪录短片的预算与授权账",
+      "summary": "教学复合复盘：用 10 万元众筹预算做 8 分钟纪录短片，先列 5 项支出与 4 类授权，再看应急金比例是否够。",
+      "url": "https://his.tvcn.org/article/case-crowdfunded-doc/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "case",
+      "typeName": "案例",
+      "lang": "zh",
+      "tags": [
+        "case-crowdfunded-doc",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "案例拆解：60 秒新闻短片的 3 信源核实流程",
+      "summary": "教学复合复盘：60 秒新闻短片如何在 90 分钟内完成 3 个信源交叉、2 次时间地点比对，并把未核实画面剪掉。",
+      "url": "https://his.tvcn.org/article/case-news-verify-video/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "case",
+      "typeName": "案例",
+      "lang": "zh",
+      "tags": [
+        "case-news-verify-video",
+        "literacy",
+        "进阶"
+      ]
+    },
+    {
+      "title": "社区口述史采集与归档复盘",
+      "summary": "17000 元、5 天、3 人，为社区 6 位老人录下 90 分钟口述史，交付带时间码的转录稿、授权书与可检索归档包，重点处理方言与隐私。",
+      "url": "https://his.tvcn.org/article/case-oral-history-archive/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "case",
+      "typeName": "案例",
+      "lang": "zh",
+      "tags": [
+        "case-oral-history-archive",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "16mm：电影从影院走到教室",
+      "summary": "16mm 让摄影机变轻、变便宜，电影从影院走进教室、工厂和田野。",
+      "url": "https://his.tvcn.org/article/16mm/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "16mm",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "AI 影像前史：从自动处理走到可追溯生成",
+      "summary": "用一条分支时间线和制作迁移表，分清处理、合成与生成，记录模型、提示词、参考素材及人工控制点，再决定一段视频该用哪种方法。",
+      "url": "https://his.tvcn.org/article/ai-video-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "ai-video-history",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "暗箱：图像先学会倒过来",
+      "summary": "暗箱早就知道光会成像，真正的新东西是它把“看见”变成可以复制的证据。",
+      "url": "https://his.tvcn.org/article/camera-obscura/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "camera-obscura",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "数字影院：胶片退场",
+      "summary": "数字影院把胶片从放映环节拿掉，影院开始用硬盘和服务器放映。",
+      "url": "https://his.tvcn.org/article/digital-cinema/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "digital-cinema",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "单反拍视频：电影感下沉",
+      "summary": "单反拍视频把大传感器和可换镜头交给普通人，电影感开始下沉。",
+      "url": "https://his.tvcn.org/article/dslr-video/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "dslr-video",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "爱迪生 Kinetoscope：一个人看的电影",
+      "summary": "活动电影放映机把影像装进盒子，一次只给一个人看；电影还没成为公共空间。",
+      "url": "https://his.tvcn.org/article/edison-kinetoscope/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "edison-kinetoscope",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "新闻短片形态演变：从影院新闻片到竖屏快讯",
+      "summary": "用 3 个阶段看新闻短片形态：影院新闻片、电视新闻条、移动竖屏快讯；比较时长、声音与核实方式的变化。",
+      "url": "https://his.tvcn.org/article/history-newsreel/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "history-newsreel",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "字幕技术演变：从影院字幕到自动字幕的 3 个阶段",
+      "summary": "梳理字幕 3 个阶段：影院手写字幕、电视隐藏字幕、网络自动字幕；比较制作成本、可读性和校对责任。",
+      "url": "https://his.tvcn.org/article/history-subtitle-culture/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "history-subtitle-culture",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "卢米埃尔：火车进站吓到观众",
+      "summary": "卢米埃尔把火车进站投在墙上，观众第一次被“假的东西”吓到。",
+      "url": "https://his.tvcn.org/article/lumiere/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "lumiere",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "蒙太奇：镜头开始有因果",
+      "summary": "蒙太奇把两个不相干的镜头剪在一起，观众开始自己造因果。",
+      "url": "https://his.tvcn.org/article/montage/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "montage",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "迈布里奇：马跑起来的那一秒",
+      "summary": "迈布里奇用一排相机拆开马的运动，第一次让人看见肉眼来不及看的瞬间。",
+      "url": "https://his.tvcn.org/article/muybridge/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "muybridge",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "1839：摄影第一次变成可复制的图像",
+      "summary": "达盖尔法公布后，图像第一次能稳定地留在金属板上，也被复制、传播和收藏。它改变了“看见”的权力。",
+      "url": "https://his.tvcn.org/article/1839/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "1839",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "手机影像：人人都有摄影机",
+      "summary": "手机影像把摄影机变成随身物，拍摄从事件变成日常。",
+      "url": "https://his.tvcn.org/article/smartphone-video/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "smartphone-video",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "有声片：观众第一次听见对白",
+      "summary": "有声片让电影从“看动作”变成“听人说话”，也逼着摄影棚改变拍法。",
+      "url": "https://his.tvcn.org/article/sound-era/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "sound-era",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "流媒体：观看从频道变成列表",
+      "summary": "流媒体把观看从频道时间表变成一张列表，片长和开头都被重新设计。",
+      "url": "https://his.tvcn.org/article/streaming/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "streaming",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "特艺彩色：颜色变成卖点",
+      "summary": "特艺彩色不是自然色，它把颜色变成奇观，让观众愿意为“更红”买票。",
+      "url": "https://his.tvcn.org/article/technicolor/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "technicolor",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "特效史：从玻璃绘景到 CG",
+      "summary": "特效史从玻璃绘景、微缩模型走到 CG，工具变了，问题还是“怎么让假的东西可信”。",
+      "url": "https://his.tvcn.org/article/vfx-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "vfx-history",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "录像带：电视可以重播",
+      "summary": "录像带让电视不再只能直播，节目可以录、可以剪、可以重播。",
+      "url": "https://his.tvcn.org/article/video-tape/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "video-tape",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "无障碍字幕：让听不见的人也跟上",
+      "summary": "无障碍字幕要让听不见的人知道谁在说、发生了什么、语气是什么，不只写台词。",
+      "url": "https://his.tvcn.org/article/accessibility-caption/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "accessibility-caption",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "素材安全：客户隐私与泄露",
+      "summary": "素材安全包括硬盘、云盘、聊天记录和转发权限；客户隐私不是只有正片。",
+      "url": "https://his.tvcn.org/article/data-security/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "data-security",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "纪录片伦理：拍脆弱的人",
+      "summary": "拍脆弱的人先问三件事：他知不知道后果、能不能退出、片子会不会伤害他。",
+      "url": "https://his.tvcn.org/article/documentary-ethics/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "documentary-ethics",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "场地许可：纸要写什么",
+      "summary": "场地许可写清拍摄时间、区域、干扰、损坏责任和成片使用权。",
+      "url": "https://his.tvcn.org/article/location-release/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "location-release",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "隐私与打码：什么时候必须处理",
+      "summary": "打码不是礼貌，是义务：住址、车牌、病历、未成年人，能识别就要处理。",
+      "url": "https://his.tvcn.org/article/privacy-blur/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "privacy-blur",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "算法推荐：为什么你总看到同一种",
+      "summary": "算法推荐按停留和互动放大相似内容；你越停，它越认定你喜欢。",
+      "url": "https://his.tvcn.org/article/algorithm-feed/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "algorithm-feed",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "标题党：标题承诺了什么，正文给了什么",
+      "summary": "标题党先承诺一个强结果，正文只给一个弱例子；判断方法是把标题和正文各写一句。",
+      "url": "https://his.tvcn.org/article/clickbait/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "clickbait",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "深伪识别：看脸之外看什么",
+      "summary": "深伪识别别只看脸；看牙齿、耳朵、眨眼、背景文字和光影方向。",
+      "url": "https://his.tvcn.org/article/deepfake/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "deepfake",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "剪辑操控：删掉哪一句改变了意思",
+      "summary": "剪辑操控常常只删一句话：删掉前提，结论就变了。",
+      "url": "https://his.tvcn.org/article/edit-manipulation/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "edit-manipulation",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "标题与缩略图证据核查：3 步判断有没有夸大",
+      "summary": "看到“震惊”“必看”式标题和缩略图时，用 3 步核对画面来源、标题承诺和正文证据是否对得上。",
+      "url": "https://his.tvcn.org/article/literacy-headline-test/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "literacy-headline-test",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "合成声音识别：3 个线索与 1 次求证",
+      "summary": "听到疑似 AI 合成声音时，从韵律、呼吸和语境 3 个线索判断，再通过回拨或原文出处做 1 次求证。",
+      "url": "https://his.tvcn.org/article/literacy-synthetic-voice/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "literacy-synthetic-voice",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "新闻视频：现场、二手信源与核实",
+      "summary": "新闻视频先分现场、二手信源和核实；没有核实的“现场”只是素材。",
+      "url": "https://his.tvcn.org/article/news-video/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "news-video",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "平台规则：什么会被限流",
+      "summary": "平台规则不是玄学；重复搬运、夸大承诺、诱导互动和敏感画面，是最常见的限流点。",
+      "url": "https://his.tvcn.org/article/platform-rules/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "platform-rules",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "来源核查：这条视频最初是谁发的",
+      "summary": "把待核说法、原始素材、转发链和独立佐证分开记录；找不到首发时改用关键词、关键帧和机构档案，并在无法确认时明确披露，而不是把转发量当证据。",
+      "url": "https://his.tvcn.org/article/source-check/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "source-check",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "赞助披露：广告要让人看见",
+      "summary": "赞助披露要在观众看到推荐之前出现，不要藏在简介最后一行。",
+      "url": "https://his.tvcn.org/article/sponsorship-disclosure/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "sponsorship-disclosure",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "数据视频：图表有没有骗人",
+      "summary": "数据视频先看坐标轴从哪开始、总数是多少、比较的是不是同一群人。",
+      "url": "https://his.tvcn.org/article/statistics-video/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "literacy",
+      "typeName": "素养",
+      "lang": "zh",
+      "tags": [
+        "statistics-video",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "1905 年《定军山》：中国电影从哪里开始",
+      "summary": "从丰泰照相馆、谭鑫培的京剧片段与前门放映出发，分清“第一部中国电影”的史实、传说与今天可借用的拍摄方法。",
+      "url": "https://his.tvcn.org/article/china-cinema-1905/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-cinema-1905",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "上海无声片时代：明星、联华与城市观众",
+      "summary": "从明星影片公司、联华影业到《孤儿救祖记》与左翼电影前史，看上海如何把电影变成有明星、有院线、有观众的中国都市产业。",
+      "url": "https://his.tvcn.org/article/china-cinema-shanghai-silent/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-cinema-shanghai-silent",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "1930 年代左翼电影与抗战影像：把现实拍进类型片",
+      "summary": "从《狂流》《神女》《马路天使》到抗战时期的纪录与宣传影像，理解中国电影如何在社会危机中形成现实主义传统。",
+      "url": "https://his.tvcn.org/article/china-left-wing-cinema/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-left-wing-cinema",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "新中国电影与国营制片体系（1949–1966）",
+      "summary": "从东北、北京、上海等国营电影制片厂到革命历史片、民族题材与动画片，理解“十七年电影”的工业组织与银幕语言。",
+      "url": "https://his.tvcn.org/article/china-cinema-new-era-1949/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-cinema-new-era-1949",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "1958 年中国电视开播：从简陋演播室到家庭屏幕",
+      "summary": "以北京电视台 1958 年 5 月试播、9 月 2 日正式播出为线索，看中国电视如何在技术、人才与节目形态几乎空白时起步。",
+      "url": "https://his.tvcn.org/article/china-tv-1958/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-tv-1958",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "1983 年首届春晚：直播晚会如何成为家庭仪式",
+      "summary": "从 1983 年 2 月 12 日首届现场直播春晚、李谷一《乡恋》到电视剧黄金时代，看中国电视如何制造全民共同时间。",
+      "url": "https://his.tvcn.org/article/china-spring-festival-gala/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-spring-festival-gala",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "第五代导演与 1980 年代电影语言革新",
+      "summary": "从北京电影学院恢复招生到《黄土地》《红高粱》，看 1980 年代第五代导演如何用构图、色彩、留白与民间仪式重构中国电影美学。",
+      "url": "https://his.tvcn.org/article/china-fifth-generation/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-fifth-generation",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "中国纪录片：从新闻纪录到纪实表达",
+      "summary": "梳理新闻纪录电影、电视纪录片与独立纪实三条脉络，理解纪录片在中国如何从“宣传报道”扩展为“记录普通人生活”的方法。",
+      "url": "https://his.tvcn.org/article/china-documentary/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-documentary",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "上海美术电影制片厂与“中国动画学派”",
+      "summary": "从 1957 年建厂到水墨、剪纸、木偶与手绘长片，理解美影厂如何用民族美术资源建立一套区别于迪士尼的动画语言。",
+      "url": "https://his.tvcn.org/article/animation-china-sfm/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "animation-china-sfm",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "水墨动画：从《小蝌蚪找妈妈》到《山水情》",
+      "summary": "拆解水墨动画如何在没有电脑的年代把宣纸晕染、分层摄影与逐格动画结合，并解释它为何难以被简单复制。",
+      "url": "https://his.tvcn.org/article/animation-china-ink/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "animation-china-ink",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "《大闹天宫》与《哪吒闹海》：手绘长片的两座高峰",
+      "summary": "从万籁鸣、张光宇的造型与京剧动作到《哪吒闹海》的悲剧英雄叙事，看中国手绘动画如何在长片规模上建立自己的美学。",
+      "url": "https://his.tvcn.org/article/animation-china-havoc-nezha/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "animation-china-havoc-nezha",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "剪纸片与木偶片：平面关节和实体重量",
+      "summary": "从《猪八戒吃西瓜》到《神笔》《阿凡提》，看美影厂如何把民间剪纸与木偶戏改造成两种不同的逐格动画工艺。",
+      "url": "https://his.tvcn.org/article/animation-china-paper-puppet/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "animation-china-paper-puppet",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "1980 年代动画多元风格：《九色鹿》《三个和尚》《天书奇谭》",
+      "summary": "改革开放后的十年，美影厂在敦煌壁画、寓言叙事、民间剪纸与长片奇想之间全面开花，留下多部风格迥异的代表作。",
+      "url": "https://his.tvcn.org/article/animation-china-1980s/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "animation-china-1980s",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "《葫芦兄弟》与电视动画：系列化、市场化与代工时代",
+      "summary": "从 1986 年《葫芦兄弟》到 1990 年代动画市场转型，看中国动画如何从短片/长片制片厂走向电视系列与商业竞争。",
+      "url": "https://his.tvcn.org/article/animation-china-tv-series/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "animation-china-tv-series",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "动画十二法则与时间节奏：从迪士尼到数字动画",
+      "summary": "拆解挤压拉伸、预备动作、跟随动作、缓入缓出等原则如何从手绘经验变成跨 2D、3D 与动效的通用语言。",
+      "url": "https://his.tvcn.org/article/animation-principles/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "animation-principles",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "3D 动画管线：从《玩具总动员》到实时渲染",
+      "summary": "用建模、绑定、动画、Lookdev、灯光、渲染与合成的管线视角，理解 1995 年以来 3D 动画如何从技术突破变成日常生产。",
+      "url": "https://his.tvcn.org/article/animation-3d-pipeline/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "animation-3d-pipeline",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "1937–1945 抗战时期的中国电影：迁徙、纪录与多中心",
+      "summary": "从上海影人西迁、武汉与重庆的“中制”“中电”，到延安电影团和香港抗战片，理解战争如何重排中国电影的机构、题材与技术条件。",
+      "url": "https://his.tvcn.org/article/china-wartime-cinema/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-wartime-cinema",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "1945–1949：战后中国电影的经典年代",
+      "summary": "从《八千里路云和月》《一江春水向东流》到《小城之春》《生死恨》，看战后四年昆仑、文华等公司如何在通胀与器材短缺中完成中国电影的叙事成熟。",
+      "url": "https://his.tvcn.org/article/china-postwar-classics/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-postwar-classics",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "少数民族题材与地域电影：从 1950 年代到新世纪的银幕视角",
+      "summary": "从《内蒙人民的胜利》到《刘三姐》《农奴》，再到田壮壮、谢飞与王全安，梳理少数民族题材电影的成就、叙事套路与今天拍摄时的尊重原则。",
+      "url": "https://his.tvcn.org/article/china-ethnic-cinema/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-ethnic-cinema",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "1980–1999：国产电视剧如何成为全民叙事",
+      "summary": "从《敌营十八年》到《渴望》《北京人在纽约》，看改革开放二十年里电视剧的集数膨胀、广告与贷款、制播分离和类型分化。",
+      "url": "https://his.tvcn.org/article/china-tv-series-reform/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-tv-series-reform",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "1990 年代以来：中国新纪录片运动的现场与方法",
+      "summary": "从《流浪北京》到《纪录片编辑室》《生活空间》，看 1990 年代中国纪录片如何以现场同期声、长时间跟拍和平视视角记录普通人。",
+      "url": "https://his.tvcn.org/article/china-new-documentary/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-new-documentary",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "中国动画学派：1957–1979 的三次制作机制跃迁",
+      "summary": "从上海美术电影制片厂建厂、水墨与剪纸工艺试验，到《大闹天宫》与《哪吒闹海》：用可核对的年份、机构和工艺变化，理解“中国动画学派”如何形成，以及哪些流传说法仍需档案核实。",
+      "url": "https://his.tvcn.org/article/china-animation-school/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-animation-school",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "1990 年代中国纪录片：同期声、普通人与栏目化",
+      "summary": "从《望长城》（1991）到《纪录片编辑室》《生活空间》（1993），1990 年代中国纪录片把镜头从宏大解说转向普通人的日常，把同期声、跟踪拍摄和栏目化播出变成新的行业常识。",
+      "url": "https://his.tvcn.org/article/china-documentary-1990s/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-documentary-1990s",
+        "history",
+        "进阶"
+      ]
+    },
+    {
+      "title": "中国电影市场化改革：1993–2002 的四次制度拆墙",
+      "summary": "从 1993 年“3 号文件”打破统购统销、1994 年引进分账大片、1997 年单片许可证，到 2002 年院线制落地：用文件、年份与市场数据梳理中国电影发行放映体制改革的关键节点。",
+      "url": "https://his.tvcn.org/article/china-cinema-market-reform/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-cinema-market-reform",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "开源视频生成模型简史：从研究演示到本地可跑",
+      "summary": "按论文、仓库与许可可核的时间节点，理清视频生成模型怎样从闭门演示走到 24GB 显存可本地运行，以及开源为什么不等于可商用。",
+      "url": "https://his.tvcn.org/article/open-video-model-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "open-video-model-history",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "生成式后期：AI 进入修复、合成与重制的边界",
+      "summary": "从《犬与少年》的 AI 背景画到 2024 年插卡争议，梳理生成式方法在影视后期能做什么、该在哪些环节停下来，以及片方怎样留证与披露。",
+      "url": "https://his.tvcn.org/article/generative-vfx/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "generative-vfx",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "中国短片简史：从学院作业到影展与网络爆款",
+      "summary": "中国短片有学院作业、影展竞赛、网络短片三条并行的线：1990 年代的校园放映、2006 年起步的 FIRST、2010 年《老男孩》的爆发、2017 年平遥国际电影展，各自解决了什么。",
+      "url": "https://his.tvcn.org/article/china-short-film/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "china-short-film",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "中国微短剧简史：从投流生意到千亿市场与分类监管",
+      "summary": "微短剧四年走完从野蛮生长到分类分层监管的路：2024 年 6 月 1 日起先审后播、2024 年市场规模 504.4 亿元、2025 年破千亿，以及片名审核、投流成本与同质化争议。",
+      "url": "https://his.tvcn.org/article/china-microdrama/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "china-microdrama",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "中国译制片与配音简史：从翻译片组到 AI 声音",
+      "summary": "从 1949 年上影厂翻译片组、1957 年上海电影译制厂独立建厂，到 1970 至 80 年代的译制黄金期，再到原声字幕普及与 AI 配音：译制片留下了怎样的工序与判断标准。",
+      "url": "https://his.tvcn.org/article/china-dubbing/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "china-dubbing",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "影院多声道与沉浸声简史：从 Dolby Stereo 到 Atmos 与 ITU 标准",
+      "summary": "影院声音从单声道走到对象音频：1975 年 Dolby Stereo、1979 年 70mm 磁性 5.1、1992 年 Dolby Digital、2012 年 Dolby Atmos 与 ITU-R BS.2051，每次升级都改变了制作与验收方式。",
+      "url": "https://his.tvcn.org/article/surround-sound-tech/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "surround-sound-tech",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "法国新浪潮：从影评人到外景地",
+      "summary": "1958–1964 年法国新浪潮的起点、方法（外景、手持、跳切、作者论）与局限；用 4 个节点看懂它为何影响至今。",
+      "url": "https://his.tvcn.org/article/french-new-wave/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "french-new-wave",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "意大利新现实主义：在废墟里拍普通人的事",
+      "summary": "1945–1952 年意大利新现实主义的代表作品、现场方法与工业限制，解释它为何不是“写实滤镜”。",
+      "url": "https://his.tvcn.org/article/italian-neorealism/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "italian-neorealism",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "德国表现主义电影：把心理画在布景上",
+      "summary": "1920–1927 年德国表现主义的代表作品、视觉方法与历史背景，以及它如何影响后来的黑色电影与恐怖片。",
+      "url": "https://his.tvcn.org/article/german-expressionism/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "german-expressionism",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "日本电影黄金时代：三种导演方法并存",
+      "summary": "1950 年代日本电影的制片厂背景与代表导演方法：小津安二郎的家庭空间、黑泽明的动态叙事、沟口健二的调度，附比较表。",
+      "url": "https://his.tvcn.org/article/japanese-cinema-golden-age/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "japanese-cinema-golden-age",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "好莱坞制片厂体系：不是导演一个人的电影",
+      "summary": "1920s–1950s 好莱坞制片厂体系的组织方式：垂直整合、明星制、类型片与审查，以及 1948 年后的变化。",
+      "url": "https://his.tvcn.org/article/hollywood-studio-system/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "hollywood-studio-system",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "新好莱坞：当旧片厂遇到青年观众",
+      "summary": "1967–1980 年新好莱坞的兴起与收束：青年观众、作者导演、类型翻新与大片逻辑，附关键节点与误读。",
+      "url": "https://his.tvcn.org/article/new-hollywood/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "new-hollywood",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "印度电影史：不是一个宝莱坞",
+      "summary": "印度电影的多语言工业结构、歌舞传统、商业片与平行电影，以及 1913/1931 等关键节点，附常见误读。",
+      "url": "https://his.tvcn.org/article/indian-cinema-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "indian-cinema-history",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "纪录片史：真实不是一种拍法",
+      "summary": "纪录片从 1922 年《北方的纳努克》、1929 年格里尔逊到 1960 年代直接电影与真实电影的四段演变，附误区。",
+      "url": "https://his.tvcn.org/article/documentary-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "documentary-history",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "香港电影：片厂、类型与城市身份",
+      "summary": "从 1950 年代邵氏、电懋片厂到 1980 年代新浪潮与 1990 年代作者电影，看香港电影如何用类型回应城市变化。",
+      "url": "https://his.tvcn.org/article/hong-kong-cinema/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "hong-kong-cinema",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "台湾新电影：把日常时间放回银幕",
+      "summary": "1980 年代台湾新电影的起点、代表导演与方法：长镜头、自然光、非戏剧化叙事；附 1982/1983 节点与误读。",
+      "url": "https://his.tvcn.org/article/taiwan-new-cinema/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "taiwan-new-cinema",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "第六代导演：独立制作与城市边缘",
+      "summary": "1990 年代第六代导演的兴起背景、制作方式、主题与方法，以及“第六代”标签的边界；附 3 个时间节点。",
+      "url": "https://his.tvcn.org/article/china-sixth-generation/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "china-sixth-generation",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "中国大片时代：票房、档期与电影工业",
+      "summary": "2002 年后中国商业大片时代的形成：市场化、档期营销、合拍与工业化制作；区分票房成绩与电影质量。",
+      "url": "https://his.tvcn.org/article/china-blockbuster-era/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "china-blockbuster-era",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "国产电视剧类型变迁：四十年四个阶段",
+      "summary": "从 1980 年代《西游记》《渴望》到 2010 年代网剧，梳理国产电视剧类型、播出制度与观众结构的变化，附阶段对照表。",
+      "url": "https://his.tvcn.org/article/china-tv-drama-genres/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "china-tv-drama-genres",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "中国广告与 MV：从电视广告歌到品牌微电影",
+      "summary": "中国电视广告、广告歌与 MV 的简要史：1979 年起步、1980 年代广告歌、1990 年代卡拉 OK 与 MV、2000 年代品牌微电影，附证据边界。",
+      "url": "https://his.tvcn.org/article/china-advertising-mv-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "china-advertising-mv-history",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "中国电影节展：从上海到平遥",
+      "summary": "介绍上海国际电影节（1993）、FIRST 青年电影展（2006）、北京国际电影节（2011）与平遥国际电影展（2017）的定位与观察方法。",
+      "url": "https://his.tvcn.org/article/china-film-festivals/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "china-film-festivals",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "迪士尼动画史：从短片到长片，再到 3D 转型",
+      "summary": "迪士尼动画从 1928 年短片、1937 年首部手绘长片、歌舞结构到 1995 年皮克斯 3D 长片的四个转折，附制作流程与争议。",
+      "url": "https://his.tvcn.org/article/disney-animation-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "disney-animation-history",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "日本动画史：有限动画、作者工作室与制作委员会",
+      "summary": "日本动画从 1963 年电视有限动画、1979 年机器人题材、1984 年吉卜力到 1990 年代制作委员会的产业机制与争议。",
+      "url": "https://his.tvcn.org/article/japan-anime-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "japan-anime-history",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "CGI 动画技术史：从像素实验到 3D 长片",
+      "summary": "CGI 动画从 1980 年代短片实验、1995 年《玩具总动员》到建模/渲染/动作捕捉的技术管线与表演争议。",
+      "url": "https://his.tvcn.org/article/cgi-animation-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "cgi-animation-history",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "实验动画史：当动画不只用来讲故事",
+      "summary": "实验动画的几条主线：1920 年代抽象动画、东欧与捷克材料动画、英国/加拿大公共资助、数字时代的手工复兴，附制作方法表。",
+      "url": "https://his.tvcn.org/article/experimental-animation-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "experimental-animation-history",
+        "animation",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "VR 与沉浸式影像史：为什么它反复回来又反复受限",
+      "summary": "从全景画、1960 年代 Sensorama 到 2010 年代 VR，梳理沉浸影像的硬件、叙事与限制（眩晕、时长、视角引导）。",
+      "url": "https://his.tvcn.org/article/vr-immersive-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "vr-immersive-history",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "游戏引擎与虚拟制作：实时渲染如何进入片场",
+      "summary": "游戏引擎从 previs、虚拟勘景到 LED 虚拟制片的路径，比较实时合成与绿幕，说明成本、表演与技术边界。",
+      "url": "https://his.tvcn.org/article/game-engine-cinema/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "game-engine-cinema",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "短视频平台史：竖屏如何成为主流媒介",
+      "summary": "从 2011–2013 年短视频应用到 Musical.ly、抖音/TikTok 的推荐流，梳理竖屏语法、创作者生态与平台争议。",
+      "url": "https://his.tvcn.org/article/short-video-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "short-video-history",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "直播史：从秀场打赏到游戏、赛事与电商",
+      "summary": "直播从 2000 年代秀场、2011 年 Twitch 游戏直播、2016 年电商直播到赛事与体育版权的演变，以及平台劳动与争议。",
+      "url": "https://his.tvcn.org/article/live-streaming-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "live-streaming-history",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "动作捕捉与数字演员：技术如何变成表演方法",
+      "summary": "动作捕捉从 1990 年代光学标记、2002 年咕噜、2009 年《阿凡达》到虚拟制片面部捕捉，梳理表演与技术、伦理与工会争议。",
+      "url": "https://his.tvcn.org/article/motion-capture-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "motion-capture-history",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "电影放映与影院体验史：观众为什么还去电影院",
+      "summary": "从 1905 年镍币影院、1950 年代宽银幕/立体声、1990 年代多厅到 2020 年流媒体冲击，分析影院体验的不可替代性与争议。",
+      "url": "https://his.tvcn.org/article/cinema-exhibition-history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "history",
+      "typeName": "历史",
+      "lang": "zh",
+      "tags": [
+        "cinema-exhibition-history",
+        "history",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "合理使用、二创与影视解说边界：先判断，再发布",
+      "summary": "给影视解说、混剪、拉片创作者的判断流程：区分中国合理使用与美国 fair use，检查引用目的、比例、替代市场与平台投诉风险。非法律意见。",
+      "url": "https://his.tvcn.org/article/fair-use-remix/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "fair-use-remix",
+        "literacy",
+        "进阶"
+      ]
+    },
+    {
+      "title": "视频论文与混剪素材清单：哪些能用、怎么留证",
+      "summary": "把视频论文常用素材分成影视片段、截图、新闻画面、音乐、字幕/表情包五类，给出授权渠道、引用标注与下架应对清单。非法律意见。",
+      "url": "https://his.tvcn.org/article/video-essay-copyright/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "video-essay-copyright",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "广告法极限词与特殊行业广告：文案替代表",
+      "summary": "品牌片、带货、医疗健康、金融、教育广告的常见踩线点：绝对化用语、虚假宣传、比较广告、代言与证言；给可替换写法与审稿清单。非法律意见。",
+      "url": "https://his.tvcn.org/article/ad-law-extremes/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "ad-law-extremes",
+        "literacy",
+        "进阶"
+      ]
+    },
+    {
+      "title": "无人机空域与航拍合规：起飞前的四类检查",
+      "summary": "航拍前要查什么：实名登记、空域与禁飞区、人群/机场/边境限制、夜间与超视距规则，以及隐私与商业拍摄许可。非法律意见。",
+      "url": "https://his.tvcn.org/article/drone-airspace/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "drone-airspace",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "开源模型、权重与数据许可：别把“开源”当“随便商用”",
+      "summary": "本地 AI 创作者怎么查模型许可：代码许可（MIT/Apache）不等于权重许可；输出物商用、训练数据来源、声音/肖像授权要分开判断。非法律意见。",
+      "url": "https://his.tvcn.org/article/open-model-license/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "open-model-license",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "未成年人出镜与校园拍摄：同意书不是万能免责",
+      "summary": "给学校、家庭、公益片与商业拍摄的未成年人出镜清单：监护人同意、学校授权、画面隐私、商业使用边界与发布平台限制。非法律意见。",
+      "url": "https://his.tvcn.org/article/minor-filming/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "minor-filming",
+        "literacy",
+        "专业进阶"
+      ]
+    },
+    {
+      "title": "全部文章索引",
+      "summary": "影像史全部 137 篇中文内容索引：影像史长廊、动画史话、素养与合规。",
+      "url": "https://his.tvcn.org/articles/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh",
+        "articles"
+      ]
+    },
+    {
+      "title": "中国影像史专题 · 从定军山到 AI 影像",
+      "summary": "中国影像史专题：14 篇中英双语深度文章与时间线，覆盖早期电影、上海影业、左翼电影、新中国电影、电视、第五代、纪录片与中国动画学派。",
+      "url": "https://his.tvcn.org/china/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh",
+        "china"
+      ]
+    },
+    {
+      "title": "影像史 · 从暗箱到流媒体",
+      "summary": "影像史：71 个影像史长廊主题、16 个动画史话主题、50 个素养与合规主题，从暗箱到流媒体读懂影像的来路与边界。",
+      "url": "https://his.tvcn.org/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh"
+      ]
+    },
+    {
+      "title": "动画史话 · 影像史",
+      "summary": "从赛璐珞到 3D 与 AI 动画，补全动画这条技术—美学支线。 共 16 篇，按入门、进阶与专业分级整理。",
+      "url": "https://his.tvcn.org/section/animation/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh",
+        "section",
+        "animation"
+      ]
+    },
+    {
+      "title": "影像史长廊 · 影像史",
+      "summary": "从暗箱、1839、卢米埃尔到流媒体，按时间线理解影像如何走到今天。 共 71 篇，按入门、进阶与专业分级整理。",
+      "url": "https://his.tvcn.org/section/history/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh",
+        "section",
+        "history"
+      ]
+    },
+    {
+      "title": "素养与合规 · 影像史",
+      "summary": "版权、授权、隐私、媒介素养与平台规则，做影像前先懂边界。 共 50 篇，按入门、进阶与专业分级整理。",
+      "url": "https://his.tvcn.org/section/literacy/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh",
+        "section",
+        "literacy"
+      ]
+    }
+  ]
+}

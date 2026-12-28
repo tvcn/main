@@ -1,0 +1,4553 @@
+{
+  "generatedAt": "2026-12-28",
+  "lang": "zh",
+  "site": "watch",
+  "total": 256,
+  "items": [
+    {
+      "title": "直播：CCTV-13 新闻",
+      "summary": "中央广播电视总台 · 新闻综合 · 央视新闻频道官方直播页，24 小时新闻与突发事件直播。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-cctv13",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "新闻",
+        "24小时"
+      ]
+    },
+    {
+      "title": "直播：CCTV-1 综合",
+      "summary": "中央广播电视总台 · 新闻综合 · 央视综合频道官方直播页，新闻联播、晚间新闻与重点节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-cctv1",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "综合"
+      ]
+    },
+    {
+      "title": "直播：CCTV-4 中文国际",
+      "summary": "中央广播电视总台 · 新闻综合 · 央视中文国际频道官方直播页，面向全球华人的新闻与专题。 所属机构：中央广播电视总台；语言：中文；覆盖：全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-cctv4",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "全球",
+        "中文",
+        "央视",
+        "国际",
+        "中文"
+      ]
+    },
+    {
+      "title": "直播：央视网直播大厅",
+      "summary": "中央广播电视总台 · 新闻综合 · 央视网官方直播总入口，可切换全部央视频道与央视频直播。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-cctv-live",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "总入口"
+      ]
+    },
+    {
+      "title": "直播：CGTN 英语新闻",
+      "summary": "中央广播电视总台 · 新闻综合 · CGTN 官方英文直播页，国际新闻与专题节目。 所属机构：中央广播电视总台；语言：English；覆盖：全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-cgtn",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "全球",
+        "English",
+        "央视",
+        "English",
+        "国际"
+      ]
+    },
+    {
+      "title": "直播：Al Jazeera English",
+      "summary": "Al Jazeera · 新闻综合 · 半岛电视台英文频道官方直播页，中东与国际新闻见长。 所属机构：Al Jazeera；语言：English；覆盖：全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-aljazeera",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Al Jazeera",
+        "全球",
+        "English",
+        "English",
+        "国际",
+        "中东"
+      ]
+    },
+    {
+      "title": "直播：NHK WORLD-JAPAN",
+      "summary": "NHK · 新闻综合 · 日本 NHK 国际频道官方英文直播，日本与亚洲新闻、文化节目。 所属机构：NHK；语言：English；覆盖：全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-nhkworld",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "NHK",
+        "全球",
+        "English",
+        "English",
+        "日本",
+        "亚洲"
+      ]
+    },
+    {
+      "title": "直播：Sky News",
+      "summary": "Sky · 新闻综合 · 英国 Sky News 官方直播页，突发新闻与英欧资讯。 所属机构：Sky；语言：English；覆盖：全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-skynews",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Sky",
+        "全球",
+        "English",
+        "English",
+        "英国",
+        "突发"
+      ]
+    },
+    {
+      "title": "直播：Euronews Live",
+      "summary": "Euronews · 新闻综合 · 欧洲新闻台官方直播，多语种欧洲与国际新闻。 所属机构：Euronews；语言：English；覆盖：欧洲/全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-euronews",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Euronews",
+        "欧洲/全球",
+        "English",
+        "English",
+        "欧洲"
+      ]
+    },
+    {
+      "title": "直播：CBS News Live",
+      "summary": "CBS News · 新闻综合 · CBS News 官方直播频道，美国与全球新闻直播。 所属机构：CBS News；语言：English；覆盖：美国/全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-cbsnews",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "CBS News",
+        "美国/全球",
+        "English",
+        "English",
+        "美国"
+      ]
+    },
+    {
+      "title": "直播：NBC News NOW",
+      "summary": "NBC News · 新闻综合 · NBC News 官方流媒体直播，滚动新闻与深度报道。 所属机构：NBC News；语言：English；覆盖：美国/全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-nbcnews",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "NBC News",
+        "美国/全球",
+        "English",
+        "English",
+        "美国"
+      ]
+    },
+    {
+      "title": "直播：CNA Live",
+      "summary": "Channel NewsAsia · 新闻综合 · 新加坡新传媒亚洲新闻台官方直播入口，东南亚视角。 所属机构：Channel NewsAsia；语言：English；覆盖：亚洲/全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-cna",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Channel NewsAsia",
+        "亚洲/全球",
+        "English",
+        "English",
+        "东南亚"
+      ]
+    },
+    {
+      "title": "直播：CBC News Live",
+      "summary": "CBC · 新闻综合 · 加拿大广播公司 CBC 官方直播播放器，加拿大新闻与民生。 所属机构：CBC；语言：English；覆盖：加拿大/全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-cbc",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "CBC",
+        "加拿大/全球",
+        "English",
+        "English",
+        "加拿大"
+      ]
+    },
+    {
+      "title": "直播：Global News Live",
+      "summary": "Global News · 新闻综合 · 加拿大 Global News 官方直播页，新闻与公共事务。 所属机构：Global News；语言：English；覆盖：加拿大/全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-globalnews",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Global News",
+        "加拿大/全球",
+        "English",
+        "English",
+        "加拿大"
+      ]
+    },
+    {
+      "title": "直播：ABC News Australia",
+      "summary": "Australian Broadcasting Corporation · 新闻综合 · 澳大利亚广播公司 ABC 新闻频道官方入口，澳洲与亚太新闻。 所属机构：Australian Broadcasting Corporation；语言：English；覆盖：澳大利亚/全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-abcaus",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Australian Broadcasting Corporation",
+        "澳大利亚/全球",
+        "English",
+        "English",
+        "澳大利亚"
+      ]
+    },
+    {
+      "title": "直播：CCTV-5 体育",
+      "summary": "中央广播电视总台 · 体育 · 央视体育频道官方直播页，重点赛事与体育新闻。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/sports/#live-cctv5",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "体育"
+      ]
+    },
+    {
+      "title": "直播：CCTV-5+ 体育赛事",
+      "summary": "中央广播电视总台 · 体育 · 央视体育赛事频道官方直播页，补充赛事直播。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/sports/#live-cctv5plus",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "体育",
+        "赛事"
+      ]
+    },
+    {
+      "title": "直播：CCTV-2 财经",
+      "summary": "中央广播电视总台 · 财经 · 央视财经频道官方直播页，财经新闻与市场观察。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/finance/#live-cctv2",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "财经"
+      ]
+    },
+    {
+      "title": "直播：CNBC Live",
+      "summary": "CNBC · 财经 · CNBC 官方财经直播，美股与全球市场实时评论。 所属机构：CNBC；语言：English；覆盖：美国/全球。",
+      "url": "https://watch.tvcn.org/live/category/finance/#live-cnbc",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "CNBC",
+        "美国/全球",
+        "English",
+        "English",
+        "财经",
+        "美股"
+      ]
+    },
+    {
+      "title": "直播：NASA Live",
+      "summary": "NASA · 科技太空 · NASA 官方直播入口，发射任务、太空行走与新闻发布会。 所属机构：NASA；语言：English；覆盖：全球。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "url": "https://watch.tvcn.org/live/category/tech/#live-nasa",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "NASA",
+        "全球",
+        "English",
+        "English",
+        "航天",
+        "NASA"
+      ]
+    },
+    {
+      "title": "直播：NASA+",
+      "summary": "NASA · 科技太空 · NASA 官方流媒体平台 NASA+，可看直播与点播纪录片。 所属机构：NASA；语言：English；覆盖：全球。",
+      "url": "https://watch.tvcn.org/live/category/tech/#live-nasaplus",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "NASA",
+        "全球",
+        "English",
+        "English",
+        "航天",
+        "点播"
+      ]
+    },
+    {
+      "title": "直播：ESA Web TV",
+      "summary": "European Space Agency · 科技太空 · 欧洲空间局官方网络电视，发射任务与科学节目。 所属机构：European Space Agency；语言：English；覆盖：全球。",
+      "url": "https://watch.tvcn.org/live/category/tech/#live-esa",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "European Space Agency",
+        "全球",
+        "English",
+        "English",
+        "航天",
+        "欧洲"
+      ]
+    },
+    {
+      "title": "直播：explore.org Live Cams",
+      "summary": "Explore.org · 自然探索 · 自然与野生动物慢直播集合，棕熊、鲸鱼、鸟巢等官方摄像头。 所属机构：Explore.org；语言：English；覆盖：全球。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-explore",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Explore.org",
+        "全球",
+        "English",
+        "English",
+        "慢直播",
+        "动物"
+      ]
+    },
+    {
+      "title": "直播：Monterey Bay Aquarium Live Cams",
+      "summary": "Monterey Bay Aquarium · 自然探索 · 蒙特雷湾水族馆官方水母、海獭与深海摄像头直播。 所属机构：Monterey Bay Aquarium；语言：English；覆盖：美国。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-mbari",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Monterey Bay Aquarium",
+        "美国",
+        "English",
+        "English",
+        "海洋",
+        "慢直播"
+      ]
+    },
+    {
+      "title": "直播：Smithsonian National Zoo Webcams",
+      "summary": "Smithsonian's National Zoo · 自然探索 · 美国史密森尼国家动物园官方动物摄像头，大熊猫、象群等。 所属机构：Smithsonian's National Zoo；语言：English；覆盖：美国。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-si-zoo",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Smithsonian's National Zoo",
+        "美国",
+        "English",
+        "English",
+        "动物",
+        "慢直播"
+      ]
+    },
+    {
+      "title": "直播：CCTV-11 戏曲",
+      "summary": "中央广播电视总台 · 文化演出 · 央视戏曲频道官方直播页，京剧、越剧等戏曲节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-cctv11",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "戏曲",
+        "文化"
+      ]
+    },
+    {
+      "title": "直播：CCTV-15 音乐",
+      "summary": "中央广播电视总台 · 文化演出 · 央视音乐频道官方直播页，音乐节目与演出。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-cctv15",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "音乐",
+        "文化"
+      ]
+    },
+    {
+      "title": "直播：France 24 English",
+      "summary": "France Médias Monde · 新闻综合 · 法国国际新闻频道 English 官方直播页，24 小时国际新闻与专题。 所属机构：France Médias Monde；语言：English；覆盖：法国。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-france24",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "France Médias Monde",
+        "法国",
+        "English",
+        "国际",
+        "新闻",
+        "英语"
+      ]
+    },
+    {
+      "title": "直播：DW News",
+      "summary": "Deutsche Welle · 新闻综合 · 德国之声英语新闻官方直播入口。 所属机构：Deutsche Welle；语言：English；覆盖：德国。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-dwnews",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Deutsche Welle",
+        "德国",
+        "English",
+        "国际",
+        "新闻",
+        "欧洲"
+      ]
+    },
+    {
+      "title": "直播：ABC News Live",
+      "summary": "ABC News · 新闻综合 · 美国 ABC News 官方 24 小时直播流页面。 所属机构：ABC News；语言：English；覆盖：美国。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-abclive",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "ABC News",
+        "美国",
+        "English",
+        "美国",
+        "新闻",
+        "英语"
+      ]
+    },
+    {
+      "title": "直播：WION Live",
+      "summary": "WION · 新闻综合 · 印度 WION 英语国际新闻官方直播页。 所属机构：WION；语言：English；覆盖：印度。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-wion",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "WION",
+        "印度",
+        "English",
+        "印度",
+        "国际",
+        "新闻"
+      ]
+    },
+    {
+      "title": "直播：TRT World Live",
+      "summary": "TRT · 新闻综合 · 土耳其 TRT World 英语国际新闻官方直播入口。 所属机构：TRT；语言：English；覆盖：土耳其。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-trtworld",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "TRT",
+        "土耳其",
+        "English",
+        "国际",
+        "新闻",
+        "中东"
+      ]
+    },
+    {
+      "title": "直播：Arirang TV",
+      "summary": "Arirang · 新闻综合 · 韩国阿里郎国际电视台官方直播页。 所属机构：Arirang；语言：English；覆盖：韩国。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-arirang",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Arirang",
+        "韩国",
+        "English",
+        "韩国",
+        "国际",
+        "文化"
+      ]
+    },
+    {
+      "title": "直播：FIFA+",
+      "summary": "FIFA · 体育 · 国际足联官方免费内容平台，赛事集锦与部分直播以官方排期为准。 所属机构：FIFA；语言：多语言；覆盖：国际。",
+      "url": "https://watch.tvcn.org/live/category/sports/#live-fifaplus",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "FIFA",
+        "国际",
+        "多语言",
+        "足球",
+        "赛事",
+        "集锦"
+      ]
+    },
+    {
+      "title": "直播：Red Bull TV",
+      "summary": "Red Bull · 体育 · Red Bull TV 官方免费极限运动与音乐直播入口。 所属机构：Red Bull；语言：English；覆盖：国际。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "url": "https://watch.tvcn.org/live/category/sports/#live-redbulltv",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Red Bull",
+        "国际",
+        "English",
+        "极限运动",
+        "音乐",
+        "直播"
+      ]
+    },
+    {
+      "title": "直播：Bloomberg Television Live",
+      "summary": "Bloomberg · 财经 · 彭博电视官方直播页，市场与财经节目。 所属机构：Bloomberg；语言：English；覆盖：美国。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "url": "https://watch.tvcn.org/live/category/finance/#live-bloomberglive",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Bloomberg",
+        "美国",
+        "English",
+        "财经",
+        "市场",
+        "英语"
+      ]
+    },
+    {
+      "title": "直播：Yahoo Finance Live",
+      "summary": "Yahoo Finance · 财经 · Yahoo Finance 官方市场直播与节目入口。 所属机构：Yahoo Finance；语言：English；覆盖：美国。",
+      "url": "https://watch.tvcn.org/live/category/finance/#live-yahoofinance",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Yahoo Finance",
+        "美国",
+        "English",
+        "财经",
+        "美股",
+        "直播"
+      ]
+    },
+    {
+      "title": "直播：SpaceX Launch Webcast",
+      "summary": "SpaceX · 科技太空 · SpaceX 官方发射任务页面，直播入口以任务页为准。 所属机构：SpaceX；语言：English；覆盖：美国。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "url": "https://watch.tvcn.org/live/category/tech/#live-spacex",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "SpaceX",
+        "美国",
+        "English",
+        "航天",
+        "火箭",
+        "发射"
+      ]
+    },
+    {
+      "title": "直播：Blue Origin Live",
+      "summary": "Blue Origin · 科技太空 · Blue Origin 官方任务与直播入口，含发射与试飞。 所属机构：Blue Origin；语言：English；覆盖：美国。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "url": "https://watch.tvcn.org/live/category/tech/#live-blueorigin",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Blue Origin",
+        "美国",
+        "English",
+        "航天",
+        "火箭",
+        "直播"
+      ]
+    },
+    {
+      "title": "直播：Rocket Lab Live",
+      "summary": "Rocket Lab · 科技太空 · Rocket Lab 官方发射直播页。 所属机构：Rocket Lab；语言：English；覆盖：新西兰。",
+      "url": "https://watch.tvcn.org/live/category/tech/#live-rocketlab",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Rocket Lab",
+        "新西兰",
+        "English",
+        "航天",
+        "火箭",
+        "新西兰"
+      ]
+    },
+    {
+      "title": "直播：San Diego Zoo Live Cams",
+      "summary": "San Diego Zoo · 自然探索 · 圣迭戈动物园官方动物摄像头页面，含企鹅、长颈鹿等。 所属机构：San Diego Zoo；语言：English；覆盖：美国。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-sdzoocams",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "San Diego Zoo",
+        "美国",
+        "English",
+        "动物",
+        "摄像头",
+        "自然"
+      ]
+    },
+    {
+      "title": "直播：Houston Zoo Webcams",
+      "summary": "Houston Zoo · 自然探索 · 休斯敦动物园官方摄像头，含长颈鹿与大象展区。 所属机构：Houston Zoo；语言：English；覆盖：美国。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-houstonzoo",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Houston Zoo",
+        "美国",
+        "English",
+        "动物",
+        "摄像头",
+        "自然"
+      ]
+    },
+    {
+      "title": "直播：Katmai Brown Bear Cams",
+      "summary": "explore.org · 自然探索 · explore.org 卡特迈棕熊吃鲑鱼慢直播入口。 所属机构：explore.org；语言：English；覆盖：美国。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-katmai",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "explore.org",
+        "美国",
+        "English",
+        "棕熊",
+        "慢直播",
+        "自然"
+      ]
+    },
+    {
+      "title": "直播：Boiler Room",
+      "summary": "Boiler Room · 文化演出 · Boiler Room 官方音乐现场与 DJ 演出平台。 所属机构：Boiler Room；语言：English；覆盖：英国。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-boilerroom",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Boiler Room",
+        "英国",
+        "English",
+        "音乐",
+        "现场",
+        "DJ"
+      ]
+    },
+    {
+      "title": "直播：Radio France Live",
+      "summary": "Radio France · 文化演出 · 法国广播电台官方直播与点播入口，含音乐与文化频道。 所属机构：Radio France；语言：Français；覆盖：法国。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-radiofrance",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Radio France",
+        "法国",
+        "Français",
+        "广播",
+        "音乐",
+        "法国"
+      ]
+    },
+    {
+      "title": "直播：CGTN Français",
+      "summary": "中央广播电视总台 · 新闻综合 · CGTN 法语新闻官方直播页，24 小时国际新闻与专题。 所属机构：中央广播电视总台；语言：Français；覆盖：全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-cgtn-fr",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "全球",
+        "Français",
+        "CGTN",
+        "法语",
+        "国际新闻"
+      ]
+    },
+    {
+      "title": "直播：CGTN Español",
+      "summary": "中央广播电视总台 · 新闻综合 · CGTN 西班牙语新闻官方直播页，覆盖拉美与国际新闻。 所属机构：中央广播电视总台；语言：Español；覆盖：全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-cgtn-es",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "全球",
+        "Español",
+        "CGTN",
+        "西语",
+        "国际新闻"
+      ]
+    },
+    {
+      "title": "直播：CGTN العربية",
+      "summary": "中央广播电视总台 · 新闻综合 · CGTN 阿拉伯语新闻官方直播页，面向中东与全球阿语观众。 所属机构：中央广播电视总台；语言：العربية；覆盖：全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-cgtn-ar",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "全球",
+        "العربية",
+        "CGTN",
+        "阿语",
+        "国际新闻"
+      ]
+    },
+    {
+      "title": "直播：NHK ニュースライブ",
+      "summary": "NHK · 新闻综合 · NHK 日语新闻官方直播页，日本国内新闻与突发事件。 所属机构：NHK；语言：日本語；覆盖：日本。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-nhk-jp",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "NHK",
+        "日本",
+        "日本語",
+        "NHK",
+        "日语",
+        "日本新闻"
+      ]
+    },
+    {
+      "title": "直播：DW Español",
+      "summary": "Deutsche Welle · 新闻综合 · 德国之声西班牙语频道官方入口，新闻直播与专题按官方页面排期。 所属机构：Deutsche Welle；语言：Español；覆盖：德国。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-dw-es",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Deutsche Welle",
+        "德国",
+        "Español",
+        "DW",
+        "西语",
+        "欧洲新闻"
+      ]
+    },
+    {
+      "title": "直播：الجزيرة مباشر",
+      "summary": "Al Jazeera · 新闻综合 · 半岛电视台阿拉伯语新闻官方直播页，中东与国际新闻。 所属机构：Al Jazeera；语言：العربية；覆盖：全球。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-aljazeera-ar",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Al Jazeera",
+        "全球",
+        "العربية",
+        "半岛",
+        "阿语",
+        "中东"
+      ]
+    },
+    {
+      "title": "直播：ESL on Twitch",
+      "summary": "ESL · 体育 · ESL 官方 Twitch 频道，CS 等电竞赛事直播与回放。 所属机构：ESL；语言：English；覆盖：国际。",
+      "url": "https://watch.tvcn.org/live/category/sports/#live-twitch-esl",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "ESL",
+        "国际",
+        "English",
+        "电竞",
+        "CS",
+        "Twitch"
+      ]
+    },
+    {
+      "title": "直播：BLAST on Twitch",
+      "summary": "BLAST · 体育 · BLAST 官方 Twitch 频道，CS2、Dota 2 等赛事直播。 所属机构：BLAST；语言：English；覆盖：国际。",
+      "url": "https://watch.tvcn.org/live/category/sports/#live-twitch-blast",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "BLAST",
+        "国际",
+        "English",
+        "电竞",
+        "BLAST",
+        "Twitch"
+      ]
+    },
+    {
+      "title": "直播：第一财经直播",
+      "summary": "第一财经 · 财经 · 第一财经官方直播频道，A 股、宏观与商业新闻直播。 所属机构：第一财经；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/finance/#live-yicai-live",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "第一财经",
+        "中国大陆",
+        "中文",
+        "第一财经",
+        "A股",
+        "中文"
+      ]
+    },
+    {
+      "title": "直播：东方财富直播",
+      "summary": "东方财富 · 财经 · 东方财富官方直播大厅，盘前盘后解读与财经访谈。 所属机构：东方财富；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/finance/#live-eastmoney-live",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "东方财富",
+        "中国大陆",
+        "中文",
+        "东方财富",
+        "股市",
+        "中文"
+      ]
+    },
+    {
+      "title": "直播：ARTE Concert",
+      "summary": "ARTE · 文化演出 · ARTE 官方音乐会与演出频道，古典、爵士与流行现场按官方排期直播/回放。 所属机构：ARTE；语言：Français；覆盖：欧洲/全球。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-arte-concert",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "ARTE",
+        "欧洲/全球",
+        "Français",
+        "ARTE",
+        "音乐会",
+        "欧洲"
+      ]
+    },
+    {
+      "title": "直播：JAXA Live",
+      "summary": "JAXA · 科技太空 · 日本宇宙航空研究开发机构 JAXA 官方入口，发射与任务直播见官方专题页。 所属机构：JAXA；语言：日本語；覆盖：日本。",
+      "url": "https://watch.tvcn.org/live/category/tech/#live-jaxa-live",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "JAXA",
+        "日本",
+        "日本語",
+        "JAXA",
+        "日本航天",
+        "官方"
+      ]
+    },
+    {
+      "title": "直播：ISRO Live",
+      "summary": "ISRO · 科技太空 · 印度空间研究组织 ISRO 官方入口，发射与任务直播见官方公告页。 所属机构：ISRO；语言：English；覆盖：印度。",
+      "url": "https://watch.tvcn.org/live/category/tech/#live-isro-live",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "ISRO",
+        "印度",
+        "English",
+        "ISRO",
+        "印度航天",
+        "官方"
+      ]
+    },
+    {
+      "title": "直播：Arianespace Live",
+      "summary": "Arianespace · 科技太空 · Arianespace 官方直播频道，阿丽亚娜火箭发射直播。 所属机构：Arianespace；语言：English；覆盖：欧洲。",
+      "url": "https://watch.tvcn.org/live/category/tech/#live-arianespace-live",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Arianespace",
+        "欧洲",
+        "English",
+        "Arianespace",
+        "欧洲航天",
+        "发射"
+      ]
+    },
+    {
+      "title": "直播：Yellowstone National Park Webcams",
+      "summary": "US National Park Service · 自然探索 · 美国国家公园管理局黄石公园官方网络摄像头，间歇泉与野生动物实时画面。 所属机构：US National Park Service；语言：English；覆盖：美国。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-nps-yellowstone",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "US National Park Service",
+        "美国",
+        "English",
+        "国家公园",
+        "黄石",
+        "慢直播"
+      ]
+    },
+    {
+      "title": "直播：CCTV-9 纪录",
+      "summary": "中央广播电视总台 · 纪录与科教 · 央视纪录频道官方直播页，自然、历史与社会纪录片。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "url": "https://watch.tvcn.org/live/category/documentary/#live-cctv9",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "纪录片",
+        "中文"
+      ]
+    },
+    {
+      "title": "直播：CCTV-10 科教",
+      "summary": "中央广播电视总台 · 纪录与科教 · 央视科教频道官方直播页，科普、探索与文化节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/documentary/#live-cctv10",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "科教",
+        "中文"
+      ]
+    },
+    {
+      "title": "直播：CCTV-14 少儿",
+      "summary": "中央广播电视总台 · 少儿与亲子 · 央视少儿频道官方直播页，动画、益智与亲子节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/kids/#live-cctv14",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "少儿",
+        "动画"
+      ]
+    },
+    {
+      "title": "直播：CBeebies Live",
+      "summary": "BBC · 少儿与亲子 · BBC CBeebies 官方直播页，学龄前动画与亲子节目；需英国地区与免费账号。 所属机构：BBC；语言：English；覆盖：英国。",
+      "url": "https://watch.tvcn.org/live/category/kids/#live-cbeebies",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "BBC",
+        "英国",
+        "English",
+        "BBC",
+        "少儿",
+        "英语"
+      ]
+    },
+    {
+      "title": "短剧：公路求生榜一第四季",
+      "summary": "奇幻脑洞 · 漫剧 · 7436万热度 · 独孤求败意外收到龙族少主的订婚请帖后，又接下保释狸猫的任务，闯入死亡率惊人的S级副本活体夜市，灵体怪的追杀，身份反转，多变规则接踵而至，就在所有人绝望之迹，s…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7717682679008742424",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "漫剧",
+        "漫剧",
+        "奇幻",
+        "独孤求败",
+        "灶台小王子"
+      ]
+    },
+    {
+      "title": "短剧：觉醒伪神：神明弃我我自为神10",
+      "summary": "奇幻脑洞 · 漫剧 · 7118万热度 · 龙目城一役，少年陈昊宇以半神之躯越级阵斩七印剑主，名震夏国。他携神血欲复活亲友，却惊闻故人魂魄被神堂扣押；神狱战争机器火力四圣奉命追杀，反被他收服。为夺阴海黑…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7717656028162051134",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "漫剧",
+        "漫剧",
+        "奇幻",
+        "陈昊宇",
+        "99号"
+      ]
+    },
+    {
+      "title": "短剧：五零崽崽：我真是一颗好蛋第6季",
+      "summary": "家庭温情 · 漫剧 · 6891万热度 · 顾家有个小闺女丫蛋，人小嘴甜、心眼透亮；奶奶王春花说话办事干脆利落，是村里出了名的热心人。哥哥毛蛋爱读书、肯用功，妹妹跟着学，也成了个机灵懂事的小帮手。一家人…",
+      "url": "https://watch.tvcn.org/shorts/category/family/#short-7718390600701070398",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "家庭温情",
+        "漫剧",
+        "漫剧",
+        "家庭"
+      ]
+    },
+    {
+      "title": "短剧：贴地武夫，谁教他练剑起飞的！第一季",
+      "summary": "玄幻仙侠 · 漫剧 · 6701万热度 · 武夫秦关奉师父之命下山入赘南家，机缘救下身中寒毒的南柔，两人互生情愫。他看似无灵力，实则实力强横，凭一身硬武闯万妖谷秘境，夺得失传剑诀，觉醒混沌体，南柔也觉醒…",
+      "url": "https://watch.tvcn.org/shorts/category/xuanhuan/#short-7711686067681758270",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "玄幻仙侠",
+        "漫剧",
+        "漫剧",
+        "玄幻",
+        "秦关",
+        "南柔"
+      ]
+    },
+    {
+      "title": "短剧：十年藏锋，一朝天下",
+      "summary": "古装权谋 · AI剧 · 6670万热度 · 大靖七皇子萧景珩十岁丧母，“落水痴傻”被弃冷宫，人前啃鸡腿、学狗叫，任太子和满朝文武取笑，一装就是十年。一道赐婚圣旨，把镇北将军之女苏清鸢嫁给了这个“傻子”；…",
+      "url": "https://watch.tvcn.org/shorts/category/guzhuang/#short-7715133848593386521",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "古装权谋",
+        "AI剧",
+        "AI剧",
+        "古装",
+        "苏清鸢",
+        "萧景珩"
+      ]
+    },
+    {
+      "title": "短剧：闪婚老公动了心",
+      "summary": "情感恋爱 · 真人剧 · 6636万热度 · 为让病中的爷爷安心，外科医生唐君瑶与季翰诚走入婚姻。性格迥异的两人起初约定三个月后各自选择，却在朝夕相处中逐渐读懂彼此。面对家庭变故与生活考验，唐君瑶始终坚守…",
+      "url": "https://watch.tvcn.org/shorts/category/romance/#short-7716027118269778969",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "情感恋爱",
+        "真人剧",
+        "真人剧",
+        "爱情",
+        "张旋",
+        "黄云云"
+      ]
+    },
+    {
+      "title": "短剧：与君朝朝赴明月",
+      "summary": "情感恋爱 · 真人剧 · 6559万热度 · 乔韫在幼时摔坏了脑袋，后来被继妹抢了与太子的婚约，而她代嫁到了祁王府。都说祁王快要死，身边绝不久留活人。祁王也早知有人借大婚之际，往他身边安插奸细。所有人都以…",
+      "url": "https://watch.tvcn.org/shorts/category/romance/#short-7714345386122431512",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "情感恋爱",
+        "真人剧",
+        "真人剧",
+        "爱情",
+        "马秋元",
+        "沉思"
+      ]
+    },
+    {
+      "title": "短剧：异域新序第二季",
+      "summary": "奇幻脑洞 · 漫剧 · 6502万热度 · 在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥用力量，打破了普通人的平静生活。苏休本想与妹妹相依为命，却因一场突如…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7717114600717569048",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "漫剧",
+        "漫剧",
+        "奇幻",
+        "苏休",
+        "敲门鬼"
+      ]
+    },
+    {
+      "title": "短剧：根本没有这种副本第四季",
+      "summary": "奇幻脑洞 · 漫剧 · 6256万热度 · 诡异游戏降临蓝星，传统怪谈被各国研究透了，设计师也已经枯竭，上亿人的产粮区危在旦夕。就在此时，林夜被随机抽中，成了大夏国最后的设计师。他放弃被用烂的老套路，反…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7718297401026432062",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "漫剧",
+        "漫剧",
+        "奇幻"
+      ]
+    },
+    {
+      "title": "短剧：灵葫仙缘：凡夫问道",
+      "summary": "玄幻仙侠 · 漫剧 · 6196万热度 · 二狗子原地修仙——还是被老骗子忽悠的那种。一个连猪食都要偷吃的苦命庄稼汉，意外捡到神葫芦，水能种地、能疗伤，还能随心变大变小。他不想争霸，不想长生，只想当地主…",
+      "url": "https://watch.tvcn.org/shorts/category/xuanhuan/#short-7703596559572667454",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "玄幻仙侠",
+        "漫剧",
+        "漫剧",
+        "玄幻",
+        "二狗子",
+        "沈娘"
+      ]
+    },
+    {
+      "title": "短剧：魔神人生：弃子问天第五季",
+      "summary": "玄幻仙侠 · 漫剧 · 6190万热度 · 下界奇才叶秋于白鹿书院诗会俘获搅局的华光圣殿长老，更悟出至高儒道，集儒佛魔三力。恰逢琅琊洞天天门开启、不死神木现世，天下天骄齐聚试炼。他凭八荒斩龙阵与红莲业火…",
+      "url": "https://watch.tvcn.org/shorts/category/xuanhuan/#short-7716780478744759358",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "玄幻仙侠",
+        "漫剧",
+        "漫剧",
+        "玄幻",
+        "叶秋",
+        "明月"
+      ]
+    },
+    {
+      "title": "短剧：满院亲戚全是上古大妖第九季",
+      "summary": "奇幻脑洞 · 漫剧 · 6076万热度 · 省城南锣鼓巷五进别院聚居一众上古精怪。胡小凤抓住商机开办制衣坊，瞄准外宾招待会，想靠凤凰、孔雀灵羽织就高定礼服赚取外汇。另一边境外势力开出巨额悬赏，派遣毒寡妇…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7716102616635149374",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "漫剧",
+        "漫剧",
+        "年代",
+        "涂山瑶",
+        "霍云铮"
+      ]
+    },
+    {
+      "title": "短剧：逆天萌兽：绝世妖女倾天下了",
+      "summary": "玄幻仙侠 · 漫剧 · 6066万热度 · 她被亲姐姐夺去天赋！可万万没想到她没死成，还成了魔涧怪物们宠在掌心的小妖女！魔涧怪物们“谁动念念，就是和我们整个魔族宣战！”她重出五洲，剑斩仇人，碾压所有天才…",
+      "url": "https://watch.tvcn.org/shorts/category/xuanhuan/#short-7706374619741047832",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "玄幻仙侠",
+        "漫剧",
+        "漫剧",
+        "玄幻",
+        "殷念",
+        "元辛碎"
+      ]
+    },
+    {
+      "title": "短剧：聚宝仙盆之杂灵根才是真BOSS第十八季",
+      "summary": "玄幻仙侠 · 漫剧 · 6052万热度 · 杂灵根弟子贺平生，凭一只聚宝盆从凡尘修到神界，买神舟遭城主府“无现货”刁难，花双倍价购得船号，却被强占船位、当众挑衅。贺平生怒砸小船，擂台上以九阴神蝶吞尽对方…",
+      "url": "https://watch.tvcn.org/shorts/category/xuanhuan/#short-7717144511784176702",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "玄幻仙侠",
+        "漫剧",
+        "漫剧",
+        "玄幻",
+        "贺平生",
+        "王敦"
+      ]
+    },
+    {
+      "title": "短剧：自掏腰包，修整空地办车场",
+      "summary": "职场逆袭 · AI剧 · 6017万热度 · 徐晓莉自掏二十万修整自家空地做停车场，每月仅收五十元维护费，解决小区车位紧张的难题。新住户小林求来车位后，反倒举报她无证经营，致使徐晓莉被罚六千元。徐晓莉依规…",
+      "url": "https://watch.tvcn.org/shorts/category/career/#short-7714261511379618840",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "职场逆袭",
+        "AI剧",
+        "AI剧",
+        "都市",
+        "徐晓莉",
+        "王彪"
+      ]
+    },
+    {
+      "title": "短剧：七零漂亮小媳妇不追了",
+      "summary": "女性成长 · AI剧 · 6015万热度 · 七十年代末的家属大院，人人喊沈知意一声小媳妇。她追了陆峥十年，送汤、补衣、替他挡闲话，只当那门娃娃亲迟早要成。直到一个早春上午，她端着热汤站在陆家门外，听见门…",
+      "url": "https://watch.tvcn.org/shorts/category/growth/#short-7714901876327599128",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "女性成长",
+        "AI剧",
+        "AI剧",
+        "成长",
+        "沈知意",
+        "陆峥"
+      ]
+    },
+    {
+      "title": "短剧：卿本红尘却相宜",
+      "summary": "古装权谋 · AI剧 · 5951万热度 · 宣和七年，清北历史系高材生傅卿尘坠井魂附成了受尽白眼的魏国公府废物纨绔赘婿。辽国覆灭，金军压境，汴京却依旧醉生梦死。唯有他知道——一年后，靖康之耻将至，北宋将…",
+      "url": "https://watch.tvcn.org/shorts/category/guzhuang/#short-7691182205371960345",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "古装权谋",
+        "AI剧",
+        "AI剧",
+        "古装",
+        "韩相宜",
+        "傅卿尘"
+      ]
+    },
+    {
+      "title": "短剧：鬼域新序",
+      "summary": "奇幻脑洞 · 漫剧 · 5922万热度 · 在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥用力量，打破了普通人的平静生活。苏休本想与妹妹相依为命，却因一场突如…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7712033187060255768",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "漫剧",
+        "漫剧",
+        "奇幻",
+        "苏休",
+        "敲门鬼"
+      ]
+    },
+    {
+      "title": "短剧：师承家学，困厄自消",
+      "summary": "奇幻脑洞 · 漫剧 · 5917万热度 · 自幼跟着长辈修习古法的南栀，意外得知自己与一户人家有着血缘渊源。本想安稳度日，却察觉宅院之中气息有异。旁人起初难以理解她的见解，直到她引导妹妹感知到特殊异动。…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7713964856067492926",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "漫剧",
+        "漫剧",
+        "奇幻",
+        "南栀",
+        "南屿"
+      ]
+    },
+    {
+      "title": "短剧：大唐皇外甥",
+      "summary": "古装权谋 · AI剧 · 5817万热度 · 现代小伙周易，一觉睡醒发现自己在贞观七年的含章殿，然后被李世民盘问了半天，盘问中他发现自己可以回到现代。他跑回现代后，揣上手机、蹬着自行车跑回大唐，当面解释了…",
+      "url": "https://watch.tvcn.org/shorts/category/guzhuang/#short-7714661157558045720",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "古装权谋",
+        "AI剧",
+        "AI剧",
+        "奇幻",
+        "周易",
+        "长孙皇后"
+      ]
+    },
+    {
+      "title": "短剧：八零小媳妇，我靠破烂发家致富",
+      "summary": "年代奋斗 · 年代 · 苏晚禾意外来到八十年代，成了山村苏家木讷的姑娘。娘家盘算着拿她换取好处，将她安排给靠收废品为生的霍野。全村人都不看好这桩婚事，等着看她们的笑话。而苏晚禾清醒果…",
+      "url": "https://watch.tvcn.org/shorts/category/era/#short-7719033944179493950",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "年代奋斗",
+        "年代",
+        "年代",
+        "人生转折",
+        "年代创业"
+      ]
+    },
+    {
+      "title": "短剧：八五养娃兴家两相宜",
+      "summary": "年代奋斗 · 年代 · 江浩在经历人生挫败后，意外重回1985年，并绑定购物返现系统的故事。重来一世，他决心改过自新，从一无所有开始，凭借系统助力和自身努力不断积累财富，改善生活。与…",
+      "url": "https://watch.tvcn.org/shorts/category/era/#short-7709066952097926168",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "年代奋斗",
+        "年代",
+        "年代",
+        "新生成长",
+        "奇幻脑洞"
+      ]
+    },
+    {
+      "title": "短剧：初见玫瑰",
+      "summary": "情感恋爱 · 爱情 · 乖乖女温薏连婚姻都被长辈早早安排，却因一次乌龙意外，与闺蜜哥哥兼顶头上司韩沐宸产生交集。她想寻回遗落的婚约信物全身而退，他却借着同住、工作与对门邻居的身份，一…",
+      "url": "https://watch.tvcn.org/shorts/category/romance/#short-7710503618658454553",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "情感恋爱",
+        "爱情",
+        "爱情",
+        "都市爱情",
+        "日久生情"
+      ]
+    },
+    {
+      "title": "短剧：春山有信，旧人不侯",
+      "summary": "女性成长 · 成长 · 姜予眠在丈夫傅时越递来离婚协议那天，没有哭闹，平静签字。她卖掉学区房、转出工作室股份，一步步把自己的生活重新安排妥当。傅时越以为她仍会忍让，却不知她已看清这场…",
+      "url": "https://watch.tvcn.org/shorts/category/growth/#short-7715848793123458073",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "女性成长",
+        "成长",
+        "成长",
+        "女性成长",
+        "命运翻盘"
+      ]
+    },
+    {
+      "title": "短剧：此婚一别不回头",
+      "summary": "女性成长 · 成长 · 四年前沈知意林间遇袭，孟奕辰挺身相救。她不顾父母反对，将父亲留下的总经理之位托付于他，退居幕后。婚后三年，终于有了孩子。庆祝宴上，素有洁癖的孟奕辰竟用了秘书夏…",
+      "url": "https://watch.tvcn.org/shorts/category/growth/#short-7710529905368239166",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "女性成长",
+        "成长",
+        "成长",
+        "女性成长",
+        "咎由自取"
+      ]
+    },
+    {
+      "title": "短剧：大乾风云：从病秧子开始蜕变走上朝堂",
+      "summary": "古装权谋 · 反转 · 现代特种战士意外穿越到大乾王朝，成为镇国将军府仅剩的病秧子少爷方云逸。方家满门忠烈战死北境，他身中奇毒命悬一线，意外携古墓得来的九层紫铜剑塔重生。剑塔自带时间…",
+      "url": "https://watch.tvcn.org/shorts/category/guzhuang/#short-7712731937495845913",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "古装权谋",
+        "反转",
+        "反转",
+        "朝堂谋略",
+        "恩怨谋略"
+      ]
+    },
+    {
+      "title": "短剧：大山走出来的绝代枭雄",
+      "summary": "职场逆袭 · 都市 · 大山小子林浮生从小就是狠人，村里孩子都称他活阎王！但女友却在结婚前夕，嫌弃他山里人没出息，卷走他的十万彩礼，投奔情夫！林浮生一怒之下，追到城里，怒揍奸夫，拿回…",
+      "url": "https://watch.tvcn.org/shorts/category/career/#short-7712876502823488536",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "职场逆袭",
+        "都市",
+        "都市",
+        "人生转折",
+        "日久生情"
+      ]
+    },
+    {
+      "title": "短剧：大侠刘海柱",
+      "summary": "年代奋斗 · 年代 · 许君聪再演刘海柱，孔二狗导演东北江湖，王道铁、孙艺燃、全员狠人，东北喜剧里的侠义江湖。1980年代的江城，刀枪炮横行。街头有江湖排行榜，排第一的叫东霸天，排第…",
+      "url": "https://watch.tvcn.org/shorts/category/era/#short-7714194373080009752",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "年代奋斗",
+        "年代",
+        "年代",
+        "年代风云",
+        "势力纷争"
+      ]
+    },
+    {
+      "title": "短剧：废土黑作坊：从造一级弹开始",
+      "summary": "悬疑动作 · 灾难 · 苏默意外来到漂浮于黑海之上的废土巨构“沧墟方舟”底层游民区，身无分文险些被驱逐。他觉醒“专注到底”天赋，靠手工复装一级弹换取生存资本，修复旧冲压机大幅提升产能…",
+      "url": "https://watch.tvcn.org/shorts/category/action/#short-7707978318166903833",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "悬疑动作",
+        "灾难",
+        "灾难",
+        "末世灾难",
+        "奇幻脑洞"
+      ]
+    },
+    {
+      "title": "短剧：婚后娇养，偏执大佬的掌心宠第三季",
+      "summary": "甜宠萌宝 · 爱情 · 阮玉真一朝穿书，成了冒领男主救命之恩的恶毒女配，按原书结局，她迟早要被男主清算。为求活命，她决定洗心革面、装乖卖怂，伺机跑路。可表面温润、实则偏执的贺珣将她步…",
+      "url": "https://watch.tvcn.org/shorts/category/sweet/#short-7714002574868761624",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "甜宠萌宝",
+        "爱情",
+        "爱情",
+        "都市爱情",
+        "穿书"
+      ]
+    },
+    {
+      "title": "短剧：极品皇太子第2季",
+      "summary": "古装权谋 · 古装 · 大炎太子王安表面看似随性洒脱，实则心怀家国、满腹才学。战功卓著的大皇子回京，心中对储位生出念想，联合朝臣步步紧逼。满朝等着看笑话，他却谈笑间化解危机，结识商户…",
+      "url": "https://watch.tvcn.org/shorts/category/guzhuang/#short-7713949814647426073",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "古装权谋",
+        "古装",
+        "古装",
+        "朝堂谋略",
+        "古装传奇"
+      ]
+    },
+    {
+      "title": "短剧：林玉娘传：携公婆出族致富",
+      "summary": "家庭温情 · 家庭 · 夫君战死，林玉娘独自养育孩子，撑起一个家，当被传战死五年的丈夫裴元骏携新妇归来时，公婆明辨是非，坚定地站在她身边，甚至不惜自请出族，于是林玉娘带公婆迁居县城，…",
+      "url": "https://watch.tvcn.org/shorts/category/family/#short-7716508242787978264",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "家庭温情",
+        "家庭",
+        "家庭",
+        "人生转折",
+        "家庭温情"
+      ]
+    },
+    {
+      "title": "短剧：陆小姐高调离职，全公司都慌了",
+      "summary": "职场逆袭 · 都市 · 公司第一功臣，却被空降副总为难？面对领导打压，职场羞辱，女性歧视，作为资金总监的陆晚宁掀桌不干了！公司卸磨杀驴，她选择高调反击！而在她果断离场后，公司面对银行…",
+      "url": "https://watch.tvcn.org/shorts/category/career/#short-7715039361833634878",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "职场逆袭",
+        "都市",
+        "都市",
+        "都市日常",
+        "正反交锋"
+      ]
+    },
+    {
+      "title": "短剧：南初向晴",
+      "summary": "女性成长 · 成长 · 一场车祸，她在手术室生死一线，他护着白月光离开医院。南初终于醒悟，今夜，爱他到此为止，辞职，离婚，科研天才Aro重回科研界！傅庭深依旧不在乎，“博取我关注的小…",
+      "url": "https://watch.tvcn.org/shorts/category/growth/#short-7714343577165253657",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "女性成长",
+        "成长",
+        "成长",
+        "女性成长",
+        "隐藏实力"
+      ]
+    },
+    {
+      "title": "短剧：女儿大婚当日，父亲惊艳全场",
+      "summary": "家庭温情 · 家庭 · 长河集团董事长宋长河在女儿宋暖大婚当天，穿旧工装、背亲手缝制的红棉被，以穷父亲身份赴宴，遭婆家羞辱。宋暖挺身护父，婚后与丈夫高屹面对刁难。宋长河隐去身份，深入…",
+      "url": "https://watch.tvcn.org/shorts/category/family/#short-7709043707021904921",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "家庭温情",
+        "家庭",
+        "家庭",
+        "家庭伦理",
+        "隐藏实力"
+      ]
+    },
+    {
+      "title": "短剧：炮灰女配被团宠后惊艳年代文4",
+      "summary": "甜宠萌宝 · 爱情 · 苏婉婉带着空间灵泉。她嘴甜手巧，会修电器、画图纸、做香水，飞行基地的学员都叫她苏教授。本季她替三个孩子认回亲爹，把登门找事的一家一家顶回去；靠画图纸挣下装修钱…",
+      "url": "https://watch.tvcn.org/shorts/category/sweet/#short-7716845865192672318",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "甜宠萌宝",
+        "爱情",
+        "爱情",
+        "年代爱情",
+        "家庭温情"
+      ]
+    },
+    {
+      "title": "短剧：七零：西水有佳彦",
+      "summary": "甜宠萌宝 · 爱情 · 70年代农村，陆佳佳灵魂归位，决心改变前世为渣男知青惨死的命运。醒来后她断然拒婚，拿回工作，手撕重男轻女的二嫂、绿茶女知青与虚荣堂妹，全心守护极其护短的陆家人…",
+      "url": "https://watch.tvcn.org/shorts/category/sweet/#short-7704198280871152664",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "甜宠萌宝",
+        "爱情",
+        "爱情",
+        "年代爱情",
+        "高糖甜蜜"
+      ]
+    },
+    {
+      "title": "短剧：七零小媳妇，婆家撑腰步步高",
+      "summary": "年代奋斗 · 爱情 · 农村女孩杨巧，为了受尽欺辱的家人不再受欺负，主动嫁给断了双腿的英雄周文辉。本以为是一场各取所需的婚姻，没想到，幸运的是从杨巧进门的第一天就被明事理的公婆当成了…",
+      "url": "https://watch.tvcn.org/shorts/category/era/#short-7716492785905306686",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "年代奋斗",
+        "爱情",
+        "爱情",
+        "年代爱情",
+        "先婚后爱"
+      ]
+    },
+    {
+      "title": "短剧：卿本红尘却相宜第二季",
+      "summary": "古装权谋 · 古装 · 清北大学历史系学生傅卿尘跌进宣和七年的汴京，成了人人唾弃的纨绔，又被一纸旧婚书逼进韩家；一本复式账救活亏空的天香阁，一瓶香水打进汴京贵女圈，一张香券积累初期资…",
+      "url": "https://watch.tvcn.org/shorts/category/guzhuang/#short-7706077062456413209",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "古装权谋",
+        "古装",
+        "古装",
+        "朝堂谋略",
+        "古风爱情"
+      ]
+    },
+    {
+      "title": "短剧：荣耀归来，这个保镖不好惹第四季",
+      "summary": "悬疑动作 · 都市 · 柳若云站台，包子铺一夜成了网红店，张龙却霸占着陈云东父亲留下的老宅，手下屡屡上门滋事。陈云东暗中摸清张龙的暗线产业，借李欣之手一举端掉。他护店出手，反被扣上“…",
+      "url": "https://watch.tvcn.org/shorts/category/action/#short-7711953701363010622",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "悬疑动作",
+        "都市",
+        "都市",
+        "警匪刑侦",
+        "大男主"
+      ]
+    },
+    {
+      "title": "短剧：三十二块钱，养出个女状元",
+      "summary": "家庭温情 · 家庭 · 十二岁的李小雨无依无靠，家族亲戚全都将她拒之门外，只有被所有人嫌弃的四叔张强站了出来，将她领回了家。他兜里只剩三十二块，面对生活艰辛与旁人冷眼，干脆卖了摩托供…",
+      "url": "https://watch.tvcn.org/shorts/category/family/#short-7714542672223947801",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "家庭温情",
+        "家庭",
+        "家庭",
+        "家庭伦理",
+        "揭露阴谋"
+      ]
+    },
+    {
+      "title": "短剧：闪婚老公大十岁",
+      "summary": "甜宠萌宝 · 爱情 · 桑榆走投无路时，救了傅时律女儿，却问他要28万8的彩礼，脱离原生家庭。婚后，桑榆看到傅时律对自己的冷淡，欣然接受。她努力攒钱，想要还完钱后就离婚走人。当傅时律…",
+      "url": "https://watch.tvcn.org/shorts/category/sweet/#short-7709512254240066584",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "甜宠萌宝",
+        "爱情",
+        "爱情",
+        "都市爱情",
+        "萌宝助攻"
+      ]
+    },
+    {
+      "title": "短剧：屠夫铁拳：我的女儿我来守护",
+      "summary": "悬疑动作 · 动作 · 陈龙曾是龙组最强特工，代号“阿修罗”。退役多年后，他隐去身份，在菜市场做起普通屠夫，只想陪女儿陈珊珊平静生活。一次南洋旅行中，陈珊珊意外被卷入一场针对特殊血型…",
+      "url": "https://watch.tvcn.org/shorts/category/action/#short-7711923910102502425",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "悬疑动作",
+        "动作",
+        "动作",
+        "火拼对决",
+        "打击犯罪"
+      ]
+    },
+    {
+      "title": "短剧：外婆的情书",
+      "summary": "家庭温情 · 家庭 · 从业四十余年的货车女司机秦桂兰，临近退休时独生女病逝，当年女儿执意下嫁周大勇，她冒暴雨归家发现周大勇不仁不义，甚至苛待三个女儿，几个人都过的很困难。秦桂兰决心…",
+      "url": "https://watch.tvcn.org/shorts/category/family/#short-7713889777463856153",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "家庭温情",
+        "家庭",
+        "家庭",
+        "家庭温情",
+        "正反交锋"
+      ]
+    },
+    {
+      "title": "短剧：我不吃你们那套",
+      "summary": "职场逆袭 · 都市 · 流落在东北农村的唐贺，被唐家找回认亲。他隐瞒自己的真实身份回到唐家，见识到骗子的算计、亲戚的势利，还遭遇未婚妻的当众退婚，历经重重风波，他考验出血缘家人的真心…",
+      "url": "https://watch.tvcn.org/shorts/category/career/#short-7714941179023871038",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "职场逆袭",
+        "都市",
+        "都市",
+        "轻喜剧",
+        "隐藏实力"
+      ]
+    },
+    {
+      "title": "短剧：小也也要",
+      "summary": "情感恋爱 · 爱情 · 年轻耳鼻喉科医生许馥意外重逢昔日邻家弟弟、国际赛车手陈闻也。赛车场事故后，陈闻也听力严重受损，暂别赛道，并借机住进许馥家中。朝夕相处间，年下直球的陈闻也逐渐打…",
+      "url": "https://watch.tvcn.org/shorts/category/romance/#short-7715003027941248025",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "情感恋爱",
+        "爱情",
+        "爱情",
+        "都市爱情",
+        "故人重逢"
+      ]
+    },
+    {
+      "title": "短剧：许你向阳",
+      "summary": "情感恋爱 · 爱情 · 许向阳被医院误诊为癌症，时日无多，于是决定好好爱自己，面对要求苛刻的老板，她果断提出离职，殊不知老板暗恋她多年，却始终不敢开口，在她离开后追去新加坡，勇敢表白…",
+      "url": "https://watch.tvcn.org/shorts/category/romance/#short-7706160633519033369",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "情感恋爱",
+        "爱情",
+        "爱情",
+        "都市爱情",
+        "日久生情"
+      ]
+    },
+    {
+      "title": "短剧：幽冥渡",
+      "summary": "悬疑动作 · 奇幻 · 失业青年林澈路过一座旧庙，留下一个苹果，顺手擦净了两尊蒙尘的塑像。当晚，谢必安和范无咎一同入梦，问他有何心愿。林澈正愁找不到工作，两人竟真给了他一份往来两界的…",
+      "url": "https://watch.tvcn.org/shorts/category/action/#short-7714334117793369112",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "悬疑动作",
+        "奇幻",
+        "奇幻",
+        "奇幻脑洞",
+        "玄学"
+      ]
+    },
+    {
+      "title": "短剧：再婚关系",
+      "summary": "情感恋爱 · 爱情 · 结婚五年，沈南乔倾尽娘家资源助丈夫公司上市，撞破丈夫已有一个四岁的儿子。她果断离婚，转身嫁给港城陆寒舟，本以为只是场各取所需的婚姻，不料冷面董事长对她日渐生情…",
+      "url": "https://watch.tvcn.org/shorts/category/romance/#short-7712756416481610777",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "情感恋爱",
+        "爱情",
+        "爱情",
+        "都市爱情",
+        "先婚后爱"
+      ]
+    },
+    {
+      "title": "短剧：走了二十年，我翻过那座山",
+      "summary": "女性成长 · 成长 · 林昭在夜色里关上了那扇门，把十八岁的马小军留在了身后。她翻过山，搭上货车，口袋里只有两百块，和一张写着“马林氏”的户口页。省城的早餐摊上，高红霞递来一碗热粥；…",
+      "url": "https://watch.tvcn.org/shorts/category/growth/#short-7717219491817475096",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "女性成长",
+        "成长",
+        "成长",
+        "新生成长",
+        "自我救赎"
+      ]
+    },
+    {
+      "title": "短剧：全球终考第一季",
+      "summary": "奇幻脑洞 · AI短剧 · 分类热播热度 · 神秘考试突然降临，夜林与伙伴们被卷入一场前所未有的冒险。探索未知基地、破解城市异变、揭开古老仙门之谜，他们在一次次考验中突破自身极限。然而，看似独立的考试背后…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7697459724635098174",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "AI短剧",
+        "奇幻",
+        "奇幻脑洞",
+        "高能生存"
+      ]
+    },
+    {
+      "title": "短剧：天道余途：苍途问道6",
+      "summary": "玄幻仙侠 · AI短剧 · 分类热播热度 · 天道倾颓，凡村少年余羡踏上仙途，在郑成王传承试炼中悟得风火山林字诀，与华元都并肩破局。遭同门设局坏去完美金丹机缘后，他重创仇敌、离宗远走，又为岳平峰寻得伪丹重…",
+      "url": "https://watch.tvcn.org/shorts/category/xuanhuan/#short-7715335778825423896",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "玄幻仙侠",
+        "AI短剧",
+        "玄幻",
+        "玄幻仙侠",
+        "势力纷争"
+      ]
+    },
+    {
+      "title": "短剧：大乾毒士，千古第三阳谋！十 二",
+      "summary": "古装权谋 · AI短剧 · 分类热播热度 · 大乾毒士，千古第三阳谋！第十二季，高阳辞官归隐平安庄，本想远离朝堂纷争，却不料燕、楚、齐三国联手设下毒计，以倾国代价重金邀他出仕，当众羞辱武曌与大乾，匈奴也趁…",
+      "url": "https://watch.tvcn.org/shorts/category/guzhuang/#short-7715750212689480728",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "古装权谋",
+        "AI短剧",
+        "古装",
+        "古装传奇",
+        "朝堂谋略"
+      ]
+    },
+    {
+      "title": "短剧：和离后我带女儿横扫魔域",
+      "summary": "玄幻仙侠 · AI短剧 · 分类热播热度 · 陆清安曾是威震诸天的永夜魔帝，功成名就后，他选择回归烟火生活，与家人共度温暖岁月。一次人生转折，让他带着两个女儿重返魔域，也由此开启一段轻松热闹的新旅程。表面…",
+      "url": "https://watch.tvcn.org/shorts/category/xuanhuan/#short-7698294694886788121",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "玄幻仙侠",
+        "AI短剧",
+        "玄幻",
+        "玄幻仙侠",
+        "系统"
+      ]
+    },
+    {
+      "title": "短剧：变废为宝，我的能力是清洗万物",
+      "summary": "奇幻脑洞 · AI短剧 · 分类热播热度 · 上一次，林峰因轻信合伙人，倾尽家财、一败涂地。重来一次，他从东岗村废品站起步，凭借精湛的清洗本领，让被水泡、被尘封、被遗弃的旧物重焕光彩。从旧鞋旧包到家电、汽…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7715787143934643262",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "AI短剧",
+        "反转",
+        "奇幻脑洞",
+        "命运翻盘"
+      ]
+    },
+    {
+      "title": "短剧：天物觉醒：我能刻印一切魔法",
+      "summary": "奇幻脑洞 · AI短剧 · 分类热播热度 · 在人人觉醒本命天赋的奇幻世界，少年尽飞尘觉醒罕见的高阶天赋，自此备受各方关注。他进入顶尖书院求学，结识一众同辈天骄，在历练竞赛与秘境探索中磨砺自我。面对潜藏的…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7717711678774709310",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "AI短剧",
+        "奇幻",
+        "奇幻脑洞",
+        "时空穿梭"
+      ]
+    },
+    {
+      "title": "短剧：从零开始的BOSS生活第二季",
+      "summary": "奇幻脑洞 · AI短剧 · 分类热播热度 · 无cp；前导演予初因为一场阴谋身败名裂，再无执导机会。将死之际，她主动进入无限流世界，靠着看30秒广告原地复活的天赋，硬生生莽穿了整个玩家界。可这一次，她玩脱…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7716492726895660094",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "AI短剧",
+        "奇幻",
+        "奇幻脑洞",
+        "时空穿梭"
+      ]
+    },
+    {
+      "title": "短剧：废土黑作坊：从造一级弹开始第二季",
+      "summary": "奇幻脑洞 · AI短剧 · 分类热播热度 · 苏默在D区遭遇畸变污染体，一级弹完全失效，死里逃生后决心研制二级弹。方舟重启动力系统征召全体机械师，苏默临危处置高压管路泄漏事故立功，带回耐腐蚀合金板、海水过…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7711747072818416665",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "AI短剧",
+        "奇幻",
+        "奇幻脑洞",
+        "能源危机"
+      ]
+    },
+    {
+      "title": "短剧：末世度假酒店第三季",
+      "summary": "奇幻脑洞 · AI短剧 · 分类热播热度 · 灾害发生后的第三年，夏言在受创的城市里经营一家避难旅店，提供食宿与饮水，却连续两年少有来客。直到冯贝为躲避作乱的暴徒，狼狈地来到门前，用一块稀有物资换取了旅店…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7718287829192690750",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "AI短剧",
+        "奇幻",
+        "奇幻脑洞",
+        "末世灾难"
+      ]
+    },
+    {
+      "title": "短剧：惊悚游戏：我只是身家有点厚·2",
+      "summary": "奇幻脑洞 · AI短剧 · 分类热播热度 · 踏入猛诡市，诡异世界的考验正式开启！苏辰现身诡市拍卖会，凭胆识与谋略在多方交锋中步步筹谋。他化解危机，结识诡王红阎，理顺各方势力，在险地站稳脚跟。现世异变降临…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7714630826830351422",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "AI短剧",
+        "奇幻",
+        "奇幻脑洞",
+        "诡秘冒险"
+      ]
+    },
+    {
+      "title": "短剧：擦干眼泪，我们陪乐乐慢慢长大",
+      "summary": "情感恋爱 · AI短剧 · 分类热播热度 · 苏桐婚礼当天警察突至，记恨多年的姐姐车祸离世，留下年幼的乐乐。擦干眼泪后，一家人决定陪孩子慢慢长大。",
+      "url": "https://watch.tvcn.org/shorts/category/romance/#short-7714355432025754648",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "情感恋爱",
+        "AI短剧",
+        "爱情",
+        "都市爱情",
+        "日久生情"
+      ]
+    },
+    {
+      "title": "短剧：逐鸾",
+      "summary": "古装权谋 · AI短剧 · 分类热播热度 · 昭华公主林昭月治病归京，意外看见只有自己能见的弹幕，得知自己将被驸马陆沉算计，决定改写命运。",
+      "url": "https://watch.tvcn.org/shorts/category/guzhuang/#short-7706535329108347929",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "古装权谋",
+        "AI短剧",
+        "古装",
+        "朝堂谋略",
+        "奇幻脑洞"
+      ]
+    },
+    {
+      "title": "短剧：嫁沉睡秦王，嫡小姐整顿侯府",
+      "summary": "情感恋爱 · AI短剧 · 分类热播热度 · 侯府嫡女陆笙笙遭未婚夫背叛，不愿委身为妾，主动放弃婚约，借机嫁入王府并整顿侯府。",
+      "url": "https://watch.tvcn.org/shorts/category/romance/#short-7717145787175554072",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "情感恋爱",
+        "AI短剧",
+        "爱情",
+        "古风爱情",
+        "先婚后爱"
+      ]
+    },
+    {
+      "title": "短剧：蜜梨传3",
+      "summary": "情感恋爱 · AI短剧 · 分类热播热度 · 黛蜜梨被未婚夫退婚，还被逼做妾，走投无路之下参加镇北王选妃，命运由此转向。",
+      "url": "https://watch.tvcn.org/shorts/category/romance/#short-7704577081954274328",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "情感恋爱",
+        "AI短剧",
+        "爱情",
+        "古风爱情",
+        "正反交锋"
+      ]
+    },
+    {
+      "title": "短剧：后妈养出来的省状元",
+      "summary": "家庭温情 · AI短剧 · 分类热播热度 · 方余五岁时父母分开，跟着父亲生活；后妈张秀梅把他当亲生孩子疼爱，一路供他读书，最终养出个省状元。",
+      "url": "https://watch.tvcn.org/shorts/category/family/#short-7717169493528562750",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "家庭温情",
+        "AI短剧",
+        "家庭",
+        "家庭温情",
+        "困境突破"
+      ]
+    },
+    {
+      "title": "短剧：姐姐求我带孩子，姐夫要我交伙食费",
+      "summary": "女性成长 · AI短剧 · 分类热播热度 · 乡下姑娘沈禾好心帮亲姐带娃，却反遭姐夫索要伙食费，亲姐的沉默让她决定为自己争一口气。",
+      "url": "https://watch.tvcn.org/shorts/category/growth/#short-7704504409945803801",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "女性成长",
+        "AI短剧",
+        "成长",
+        "女性成长",
+        "正反交锋"
+      ]
+    },
+    {
+      "title": "短剧：小满下乡之顽郎亦不负流年第六季",
+      "summary": "奇幻脑洞 · AI短剧 · 分类热播热度 · 上世纪八十年代初，马家、郑家两家人的故事缓缓铺开。郑小霞怀了二胎，婆婆苏静兰理解她的牵挂；大姐郑大霞在京市打拼，克服难题开起包子铺。马小满的太奶奶田桂兰进山求…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7716397252754820158",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "AI短剧",
+        "年代",
+        "年代亲情",
+        "奇幻脑洞"
+      ]
+    },
+    {
+      "title": "短剧：减肥系男神，减一斤一份惊喜第四季",
+      "summary": "情感恋爱 · AI短剧 · 分类热播热度 · 大一报到，胖胖的李航饱受异样眼光，直接地狱开局！“叮！减肥震惊系统绑定成功！每减一斤，解锁惊喜！”李航咬着牙迈开脚管住嘴，一点点蜕变。和室友徐浩东、石晓、乔川…",
+      "url": "https://watch.tvcn.org/shorts/category/romance/#short-7717175195319929918",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "情感恋爱",
+        "AI短剧",
+        "都市",
+        "人生转折",
+        "经营奋斗"
+      ]
+    },
+    {
+      "title": "短剧：七零靠山屯，猎户风雪救下知青",
+      "summary": "玄幻仙侠 · AI短剧 · 分类热播热度 · 重生七十年代靠山屯的猎户陈山，自带狩猎系统，熟稔山林生存法则。暴风雪中救下知青赵红梅，两人渐生情愫。陈山不仅张罗自己和红梅的婚事，还撮合父亲陈大根与赵桂兰，父…",
+      "url": "https://watch.tvcn.org/shorts/category/xuanhuan/#short-7712784076955978777",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "玄幻仙侠",
+        "AI短剧",
+        "爱情",
+        "年代爱情",
+        "系统"
+      ]
+    },
+    {
+      "title": "短剧：七零满仓过寒冬，我在林场狂炫肉",
+      "summary": "奇幻脑洞 · AI短剧 · 分类热播热度 · 林晚带着满级物资空间，穿成了七十年代北大荒林场里的女知青。开局就是零下四十度，大雪封山。别人眼里的林场，狂风刮骨，啃冷硬窝头，冻得像鹌鹑，天天哭着喊着想回城。…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7713551972216884286",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "AI短剧",
+        "年代",
+        "年代爱情",
+        "奇幻脑洞"
+      ]
+    },
+    {
+      "title": "短剧：战总，您太太叫你回家吃饭",
+      "summary": "甜宠萌宝 · AI短剧 · 分类热播热度 · 为助姐姐脱离家暴泥潭，独立自强的海彤与“普通职员”战胤闪婚搭伙。面对极品亲戚的吸血网暴，姐妹俩绝不妥协，凭智慧硬核反杀，活出女性独立锋芒！冷酷丈夫一路暗中护航…",
+      "url": "https://watch.tvcn.org/shorts/category/sweet/#short-7712060374287125566",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "甜宠萌宝",
+        "AI短剧",
+        "爱情",
+        "都市爱情",
+        "闪婚"
+      ]
+    },
+    {
+      "title": "短剧：一年两箱油，你上什么高速啊",
+      "summary": "家庭温情 · AI短剧 · 分类热播热度 · 高速公路上，苏晴（反派）为借阴凉，长时间与大车并排行驶。司机李军主动减速让行，后车的陈实和张猛也出声提醒，苏晴却始终觉得，自己开得慢一点，后面的人等一等也无妨…",
+      "url": "https://watch.tvcn.org/shorts/category/family/#short-7714722959281114136",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "家庭温情",
+        "AI短剧",
+        "都市",
+        "都市日常",
+        "反套路主角"
+      ]
+    },
+    {
+      "title": "短剧：七零：西水有佳彦第三季",
+      "summary": "家庭温情 · AI短剧 · 分类热播热度 · 一九七四年冬天，一辆用她的嫁妆买的新自行车，把薛彦推到了全村议论的风口。他当着所有人的面说“这是我媳妇儿的陪嫁。”陆佳佳怀了孕，他卖掉铁饭碗回村守妻。儿子白团…",
+      "url": "https://watch.tvcn.org/shorts/category/family/#short-7712747464637287448",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "家庭温情",
+        "AI短剧",
+        "年代",
+        "年代亲情",
+        "年代爱情"
+      ]
+    },
+    {
+      "title": "短剧：八零，我带妻女把日子过的红火",
+      "summary": "职场逆袭 · AI短剧 · 分类热播热度 · 现代社会的生意人赵乾志因车祸意外来到八十年代，成为同名的乡村无赖丈夫。面对长期遭受家暴、贫困和欺凌的陈芸母女，他决心改变原身的生活方式，承担家庭责任，并凭借现…",
+      "url": "https://watch.tvcn.org/shorts/category/career/#short-7705824595416190014",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "职场逆袭",
+        "AI短剧",
+        "反转",
+        "年代创业",
+        "日久生情"
+      ]
+    },
+    {
+      "title": "短剧：半块玉",
+      "summary": "家庭温情 · AI短剧 · 分类热播热度 · 青年江渡在水里救起陆承海，慌乱间露出的半块白玉，恰好与陆家珍藏二十年的那半块合成一对。五年前被陆家接回家的陆舟，身上也有半块玉。为了把事情弄明白，江渡带着一根…",
+      "url": "https://watch.tvcn.org/shorts/category/family/#short-7712851756568284185",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "家庭温情",
+        "AI短剧",
+        "家庭",
+        "家庭伦理",
+        "错位人生"
+      ]
+    },
+    {
+      "title": "短剧：nova：新星",
+      "summary": "女性成长 · AI短剧 · 分类热播热度 · 天才制作人周念捧红了闺蜜林瑶，却被设计夺走作品、推下站台。周念一晃化身为少女沈栀，之后她亲自登台，与三个命运各异的女孩组团杀回娱乐圈，给大家带来超绝原创完整舞…",
+      "url": "https://watch.tvcn.org/shorts/category/growth/#short-7699513062054710296",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "女性成长",
+        "AI短剧",
+        "成长",
+        "女性成长",
+        "姐妹情"
+      ]
+    },
+    {
+      "title": "短剧：姐妹话事人：我的婆婆我罩着",
+      "summary": "家庭温情 · AI短剧 · 分类热播热度 · 林清言心疼隐忍半生的婆婆周慧兰，遇事挺身而出，整顿赵家歪风。赵明宇在女友影响下逐步摆脱原生家庭的软弱，学会拒绝不合理索取。双方家长见面风波不断，大姑儿子孟浩嫉…",
+      "url": "https://watch.tvcn.org/shorts/category/family/#short-7704199196974255128",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "家庭温情",
+        "AI短剧",
+        "家庭",
+        "家庭伦理",
+        "正反交锋"
+      ]
+    },
+    {
+      "title": "短剧：从欺骗神明开始第四季",
+      "summary": "奇幻脑洞 · 漫剧 · 分类热播热度 · 第4季里林御等人借助远古笔记回到八年前，逐步还原科尔曼事件与特殊研究的来龙去脉，并凭借智慧化解真理公司的重重阻碍。返回后，林御获得新能力，与施蒂勒达成合作，也…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7711301764292561944",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "漫剧",
+        "悬疑",
+        "奇幻脑洞",
+        "副本闯关"
+      ]
+    },
+    {
+      "title": "短剧：轮回日漫剧版",
+      "summary": "奇幻脑洞 · 漫剧 · 分类热播热度 · 2028年8月8日，职员苏铭被诬陷谋杀，凶器指纹、水杯证物、监控全都指向他，唯一不在场人证女总裁魏冰岚拒绝出面作证，死者卢月更是几个月前就开始散播苏铭骚扰的谣…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7704681967198948414",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "漫剧",
+        "悬疑",
+        "悬疑推理",
+        "时空逆转"
+      ]
+    },
+    {
+      "title": "短剧：我捞偏门十三年",
+      "summary": "奇幻脑洞 · 漫剧 · 分类热播热度 · 十八岁的墨十三拜师老墨，踏入替人看事的偏门。入行不久，他与师兄钟辰私接鱼塘怪事，一场意外让他背上不属于自己的天命。从乡村到市井，师兄弟二人辗转各处，遭遇一桩桩…",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/#short-7712873662495329304",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "short",
+      "typeName": "短剧推荐",
+      "lang": "zh",
+      "tags": [
+        "短剧",
+        "奇幻脑洞",
+        "漫剧",
+        "悬疑",
+        "悬疑推理",
+        "大男主"
+      ]
+    },
+    {
+      "title": "演出与博物馆直播怎么看：官方排期、票务与免费边界 · 看视频观看指南",
+      "summary": "音乐会、戏曲、博物馆与演出直播的官方入口：怎么查排期、哪些免费、哪些需购票/地区限制，以及版权边界。",
+      "url": "https://watch.tvcn.org/guides/culture-live-guide/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "guides",
+        "culture-live-guide"
+      ]
+    },
+    {
+      "title": "观看指南：8 篇全球直播与热播短剧观看方法",
+      "summary": "看视频站 8 篇观看指南：全球直播的官方入口、时区与排期、体育/新闻/文化细分；热播短剧的榜单口径、十类题材、术语与平台选择。",
+      "url": "https://watch.tvcn.org/guides/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "guides"
+      ]
+    },
+    {
+      "title": "全球直播怎么看：入口、时区与排期指南 · 看视频观看指南",
+      "summary": "64 个官方直播入口按新闻、体育、财经、科技太空、自然探索、文化演出、纪录科教、少儿亲子八类整理。这一页讲清怎么确认官方入口、怎么换算时区与查排期、地区受限时怎么办，以及一条底线：只在官方页面看。",
+      "url": "https://watch.tvcn.org/guides/live-guide/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "guides",
+        "live-guide"
+      ]
+    },
+    {
+      "title": "短剧十类题材怎么看：套路、看点与避雷 · 看视频观看指南",
+      "summary": "把站内 10 类短剧拆成“看点—常见套路—适合谁—避雷”：奇幻脑洞、玄幻仙侠、古装权谋、情感、女性成长、家庭、年代、职场、动作、甜宠。",
+      "url": "https://watch.tvcn.org/guides/short-drama-genres-guide/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "guides",
+        "short-drama-genres-guide"
+      ]
+    },
+    {
+      "title": "竖屏短剧术语表：钩子、反转、投流、HE/BE · 看视频观看指南",
+      "summary": "看短剧常遇到的行业词：投流、卡点、钩子、反转、爽点、虐点、HE/BE、漫剧/AI 剧、季播。口径为行业常用说法，不是平台官方定义。",
+      "url": "https://watch.tvcn.org/guides/short-drama-glossary/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "guides",
+        "short-drama-glossary"
+      ]
+    },
+    {
+      "title": "热播短剧怎么看：榜单口径、十类题材与选剧方法 · 看视频观看指南",
+      "summary": "80 部短剧整理自红果短剧官方 2026-12-18 公开热播榜与分类页，按 10 类题材归档。本页说明榜单口径、各题材怎么看、封面与版权边界，以及每周链接巡检机制。",
+      "url": "https://watch.tvcn.org/guides/short-drama-guide/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "guides",
+        "short-drama-guide"
+      ]
+    },
+    {
+      "title": "短剧官方平台怎么选：应用、网页与观看边界 · 看视频观看指南",
+      "summary": "只选官方平台：红果短剧等官方应用/网页的入口、账号与地区提示、付费/免费边界，以及为什么不去搬运站和“合集站”。",
+      "url": "https://watch.tvcn.org/guides/short-drama-platform-guide/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "guides",
+        "short-drama-platform-guide"
+      ]
+    },
+    {
+      "title": "体育直播怎么找官方入口：时区、排期与版权边界 · 看视频观看指南",
+      "summary": "网球、足球、奥运与电竞的官方直播分散在不同平台和时区；这一页给查官方入口、换算时区、读赛事排期和不踩盗播坑的顺序。",
+      "url": "https://watch.tvcn.org/guides/sports-live-guide/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "guides",
+        "sports-live-guide"
+      ]
+    },
+    {
+      "title": "全球新闻直播怎么按地区与语言找 · 看视频观看指南",
+      "summary": "按地区与语言找官方新闻直播：中文、英语、法语、西语、阿语、日语等入口的适用场景、地区限制与核验方法。",
+      "url": "https://watch.tvcn.org/guides/world-news-live-guide/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "guides",
+        "world-news-live-guide"
+      ]
+    },
+    {
+      "title": "看视频 · 全球直播导航与热播短剧推荐",
+      "summary": "全球官方直播入口导航 + 热播短剧分类推荐，按分类找到你想看的直播与短剧，直达官方来源观看。",
+      "url": "https://watch.tvcn.org/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh"
+      ]
+    },
+    {
+      "title": "文化演出直播导航",
+      "summary": "戏曲与音乐频道的官方直播入口，日常也能随时打开看看。 官方直播入口直达，不托管不转播。",
+      "url": "https://watch.tvcn.org/live/category/culture/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "live",
+        "category",
+        "culture"
+      ]
+    },
+    {
+      "title": "纪录与科教直播导航",
+      "summary": "官方纪录片、科教与文化专题频道，适合系统了解一个主题或当作学习背景。 官方直播入口直达，不托管不转播。",
+      "url": "https://watch.tvcn.org/live/category/documentary/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "live",
+        "category",
+        "documentary"
+      ]
+    },
+    {
+      "title": "财经直播导航",
+      "summary": "财经资讯与市场直播，关注宏观经济与全球市场。 官方直播入口直达，不托管不转播。",
+      "url": "https://watch.tvcn.org/live/category/finance/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "live",
+        "category",
+        "finance"
+      ]
+    },
+    {
+      "title": "少儿与亲子直播导航",
+      "summary": "官方少儿频道与亲子节目入口，内容按官方节目单播出，家长可按年龄选择。 官方直播入口直达，不托管不转播。",
+      "url": "https://watch.tvcn.org/live/category/kids/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "live",
+        "category",
+        "kids"
+      ]
+    },
+    {
+      "title": "自然探索直播导航",
+      "summary": "动物与自然慢直播，官方摄像头页面，适合当作桌面氛围。 官方直播入口直达，不托管不转播。",
+      "url": "https://watch.tvcn.org/live/category/nature/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "live",
+        "category",
+        "nature"
+      ]
+    },
+    {
+      "title": "新闻综合直播导航",
+      "summary": "中文与国际新闻频道的官方直播入口，适合跟踪全球热点。 官方直播入口直达，不托管不转播。",
+      "url": "https://watch.tvcn.org/live/category/news/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "live",
+        "category",
+        "news"
+      ]
+    },
+    {
+      "title": "体育直播导航",
+      "summary": "央视体育频道的官方直播入口，赛事直播以官方节目单为准。 官方直播入口直达，不托管不转播。",
+      "url": "https://watch.tvcn.org/live/category/sports/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "live",
+        "category",
+        "sports"
+      ]
+    },
+    {
+      "title": "科技太空直播导航",
+      "summary": "航天机构官方直播与发布会入口，适合看发射与太空行走。 官方直播入口直达，不托管不转播。",
+      "url": "https://watch.tvcn.org/live/category/tech/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "live",
+        "category",
+        "tech"
+      ]
+    },
+    {
+      "title": "全球直播导航",
+      "summary": "全球官方直播入口导航：新闻综合、体育、财经、科技太空、自然探索、文化演出、纪录科教与少儿亲子，直达官方页面。",
+      "url": "https://watch.tvcn.org/live/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "live"
+      ]
+    },
+    {
+      "title": "使用与版权说明",
+      "summary": "看视频站的直播导航与短剧推荐的使用方式、数据来源与版权边界。",
+      "url": "https://watch.tvcn.org/method/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "method"
+      ]
+    },
+    {
+      "title": "悬疑动作短剧推荐",
+      "summary": "刑侦、守护、末世生存与玄学悬疑，冲突强、追看性强。 共 4 部官方榜单短剧，直达官方来源观看。",
+      "url": "https://watch.tvcn.org/shorts/category/action/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "category",
+        "action"
+      ]
+    },
+    {
+      "title": "职场逆袭短剧推荐",
+      "summary": "职场反击、创业翻身与小人物做大做强，节奏明快。 共 5 部官方榜单短剧，直达官方来源观看。",
+      "url": "https://watch.tvcn.org/shorts/category/career/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "category",
+        "career"
+      ]
+    },
+    {
+      "title": "年代奋斗短剧推荐",
+      "summary": "七零、八零年代背景下的创业、持家与命运转折，怀旧感十足。 共 4 部官方榜单短剧，直达官方来源观看。",
+      "url": "https://watch.tvcn.org/shorts/category/era/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "category",
+        "era"
+      ]
+    },
+    {
+      "title": "家庭温情短剧推荐",
+      "summary": "亲情、萌娃、婆媳与家常烟火气，轻松下饭也容易共情。 共 10 部官方榜单短剧，直达官方来源观看。",
+      "url": "https://watch.tvcn.org/shorts/category/family/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "category",
+        "family"
+      ]
+    },
+    {
+      "title": "奇幻脑洞短剧推荐",
+      "summary": "副本、规则怪谈、异能脑洞与高能生存，适合想看“设定新鲜、反转密集”的观众。 共 19 部官方榜单短剧，直达官方来源观看。",
+      "url": "https://watch.tvcn.org/shorts/category/fantasy/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "category",
+        "fantasy"
+      ]
+    },
+    {
+      "title": "女性成长短剧推荐",
+      "summary": "女主自我救赎、事业翻盘与人生重启，看她们如何把牌重新打好。 共 7 部官方榜单短剧，直达官方来源观看。",
+      "url": "https://watch.tvcn.org/shorts/category/growth/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "category",
+        "growth"
+      ]
+    },
+    {
+      "title": "古装权谋短剧推荐",
+      "summary": "朝堂博弈、古风传奇与身份反转，适合爱看谋略线的观众。 共 8 部官方榜单短剧，直达官方来源观看。",
+      "url": "https://watch.tvcn.org/shorts/category/guzhuang/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "category",
+        "guzhuang"
+      ]
+    },
+    {
+      "title": "情感恋爱短剧推荐",
+      "summary": "闪婚、先婚后爱、重逢与古风爱情，主打情绪拉扯与高糖陪伴。 共 10 部官方榜单短剧，直达官方来源观看。",
+      "url": "https://watch.tvcn.org/shorts/category/romance/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "category",
+        "romance"
+      ]
+    },
+    {
+      "title": "甜宠萌宝短剧推荐",
+      "summary": "萌宝助攻、穿书甜宠与高糖日常，适合放松心情。 共 5 部官方榜单短剧，直达官方来源观看。",
+      "url": "https://watch.tvcn.org/shorts/category/sweet/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "category",
+        "sweet"
+      ]
+    },
+    {
+      "title": "玄幻仙侠短剧推荐",
+      "summary": "修仙、法宝、宗门与逆袭成长，爽点清晰、世界观大。 共 8 部官方榜单短剧，直达官方来源观看。",
+      "url": "https://watch.tvcn.org/shorts/category/xuanhuan/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "category",
+        "xuanhuan"
+      ]
+    },
+    {
+      "title": "卿本红尘却相宜 · 短剧详情",
+      "summary": "宣和七年，清北历史系高材生傅卿尘坠井魂附成了受尽白眼的魏国公府废物纨绔赘婿。辽国覆灭，金军压境，汴京却依旧醉生梦死。唯有他知道——一年后，靖康之耻将至，北宋将亡。从受尽白眼的赘婿起步，他凭千年历史记忆，算人心、破迷局、…",
+      "url": "https://watch.tvcn.org/shorts/detail/7691182205371960345/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7691182205371960345"
+      ]
+    },
+    {
+      "title": "全球终考第一季 · 短剧详情",
+      "summary": "神秘考试突然降临，夜林与伙伴们被卷入一场前所未有的冒险。探索未知基地、破解城市异变、揭开古老仙门之谜，他们在一次次考验中突破自身极限。然而，看似独立的考试背后，却隐藏着千丝万缕的联系。随着系统全面升级，地球正式接入银河…",
+      "url": "https://watch.tvcn.org/shorts/detail/7697459724635098174/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7697459724635098174"
+      ]
+    },
+    {
+      "title": "和离后我带女儿横扫魔域 · 短剧详情",
+      "summary": "陆清安曾是威震诸天的永夜魔帝，功成名就后，他选择回归烟火生活，与家人共度温暖岁月。一次人生转折，让他带着两个女儿重返魔域，也由此开启一段轻松热闹的新旅程。表面低调随和的他，实际拥有深不可测的实力与丰厚底蕴。面对女儿修行…",
+      "url": "https://watch.tvcn.org/shorts/detail/7698294694886788121/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7698294694886788121"
+      ]
+    },
+    {
+      "title": "nova：新星 · 短剧详情",
+      "summary": "天才制作人周念捧红了闺蜜林瑶，却被设计夺走作品、推下站台。周念一晃化身为少女沈栀，之后她亲自登台，与三个命运各异的女孩组团杀回娱乐圈，给大家带来超绝原创完整舞台呈现。舞台上争王冠，聚光灯外追真相，同时还要应付娱乐圈的明…",
+      "url": "https://watch.tvcn.org/shorts/detail/7699513062054710296/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7699513062054710296"
+      ]
+    },
+    {
+      "title": "灵葫仙缘：凡夫问道 · 短剧详情",
+      "summary": "二狗子原地修仙——还是被老骗子忽悠的那种。一个连猪食都要偷吃的苦命庄稼汉，意外捡到神葫芦，水能种地、能疗伤，还能随心变大变小。他不想争霸，不想长生，只想当地主娶媳妇。可仙道一入深似海，山贼追他，骗子坑他，人人都当他好欺…",
+      "url": "https://watch.tvcn.org/shorts/detail/7703596559572667454/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7703596559572667454"
+      ]
+    },
+    {
+      "title": "七零：西水有佳彦 · 短剧详情",
+      "summary": "70年代农村，陆佳佳灵魂归位，决心改变前世为渣男知青惨死的命运。醒来后她断然拒婚，拿回工作，手撕重男轻女的二嫂、绿茶女知青与虚荣堂妹，全心守护极其护短的陆家人。在与全村最穷却最能打的糙汉薛彦的相处中，两人双向奔赴。薛彦…",
+      "url": "https://watch.tvcn.org/shorts/detail/7704198280871152664/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7704198280871152664"
+      ]
+    },
+    {
+      "title": "姐妹话事人：我的婆婆我罩着 · 短剧详情",
+      "summary": "林清言心疼隐忍半生的婆婆周慧兰，遇事挺身而出，整顿赵家歪风。赵明宇在女友影响下逐步摆脱原生家庭的软弱，学会拒绝不合理索取。双方家长见面风波不断，大姑儿子孟浩嫉妒赵明宇，暗中挑拨离间，经历彩礼纠纷、老家亲戚搅局等重重矛盾…",
+      "url": "https://watch.tvcn.org/shorts/detail/7704199196974255128/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7704199196974255128"
+      ]
+    },
+    {
+      "title": "姐姐求我带孩子，姐夫要我交伙食费 · 短剧详情",
+      "summary": "乡下姑娘沈禾好心帮亲姐带娃，却反遭姐夫索要伙食费，亲姐的沉默让她决定为自己争一口气。",
+      "url": "https://watch.tvcn.org/shorts/detail/7704504409945803801/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7704504409945803801"
+      ]
+    },
+    {
+      "title": "蜜梨传3 · 短剧详情",
+      "summary": "黛蜜梨被未婚夫退婚，还被逼做妾，走投无路之下参加镇北王选妃，命运由此转向。",
+      "url": "https://watch.tvcn.org/shorts/detail/7704577081954274328/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7704577081954274328"
+      ]
+    },
+    {
+      "title": "轮回日漫剧版 · 短剧详情",
+      "summary": "2028年8月8日，职员苏铭被诬陷谋杀，凶器指纹、水杯证物、监控全都指向他，唯一不在场人证女总裁魏冰岚拒绝出面作证，死者卢月更是几个月前就开始散播苏铭骚扰的谣言，苏铭辩解明明是对方纠缠自己，却被警方反问，她用自己的命来…",
+      "url": "https://watch.tvcn.org/shorts/detail/7704681967198948414/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7704681967198948414"
+      ]
+    },
+    {
+      "title": "八零，我带妻女把日子过的红火 · 短剧详情",
+      "summary": "现代社会的生意人赵乾志因车祸意外来到八十年代，成为同名的乡村无赖丈夫。面对长期遭受家暴、贫困和欺凌的陈芸母女，他决心改变原身的生活方式，承担家庭责任，并凭借现代见识从古董、药材等生意起步，逐渐走上经商致富之路。陈芸从恐…",
+      "url": "https://watch.tvcn.org/shorts/detail/7705824595416190014/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7705824595416190014"
+      ]
+    },
+    {
+      "title": "卿本红尘却相宜第二季 · 短剧详情",
+      "summary": "清北大学历史系学生傅卿尘跌进宣和七年的汴京，成了人人唾弃的纨绔，又被一纸旧婚书逼进韩家；一本复式账救活亏空的天香阁，一瓶香水打进汴京贵女圈，一张香券积累初期资本，也把冷眼旁观的嫡女韩相宜熬成了同谋。他以金人南下与康王赵…",
+      "url": "https://watch.tvcn.org/shorts/detail/7706077062456413209/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7706077062456413209"
+      ]
+    },
+    {
+      "title": "许你向阳 · 短剧详情",
+      "summary": "许向阳被医院误诊为癌症，时日无多，于是决定好好爱自己，面对要求苛刻的老板，她果断提出离职，殊不知老板暗恋她多年，却始终不敢开口，在她离开后追去新加坡，勇敢表白，许向阳自认为时日无多，决定痛痛快快的和老板谈了一场恋爱。最…",
+      "url": "https://watch.tvcn.org/shorts/detail/7706160633519033369/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7706160633519033369"
+      ]
+    },
+    {
+      "title": "逆天萌兽：绝世妖女倾天下了 · 短剧详情",
+      "summary": "她被亲姐姐夺去天赋！可万万没想到她没死成，还成了魔涧怪物们宠在掌心的小妖女！魔涧怪物们“谁动念念，就是和我们整个魔族宣战！”她重出五洲，剑斩仇人，碾压所有天才，收萌宠，习医制毒震天下！萌兽们“世上所有想要靠近主人的兽都…",
+      "url": "https://watch.tvcn.org/shorts/detail/7706374619741047832/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7706374619741047832"
+      ]
+    },
+    {
+      "title": "逐鸾 · 短剧详情",
+      "summary": "昭华公主林昭月治病归京，意外看见只有自己能见的弹幕，得知自己将被驸马陆沉算计，决定改写命运。",
+      "url": "https://watch.tvcn.org/shorts/detail/7706535329108347929/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7706535329108347929"
+      ]
+    },
+    {
+      "title": "废土黑作坊：从造一级弹开始 · 短剧详情",
+      "summary": "苏默意外来到漂浮于黑海之上的废土巨构“沧墟方舟”底层游民区，身无分文险些被驱逐。他觉醒“专注到底”天赋，靠手工复装一级弹换取生存资本，修复旧冲压机大幅提升产能。借弹药需求暴涨的行情，他做空弹壳垄断原材料、抄底配套物料赚…",
+      "url": "https://watch.tvcn.org/shorts/detail/7707978318166903833/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7707978318166903833"
+      ]
+    },
+    {
+      "title": "女儿大婚当日，父亲惊艳全场 · 短剧详情",
+      "summary": "长河集团董事长宋长河在女儿宋暖大婚当天，穿旧工装、背亲手缝制的红棉被，以穷父亲身份赴宴，遭婆家羞辱。宋暖挺身护父，婚后与丈夫高屹面对刁难。宋长河隐去身份，深入高家与集团基层，考察女儿的选择，也见证女婿成长。高家为争夺集…",
+      "url": "https://watch.tvcn.org/shorts/detail/7709043707021904921/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7709043707021904921"
+      ]
+    },
+    {
+      "title": "八五养娃兴家两相宜 · 短剧详情",
+      "summary": "江浩在经历人生挫败后，意外重回1985年，并绑定购物返现系统的故事。重来一世，他决心改过自新，从一无所有开始，凭借系统助力和自身努力不断积累财富，改善生活。与此同时，他把更多心思放回家庭，努力弥补亲情、守护孩子、重建家…",
+      "url": "https://watch.tvcn.org/shorts/detail/7709066952097926168/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7709066952097926168"
+      ]
+    },
+    {
+      "title": "闪婚老公大十岁 · 短剧详情",
+      "summary": "桑榆走投无路时，救了傅时律女儿，却问他要28万8的彩礼，脱离原生家庭。婚后，桑榆看到傅时律对自己的冷淡，欣然接受。她努力攒钱，想要还完钱后就离婚走人。当傅时律心动了，准备把自己所有的资产都送给桑榆时，桑榆也攒够了28万…",
+      "url": "https://watch.tvcn.org/shorts/detail/7709512254240066584/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7709512254240066584"
+      ]
+    },
+    {
+      "title": "初见玫瑰 · 短剧详情",
+      "summary": "乖乖女温薏连婚姻都被长辈早早安排，却因一次乌龙意外，与闺蜜哥哥兼顶头上司韩沐宸产生交集。她想寻回遗落的婚约信物全身而退，他却借着同住、工作与对门邻居的身份，一次次强势闯入她的生活。她原以为这位毒舌老板只是一时兴起，可他…",
+      "url": "https://watch.tvcn.org/shorts/detail/7710503618658454553/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7710503618658454553"
+      ]
+    },
+    {
+      "title": "此婚一别不回头 · 短剧详情",
+      "summary": "四年前沈知意林间遇袭，孟奕辰挺身相救。她不顾父母反对，将父亲留下的总经理之位托付于他，退居幕后。婚后三年，终于有了孩子。庆祝宴上，素有洁癖的孟奕辰竟用了秘书夏若彤的酒杯，沈知意暗生疑窦。又听闻小叔子孟奕伟透露，大哥此举…",
+      "url": "https://watch.tvcn.org/shorts/detail/7710529905368239166/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7710529905368239166"
+      ]
+    },
+    {
+      "title": "从欺骗神明开始第四季 · 短剧详情",
+      "summary": "第4季里林御等人借助远古笔记回到八年前，逐步还原科尔曼事件与特殊研究的来龙去脉，并凭借智慧化解真理公司的重重阻碍。返回后，林御获得新能力，与施蒂勒达成合作，也帮助付洛摆脱困境。随后，他以不同身份接触心理学会和秩序，继续…",
+      "url": "https://watch.tvcn.org/shorts/detail/7711301764292561944/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7711301764292561944"
+      ]
+    },
+    {
+      "title": "贴地武夫，谁教他练剑起飞的！第一季 · 短剧详情",
+      "summary": "武夫秦关奉师父之命下山入赘南家，机缘救下身中寒毒的南柔，两人互生情愫。他看似无灵力，实则实力强横，凭一身硬武闯万妖谷秘境，夺得失传剑诀，觉醒混沌体，南柔也觉醒太阴圣体。秦关接连硬撼各大宗门强敌，挫败灵剑学院、云岚宗的刁…",
+      "url": "https://watch.tvcn.org/shorts/detail/7711686067681758270/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7711686067681758270"
+      ]
+    },
+    {
+      "title": "废土黑作坊：从造一级弹开始第二季 · 短剧详情",
+      "summary": "苏默在D区遭遇畸变污染体，一级弹完全失效，死里逃生后决心研制二级弹。方舟重启动力系统征召全体机械师，苏默临危处置高压管路泄漏事故立功，带回耐腐蚀合金板、海水过滤芯等珍稀零件。返程后工坊遭铁脊兽突袭、方舟全面断水，他自制…",
+      "url": "https://watch.tvcn.org/shorts/detail/7711747072818416665/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7711747072818416665"
+      ]
+    },
+    {
+      "title": "屠夫铁拳：我的女儿我来守护 · 短剧详情",
+      "summary": "陈龙曾是龙组最强特工，代号“阿修罗”。退役多年后，他隐去身份，在菜市场做起普通屠夫，只想陪女儿陈珊珊平静生活。一次南洋旅行中，陈珊珊意外被卷入一场针对特殊血型的阴谋，失去音讯。为了救回女儿，沉寂多年的陈龙重新踏上战场，…",
+      "url": "https://watch.tvcn.org/shorts/detail/7711923910102502425/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7711923910102502425"
+      ]
+    },
+    {
+      "title": "荣耀归来，这个保镖不好惹第四季 · 短剧详情",
+      "summary": "柳若云站台，包子铺一夜成了网红店，张龙却霸占着陈云东父亲留下的老宅，手下屡屡上门滋事。陈云东暗中摸清张龙的暗线产业，借李欣之手一举端掉。他护店出手，反被扣上“防卫过当”；面对张龙的拉拢，他分文不取，只要回父亲的房子。妹…",
+      "url": "https://watch.tvcn.org/shorts/detail/7711953701363010622/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7711953701363010622"
+      ]
+    },
+    {
+      "title": "鬼域新序 · 短剧详情",
+      "summary": "在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥用力量，打破了普通人的平静生活。苏休本想与妹妹相依为命，却因一场突如其来的冲突失去至亲。为查明悲剧背后的真相，他开始探索自身隐藏…",
+      "url": "https://watch.tvcn.org/shorts/detail/7712033187060255768/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7712033187060255768"
+      ]
+    },
+    {
+      "title": "战总，您太太叫你回家吃饭 · 短剧详情",
+      "summary": "为助姐姐脱离家暴泥潭，独立自强的海彤与“普通职员”战胤闪婚搭伙。面对极品亲戚的吸血网暴，姐妹俩绝不妥协，凭智慧硬核反杀，活出女性独立锋芒！冷酷丈夫一路暗中护航，掐灭所有风雨。当真相层层剥开，海彤惊觉，这个同甘共苦的枕边…",
+      "url": "https://watch.tvcn.org/shorts/detail/7712060374287125566/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7712060374287125566"
+      ]
+    },
+    {
+      "title": "大乾风云：从病秧子开始蜕变走上朝堂 · 短剧详情",
+      "summary": "现代特种战士意外穿越到大乾王朝，成为镇国将军府仅剩的病秧子少爷方云逸。方家满门忠烈战死北境，他身中奇毒命悬一线，意外携古墓得来的九层紫铜剑塔重生。剑塔自带时间流速，可炼化毒素、修炼绝世武学。人前他是弱不禁风的病少爷，人…",
+      "url": "https://watch.tvcn.org/shorts/detail/7712731937495845913/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7712731937495845913"
+      ]
+    },
+    {
+      "title": "七零：西水有佳彦第三季 · 短剧详情",
+      "summary": "一九七四年冬天，一辆用她的嫁妆买的新自行车，把薛彦推到了全村议论的风口。他当着所有人的面说“这是我媳妇儿的陪嫁。”陆佳佳怀了孕，他卖掉铁饭碗回村守妻。儿子白团出生的那年，田金花死在关过儿子的黑屋里，陆母一句“明天分家”…",
+      "url": "https://watch.tvcn.org/shorts/detail/7712747464637287448/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7712747464637287448"
+      ]
+    },
+    {
+      "title": "再婚关系 · 短剧详情",
+      "summary": "结婚五年，沈南乔倾尽娘家资源助丈夫公司上市，撞破丈夫已有一个四岁的儿子。她果断离婚，转身嫁给港城陆寒舟，本以为只是场各取所需的婚姻，不料冷面董事长对她日渐生情，两个萌娃更是将她视若亲母。当霍家费尽心思攀附陆寒舟时，才发…",
+      "url": "https://watch.tvcn.org/shorts/detail/7712756416481610777/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7712756416481610777"
+      ]
+    },
+    {
+      "title": "七零靠山屯，猎户风雪救下知青 · 短剧详情",
+      "summary": "重生七十年代靠山屯的猎户陈山，自带狩猎系统，熟稔山林生存法则。暴风雪中救下知青赵红梅，两人渐生情愫。陈山不仅张罗自己和红梅的婚事，还撮合父亲陈大根与赵桂兰，父子同日领证，成屯里一段佳话。他进山猎飞龙、抓獾子、捕野猪，用…",
+      "url": "https://watch.tvcn.org/shorts/detail/7712784076955978777/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7712784076955978777"
+      ]
+    },
+    {
+      "title": "半块玉 · 短剧详情",
+      "summary": "青年江渡在水里救起陆承海，慌乱间露出的半块白玉，恰好与陆家珍藏二十年的那半块合成一对。五年前被陆家接回家的陆舟，身上也有半块玉。为了把事情弄明白，江渡带着一根缆绳、一碗面走进陆家。首航那天，“归舟号”缓缓离岸，他当众捧…",
+      "url": "https://watch.tvcn.org/shorts/detail/7712851756568284185/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7712851756568284185"
+      ]
+    },
+    {
+      "title": "我捞偏门十三年 · 短剧详情",
+      "summary": "十八岁的墨十三拜师老墨，踏入替人看事的偏门。入行不久，他与师兄钟辰私接鱼塘怪事，一场意外让他背上不属于自己的天命。从乡村到市井，师兄弟二人辗转各处，遭遇一桩桩离奇事件，也见识了难测的人心。十三年捞偏门，有些事远比传闻背…",
+      "url": "https://watch.tvcn.org/shorts/detail/7712873662495329304/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7712873662495329304"
+      ]
+    },
+    {
+      "title": "大山走出来的绝代枭雄 · 短剧详情",
+      "summary": "大山小子林浮生从小就是狠人，村里孩子都称他活阎王！但女友却在结婚前夕，嫌弃他山里人没出息，卷走他的十万彩礼，投奔情夫！林浮生一怒之下，追到城里，怒揍奸夫，拿回彩礼。同时，他发誓要做人上人，不要再被瞧不起！在这城里，他凭…",
+      "url": "https://watch.tvcn.org/shorts/detail/7712876502823488536/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7712876502823488536"
+      ]
+    },
+    {
+      "title": "七零满仓过寒冬，我在林场狂炫肉 · 短剧详情",
+      "summary": "林晚带着满级物资空间，穿成了七十年代北大荒林场里的女知青。开局就是零下四十度，大雪封山。别人眼里的林场，狂风刮骨，啃冷硬窝头，冻得像鹌鹑，天天哭着喊着想回城。林晚眼里的林场，满山山珍，遍地野味，简直是个不用插电的天然大…",
+      "url": "https://watch.tvcn.org/shorts/detail/7713551972216884286/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7713551972216884286"
+      ]
+    },
+    {
+      "title": "外婆的情书 · 短剧详情",
+      "summary": "从业四十余年的货车女司机秦桂兰，临近退休时独生女病逝，当年女儿执意下嫁周大勇，她冒暴雨归家发现周大勇不仁不义，甚至苛待三个女儿，几个人都过的很困难。秦桂兰决心拯救孙辈，救助大孙女，帮二孙女返校，治愈小孙女。她暗中取证追…",
+      "url": "https://watch.tvcn.org/shorts/detail/7713889777463856153/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7713889777463856153"
+      ]
+    },
+    {
+      "title": "极品皇太子第2季 · 短剧详情",
+      "summary": "大炎太子王安表面看似随性洒脱，实则心怀家国、满腹才学。战功卓著的大皇子回京，心中对储位生出念想，联合朝臣步步紧逼。满朝等着看笑话，他却谈笑间化解危机，结识商户之女苏幕遮，两人患难相知。世人皆以为他要争夺储，可他只求游山…",
+      "url": "https://watch.tvcn.org/shorts/detail/7713949814647426073/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7713949814647426073"
+      ]
+    },
+    {
+      "title": "师承家学，困厄自消 · 短剧详情",
+      "summary": "自幼跟着长辈修习古法的南栀，意外得知自己与一户人家有着血缘渊源。本想安稳度日，却察觉宅院之中气息有异。旁人起初难以理解她的见解，直到她引导妹妹感知到特殊异动。南栀得知堂嫂身体抱恙、妹妹满心愧疚，便随同兄妹赶往医院，一路…",
+      "url": "https://watch.tvcn.org/shorts/detail/7713964856067492926/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7713964856067492926"
+      ]
+    },
+    {
+      "title": "婚后娇养，偏执大佬的掌心宠第三季 · 短剧详情",
+      "summary": "阮玉真一朝穿书，成了冒领男主救命之恩的恶毒女配，按原书结局，她迟早要被男主清算。为求活命，她决定洗心革面、装乖卖怂，伺机跑路。可表面温润、实则偏执的贺珣将她步步紧逼、宠到极致，让她每次跑路都功亏一篑。谎言终有败露的一天…",
+      "url": "https://watch.tvcn.org/shorts/detail/7714002574868761624/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7714002574868761624"
+      ]
+    },
+    {
+      "title": "大侠刘海柱 · 短剧详情",
+      "summary": "许君聪再演刘海柱，孔二狗导演东北江湖，王道铁、孙艺燃、全员狠人，东北喜剧里的侠义江湖。1980年代的江城，刀枪炮横行。街头有江湖排行榜，排第一的叫东霸天，排第二的叫张浩然，“我最近不打架，只打刀枪炮。”近战法师刘海柱，…",
+      "url": "https://watch.tvcn.org/shorts/detail/7714194373080009752/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7714194373080009752"
+      ]
+    },
+    {
+      "title": "自掏腰包，修整空地办车场 · 短剧详情",
+      "summary": "徐晓莉自掏二十万修整自家空地做停车场，每月仅收五十元维护费，解决小区车位紧张的难题。新住户小林求来车位后，反倒举报她无证经营，致使徐晓莉被罚六千元。徐晓莉依规整改，焊死围栏封停场地。失去车位的邻居叫苦不迭，王彪又锯开围…",
+      "url": "https://watch.tvcn.org/shorts/detail/7714261511379618840/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7714261511379618840"
+      ]
+    },
+    {
+      "title": "幽冥渡 · 短剧详情",
+      "summary": "失业青年林澈路过一座旧庙，留下一个苹果，顺手擦净了两尊蒙尘的塑像。当晚，谢必安和范无咎一同入梦，问他有何心愿。林澈正愁找不到工作，两人竟真给了他一份往来两界的差事。回乡帮堂妹脱困后，林澈在县城开起了解厄轩。开张当天，一…",
+      "url": "https://watch.tvcn.org/shorts/detail/7714334117793369112/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7714334117793369112"
+      ]
+    },
+    {
+      "title": "南初向晴 · 短剧详情",
+      "summary": "一场车祸，她在手术室生死一线，他护着白月光离开医院。南初终于醒悟，今夜，爱他到此为止，辞职，离婚，科研天才Aro重回科研界！傅庭深依旧不在乎，“博取我关注的小手段罢了，她还怀着我的孩子”，直到他知道孩子流产，曾经高高在…",
+      "url": "https://watch.tvcn.org/shorts/detail/7714343577165253657/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7714343577165253657"
+      ]
+    },
+    {
+      "title": "与君朝朝赴明月 · 短剧详情",
+      "summary": "乔韫在幼时摔坏了脑袋，后来被继妹抢了与太子的婚约，而她代嫁到了祁王府。都说祁王快要死，身边绝不久留活人。祁王也早知有人借大婚之际，往他身边安插奸细。所有人都以为，乔韫嫁给祁王的结果，不是被他折磨死，就是守寡一生。可是乔…",
+      "url": "https://watch.tvcn.org/shorts/detail/7714345386122431512/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7714345386122431512"
+      ]
+    },
+    {
+      "title": "擦干眼泪，我们陪乐乐慢慢长大 · 短剧详情",
+      "summary": "苏桐婚礼当天警察突至，记恨多年的姐姐车祸离世，留下年幼的乐乐。擦干眼泪后，一家人决定陪孩子慢慢长大。",
+      "url": "https://watch.tvcn.org/shorts/detail/7714355432025754648/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7714355432025754648"
+      ]
+    },
+    {
+      "title": "三十二块钱，养出个女状元 · 短剧详情",
+      "summary": "十二岁的李小雨无依无靠，家族亲戚全都将她拒之门外，只有被所有人嫌弃的四叔张强站了出来，将她领回了家。他兜里只剩三十二块，面对生活艰辛与旁人冷眼，干脆卖了摩托供她念书。未婚妻王静也拿出了攒下的婚纱钱，全力托举李小雨。两个…",
+      "url": "https://watch.tvcn.org/shorts/detail/7714542672223947801/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7714542672223947801"
+      ]
+    },
+    {
+      "title": "惊悚游戏：我只是身家有点厚·2 · 短剧详情",
+      "summary": "踏入猛诡市，诡异世界的考验正式开启！苏辰现身诡市拍卖会，凭胆识与谋略在多方交锋中步步筹谋。他化解危机，结识诡王红阎，理顺各方势力，在险地站稳脚跟。现世异变降临，无数入局者困于秘境，依循规则艰难求生。苏辰另寻出路，以智谋…",
+      "url": "https://watch.tvcn.org/shorts/detail/7714630826830351422/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7714630826830351422"
+      ]
+    },
+    {
+      "title": "大唐皇外甥 · 短剧详情",
+      "summary": "现代小伙周易，一觉睡醒发现自己在贞观七年的含章殿，然后被李世民盘问了半天，盘问中他发现自己可以回到现代。他跑回现代后，揣上手机、蹬着自行车跑回大唐，当面解释了为什么在含章殿以及自己的身世。长孙皇后听说周易是孤儿，就认他…",
+      "url": "https://watch.tvcn.org/shorts/detail/7714661157558045720/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7714661157558045720"
+      ]
+    },
+    {
+      "title": "一年两箱油，你上什么高速啊 · 短剧详情",
+      "summary": "高速公路上，苏晴（反派）为借阴凉，长时间与大车并排行驶。司机李军主动减速让行，后车的陈实和张猛也出声提醒，苏晴却始终觉得，自己开得慢一点，后面的人等一等也无妨。直到驶入弯道，红车偏离车道，李军紧急避让，才避免了碰撞。交…",
+      "url": "https://watch.tvcn.org/shorts/detail/7714722959281114136/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7714722959281114136"
+      ]
+    },
+    {
+      "title": "七零漂亮小媳妇不追了 · 短剧详情",
+      "summary": "七十年代末的家属大院，人人喊沈知意一声小媳妇。她追了陆峥十年，送汤、补衣、替他挡闲话，只当那门娃娃亲迟早要成。直到一个早春上午，她端着热汤站在陆家门外，听见门里那人说我不认这门亲。汤还烫手，她把手收了回来。大院还是那个…",
+      "url": "https://watch.tvcn.org/shorts/detail/7714901876327599128/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7714901876327599128"
+      ]
+    },
+    {
+      "title": "我不吃你们那套 · 短剧详情",
+      "summary": "流落在东北农村的唐贺，被唐家找回认亲。他隐瞒自己的真实身份回到唐家，见识到骗子的算计、亲戚的势利，还遭遇未婚妻的当众退婚，历经重重风波，他考验出血缘家人的真心，当众揭开身份，惩治作恶对手。风波落定，他化解危机，兼顾生身…",
+      "url": "https://watch.tvcn.org/shorts/detail/7714941179023871038/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7714941179023871038"
+      ]
+    },
+    {
+      "title": "小也也要 · 短剧详情",
+      "summary": "年轻耳鼻喉科医生许馥意外重逢昔日邻家弟弟、国际赛车手陈闻也。赛车场事故后，陈闻也听力严重受损，暂别赛道，并借机住进许馥家中。朝夕相处间，年下直球的陈闻也逐渐打破许馥对亲密关系的防备，两人感情升温。面对听力障碍、职业危机…",
+      "url": "https://watch.tvcn.org/shorts/detail/7715003027941248025/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7715003027941248025"
+      ]
+    },
+    {
+      "title": "陆小姐高调离职，全公司都慌了 · 短剧详情",
+      "summary": "公司第一功臣，却被空降副总为难？面对领导打压，职场羞辱，女性歧视，作为资金总监的陆晚宁掀桌不干了！公司卸磨杀驴，她选择高调反击！而在她果断离场后，公司面对银行催账和风控系统暴雷，这才慌了！陆晚宁冷静收集证据，工作留痕，…",
+      "url": "https://watch.tvcn.org/shorts/detail/7715039361833634878/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7715039361833634878"
+      ]
+    },
+    {
+      "title": "十年藏锋，一朝天下 · 短剧详情",
+      "summary": "大靖七皇子萧景珩十岁丧母，“落水痴傻”被弃冷宫，人前啃鸡腿、学狗叫，任太子和满朝文武取笑，一装就是十年。一道赐婚圣旨，把镇北将军之女苏清鸢嫁给了这个“傻子”；洞房夜她拿刀抵住他的喉咙，他却清清醒醒地说三个月内，有人要在…",
+      "url": "https://watch.tvcn.org/shorts/detail/7715133848593386521/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7715133848593386521"
+      ]
+    },
+    {
+      "title": "天道余途：苍途问道6 · 短剧详情",
+      "summary": "天道倾颓，凡村少年余羡踏上仙途，在郑成王传承试炼中悟得风火山林字诀，与华元都并肩破局。遭同门设局坏去完美金丹机缘后，他重创仇敌、离宗远走，又为岳平峰寻得伪丹重凝之法。尚德秘境中，他连闯八关拜入逍遥仙宗，远赴中州磨炼丹、…",
+      "url": "https://watch.tvcn.org/shorts/detail/7715335778825423896/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7715335778825423896"
+      ]
+    },
+    {
+      "title": "大乾毒士，千古第三阳谋！十 二 · 短剧详情",
+      "summary": "大乾毒士，千古第三阳谋！第十二季，高阳辞官归隐平安庄，本想远离朝堂纷争，却不料燕、楚、齐三国联手设下毒计，以倾国代价重金邀他出仕，当众羞辱武曌与大乾，匈奴也趁机犯边挑衅。王骁赴庄传信，高阳震怒，当即定下连环毒计，借王骁…",
+      "url": "https://watch.tvcn.org/shorts/detail/7715750212689480728/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7715750212689480728"
+      ]
+    },
+    {
+      "title": "变废为宝，我的能力是清洗万物 · 短剧详情",
+      "summary": "上一次，林峰因轻信合伙人，倾尽家财、一败涂地。重来一次，他从东岗村废品站起步，凭借精湛的清洗本领，让被水泡、被尘封、被遗弃的旧物重焕光彩。从旧鞋旧包到家电、汽车，他不断拓展生意，结识伙伴，打造自己的事业。面对昔日仇人的…",
+      "url": "https://watch.tvcn.org/shorts/detail/7715787143934643262/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7715787143934643262"
+      ]
+    },
+    {
+      "title": "春山有信，旧人不侯 · 短剧详情",
+      "summary": "姜予眠在丈夫傅时越递来离婚协议那天，没有哭闹，平静签字。她卖掉学区房、转出工作室股份，一步步把自己的生活重新安排妥当。傅时越以为她仍会忍让，却不知她已看清这场离婚背后的算计，准备把房子、钱和体面都握回自己手里。",
+      "url": "https://watch.tvcn.org/shorts/detail/7715848793123458073/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7715848793123458073"
+      ]
+    },
+    {
+      "title": "闪婚老公动了心 · 短剧详情",
+      "summary": "为让病中的爷爷安心，外科医生唐君瑶与季翰诚走入婚姻。性格迥异的两人起初约定三个月后各自选择，却在朝夕相处中逐渐读懂彼此。面对家庭变故与生活考验，唐君瑶始终坚守医者初心，认真工作、独立生活，勇敢维护自己的合法权益。季翰诚…",
+      "url": "https://watch.tvcn.org/shorts/detail/7716027118269778969/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7716027118269778969"
+      ]
+    },
+    {
+      "title": "满院亲戚全是上古大妖第九季 · 短剧详情",
+      "summary": "省城南锣鼓巷五进别院聚居一众上古精怪。胡小凤抓住商机开办制衣坊，瞄准外宾招待会，想靠凤凰、孔雀灵羽织就高定礼服赚取外汇。另一边境外势力开出巨额悬赏，派遣毒寡妇、黑蝎、蛇王三名潜入省城，妄图抓捕混血妖幼崽。他们放出毒虫夜…",
+      "url": "https://watch.tvcn.org/shorts/detail/7716102616635149374/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7716102616635149374"
+      ]
+    },
+    {
+      "title": "小满下乡之顽郎亦不负流年第六季 · 短剧详情",
+      "summary": "上世纪八十年代初，马家、郑家两家人的故事缓缓铺开。郑小霞怀了二胎，婆婆苏静兰理解她的牵挂；大姐郑大霞在京市打拼，克服难题开起包子铺。马小满的太奶奶田桂兰进山求平安时被困深山，马小满瞒着待产的妻子，带着能感知山林的碗碗，…",
+      "url": "https://watch.tvcn.org/shorts/detail/7716397252754820158/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7716397252754820158"
+      ]
+    },
+    {
+      "title": "从零开始的BOSS生活第二季 · 短剧详情",
+      "summary": "无cp；前导演予初因为一场阴谋身败名裂，再无执导机会。将死之际，她主动进入无限流世界，靠着看30秒广告原地复活的天赋，硬生生莽穿了整个玩家界。可这一次，她玩脱了，跟四星副本BOSS大战后，再睁眼，她成了BOSS。没有系…",
+      "url": "https://watch.tvcn.org/shorts/detail/7716492726895660094/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7716492726895660094"
+      ]
+    },
+    {
+      "title": "七零小媳妇，婆家撑腰步步高 · 短剧详情",
+      "summary": "农村女孩杨巧，为了受尽欺辱的家人不再受欺负，主动嫁给断了双腿的英雄周文辉。本以为是一场各取所需的婚姻，没想到，幸运的是从杨巧进门的第一天就被明事理的公婆当成了心尖宠，还处处替她家人撑腰。看在公婆的面子上，杨巧本想着跟无…",
+      "url": "https://watch.tvcn.org/shorts/detail/7716492785905306686/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7716492785905306686"
+      ]
+    },
+    {
+      "title": "林玉娘传：携公婆出族致富 · 短剧详情",
+      "summary": "夫君战死，林玉娘独自养育孩子，撑起一个家，当被传战死五年的丈夫裴元骏携新妇归来时，公婆明辨是非，坚定地站在她身边，甚至不惜自请出族，于是林玉娘带公婆迁居县城，靠着双手经商，一家人彼此扶持，守住良心与亲情。",
+      "url": "https://watch.tvcn.org/shorts/detail/7716508242787978264/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7716508242787978264"
+      ]
+    },
+    {
+      "title": "魔神人生：弃子问天第五季 · 短剧详情",
+      "summary": "下界奇才叶秋于白鹿书院诗会俘获搅局的华光圣殿长老，更悟出至高儒道，集儒佛魔三力。恰逢琅琊洞天天门开启、不死神木现世，天下天骄齐聚试炼。他凭八荒斩龙阵与红莲业火鏖战不死不灭的魔吼族群，又遭华惊羽偷袭，死战后卷入无尽魔域。…",
+      "url": "https://watch.tvcn.org/shorts/detail/7716780478744759358/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7716780478744759358"
+      ]
+    },
+    {
+      "title": "炮灰女配被团宠后惊艳年代文4 · 短剧详情",
+      "summary": "苏婉婉带着空间灵泉。她嘴甜手巧，会修电器、画图纸、做香水，飞行基地的学员都叫她苏教授。本季她替三个孩子认回亲爹，把登门找事的一家一家顶回去；靠画图纸挣下装修钱，把两家院子一点点收拾出来。他生日那天她领了证，进门叫了爸妈…",
+      "url": "https://watch.tvcn.org/shorts/detail/7716845865192672318/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7716845865192672318"
+      ]
+    },
+    {
+      "title": "异域新序第二季 · 短剧详情",
+      "summary": "在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥用力量，打破了普通人的平静生活。苏休本想与妹妹相依为命，却因一场突如其来的冲突失去至亲。为查明悲剧背后的真相，他开始探索自身隐藏…（detail 7717114600717569048）",
+      "url": "https://watch.tvcn.org/shorts/detail/7717114600717569048/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7717114600717569048"
+      ]
+    },
+    {
+      "title": "聚宝仙盆之杂灵根才是真BOSS第十八季 · 短剧详情",
+      "summary": "杂灵根弟子贺平生，凭一只聚宝盆从凡尘修到神界，买神舟遭城主府“无现货”刁难，花双倍价购得船号，却被强占船位、当众挑衅。贺平生怒砸小船，擂台上以九阴神蝶吞尽对方神念。第七辅神随即隔离虚空索要神蝶，贺平生被迫交换混天果、九…",
+      "url": "https://watch.tvcn.org/shorts/detail/7717144511784176702/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7717144511784176702"
+      ]
+    },
+    {
+      "title": "嫁沉睡秦王，嫡小姐整顿侯府 · 短剧详情",
+      "summary": "侯府嫡女陆笙笙遭未婚夫背叛，不愿委身为妾，主动放弃婚约，借机嫁入王府并整顿侯府。",
+      "url": "https://watch.tvcn.org/shorts/detail/7717145787175554072/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7717145787175554072"
+      ]
+    },
+    {
+      "title": "后妈养出来的省状元 · 短剧详情",
+      "summary": "方余五岁时父母分开，跟着父亲生活；后妈张秀梅把他当亲生孩子疼爱，一路供他读书，最终养出个省状元。",
+      "url": "https://watch.tvcn.org/shorts/detail/7717169493528562750/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7717169493528562750"
+      ]
+    },
+    {
+      "title": "减肥系男神，减一斤一份惊喜第四季 · 短剧详情",
+      "summary": "大一报到，胖胖的李航饱受异样眼光，直接地狱开局！“叮！减肥震惊系统绑定成功！每减一斤，解锁惊喜！”李航咬着牙迈开脚管住嘴，一点点蜕变。和室友徐浩东、石晓、乔川，四个年轻人凑在一起，完成航天生物的创立，但追梦不停，热血故…",
+      "url": "https://watch.tvcn.org/shorts/detail/7717175195319929918/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7717175195319929918"
+      ]
+    },
+    {
+      "title": "走了二十年，我翻过那座山 · 短剧详情",
+      "summary": "林昭在夜色里关上了那扇门，把十八岁的马小军留在了身后。她翻过山，搭上货车，口袋里只有两百块，和一张写着“马林氏”的户口页。省城的早餐摊上，高红霞递来一碗热粥；冯姐看着她，像看着从前的自己。可山里的影子追得比想象中快——…",
+      "url": "https://watch.tvcn.org/shorts/detail/7717219491817475096/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7717219491817475096"
+      ]
+    },
+    {
+      "title": "觉醒伪神：神明弃我我自为神10 · 短剧详情",
+      "summary": "龙目城一役，少年陈昊宇以半神之躯越级阵斩七印剑主，名震夏国。他携神血欲复活亲友，却惊闻故人魂魄被神堂扣押；神狱战争机器火力四圣奉命追杀，反被他收服。为夺阴海黑印、救回同伴，陈昊宇率特殊系群雄闯入千渊海秘境，与神堂、联邦…",
+      "url": "https://watch.tvcn.org/shorts/detail/7717656028162051134/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7717656028162051134"
+      ]
+    },
+    {
+      "title": "公路求生榜一第四季 · 短剧详情",
+      "summary": "独孤求败意外收到龙族少主的订婚请帖后，又接下保释狸猫的任务，闯入死亡率惊人的S级副本活体夜市，灵体怪的追杀，身份反转，多变规则接踵而至，就在所有人绝望之迹，s级副本的超强boss睁开眼睛，俯瞰着整个副本，一百多年了，让…",
+      "url": "https://watch.tvcn.org/shorts/detail/7717682679008742424/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7717682679008742424"
+      ]
+    },
+    {
+      "title": "天物觉醒：我能刻印一切魔法 · 短剧详情",
+      "summary": "在人人觉醒本命天赋的奇幻世界，少年尽飞尘觉醒罕见的高阶天赋，自此备受各方关注。他进入顶尖书院求学，结识一众同辈天骄，在历练竞赛与秘境探索中磨砺自我。面对潜藏的危机与多方博弈，少年坚守本心，和伙伴并肩前行，在一次次考验中…",
+      "url": "https://watch.tvcn.org/shorts/detail/7717711678774709310/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7717711678774709310"
+      ]
+    },
+    {
+      "title": "末世度假酒店第三季 · 短剧详情",
+      "summary": "灾害发生后的第三年，夏言在受创的城市里经营一家避难旅店，提供食宿与饮水，却连续两年少有来客。直到冯贝为躲避作乱的暴徒，狼狈地来到门前，用一块稀有物资换取了旅店里的热饭。随后她的同伴也赶来，众人发现，暴徒始终徘徊在旅店门…",
+      "url": "https://watch.tvcn.org/shorts/detail/7718287829192690750/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7718287829192690750"
+      ]
+    },
+    {
+      "title": "根本没有这种副本第四季 · 短剧详情",
+      "summary": "诡异游戏降临蓝星，传统怪谈被各国研究透了，设计师也已经枯竭，上亿人的产粮区危在旦夕。就在此时，林夜被随机抽中，成了大夏国最后的设计师。他放弃被用烂的老套路，反手搬出一套更狠的中式诡异，把外国玩家吓得不轻，也让濒临绝境的…",
+      "url": "https://watch.tvcn.org/shorts/detail/7718297401026432062/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7718297401026432062"
+      ]
+    },
+    {
+      "title": "五零崽崽：我真是一颗好蛋第6季 · 短剧详情",
+      "summary": "顾家有个小闺女丫蛋，人小嘴甜、心眼透亮；奶奶王春花说话办事干脆利落，是村里出了名的热心人。哥哥毛蛋爱读书、肯用功，妹妹跟着学，也成了个机灵懂事的小帮手。一家人勤勤恳恳过日子，得空就带着村里的小伙伴一起认字、算数、上山认…",
+      "url": "https://watch.tvcn.org/shorts/detail/7718390600701070398/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7718390600701070398"
+      ]
+    },
+    {
+      "title": "八零小媳妇，我靠破烂发家致富 · 短剧详情",
+      "summary": "苏晚禾意外来到八十年代，成了山村苏家木讷的姑娘。娘家盘算着拿她换取好处，将她安排给靠收废品为生的霍野。全村人都不看好这桩婚事，等着看她们的笑话。而苏晚禾清醒果敢，从容应对。她陪着霍野打理废品，钻研修理旧物件，凭本事踏实…",
+      "url": "https://watch.tvcn.org/shorts/detail/7719033944179493950/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "detail",
+        "7719033944179493950"
+      ]
+    },
+    {
+      "title": "热播短剧推荐",
+      "summary": "按奇幻脑洞、玄幻仙侠、古装权谋、情感恋爱等 10 类整理 80 部热播短剧，直达官方来源观看。",
+      "url": "https://watch.tvcn.org/shorts/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts"
+      ]
+    },
+    {
+      "title": "短剧观看、巡检与版权方法 · 看视频",
+      "summary": "看视频站短剧条目的官方观看核对步骤、数据快照口径、链接巡检规则与版权边界。",
+      "url": "https://watch.tvcn.org/shorts/method/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "shorts",
+        "method"
+      ]
+    }
+  ]
+}

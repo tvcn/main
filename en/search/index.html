@@ -10,7 +10,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
-<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="manifest" href="../../en/manifest.webmanifest">
 <link rel="canonical" href="https://tvcn.org/en/search/">
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="website">
@@ -20,8 +20,8 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Search all of TVCN","description":"Search TVCN across Learn Video, Watch live & short dramas, AI Video, Image History and free Resources.","url":"https://tvcn.org/en/search/","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"TVCN","url":"https://tvcn.org/"}}</script>
-<link rel="stylesheet" href="../../assets/tokens.css">
-<link rel="stylesheet" href="../../assets/v5.css">
+<link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../assets/v5.css?v=cb1b5cbb">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 </head>
@@ -47,7 +47,7 @@
   <p class="v5-eyebrow">SITE SEARCH · SEARCH</p>
   <h1>Search all of TVCN</h1>
   <p class="v5-hero-deck">Search across Learn Video (Chinese + English), AI Video, Image History, Watch English live TV &amp; international short dramas and Free Resources — <b>2548</b> entries. Filter by site; press <kbd>/</kbd> to jump into the search box.</p>
-  <form class="v5-search-box" action="./" method="get" role="search">
+  <form class="v5-search-box" action="./" method="get" role="search" data-search-form>
     <input type="search" name="q" id="q" data-v5-page-search placeholder="Search: dialogue / color / fantasy / NASA / fonts / first film…" aria-label="Search TVCN" autocomplete="off" autofocus>
     <button class="v5-btn v5-btn-primary" type="submit">Search</button>
   </form>
@@ -84,6 +84,10 @@
     </ul></div>
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/glossary/">Glossary</a></li>
+      <li><a href="https://tvcn.org/en/topics/">Topics</a></li>
+      <li><a href="https://tvcn.org/en/recent/">Recent updates</a></li>
+      <li><a href="https://tvcn.org/en/articles/">All articles</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
       <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
       <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
@@ -101,89 +105,12 @@
   </div>
   <div class="v5-footer-note">
     <span>Content & catalogs CC BY-SA 4.0 (five open content repos) · site code MIT · live & drama links point to official sources</span>
-    <span>Updated 2026-12-17 · TVCN V5</span>
+    <span>Updated 2026-12-28 · TVCN V5</span>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab is-active" href="https://tvcn.org/en/" aria-current="page" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab" href="https://ai.tvcn.org/en/" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
-<script src="../../assets/v5.js" defer></script>
-<script>
-(function(){
-  var input=document.getElementById('q');var results=document.getElementById('results');var status=document.getElementById('search-status');
-  var moreWrap=document.getElementById('more-wrap');var moreBtn=document.getElementById('more-btn');
-  var siteBtns=[].slice.call(document.querySelectorAll('[data-site-filter]'));
-  var state={q:'',site:'all',page:1,size:24};var index=null;var loading=false;
-  var SITE_EN={main:'TVCN',learn:'Learn',watch:'Watch',ai:'AI Video',his:'History',res:'Resources'};
-  var TYPE_EN={article:'Article',path:'Learning path',template:'Template',tool:'Tool',case:'Case study',playbook:'Playbook',history:'History',literacy:'Literacy',calculator:'Calculator',ai:'AI page',live:'Live entry',short:'Short drama',resource:'Resource',topic:'Cross-site topic'};
-  var SITE_CLASS={main:'v5-tag-yellow',learn:'v5-tag-yellow',watch:'v5-tag',ai:'v5-tag-grape',his:'v5-tag-mint',res:'v5-tag-mint'};
-  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  var SYN=[
-    {k:['local ai','local-ai','local deployment','local model','local models','local video','ollama','comfyui','wan','quantiz'],e:['local','studio','pipeline','workflow','ollama','comfyui','wan','quantization','model','route','path']},
-    {k:['asset pack','asset packs','32-second','32 second','32s','attribute','attribution','credit'],e:['asset','pack','packs','guide','guides','attribution','credits','32','short','story','music','sfx']},
-    {k:['short drama','short dramas','micro drama','microdrama','micro-drama','short-drama','vertical drama'],e:['short','drama','dramas','microdrama','guide','guides','charts','genre','vertical']},
-    {k:['asset pack','asset packs','asset list','shot list'],e:['asset','pack','packs','guide','guides','attribution','credits','short','story','music','sfx']},
-    {k:['talking head','talking-head','interview','piece to camera'],e:['talking','head','interview','sound','consent','dialogue']},
-    {k:['color grading','color','lut','cinematic'],e:['color','grading','lut','node','delivery']},
-    {k:['wedding','wedding film','wedding video'],e:['wedding','highlight','ceremony','crew','consent']},
-    {k:['documentary','mini doc','micro documentary'],e:['documentary','doc','ethics','interview','pitch']},
-    {k:['brand film','brand video','product ad','advertising'],e:['brand','film','product','ad','claim','proof','font']},
-    {k:['travel vlog','travel','vlog'],e:['travel','vlog','structure','shot','pack']},
-    {k:['course video','explainer','knowledge video'],e:['course','lesson','explainer','subtitle','animation']},
-    {k:['live tv','live','news live','sports live'],e:['live','official','news','time','zone','schedule','guide']},
-    {k:['free assets','commercial use','licence','license'],e:['asset','assets','license','licence','commercial','cc0','cc','attribution','level']},
-    {k:['first film','beginner','short film'],e:['film','path','first','beginner','template','checklist']}
-  ];
-  function synExpand(q){var qn=String(q).replace(/\s+/g,' ');var out=[];for(var i=0;i<SYN.length;i++){var g=SYN[i];var hit=false;for(var j=0;j<g.k.length;j++){if(qn.indexOf(g.k[j])!==-1){hit=true;break;}}if(hit)out=out.concat(g.e);}return out;}
-  function synHits(hay,extra){var c=0;if(!extra)return 0;for(var i=0;i<extra.length;i++){if(hay.indexOf(extra[i])!==-1)c++;}return c;}
-  function load(cb){if(index){cb();return;}if(loading)return;loading=true;fetch('../../search-index-v5.json').then(function(r){return r.json()}).then(function(d){index=d;loading=false;status.textContent='Loaded '+d.total+' searchable entries.';cb();}).catch(function(){loading=false;status.textContent='Could not load the index. Please refresh.';});}
-  function score(it,tokens,q,extra){
-    var hay=(it.title+' '+it.summary+' '+(SITE_EN[it.site]||it.siteName)+' '+(TYPE_EN[it.type]||it.typeName)+' '+(it.tags||[]).join(' ')).toLowerCase();
-    var rawSq=1;for(var i=0;i<tokens.length;i++){if(hay.indexOf(tokens[i])===-1){rawSq=-1;break;}}
-    var sh=synHits(hay,extra);
-    if(rawSq<0){
-      if(extra&&extra.length&&sh>=2)return sh*2;
-      return -1;
-    }
-    var s=rawSq;var t=it.title.toLowerCase();
-    if(q&&t===q)s+=40;else if(q&&t.indexOf(q)===0)s+=18;else if(q&&t.indexOf(q)!==-1)s+=10;
-    for(var j=0;j<tokens.length;j++){if(t.indexOf(tokens[j])!==-1)s+=4;}
-    s+=sh*3;
-    if(it.type==='path'||it.type==='ai'||it.type==='resource'||it.type==='short'||it.type==='live')s+=2;
-    if(it.lang==='en')s+=2;
-    return s;
-  }
-  function matched(){
-    if(!index)return [];
-    var q=state.q.trim().toLowerCase();var tokens=q?q.split(/\s+/).filter(Boolean):[];
-    var extra=tokens.length?synExpand(q):[];
-    var list=[];
-    for(var i=0;i<index.items.length;i++){
-      var it=index.items[i];
-      if(state.site!=='all'&&it.site!==state.site)continue;
-      if(!tokens.length){list.push({it:it,s:1,order:i});continue;}
-      var sc=score(it,tokens,q,extra);if(sc>=0)list.push({it:it,s:sc,order:i});
-    }
-    if(tokens.length)list.sort(function(a,b){return b.s-a.s||a.order-b.order;});
-    else list.sort(function(a,b){var w={path:0,ai:1,resource:2,short:3,live:4};var wa=(a.it.lang==='zh'?10:0)+(w[a.it.type]!==undefined?w[a.it.type]:5);var wb=(b.it.lang==='zh'?10:0)+(w[b.it.type]!==undefined?w[b.it.type]:5);return wa-wb||a.order-b.order;});
-    return list;
-  }
-  function render(){
-    var list=matched();var total=list.length;var end=state.page*state.size;var slice=list.slice(0,end);
-    if(!state.q.trim()&&state.site==='all'&&!list.length){results.innerHTML='<p class="v5-note">No index data yet.</p>';return;}
-    if(!slice.length){
-      results.innerHTML='<div class="v5-note"><strong>No matches found.</strong> Try a shorter keyword or switch the site filter above.</div>';
-      status.textContent='0 results';moreWrap.hidden=true;return;
-    }
-    results.innerHTML=slice.map(function(x){var it=x.it;return '<a class="v5-search-result" href="'+esc(it.url)+'"><h3>'+esc(it.title)+'</h3><p>'+esc(it.summary)+'</p><div class="v5-res-meta"><span class="v5-tag '+ (SITE_CLASS[it.site]||'') +'">'+esc(SITE_EN[it.site]||it.siteName)+'</span><span class="v5-tag">'+esc(TYPE_EN[it.type]||it.typeName)+'</span>'+(it.lang==='en'?'<span class="v5-tag v5-tag-blue">EN</span>':'<span class="v5-tag">ZH</span>')+'</div></a>';}).join('');
-    status.textContent=state.q.trim()?('Found '+total+' results; showing '+slice.length+'.'):('Editor picks: '+total+' entries; showing '+slice.length+'.');
-    moreWrap.hidden=slice.length>=total;
-  }
-  function applyFromInput(){state.q=input.value||'';state.page=1;render();}
-  if(input){input.addEventListener('input',function(){clearTimeout(applyFromInput._t);applyFromInput._t=setTimeout(applyFromInput,110);});}
-  siteBtns.forEach(function(b){b.addEventListener('click',function(){state.site=b.getAttribute('data-site-filter');state.page=1;siteBtns.forEach(function(x){var on=x===b;x.classList.toggle('is-active',on);x.setAttribute('aria-pressed',on?'true':'false');});render();});});
-  if(moreBtn)moreBtn.addEventListener('click',function(){state.page++;render();});
-  var params=new URLSearchParams(location.search);if(params.get('q')){input.value=params.get('q');state.q=params.get('q');}
-  load(function(){render();});
-})();
-</script>
+<script src="../../assets/v5.js?v=e59b7b65" defer></script>
+<script>window.TVCN_SEARCH={"lang":"en","dataBase":"../data/","siteNames":{"main":"TVCN","learn":"Learn Video","watch":"Watch","ai":"AI Video","his":"Image History","res":"Resources"},"typeNames":{"article":"Article","path":"Learning path","template":"Template","tool":"Tool","case":"Case study","playbook":"Playbook","history":"History","literacy":"Literacy","calculator":"Calculator","topic":"Cross-site topic","ai":"AI page","live":"Live entry","short":"Short drama","resource":"Resource","page":"Page"},"siteClass":{"main":"v5-tag-yellow","learn":"v5-tag-yellow","watch":"v5-tag","ai":"v5-tag-grape","his":"v5-tag-mint","res":"v5-tag-mint"},"syn":[{"k":["local ai","local-ai","local deployment","local model","local models","local video","ollama","comfyui","wan","quantiz"],"e":["local","studio","pipeline","workflow","ollama","comfyui","wan","quantization","model","route","path"]},{"k":["asset pack","asset packs","32-second","32 second","32s","attribute","attribution","credit"],"e":["asset","pack","packs","guide","guides","attribution","credits","32","short","story","music","sfx"]},{"k":["short drama","short dramas","micro drama","microdrama","micro-drama","short-drama","vertical drama"],"e":["short","drama","dramas","microdrama","guide","guides","charts","genre","vertical"]},{"k":["talking head","talking-head","interview","piece to camera"],"e":["talking","head","interview","sound","consent","dialogue"]},{"k":["color grading","color","lut","cinematic"],"e":["color","grading","lut","node","delivery"]},{"k":["wedding","wedding film","wedding video"],"e":["wedding","highlight","ceremony","crew","consent"]},{"k":["documentary","mini doc","micro documentary"],"e":["documentary","doc","ethics","interview","pitch"]},{"k":["brand film","brand video","product ad","advertising"],"e":["brand","film","product","ad","claim","proof","font"]},{"k":["travel vlog","travel","vlog"],"e":["travel","vlog","structure","shot","pack"]},{"k":["course video","explainer","knowledge video"],"e":["course","lesson","explainer","subtitle","animation"]},{"k":["live tv","live","news live","sports live"],"e":["live","official","news","time","zone","schedule","guide"]},{"k":["free assets","commercial use","licence","license"],"e":["asset","assets","license","licence","commercial","cc0","cc","attribution","level"]},{"k":["first film","beginner","short film"],"e":["film","path","first","beginner","template","checklist"]}],"labels":{"loading":"Loading the language shard…","picks":"Editor picks ({n}); type a keyword to search.","found":"Found {total} results; showing {shown}.","zero":"No matches for “{q}”.","noResultsTitle":"No matches found.","noResultsHint":"Try a shorter keyword or switch the site filter above, or pick a suggestion below.","suggestions":["local AI film","short drama","color grading","asset pack","live TV","talking head"],"emptyIndex":"No index data yet.","errorTitle":"Could not load the search index.","errorHint":"Refresh the page or check your connection.","retry":"Try again","more":"Load {n} more"}};</script>
+<script src="../../assets/search-client.js?v=03756a8b" defer></script>
 </body>
 </html>

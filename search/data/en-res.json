@@ -1,0 +1,2594 @@
+{
+  "generatedAt": "2026-12-28",
+  "lang": "en",
+  "site": "res",
+  "total": 162,
+  "items": [
+    {
+      "title": "Asset Credit Generator: description, end titles, on-screen",
+      "summary": "Pick a source and generate three credit versions for descriptions, end titles and on-screen use, with A/B/C/D licence hints.",
+      "url": "https://res.tvcn.org/en/attribution/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "attribution"
+      ]
+    },
+    {
+      "title": "AI-generated assets licence guide: can you use the output commercially? · Free commercial-use sourcing guide",
+      "summary": "Before using AI to generate pictures, voice or music, separate three things: the tool's terms, the rights in your input…",
+      "url": "https://res.tvcn.org/en/guides/ai-generated-assets/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "ai-generated-assets"
+      ]
+    },
+    {
+      "title": "60-second campus PSA pack · Free commercial-use sourcing guide",
+      "summary": "A 60-second campus PSA: live footage, captions, free fonts and music, with a checklist for filming minors and audio lic…",
+      "url": "https://res.tvcn.org/en/guides/campus-psa-60s/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "campus-psa-60s"
+      ]
+    },
+    {
+      "title": "Creative Commons licences and how to write credit · Free commercial-use sourcing guide",
+      "summary": "BY, BY-SA and CC0 compared; how share-alike affects finished video, how to mark changes and where to place credit on ea…",
+      "url": "https://res.tvcn.org/en/guides/cc-attribution-guide/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "cc-attribution-guide"
+      ]
+    },
+    {
+      "title": "90-second event recap pack · Free commercial-use sourcing guide",
+      "summary": "A 90-second event recap: multi-camera coverage, music beats, ambience and lower thirds, focusing on music licensing and…",
+      "url": "https://res.tvcn.org/en/guides/event-recap-90s/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "event-recap-90s"
+      ]
+    },
+    {
+      "title": "45-second explainer asset pack · Free commercial-use sourcing guide",
+      "summary": "A 45-second explainer or principle demo: public-domain footage, open-access images, 3D models, unobtrusive backing musi…",
+      "url": "https://res.tvcn.org/en/guides/explainer-45s/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "explainer-45s"
+      ]
+    },
+    {
+      "title": "How to check font licences for commercial use · Free commercial-use sourcing guide",
+      "summary": "Free download does not mean commercial use: separate personal, company, embedding, video-cover and print uses, with lic…",
+      "url": "https://res.tvcn.org/en/guides/font-license-guide/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "font-license-guide"
+      ]
+    },
+    {
+      "title": "Packs & Guides: source assets by video format",
+      "summary": "10 packs by finished format plus 6 licence and credit guides, with a credit generator.",
+      "url": "https://res.tvcn.org/en/guides/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides"
+      ]
+    },
+    {
+      "title": "8-minute micro-documentary pack · Free commercial-use sourcing guide",
+      "summary": "An 8-minute micro-documentary: interview, environment B-roll, archival footage and stills organised around verifiable s…",
+      "url": "https://res.tvcn.org/en/guides/micro-doc-8min/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "micro-doc-8min"
+      ]
+    },
+    {
+      "title": "Music licensing, Content ID and platform appeals · Free commercial-use sourcing guide",
+      "summary": "Royalty-free, CC and platform libraries compared; how Content ID matches videos, why claims happen and how to document …",
+      "url": "https://res.tvcn.org/en/guides/music-content-id-guide/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "music-content-id-guide"
+      ]
+    },
+    {
+      "title": "90-second news explainer pack · Free commercial-use sourcing guide",
+      "summary": "A 90-second news explainer: maps, charts, archival visuals, captions and voice-over, stressing source checks and archiv…",
+      "url": "https://res.tvcn.org/en/guides/news-explainer-90s/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "news-explainer-90s"
+      ]
+    },
+    {
+      "title": "20-second product ad asset pack · Free commercial-use sourcing guide",
+      "summary": "A 20-second product spot for social feeds: product shots, lifestyle B-roll, upbeat music, clean UI sounds, commercial f…",
+      "url": "https://res.tvcn.org/en/guides/product-20s/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "product-20s"
+      ]
+    },
+    {
+      "title": "How to confirm public-domain assets · Free commercial-use sourcing guide",
+      "summary": "How to judge whether a work is in the public domain by author, publication year, country, version and scan; how to read…",
+      "url": "https://res.tvcn.org/en/guides/public-domain-guide/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "public-domain-guide"
+      ]
+    },
+    {
+      "title": "32-second vertical short-story asset pack · Free commercial-use sourcing guide",
+      "summary": "A 32-second vertical short film with one location, one character and one twist: footage, music, sound effects, subtitle…",
+      "url": "https://res.tvcn.org/en/guides/short-story-32s/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "short-story-32s"
+      ]
+    },
+    {
+      "title": "Stock and asset-site licence traps · Free commercial-use sourcing guide",
+      "summary": "Royalty-free is not attribution-free; no resale, no template redistribution, portrait/building/brand rights, account sh…",
+      "url": "https://res.tvcn.org/en/guides/stock-license-traps/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "stock-license-traps"
+      ]
+    },
+    {
+      "title": "60-second talking-head asset pack · Free commercial-use sourcing guide",
+      "summary": "A 60-second vertical talking-head video or interview clip: B-roll cutaways, room tone and transition sounds, a music be…",
+      "url": "https://res.tvcn.org/en/guides/talking-head-60s/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "talking-head-60s"
+      ]
+    },
+    {
+      "title": "3-minute travel vlog asset pack · Free commercial-use sourcing guide",
+      "summary": "A 3-minute travel film: route B-roll, people, ambience, music and vertical reframe, sourced by shooting schedule and li…",
+      "url": "https://res.tvcn.org/en/guides/travel-vlog-3min/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "travel-vlog-3min"
+      ]
+    },
+    {
+      "title": "5-minute wedding highlight pack · Free commercial-use sourcing guide",
+      "summary": "A wedding highlight film: ceremony, guests, detail inserts and layered music/ambience, with portrait consent and asset …",
+      "url": "https://res.tvcn.org/en/guides/wedding-highlight-5min/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "guides",
+        "wedding-highlight-5min"
+      ]
+    },
+    {
+      "title": "Free Commercial-Use Video Resources · 5-Step Finder",
+      "summary": "Free commercial-use video resources: footage, music, sound effects, images, fonts and templates with A/B/C/D license levels and a 5-step finder.",
+      "url": "https://res.tvcn.org/en/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en"
+      ]
+    },
+    {
+      "title": "3DTextures.me · License & Source",
+      "summary": "3DTextures.me: Textures & Backdrops from 3DTextures.me. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/3dtextures/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "3dtextures"
+      ]
+    },
+    {
+      "title": "99Sounds · License & Source",
+      "summary": "99Sounds: Sound Effects from 99Sounds. License: 99Sounds Free License (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/99sounds/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "99sounds"
+      ]
+    },
+    {
+      "title": "Alibaba PuHuiTi · License & Source",
+      "summary": "Alibaba PuHuiTi: Fonts from Alibaba. License: Alibaba PuHuiTi License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/alibaba-puhuiti/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "alibaba-puhuiti"
+      ]
+    },
+    {
+      "title": "ambientCG · License & Source",
+      "summary": "ambientCG: Textures & Backdrops from ambientCG. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/ambientcg/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "ambientcg"
+      ]
+    },
+    {
+      "title": "ambientCG HDRIs · License & Source",
+      "summary": "ambientCG HDRIs: Textures & Backdrops from ambientCG. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/ambientcg-hdris/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "ambientcg-hdris"
+      ]
+    },
+    {
+      "title": "Internet Archive Feature Films · License & Source",
+      "summary": "Internet Archive Feature Films: Video & Film from Internet Archive. License: Public Domain / CC (verify each item) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/archive-feature-films/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "archive-feature-films"
+      ]
+    },
+    {
+      "title": "Internet Archive SFX & Historical Recordings · License & Source",
+      "summary": "Internet Archive SFX & Historical Recordings: Sound Effects from Internet Archive. License: Public Domain / CC (verify each item) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/archive-sfx/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "archive-sfx"
+      ]
+    },
+    {
+      "title": "Art Institute of Chicago Open Access · License & Source",
+      "summary": "Art Institute of Chicago Open Access: Images & Art from Art Institute of Chicago. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/artic-open-access/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "artic-open-access"
+      ]
+    },
+    {
+      "title": "Audionautix · License & Source",
+      "summary": "Audionautix: Music & Score from Audionautix. License: CC BY 4.0 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/audionautix/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "audionautix"
+      ]
+    },
+    {
+      "title": "BBC Sound Effects · License & Source",
+      "summary": "BBC Sound Effects: Sound Effects from BBC. License: RemArc / BBC non-commercial license (Level D), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/bbc-sfx/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "bbc-sfx"
+      ]
+    },
+    {
+      "title": "Bensound · License & Source",
+      "summary": "Bensound: Music & Score from Bensound. License: Bensound Free License (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/bensound/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "bensound"
+      ]
+    },
+    {
+      "title": "Blender Open Movies · License & Source",
+      "summary": "Blender Open Movies: Video & Film from Blender Studio. License: CC BY 4.0 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/blender-open-movies/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "blender-open-movies"
+      ]
+    },
+    {
+      "title": "Blender Studio Open Production Files · License & Source",
+      "summary": "Blender Studio Open Production Files: Templates & Presets from Blender Studio. License: CC BY 4.0 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/blender-studio-assets/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "blender-studio-assets"
+      ]
+    },
+    {
+      "title": "BlenderKit Free Assets · License & Source",
+      "summary": "BlenderKit Free Assets: 3D & Models from BlenderKit. License: BlenderKit License (Level B), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/blenderkit-free/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "blenderkit-free"
+      ]
+    },
+    {
+      "title": "Bootstrap Icons · License & Source",
+      "summary": "Bootstrap Icons: Icons & Illustration from Bootstrap. License: MIT License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/bootstrap-icons/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "bootstrap-icons"
+      ]
+    },
+    {
+      "title": "Burst by Shopify · License & Source",
+      "summary": "Burst by Shopify: Images & Art from Shopify. License: Burst License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/burst-shopify/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "burst-shopify"
+      ]
+    },
+    {
+      "title": "Canva Free Templates · License & Source",
+      "summary": "Canva Free Templates: Templates & Presets from Canva. License: Canva Free Terms (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/canva-free/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "canva-free"
+      ]
+    },
+    {
+      "title": "ccMixter · License & Source",
+      "summary": "ccMixter: Music & Score from ccMixter. License: CC series (verify each track) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/ccmixter/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "ccmixter"
+      ]
+    },
+    {
+      "title": "CGbookcase Textures · License & Source",
+      "summary": "CGbookcase Textures: Textures & Backdrops from CGbookcase. License: CGbookcase License (free, unrestricted) (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/cgbookcase/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "cgbookcase"
+      ]
+    },
+    {
+      "title": "Chosic Free Music · License & Source",
+      "summary": "Chosic Free Music: Music & Score from Chosic. License: Per-track license labels (verify each track) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/chosic/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "chosic"
+      ]
+    },
+    {
+      "title": "Cleveland Museum of Art Open Access · License & Source",
+      "summary": "Cleveland Museum of Art Open Access: Images & Art from Cleveland Museum of Art. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/cma-open-access/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "cma-open-access"
+      ]
+    },
+    {
+      "title": "Coverr · License & Source",
+      "summary": "Coverr: Video & Film from Coverr. License: Coverr License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/coverr/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "coverr"
+      ]
+    },
+    {
+      "title": "Dareful · License & Source",
+      "summary": "Dareful: Video & Film from Dareful. License: Dareful License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/dareful/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "dareful"
+      ]
+    },
+    {
+      "title": "Europeana · License & Source",
+      "summary": "Europeana: Images & Art from Europeana. License: Public Domain / CC (verify each item) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/europeana/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "europeana"
+      ]
+    },
+    {
+      "title": "Font Awesome Free · License & Source",
+      "summary": "Font Awesome Free: Icons & Illustration from Font Awesome. License: CC BY 4.0 / SIL OFL (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/fontawesome-free/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "fontawesome-free"
+      ]
+    },
+    {
+      "title": "Fontsource · License & Source",
+      "summary": "Fontsource: Fonts from Fontsource. License: Per-font license (OFL / Apache etc.) (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/fontsource/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "fontsource"
+      ]
+    },
+    {
+      "title": "Free Music Archive · License & Source",
+      "summary": "Free Music Archive: Music & Score from Free Music Archive. License: CC series (verify each track) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/free-music-archive/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "free-music-archive"
+      ]
+    },
+    {
+      "title": "FreePD · License & Source",
+      "summary": "FreePD: Music & Score from FreePD. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/freepd/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "freepd"
+      ]
+    },
+    {
+      "title": "Freepik · License & Source",
+      "summary": "Freepik: Images & Art from Freepik. License: Freepik Free License (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/freepik/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "freepik"
+      ]
+    },
+    {
+      "title": "freeSFX Sound Effects Library · License & Source",
+      "summary": "freeSFX Sound Effects Library: Sound Effects from freeSFX.co.uk. License: freeSFX End User Licence Agreement (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/freesfx/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "freesfx"
+      ]
+    },
+    {
+      "title": "Freesound · License & Source",
+      "summary": "Freesound: Sound Effects from Freesound. License: CC series (verify each sound) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/freesound/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "freesound"
+      ]
+    },
+    {
+      "title": "Free To Use Sounds · License & Source",
+      "summary": "Free To Use Sounds: Sound Effects from Free To Use Sounds. License: Free To Use Sounds License (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/freetousesounds/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "freetousesounds"
+      ]
+    },
+    {
+      "title": "FreshLUTs · License & Source",
+      "summary": "FreshLUTs: Templates & Presets from FreshLUTs. License: Per-author license labels (verify each item) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/freshluts/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "freshluts"
+      ]
+    },
+    {
+      "title": "Getty Open Content · License & Source",
+      "summary": "Getty Open Content: Images & Art from Getty Museum. License: Getty Open Content Program (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/getty-open-content/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "getty-open-content"
+      ]
+    },
+    {
+      "title": "Khronos glTF Sample Assets · License & Source",
+      "summary": "Khronos glTF Sample Assets: 3D & Models from Khronos Group. License: Per-model LICENSE (CC0 / CC BY 4.0 etc.) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/gltf-sample-assets/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "gltf-sample-assets"
+      ]
+    },
+    {
+      "title": "Google Fonts · License & Source",
+      "summary": "Google Fonts: Fonts from Google Fonts. License: OFL / Apache 2.0 (per font) (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/google-fonts/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "google-fonts"
+      ]
+    },
+    {
+      "title": "HarmonyOS Sans · License & Source",
+      "summary": "HarmonyOS Sans: Fonts from Huawei. License: HarmonyOS Sans Font License (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/harmonyos-sans/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "harmonyos-sans"
+      ]
+    },
+    {
+      "title": "Heroicons · License & Source",
+      "summary": "Heroicons: Icons & Illustration from Tailwind Labs. License: MIT License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/heroicons/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "heroicons"
+      ]
+    },
+    {
+      "title": "IBM Plex · License & Source",
+      "summary": "IBM Plex: Fonts from IBM. License: SIL OFL 1.1 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/ibm-plex/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "ibm-plex"
+      ]
+    },
+    {
+      "title": "Iconify · License & Source",
+      "summary": "Iconify: Icons & Illustration from Iconify. License: Mixed Open Licenses (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/iconify/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "iconify"
+      ]
+    },
+    {
+      "title": "Incompetech (Kevin MacLeod) · License & Source",
+      "summary": "Incompetech (Kevin MacLeod): Music & Score from Incompetech. License: CC BY 4.0 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/incompetech/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "incompetech"
+      ]
+    },
+    {
+      "title": "Inter · License & Source",
+      "summary": "Inter: Fonts from Rasmus Andersson. License: SIL OFL 1.1 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/inter/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "inter"
+      ]
+    },
+    {
+      "title": "IWLTBAP Free LUTs · License & Source",
+      "summary": "IWLTBAP Free LUTs: Templates & Presets from IWLTBAP. License: IWLTBAP Free LUT License (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/iwltbap-free-luts/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "iwltbap-free-luts"
+      ]
+    },
+    {
+      "title": "Jamendo Music · License & Source",
+      "summary": "Jamendo Music: Music & Score from Jamendo. License: CC licenses / Jamendo licence (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/jamendo/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "jamendo"
+      ]
+    },
+    {
+      "title": "JetBrains Mono · License & Source",
+      "summary": "JetBrains Mono: Fonts from JetBrains. License: SIL OFL 1.1 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/jetbrains-mono/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "jetbrains-mono"
+      ]
+    },
+    {
+      "title": "Kaboompics · License & Source",
+      "summary": "Kaboompics: Images & Art from Kaboompics. License: Kaboompics License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/kaboompics/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "kaboompics"
+      ]
+    },
+    {
+      "title": "Kdenlive Project Templates · License & Source",
+      "summary": "Kdenlive Project Templates: Templates & Presets from Kdenlive. License: GPL-2.0-or-later (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/kdenlive-templates/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "kdenlive-templates"
+      ]
+    },
+    {
+      "title": "Kenney 3D Assets · License & Source",
+      "summary": "Kenney 3D Assets: 3D & Models from Kenney. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/kenney-3d/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "kenney-3d"
+      ]
+    },
+    {
+      "title": "Kenney Game Assets · License & Source",
+      "summary": "Kenney Game Assets: Templates & Presets from Kenney. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/kenney-assets/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "kenney-assets"
+      ]
+    },
+    {
+      "title": "Kenney Audio Packs · License & Source",
+      "summary": "Kenney Audio Packs: Sound Effects from Kenney. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/kenney-audio/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "kenney-audio"
+      ]
+    },
+    {
+      "title": "Library of Congress Free to Use · License & Source",
+      "summary": "Library of Congress Free to Use: Images & Art from Library of Congress. License: Public Domain / Rights Checked (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/loc-free-to-use/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "loc-free-to-use"
+      ]
+    },
+    {
+      "title": "Long Cang · License & Source",
+      "summary": "Long Cang: Fonts from Google Fonts. License: SIL Open Font License 1.1 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/long-cang/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "long-cang"
+      ]
+    },
+    {
+      "title": "Lost and Taken Textures · License & Source",
+      "summary": "Lost and Taken Textures: Textures & Backdrops from Lost and Taken. License: Lost and Taken License (commercial use, no attribution) (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/lostandtaken/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "lostandtaken"
+      ]
+    },
+    {
+      "title": "LottieFiles Free Animations · License & Source",
+      "summary": "LottieFiles Free Animations: Templates & Presets from LottieFiles. License: Lottie Simple License (Level C), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/lottiefiles/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "lottiefiles"
+      ]
+    },
+    {
+      "title": "Lucide Icons · License & Source",
+      "summary": "Lucide Icons: Icons & Illustration from Lucide. License: ISC License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/lucide/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "lucide"
+      ]
+    },
+    {
+      "title": "Lutify.me Free LUTs · License & Source",
+      "summary": "Lutify.me Free LUTs: Templates & Presets from Lutify.me. License: CC BY-SA 4.0 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/lutify-free-luts/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "lutify-free-luts"
+      ]
+    },
+    {
+      "title": "LXGW WenKai · License & Source",
+      "summary": "LXGW WenKai: Fonts from LXGW. License: SIL Open Font License 1.1 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/lxgw-wenkai/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "lxgw-wenkai"
+      ]
+    },
+    {
+      "title": "Ma Shan Zheng · License & Source",
+      "summary": "Ma Shan Zheng: Fonts from Google Fonts. License: SIL Open Font License 1.1 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/ma-shan-zheng/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "ma-shan-zheng"
+      ]
+    },
+    {
+      "title": "Mazwai · License & Source",
+      "summary": "Mazwai: Video & Film from Mazwai. License: Mazwai / Magnific video license (verify each clip) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/mazwai/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "mazwai"
+      ]
+    },
+    {
+      "title": "The Met Open Access · License & Source",
+      "summary": "The Met Open Access: Images & Art from The Metropolitan Museum of Art. License: CC0 1.0 (Open Access items) (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/met-open-access/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "met-open-access"
+      ]
+    },
+    {
+      "title": "MiSans · License & Source",
+      "summary": "MiSans: Fonts from Xiaomi. License: MiSans Font License (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/misans/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "misans"
+      ]
+    },
+    {
+      "title": "Mixkit Free Music · License & Source",
+      "summary": "Mixkit Free Music: Music & Score from Mixkit. License: Mixkit Stock Music Free License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/mixkit-music/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "mixkit-music"
+      ]
+    },
+    {
+      "title": "Mixkit Sound Effects · License & Source",
+      "summary": "Mixkit Sound Effects: Sound Effects from Mixkit. License: Mixkit Sound Effects Free License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/mixkit-sfx/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "mixkit-sfx"
+      ]
+    },
+    {
+      "title": "Mixkit Video Templates · License & Source",
+      "summary": "Mixkit Video Templates: Templates & Presets from Mixkit. License: Mixkit Template Free License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/mixkit-templates/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "mixkit-templates"
+      ]
+    },
+    {
+      "title": "Mixkit Free Stock Video · License & Source",
+      "summary": "Mixkit Free Stock Video: Video & Film from Mixkit. License: Mixkit Stock Video Free License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/mixkit-video/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "mixkit-video"
+      ]
+    },
+    {
+      "title": "Musopen · License & Source",
+      "summary": "Musopen: Music & Score from Musopen. License: Public Domain / CC (verify each track) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/musopen/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "musopen"
+      ]
+    },
+    {
+      "title": "Nappy · License & Source",
+      "summary": "Nappy: Images & Art from Nappy. License: Nappy License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/nappy/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "nappy"
+      ]
+    },
+    {
+      "title": "NASA 3D Resources · License & Source",
+      "summary": "NASA 3D Resources: 3D & Models from NASA. License: NASA Media Usage Guidelines (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/nasa-3d/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "nasa-3d"
+      ]
+    },
+    {
+      "title": "NASA Image Library · License & Source",
+      "summary": "NASA Image Library: Images & Art from NASA. License: NASA Media Usage Guidelines (public domain) (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/nasa-images/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "nasa-images"
+      ]
+    },
+    {
+      "title": "NASA Images and Media · License & Source",
+      "summary": "NASA Images and Media: Video & Film from NASA. License: NASA Media Usage Guidelines (public domain) (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/nasa-media/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "nasa-media"
+      ]
+    },
+    {
+      "title": "NASA Visible Earth · License & Source",
+      "summary": "NASA Visible Earth: Textures & Backdrops from NASA. License: NASA Media Usage Guidelines (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/nasa-visible-earth/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "nasa-visible-earth"
+      ]
+    },
+    {
+      "title": "Noto Sans SC · License & Source",
+      "summary": "Noto Sans SC: Fonts from Google Fonts / Adobe. License: SIL Open Font License 1.1 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/noto-sans-sc/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "noto-sans-sc"
+      ]
+    },
+    {
+      "title": "Noto Serif SC · License & Source",
+      "summary": "Noto Serif SC: Fonts from Google Fonts / Adobe. License: SIL Open Font License 1.1 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/noto-serif-sc/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "noto-serif-sc"
+      ]
+    },
+    {
+      "title": "NYPL Digital Collections · License & Source",
+      "summary": "NYPL Digital Collections: Images & Art from New York Public Library. License: Public Domain / verify each item (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/nypl-digital/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "nypl-digital"
+      ]
+    },
+    {
+      "title": "OpenGameArt Asset Library · License & Source",
+      "summary": "OpenGameArt Asset Library: Templates & Presets from OpenGameArt. License: CC series (verify each item) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/opengameart-assets/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "opengameart-assets"
+      ]
+    },
+    {
+      "title": "OpenGameArt CC0 Audio & Music · License & Source",
+      "summary": "OpenGameArt CC0 Audio & Music: Sound Effects from OpenGameArt. License: CC0 1.0 (filter item by item) (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/opengameart-cc0-audio/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "opengameart-cc0-audio"
+      ]
+    },
+    {
+      "title": "OpenGameArt Textures · License & Source",
+      "summary": "OpenGameArt Textures: Textures & Backdrops from OpenGameArt. License: CC licenses (check each item) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/opengameart-textures/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "opengameart-textures"
+      ]
+    },
+    {
+      "title": "OpenMoji · License & Source",
+      "summary": "OpenMoji: Icons & Illustration from OpenMoji. License: CC BY-SA 4.0 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/openmoji/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "openmoji"
+      ]
+    },
+    {
+      "title": "Openverse · License & Source",
+      "summary": "Openverse: Images & Art from Openverse. License: CC series (filter and verify each item) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/openverse/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "openverse"
+      ]
+    },
+    {
+      "title": "Orange Free Sounds · License & Source",
+      "summary": "Orange Free Sounds: Sound Effects from Orange Free Sounds. License: CC BY / CC BY-NC (check each item) (Level C), required attribution.",
+      "url": "https://res.tvcn.org/en/items/orangefreesounds/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "orangefreesounds"
+      ]
+    },
+    {
+      "title": "PacDV Free Sound Effects · License & Source",
+      "summary": "PacDV Free Sound Effects: Sound Effects from PacDV. License: PacDV Free Sound Effects Terms (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/pacdv/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "pacdv"
+      ]
+    },
+    {
+      "title": "Panzoid · License & Source",
+      "summary": "Panzoid: Templates & Presets from Panzoid. License: Panzoid Terms (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/panzoid/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "panzoid"
+      ]
+    },
+    {
+      "title": "Pexels Photos · License & Source",
+      "summary": "Pexels Photos: Images & Art from Pexels. License: Pexels License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/pexels-photos/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "pexels-photos"
+      ]
+    },
+    {
+      "title": "Pexels Videos · License & Source",
+      "summary": "Pexels Videos: Video & Film from Pexels. License: Pexels License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/pexels-videos/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "pexels-videos"
+      ]
+    },
+    {
+      "title": "Phosphor Icons · License & Source",
+      "summary": "Phosphor Icons: Icons & Illustration from Phosphor. License: MIT License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/phosphor-icons/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "phosphor-icons"
+      ]
+    },
+    {
+      "title": "Pixabay Images · License & Source",
+      "summary": "Pixabay Images: Images & Art from Pixabay. License: Pixabay Content License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/pixabay-images/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "pixabay-images"
+      ]
+    },
+    {
+      "title": "Pixabay Music · License & Source",
+      "summary": "Pixabay Music: Music & Score from Pixabay. License: Pixabay Content License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/pixabay-music/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "pixabay-music"
+      ]
+    },
+    {
+      "title": "Pixabay Sound Effects · License & Source",
+      "summary": "Pixabay Sound Effects: Sound Effects from Pixabay. License: Pixabay Content License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/pixabay-sfx/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "pixabay-sfx"
+      ]
+    },
+    {
+      "title": "Pixabay Videos · License & Source",
+      "summary": "Pixabay Videos: Video & Film from Pixabay. License: Pixabay Content License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/pixabay-videos/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "pixabay-videos"
+      ]
+    },
+    {
+      "title": "Poly Pizza · License & Source",
+      "summary": "Poly Pizza: 3D & Models from Poly Pizza. License: CC0 1.0 / CC BY 3.0 (per model) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/poly-pizza/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "poly-pizza"
+      ]
+    },
+    {
+      "title": "Poly Haven HDRIs · License & Source",
+      "summary": "Poly Haven HDRIs: Textures & Backdrops from Poly Haven. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/polyhaven-hdris/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "polyhaven-hdris"
+      ]
+    },
+    {
+      "title": "Poly Haven Models · License & Source",
+      "summary": "Poly Haven Models: 3D & Models from Poly Haven. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/polyhaven-models/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "polyhaven-models"
+      ]
+    },
+    {
+      "title": "Poly Haven Textures · License & Source",
+      "summary": "Poly Haven Textures: Textures & Backdrops from Poly Haven. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/polyhaven-textures/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "polyhaven-textures"
+      ]
+    },
+    {
+      "title": "Prelinger Archives · License & Source",
+      "summary": "Prelinger Archives: Video & Film from Internet Archive. License: Public Domain (verify each item) (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/prelinger-archives/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "prelinger-archives"
+      ]
+    },
+    {
+      "title": "PresentationGO Templates · License & Source",
+      "summary": "PresentationGO Templates: Templates & Presets from PresentationGO. License: PresentationGO Terms (attribution) (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/presentationgo/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "presentationgo"
+      ]
+    },
+    {
+      "title": "Purple Planet Music · License & Source",
+      "summary": "Purple Planet Music: Music & Score from Purple Planet. License: Purple Planet Free Licence (attribution required) (Level C), required attribution.",
+      "url": "https://res.tvcn.org/en/items/purple-planet/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "purple-planet"
+      ]
+    },
+    {
+      "title": "PxHere · License & Source",
+      "summary": "PxHere: Images & Art from PxHere. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/pxhere/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "pxhere"
+      ]
+    },
+    {
+      "title": "Quaternius · License & Source",
+      "summary": "Quaternius: 3D & Models from Quaternius. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/quaternius/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "quaternius"
+      ]
+    },
+    {
+      "title": "Rawpixel Public Domain · License & Source",
+      "summary": "Rawpixel Public Domain: Images & Art from Rawpixel. License: Public Domain (verify each item) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/rawpixel-public-domain/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "rawpixel-public-domain"
+      ]
+    },
+    {
+      "title": "Remix Icon · License & Source",
+      "summary": "Remix Icon: Icons & Illustration from Remix Icon. License: Apache License 2.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/remixicon/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "remixicon"
+      ]
+    },
+    {
+      "title": "Renderforest Free Templates · License & Source",
+      "summary": "Renderforest Free Templates: Templates & Presets from Renderforest. License: Renderforest Free Plan Terms (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/renderforest-free/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "renderforest-free"
+      ]
+    },
+    {
+      "title": "Reshot · License & Source",
+      "summary": "Reshot: Images & Art from Reshot. License: Reshot License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/reshot/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "reshot"
+      ]
+    },
+    {
+      "title": "Rijksmuseum · License & Source",
+      "summary": "Rijksmuseum: Images & Art from Rijksmuseum. License: Public Domain / Open Data (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/rijksmuseum/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "rijksmuseum"
+      ]
+    },
+    {
+      "title": "Sarasa Gothic · License & Source",
+      "summary": "Sarasa Gothic: Fonts from be5invis. License: SIL Open Font License 1.1 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/sarasa-gothic/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "sarasa-gothic"
+      ]
+    },
+    {
+      "title": "Scott Buckley Music Library · License & Source",
+      "summary": "Scott Buckley Music Library: Music & Score from Scott Buckley. License: CC BY 4.0 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/scott-buckley/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "scott-buckley"
+      ]
+    },
+    {
+      "title": "ShareTextures · License & Source",
+      "summary": "ShareTextures: Textures & Backdrops from ShareTextures. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/sharetextures/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "sharetextures"
+      ]
+    },
+    {
+      "title": "Silverman Sound Studios · License & Source",
+      "summary": "Silverman Sound Studios: Music & Score from Silverman Sound Studios. License: CC BY 4.0 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/silverman-sound/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "silverman-sound"
+      ]
+    },
+    {
+      "title": "Sketchfab CC Models · License & Source",
+      "summary": "Sketchfab CC Models: 3D & Models from Sketchfab. License: CC licenses (check each item) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/sketchfab-cc/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "sketchfab-cc"
+      ]
+    },
+    {
+      "title": "SlidesCarnival Free Templates · License & Source",
+      "summary": "SlidesCarnival Free Templates: Templates & Presets from SlidesCarnival. License: CC BY 4.0 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/slidescarnival/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "slidescarnival"
+      ]
+    },
+    {
+      "title": "Slidesgo Free Templates · License & Source",
+      "summary": "Slidesgo Free Templates: Templates & Presets from Slidesgo. License: Slidesgo Terms — free tier (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/slidesgo/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "slidesgo"
+      ]
+    },
+    {
+      "title": "Smiley Sans · License & Source",
+      "summary": "Smiley Sans: Fonts from Atelier Anchor. License: SIL Open Font License 1.1 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/smiley-sans/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "smiley-sans"
+      ]
+    },
+    {
+      "title": "Smithsonian 3D · License & Source",
+      "summary": "Smithsonian 3D: 3D & Models from Smithsonian Institution. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/smithsonian-3d/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "smithsonian-3d"
+      ]
+    },
+    {
+      "title": "Smithsonian Open Access · License & Source",
+      "summary": "Smithsonian Open Access: Images & Art from Smithsonian Institution. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/smithsonian-open-access/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "smithsonian-open-access"
+      ]
+    },
+    {
+      "title": "Sonniss GDC Game Audio · License & Source",
+      "summary": "Sonniss GDC Game Audio: Sound Effects from Sonniss. License: Sonniss GDC License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/sonniss-gdc/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "sonniss-gdc"
+      ]
+    },
+    {
+      "title": "SoundBible · License & Source",
+      "summary": "SoundBible: Sound Effects from SoundBible. License: Public Domain / CC BY (verify each item) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/soundbible/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "soundbible"
+      ]
+    },
+    {
+      "title": "SoundCloud Creative Commons · License & Source",
+      "summary": "SoundCloud Creative Commons: Music & Score from SoundCloud. License: CC licenses (check each item) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/soundcloud-cc/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "soundcloud-cc"
+      ]
+    },
+    {
+      "title": "Soundimage.org · License & Source",
+      "summary": "Soundimage.org: Music & Score from Soundimage.org. License: CC BY 4.0 (one restriction) (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/soundimage/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "soundimage"
+      ]
+    },
+    {
+      "title": "SoundJay Free Sound Effects · License & Source",
+      "summary": "SoundJay Free Sound Effects: Sound Effects from SoundJay. License: SoundJay Terms of Use (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/soundjay/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "soundjay"
+      ]
+    },
+    {
+      "title": "Source Han Sans · License & Source",
+      "summary": "Source Han Sans: Fonts from Adobe. License: SIL Open Font License 1.1 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/source-han-sans/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "source-han-sans"
+      ]
+    },
+    {
+      "title": "Source Han Serif · License & Source",
+      "summary": "Source Han Serif: Fonts from Adobe. License: SIL Open Font License 1.1 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/source-han-serif/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "source-han-serif"
+      ]
+    },
+    {
+      "title": "StockSnap · License & Source",
+      "summary": "StockSnap: Images & Art from StockSnap. License: CC0 1.0 (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/stocksnap/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "stocksnap"
+      ]
+    },
+    {
+      "title": "Storyset · License & Source",
+      "summary": "Storyset: Icons & Illustration from Freepik. License: Freepik Free License (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/storyset/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "storyset"
+      ]
+    },
+    {
+      "title": "Tabler Icons · License & Source",
+      "summary": "Tabler Icons: Icons & Illustration from Tabler. License: MIT License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/tabler-icons/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "tabler-icons"
+      ]
+    },
+    {
+      "title": "Three D Scans · License & Source",
+      "summary": "Three D Scans: 3D & Models from Three D Scans. License: Public-domain statement (author declaration) (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/threedscans/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "threedscans"
+      ]
+    },
+    {
+      "title": "TVCN Original Record Templates · License & Source",
+      "summary": "TVCN Original Record Templates: Templates & Presets from TVCN. License: CC BY-SA 4.0 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/tvcn-studio-templates/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "tvcn-studio-templates"
+      ]
+    },
+    {
+      "title": "Twemoji · License & Source",
+      "summary": "Twemoji: Icons & Illustration from Twitter / X. License: CC BY 4.0 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/twemoji/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "twemoji"
+      ]
+    },
+    {
+      "title": "unDraw · License & Source",
+      "summary": "unDraw: Icons & Illustration from unDraw. License: unDraw License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/undraw/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "undraw"
+      ]
+    },
+    {
+      "title": "Unsplash · License & Source",
+      "summary": "Unsplash: Images & Art from Unsplash. License: Unsplash License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/unsplash/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "unsplash"
+      ]
+    },
+    {
+      "title": "Uppbeat Free Music · License & Source",
+      "summary": "Uppbeat Free Music: Music & Score from Uppbeat. License: Uppbeat Free License (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/uppbeat/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "uppbeat"
+      ]
+    },
+    {
+      "title": "Videezy · License & Source",
+      "summary": "Videezy: Video & Film from Videezy. License: Videezy Free License (verify each clip) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/videezy/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "videezy"
+      ]
+    },
+    {
+      "title": "Videvo · License & Source",
+      "summary": "Videvo: Video & Film from Videvo. License: Videvo License (verify each clip) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/videvo/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "videvo"
+      ]
+    },
+    {
+      "title": "Vidsplay · License & Source",
+      "summary": "Vidsplay: Video & Film from Vidsplay. License: Vidsplay License (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/vidsplay/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "vidsplay"
+      ]
+    },
+    {
+      "title": "Vimeo Creative Commons · License & Source",
+      "summary": "Vimeo Creative Commons: Video & Film from Vimeo. License: CC licenses (check each item) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/vimeo-cc/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "vimeo-cc"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons · License & Source",
+      "summary": "Wikimedia Commons: Images & Art from Wikimedia Commons. License: Public Domain / CC series (verify each file) (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/wikimedia-commons/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "wikimedia-commons"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons Audio · License & Source",
+      "summary": "Wikimedia Commons Audio: Sound Effects from Wikimedia Commons. License: Public Domain / CC series (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/wikimedia-commons-audio/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "wikimedia-commons-audio"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons Patterns · License & Source",
+      "summary": "Wikimedia Commons Patterns: Textures & Backdrops from Wikimedia Commons. License: CC licenses / public domain (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/wikimedia-textures/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "wikimedia-textures"
+      ]
+    },
+    {
+      "title": "YouTube Audio Library · License & Source",
+      "summary": "YouTube Audio Library: Music & Score from YouTube. License: YouTube Audio Library terms (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/youtube-audio-library/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "youtube-audio-library"
+      ]
+    },
+    {
+      "title": "Zapsplat · License & Source",
+      "summary": "Zapsplat: Sound Effects from Zapsplat. License: Zapsplat Standard License (Level C), depends on item attribution.",
+      "url": "https://res.tvcn.org/en/items/zapsplat/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "zapsplat"
+      ]
+    },
+    {
+      "title": "ZCOOL KuaiLe · License & Source",
+      "summary": "ZCOOL KuaiLe: Fonts from ZCOOL. License: ZCOOL Free Commercial Font License (Level A), not required attribution.",
+      "url": "https://res.tvcn.org/en/items/zcool-kuaile/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "zcool-kuaile"
+      ]
+    },
+    {
+      "title": "ZCOOL QingKe HuangYou · License & Source",
+      "summary": "ZCOOL QingKe HuangYou: Fonts from Google Fonts. License: SIL Open Font License 1.1 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/zcool-qingke-huangyou/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "zcool-qingke-huangyou"
+      ]
+    },
+    {
+      "title": "ZCOOL XiaoWei · License & Source",
+      "summary": "ZCOOL XiaoWei: Fonts from Google Fonts. License: SIL Open Font License 1.1 (Level B), required attribution.",
+      "url": "https://res.tvcn.org/en/items/zcool-xiaowei/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resource · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "items",
+        "zcool-xiaowei"
+      ]
+    },
+    {
+      "title": "License Guide: A/B/C/D Levels & Attribution",
+      "summary": "A/B/C/D license levels for free commercial-use resources, attribution template and common copyright pitfalls.",
+      "url": "https://res.tvcn.org/en/license/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "license"
+      ]
+    },
+    {
+      "title": "All Resource Sources",
+      "summary": "All free commercial-use video resource sources, filterable by category, license level and keyword.",
+      "url": "https://res.tvcn.org/en/sources/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "sources"
+      ]
+    }
+  ]
+}
