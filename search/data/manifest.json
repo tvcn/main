@@ -1,25 +1,25 @@
 {
   "generatedAt": "2026-12-28",
-  "total": 2548,
+  "total": 2582,
   "langs": {
     "zh": {
-      "total": 1388,
+      "total": 1405,
       "sites": {
         "main": 77,
         "watch": 256,
         "learn": 685,
-        "ai": 65,
+        "ai": 82,
         "his": 143,
         "res": 162
       }
     },
     "en": {
-      "total": 1160,
+      "total": 1177,
       "sites": {
         "main": 77,
         "watch": 28,
         "learn": 685,
-        "ai": 65,
+        "ai": 82,
         "his": 143,
         "res": 162
       }
