@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "lang": "zh",
   "site": "res",
-  "total": 162,
+  "total": 181,
   "items": [
     {
       "title": "素材：Pexels Videos",
@@ -22,7 +22,17 @@
         "4K",
         "背景",
         "MP4"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Pixabay Videos",
@@ -42,7 +52,17 @@
         "循环",
         "延时",
         "MP4"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Mixkit Free Stock Video",
@@ -62,7 +82,17 @@
         "城市",
         "自然",
         "MP4"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Coverr",
@@ -82,7 +112,17 @@
         "网页",
         "4K",
         "MP4"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：NASA Images and Media",
@@ -104,7 +144,17 @@
         "MP4",
         "JPG",
         "TIFF"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Prelinger Archives",
@@ -125,7 +175,17 @@
         "纪录片",
         "MP4",
         "OGV"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Internet Archive Feature Films",
@@ -146,7 +206,17 @@
         "长片",
         "MP4",
         "MPEG2"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Blender Open Movies",
@@ -167,7 +237,17 @@
         "制作文件",
         "MP4",
         ".blend"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Videvo",
@@ -186,7 +266,17 @@
         "实拍",
         "混合许可",
         "MP4"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Videezy",
@@ -205,7 +295,17 @@
         "实拍",
         "空镜",
         "MP4"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Pixabay Music",
@@ -225,7 +325,17 @@
         "免版税",
         "多风格",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：FreePD",
@@ -245,7 +355,17 @@
         "配乐",
         "公共领域",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Incompetech（Kevin MacLeod）",
@@ -266,7 +386,17 @@
         "风格全",
         "MP3",
         "WAV"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Bensound",
@@ -285,7 +415,17 @@
         "配乐",
         "需署名",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Uppbeat Free Music",
@@ -305,7 +445,17 @@
         "需署名",
         "MP3",
         "WAV"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Free Music Archive",
@@ -326,7 +476,17 @@
         "多风格",
         "MP3",
         "FLAC"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：ccMixter",
@@ -348,7 +508,17 @@
         "MP3",
         "WAV",
         "ZIP"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Musopen",
@@ -369,7 +539,17 @@
         "乐谱",
         "MP3",
         "FLAC"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Chosic 免费音乐合集",
@@ -388,7 +568,17 @@
         "目录",
         "多来源",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：YouTube 音频库",
@@ -407,7 +597,17 @@
         "YouTube",
         "内置",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Mixkit Sound Effects",
@@ -428,7 +628,17 @@
         "提示",
         "WAV",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Pixabay Sound Effects",
@@ -449,7 +659,17 @@
         "卡通",
         "MP3",
         "WAV"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：OpenGameArt CC0 音效与音乐",
@@ -470,7 +690,17 @@
         "游戏",
         "WAV",
         "OGG"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Kenney Audio Packs",
@@ -491,7 +721,17 @@
         "成套",
         "WAV",
         "OGG"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Freesound",
@@ -513,7 +753,17 @@
         "WAV",
         "FLAC",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Zapsplat",
@@ -534,7 +784,17 @@
         "成套",
         "WAV",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：BBC Sound Effects",
@@ -555,7 +815,17 @@
         "BBC",
         "WAV",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：SoundBible",
@@ -575,7 +845,17 @@
         "混合许可",
         "WAV",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：99Sounds",
@@ -595,7 +875,17 @@
         "氛围",
         "拟音",
         "WAV"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Internet Archive 音效与历史录音",
@@ -617,7 +907,17 @@
         "MP3",
         "FLAC",
         "WAV"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Unsplash",
@@ -637,7 +937,17 @@
         "高清",
         "现代",
         "JPG"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Pexels Photos",
@@ -658,7 +968,17 @@
         "高清",
         "JPG",
         "PNG"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Pixabay Images",
@@ -680,7 +1000,17 @@
         "JPG",
         "PNG",
         "SVG"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Burst by Shopify",
@@ -700,7 +1030,17 @@
         "产品",
         "生活方式",
         "JPG"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Kaboompics",
@@ -720,7 +1060,17 @@
         "极简",
         "室内",
         "JPG"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：StockSnap",
@@ -740,7 +1090,17 @@
         "照片",
         "免署名",
         "JPG"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Rawpixel Public Domain",
@@ -761,7 +1121,17 @@
         "插画",
         "JPG",
         "PNG"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Smithsonian Open Access",
@@ -783,7 +1153,17 @@
         "JPG",
         "TIFF",
         "GLB"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：The Met Open Access",
@@ -803,7 +1183,17 @@
         "博物馆",
         "CC0",
         "JPG"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Art Institute of Chicago Open Access",
@@ -824,7 +1214,17 @@
         "绘画",
         "JPG",
         "TIFF"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Cleveland Museum of Art Open Access",
@@ -845,7 +1245,17 @@
         "亚洲艺术",
         "JPG",
         "TIFF"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：NYPL Digital Collections",
@@ -867,7 +1277,17 @@
         "JPG",
         "TIFF",
         "PDF"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Wikimedia Commons",
@@ -890,7 +1310,17 @@
         "SVG",
         "PNG",
         "TIFF"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Openverse",
@@ -910,7 +1340,17 @@
         "开放许可",
         "JPG",
         "PNG"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：NASA Image Library",
@@ -931,7 +1371,17 @@
         "公共领域",
         "JPG",
         "TIFF"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：PxHere",
@@ -951,7 +1401,17 @@
         "照片",
         "日常",
         "JPG"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Google Fonts",
@@ -973,7 +1433,17 @@
         "WOFF2",
         "TTF",
         "OTF"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：Fontsource",
@@ -994,7 +1464,17 @@
         "npm",
         "WOFF2",
         "CSS"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：Noto Sans SC（思源黑体简体）",
@@ -1016,7 +1496,17 @@
         "OTF",
         "TTF",
         "WOFF2"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：Noto Serif SC（思源宋体简体）",
@@ -1038,7 +1528,17 @@
         "OTF",
         "TTF",
         "WOFF2"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：Source Han Sans（思源黑体）",
@@ -1060,7 +1560,17 @@
         "OTF",
         "TTF",
         "WOFF2"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：Source Han Serif（思源宋体）",
@@ -1082,7 +1592,17 @@
         "OTF",
         "TTF",
         "WOFF2"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：得意黑 Smiley Sans",
@@ -1104,7 +1624,17 @@
         "OTF",
         "TTF",
         "WOFF2"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：霞鹜文楷 LXGW WenKai",
@@ -1125,7 +1655,17 @@
         "OFL",
         "TTF",
         "WOFF2"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：更纱黑体 Sarasa Gothic",
@@ -1146,7 +1686,17 @@
         "混排",
         "TTF",
         "WOFF2"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：HarmonyOS Sans",
@@ -1167,7 +1717,17 @@
         "免费商用",
         "TTF",
         "OTF"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：MiSans",
@@ -1188,7 +1748,17 @@
         "免费商用",
         "TTF",
         "OTF"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：Blender Studio 开源制作文件",
@@ -1210,7 +1780,20 @@
         "BLEND",
         "FBX",
         "PNG"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：Kenney Game Assets",
@@ -1233,7 +1816,20 @@
         "SVG",
         "WAV",
         "PSD"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：OpenGameArt 素材库",
@@ -1256,7 +1852,20 @@
         "OBJ",
         "OGG",
         "ZIP"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：Mixkit Video Templates",
@@ -1278,7 +1887,20 @@
         "MOGRT",
         "AEP",
         "PRPROJ"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：FreshLUTs",
@@ -1299,7 +1921,20 @@
         "胶片",
         "CUBE",
         "3DL"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：IWLTBAP Free LUTs",
@@ -1319,7 +1954,20 @@
         "Log",
         "免费包",
         "CUBE"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：TVCN 原创记录模板",
@@ -1341,7 +1989,20 @@
         "HTML",
         "PDF",
         "DOCX"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：Mazwai",
@@ -1361,7 +2022,17 @@
         "自然",
         "空镜",
         "MP4"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Library of Congress Free to Use",
@@ -1382,7 +2053,17 @@
         "公共领域",
         "JPG",
         "TIFF"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：ZCOOL KuaiLe",
@@ -1403,7 +2084,17 @@
         "免费商用",
         "TTF",
         "OTF"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：Renderforest Free Templates",
@@ -1423,7 +2114,20 @@
         "片头",
         "信息图",
         "MP4"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：Kdenlive Project Templates",
@@ -1443,7 +2147,20 @@
         "剪辑",
         "模板",
         "Kdenlive"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：Poly Haven Models",
@@ -1465,7 +2182,17 @@
         "BLEND",
         "FBX",
         "GLTF"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop",
+        "product-ecommerce"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Smithsonian 3D",
@@ -1487,7 +2214,17 @@
         "OBJ",
         "PLY",
         "GLTF"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop",
+        "documentary-archive"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：NASA 3D Resources",
@@ -1509,7 +2246,17 @@
         "OBJ",
         "3DS",
         "STL"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Sketchfab CC Models",
@@ -1531,7 +2278,16 @@
         "GLTF",
         "FBX",
         "OBJ"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：BlenderKit Free Assets",
@@ -1552,7 +2308,16 @@
         "HDRI",
         "BLEND",
         "FBX"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：ambientCG",
@@ -1574,7 +2339,16 @@
         "JPG",
         "PNG",
         "EXR"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Poly Haven Textures",
@@ -1596,7 +2370,17 @@
         "JPG",
         "PNG",
         "EXR"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic",
+        "product-ecommerce"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：NASA Visible Earth",
@@ -1617,7 +2401,17 @@
         "背景",
         "JPG",
         "TIFF"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Wikimedia Commons Patterns",
@@ -1639,7 +2433,16 @@
         "JPG",
         "PNG",
         "SVG"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：OpenGameArt Textures",
@@ -1660,7 +2463,17 @@
         "游戏",
         "PNG",
         "JPG"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic",
+        "game-tech-trailer"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：OpenMoji",
@@ -1681,7 +2494,17 @@
         "开源",
         "SVG",
         "PNG"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Lucide Icons",
@@ -1702,7 +2525,16 @@
         "界面",
         "SVG",
         "JS"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Twemoji",
@@ -1723,7 +2555,16 @@
         "开源",
         "SVG",
         "PNG"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：unDraw",
@@ -1744,7 +2585,17 @@
         "免费商用",
         "SVG",
         "PNG"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service",
+        "animation-comic"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Storyset",
@@ -1765,7 +2616,17 @@
         "可定制",
         "SVG",
         "PNG"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service",
+        "animation-comic"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Vidsplay",
@@ -1786,7 +2647,17 @@
         "免费",
         "MP4",
         "WMV"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Vimeo Creative Commons",
@@ -1806,7 +2677,17 @@
         "社区",
         "短片",
         "MP4"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：SoundCloud Creative Commons",
@@ -1826,7 +2707,17 @@
         "独立音乐",
         "混音",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Jamendo Music",
@@ -1847,7 +2738,17 @@
         "商业授权",
         "MP3",
         "WAV"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Sonniss GDC Game Audio",
@@ -1867,7 +2768,17 @@
         "游戏",
         "批量",
         "WAV"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Free To Use Sounds",
@@ -1888,7 +2799,17 @@
         "自然",
         "WAV",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Nappy",
@@ -1908,7 +2829,17 @@
         "人物",
         "多元",
         "JPG"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Reshot",
@@ -1929,7 +2860,17 @@
         "已停用",
         "SVG",
         "PNG"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Freepik",
@@ -1951,7 +2892,17 @@
         "JPG",
         "PNG",
         "SVG"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：JetBrains Mono",
@@ -1972,7 +2923,17 @@
         "代码",
         "TTF",
         "WOFF2"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：Inter",
@@ -1993,7 +2954,17 @@
         "界面",
         "TTF",
         "WOFF2"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：IBM Plex",
@@ -2014,7 +2985,17 @@
         "品牌",
         "TTF",
         "WOFF2"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：Alibaba PuHuiTi",
@@ -2035,7 +3016,17 @@
         "多字重",
         "TTF",
         "OTF"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：Panzoid",
@@ -2055,7 +3046,20 @@
         "3D 文字",
         "在线",
         "MP4"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：Canva Free Templates",
@@ -2075,7 +3079,20 @@
         "社媒",
         "版式",
         "MP4"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：Quaternius",
@@ -2097,7 +3114,17 @@
         "GLTF",
         "FBX",
         "OBJ"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop",
+        "scenery-atmosphere"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Kenney 3D Assets",
@@ -2119,7 +3146,16 @@
         "OBJ",
         "FBX",
         "GLTF"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：ShareTextures",
@@ -2140,7 +3176,16 @@
         "材质",
         "JPG",
         "PNG"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Iconify",
@@ -2161,7 +3206,16 @@
         "开源",
         "SVG",
         "JSON"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Font Awesome Free",
@@ -2182,7 +3236,16 @@
         "界面",
         "SVG",
         "TTF"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Heroicons",
@@ -2203,7 +3266,16 @@
         "界面",
         "SVG",
         "JSX"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Scott Buckley 音乐库",
@@ -2223,7 +3295,17 @@
         "管弦",
         "需署名",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Silverman Sound Studios",
@@ -2243,7 +3325,17 @@
         "需署名",
         "多风格",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Audionautix",
@@ -2263,7 +3355,17 @@
         "需署名",
         "多风格",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Soundimage.org（Eric Matyas）",
@@ -2284,7 +3386,17 @@
         "需署名",
         "MP3",
         "OGG"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Purple Planet Music",
@@ -2304,7 +3416,17 @@
         "需署名",
         "有条件",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Mixkit Free Stock Music",
@@ -2324,7 +3446,17 @@
         "免署名",
         "场景",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：PacDV Free Sound Effects",
@@ -2344,7 +3476,17 @@
         "免署名",
         "环境声",
         "WAV"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：SoundJay",
@@ -2364,7 +3506,17 @@
         "免署名",
         "UI 音效",
         "WAV"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：freeSFX.co.uk",
@@ -2385,7 +3537,17 @@
         "成套",
         "WAV",
         "MP3"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Orange Free Sounds",
@@ -2406,7 +3568,17 @@
         "需署名",
         "MP3",
         "WAV"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：Wikimedia Commons Audio",
@@ -2429,7 +3601,17 @@
         "WAV",
         "MP3",
         "FLAC"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "素材：LottieFiles",
@@ -2450,7 +3632,20 @@
         "UI",
         "JSON",
         "LOTTIE"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：SlidesCarnival",
@@ -2472,7 +3667,20 @@
         "PPTX",
         "SVG",
         "PNG"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：SlidesGo",
@@ -2493,7 +3701,20 @@
         "教育",
         "PPTX",
         "GSLIDES"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：Lutify.me Free LUTs",
@@ -2513,7 +3734,20 @@
         "调色",
         "需署名",
         "CUBE"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：PresentationGO",
@@ -2535,7 +3769,20 @@
         "PPTX",
         "POTX",
         "GSLIDES"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "素材：ZCOOL XiaoWei（站酷小薇体）",
@@ -2556,7 +3803,17 @@
         "OFL",
         "TTF",
         "WOFF2"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：Ma Shan Zheng（马善政楷书）",
@@ -2577,7 +3834,17 @@
         "OFL",
         "TTF",
         "WOFF2"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：ZCOOL QingKe HuangYou（站酷庆科黄油体）",
@@ -2598,7 +3865,17 @@
         "OFL",
         "TTF",
         "WOFF2"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：Long Cang（龙藏体）",
@@ -2619,7 +3896,17 @@
         "OFL",
         "TTF",
         "WOFF2"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "素材：Poly Pizza",
@@ -2639,7 +3926,16 @@
         "3D 模型",
         "逐条核对",
         "GLB"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Three D Scans",
@@ -2660,7 +3956,17 @@
         "博物馆",
         "STL",
         "OBJ"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop",
+        "documentary-archive"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Khronos glTF Sample Assets",
@@ -2682,7 +3988,16 @@
         "GLB",
         "GLTF",
         "BIN"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：CGbookcase",
@@ -2703,7 +4018,16 @@
         "免署名",
         "JPG",
         "PNG"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Lost and Taken",
@@ -2723,7 +4047,16 @@
         "纸张",
         "做旧",
         "JPG"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：3DTextures.me",
@@ -2744,7 +4077,17 @@
         "PBR",
         "JPG",
         "PNG"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic",
+        "game-tech-trailer"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Poly Haven HDRIs",
@@ -2766,7 +4109,16 @@
         "虚拟制片",
         "HDR",
         "EXR"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：ambientCG HDRIs",
@@ -2789,7 +4141,16 @@
         "HDR",
         "EXR",
         "ZIP"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Dareful",
@@ -2809,7 +4170,17 @@
         "航拍",
         "自然",
         "MP4"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "素材：Rijksmuseum",
@@ -2830,7 +4201,17 @@
         "艺术",
         "JPG",
         "TIFF"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Getty Open Content",
@@ -2850,7 +4231,17 @@
         "公版",
         "艺术",
         "JPG"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Europeana",
@@ -2871,7 +4262,17 @@
         "档案",
         "JPG",
         "PDF"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Tabler Icons",
@@ -2892,7 +4293,16 @@
         "UI",
         "SVG",
         "PNG"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Phosphor Icons",
@@ -2913,7 +4323,16 @@
         "UI",
         "SVG",
         "TTF"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Remix Icon",
@@ -2934,7 +4353,16 @@
         "UI",
         "SVG",
         "PNG"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "素材：Bootstrap Icons",
@@ -2955,7 +4383,386 @@
         "Bootstrap",
         "SVG",
         "WOFF2"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service",
+        "brand-corporate"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
+    },
+    {
+      "title": "有声书与绘本 · 雨叶与壁炉画面：CC BY 4.0 免费素材包",
+      "summary": "2 条 6 秒 720p 无声氛围画面：雨打绿叶、壁炉余烬，可作为有声书章节/睡前故事的循环视觉底（本包为纯画面，不含音轨）。",
+      "url": "https://res.tvcn.org/ai-assets/audiobook-ambience/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "audiobook-ambience"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "活动与空间 · 舞台灯光与城市夜景 bokeh：CC BY 4.0 免费素材包",
+      "summary": "2 条 6 秒 720p 现场氛围：空场舞台光束、雨夜城市光斑（无可读招牌/品牌/人物）。适合活动开场、婚礼与文旅片头。",
+      "url": "https://res.tvcn.org/ai-assets/event-stage-night/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "event-stage-night"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "游戏与虚拟主播 · 霓虹网格与粒子光隧道：CC BY 4.0 免费素材包",
+      "summary": "2 条 6 秒 720p 霓虹抽象底：复古未来网格、青金光粒隧道。纯原创抽象，不含游戏画面/受保护角色/UI/文字，适合科技与虚拟主播包装。",
+      "url": "https://res.tvcn.org/ai-assets/game-neon-loop/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "game-neon-loop"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "TVCN AI 原创免费素材库：CC BY 4.0 可商用素材包与 M01–M09 用途",
+      "summary": "TVCN 本地 AI 视频管线同次产出的免费原创素材：按主题打包，CC BY 4.0 署名可商用、可改编；按 9 个素材使用场景 M01–M09 查找。",
+      "url": "https://res.tvcn.org/ai-assets/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "CC BY 4.0 许可与署名格式：TVCN AI 原创免费素材",
+      "summary": "TVCN AI 原创素材使用 CC BY 4.0：可免费商用、改编与再分发，必须署名 TVCN、附许可链接并注明修改。",
+      "url": "https://res.tvcn.org/ai-assets/license/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "license"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "本地生活 · 清茶蒸汽与柑橘气泡水：CC BY 4.0 免费素材包",
+      "summary": "2 条 6 秒 720p 无品牌美食氛围：白瓷杯清茶蒸汽、柑橘气泡水微距。不含门店/菜单/价格/品牌/手部；AI 生成示意，不冒充实拍。",
+      "url": "https://res.tvcn.org/ai-assets/local-food-atmosphere/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "local-food-atmosphere"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "本地化与旅拍 · 云海日出与经纬光线：CC BY 4.0 免费素材包",
+      "summary": "2 条 6 秒 720p 通用氛围：云海日出、抽象经纬光线（无地图文字）。适合多语言片头、旅拍与全球化叙事空镜。",
+      "url": "https://res.tvcn.org/ai-assets/localization-world-atmosphere/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "localization-world-atmosphere"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "播客与访谈 · 金蓝光斑与演播室虚化：CC BY 4.0 免费素材包",
+      "summary": "2 条 6 秒 720p 静帧 2.5D 缓慢推拉背景：金蓝光斑波动、深色演播室虚化。Qwen-Image 2512 零条件生成 + FFmpeg 动效，无人物/文字/品牌/音轨。",
+      "url": "https://res.tvcn.org/ai-assets/podcast-abstract-light/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "podcast-abstract-light"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "家装空间 · 窗纱日光与木石材质：CC BY 4.0 免费素材包",
+      "summary": "2 条 6 秒 720p 通用空间光影：窗纱晨光、木纹与洞石斜阳。不含真实房源/户型/业主信息，仅作氛围背景，不冒充实拍房源。",
+      "url": "https://res.tvcn.org/ai-assets/property-light-texture/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "property-light-texture"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "存量重剪 · 墨色与漏光转场底：CC BY 4.0 免费素材包",
+      "summary": "2 条 6 秒 720p 转场底：靛蓝墨晕、暖橙漏光，适合叠加标题/剪映转场底。零条件模型生成，无文字/品牌/音轨。",
+      "url": "https://res.tvcn.org/ai-assets/repurpose-transitions/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "repurpose-transitions"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M04 品牌 / 电商 / 本地生活营销：免费 AI 原创素材用途",
+      "summary": "节日节气氛围、产品抽象背景、促销倒计时与转场 主题：节日氛围空镜、产品抽象背景、倒计时/光效转场、静帧。素材按 CC BY 4.0 署名免费商用。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/brand-commerce-local/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "brand-commerce-local"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M06 活动 / 婚礼 / 空间 / 文旅氛围：免费 AI 原创素材用途",
+      "summary": "婚礼、庆典、毕业、活动开场与空间氛围 主题：花艺、蜡烛、烟花、庆典、毕业季、展厅/空间空镜、倒计时。素材按 CC BY 4.0 署名免费商用。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/event-space-atmosphere/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "event-space-atmosphere"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M02 亲子故事 / 绘本 / 教育背景：免费 AI 原创素材用途",
+      "summary": "讲故事、课件、儿童内容缺场景与轻柔环境声 主题：童话森林、海底、太空、四季、云朵、柔和环境声。素材按 CC BY 4.0 署名免费商用。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/family-kids-background/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "family-kids-background"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M08 游戏 / 科技 / 虚拟主播包装：免费 AI 原创素材用途",
+      "summary": "科技背景 LOOP、界面光效、直播垫片与音效 主题：科技循环背景、粒子能量、界面光效、UI 音效、概念氛围。素材按 CC BY 4.0 署名免费商用。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/game-tech-vtuber-pack/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "game-tech-vtuber-pack"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M03 知识课程 / 播客包装：免费 AI 原创素材用途",
+      "summary": "课件片头、章节卡、播客封面、抽象数据背景 主题：抽象几何 LOOP、光斑、纸张纹理、数据背景、轻 BGM。素材按 CC BY 4.0 署名免费商用。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/knowledge-podcast-pack/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "knowledge-podcast-pack"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M05 音乐 MV / 短剧情绪镜头：免费 AI 原创素材用途",
+      "summary": "情绪空镜、回忆/梦境、歌曲可视化背景 主题：雨夜霓虹、回忆/梦境、森林雾、列车窗、海面、空房间。素材按 CC BY 4.0 署名免费商用。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/music-drama-mood/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "music-drama-mood"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M01 个人 Vlog / 旅行 / 纪念空镜：免费 AI 原创素材用途",
+      "summary": "日常、旅行、纪念片缺空镜与氛围 主题：日出日落、海边、山野、城市街景、雨窗、咖啡、逆光光斑。素材按 CC BY 4.0 署名免费商用。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/personal-vlog-travel/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "personal-vlog-travel"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M09 公益 / 机构 / 安全宣传背景：免费 AI 原创素材用途",
+      "summary": "中性空镜、环保/社区/抽象背景、安全宣传底图 主题：环保自然、社区/城市空镜、抽象数据背景、温暖中性静帧。素材按 CC BY 4.0 署名免费商用。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/public-nonprofit-background/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "public-nonprofit-background"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M07 存量重剪 / 直播包装：免费 AI 原创素材用途",
+      "summary": "切片缺底图、转场、章节卡、短音效 主题：竖屏底图、字幕条/转场、章节卡、封面底图、短音效、循环背景。素材按 CC BY 4.0 署名免费商用。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/repurpose-live-pack/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "repurpose-live-pack"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "素材署名文案生成器：简介、片尾、画面标注与社交版一键生成",
@@ -2970,7 +4777,10 @@
         "res",
         "zh",
         "attribution"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "AI 生成素材许可指南：画面、配音与配乐能不能商用 · 免费可商用素材选材指南",
@@ -2986,7 +4796,20 @@
         "zh",
         "guides",
         "ai-generated-assets"
-      ]
+      ],
+      "fmt": [
+        "kids-storybook",
+        "animation-comic",
+        "motion-graphics-loop",
+        "podcast-interview",
+        "repurpose-clips",
+        "localization-dubbing",
+        "property-interior",
+        "audiobook-audio-drama",
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "60 秒校园公益片素材包 · 免费可商用素材选材指南",
@@ -3002,7 +4825,12 @@
         "zh",
         "guides",
         "campus-psa-60s"
-      ]
+      ],
+      "fmt": [
+        "public-service"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "CC 协议与署名怎么写 · 免费可商用素材选材指南",
@@ -3018,7 +4846,23 @@
         "zh",
         "guides",
         "cc-attribution-guide"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "talking-head-ugc",
+        "animation-comic",
+        "photo-memoir",
+        "podcast-interview",
+        "repurpose-clips",
+        "localization-dubbing",
+        "event-highlight",
+        "local-life-food",
+        "property-interior",
+        "audiobook-audio-drama",
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "90 秒活动快剪素材包 · 免费可商用素材选材指南",
@@ -3034,7 +4878,13 @@
         "zh",
         "guides",
         "event-recap-90s"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate",
+        "event-highlight"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "45 秒知识解说素材包 · 免费可商用素材选材指南",
@@ -3050,7 +4900,12 @@
         "zh",
         "guides",
         "explainer-45s"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "字体商用许可怎么查 · 免费可商用素材选材指南",
@@ -3066,7 +4921,16 @@
         "zh",
         "guides",
         "font-license-guide"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate",
+        "product-ecommerce",
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "素材包与指南：按成片类型配齐素材",
@@ -3081,7 +4945,10 @@
         "res",
         "zh",
         "guides"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "8 分钟微纪录片素材包 · 免费可商用素材选材指南",
@@ -3097,7 +4964,12 @@
         "zh",
         "guides",
         "micro-doc-8min"
-      ]
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "音乐授权、Content ID 与平台申诉 · 免费可商用素材选材指南",
@@ -3113,7 +4985,14 @@
         "zh",
         "guides",
         "music-content-id-guide"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama",
+        "music-video",
+        "game-tech-trailer"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "90 秒新闻解说素材包 · 免费可商用素材选材指南",
@@ -3129,7 +5008,13 @@
         "zh",
         "guides",
         "news-explainer-90s"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc",
+        "explainer-tutorial"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "20 秒产品广告素材包 · 免费可商用素材选材指南",
@@ -3145,7 +5030,15 @@
         "zh",
         "guides",
         "product-20s"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate",
+        "product-ecommerce",
+        "game-tech-trailer",
+        "local-life-food"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "公共领域素材怎么确认 · 免费可商用素材选材指南",
@@ -3161,7 +5054,14 @@
         "zh",
         "guides",
         "public-domain-guide"
-      ]
+      ],
+      "fmt": [
+        "kids-storybook",
+        "documentary-archive",
+        "photo-memoir"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "32 秒竖屏短故事素材包 · 免费可商用素材选材指南",
@@ -3177,7 +5077,13 @@
         "zh",
         "guides",
         "short-story-32s"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "图库与素材站条款避坑 · 免费可商用素材选材指南",
@@ -3193,7 +5099,17 @@
         "zh",
         "guides",
         "stock-license-traps"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere",
+        "product-ecommerce",
+        "music-video",
+        "local-life-food",
+        "property-interior",
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "60 秒口播素材包 · 免费可商用素材选材指南",
@@ -3209,7 +5125,12 @@
         "zh",
         "guides",
         "talking-head-60s"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "3 分钟旅行 Vlog 素材包 · 免费可商用素材选材指南",
@@ -3225,7 +5146,12 @@
         "zh",
         "guides",
         "travel-vlog-3min"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "5 分钟婚礼高光素材包 · 免费可商用素材选材指南",
@@ -3241,7 +5167,12 @@
         "zh",
         "guides",
         "wedding-highlight-5min"
-      ]
+      ],
+      "fmt": [
+        "event-highlight"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "免费可商用视频素材库 · 五步筛选",
@@ -3255,7 +5186,10 @@
       "tags": [
         "res",
         "zh"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "许可指南：A/B/C/D 分级与署名方法",
@@ -3270,7 +5204,10 @@
         "res",
         "zh",
         "license"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "全部素材来源",
@@ -3285,7 +5222,10 @@
         "res",
         "zh",
         "sources"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     }
   ]
 }

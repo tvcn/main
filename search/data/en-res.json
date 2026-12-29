@@ -1,9 +1,378 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "lang": "en",
   "site": "res",
-  "total": 162,
+  "total": 181,
   "items": [
+    {
+      "title": "Audiobook & storybook: rain on leaves and fireplace embers: CC BY 4.0 free asset pack",
+      "summary": "Two 6s 720p silent ambience visuals: rain on green leaves and fireplace embers for audiobook chapters or bedtime stories (picture-only pack, no audio tracks).",
+      "url": "https://res.tvcn.org/en/ai-assets/audiobook-ambience/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "audiobook-ambience"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Event & space: stage lights and city night bokeh: CC BY 4.0 free asset pack",
+      "summary": "Two 6s 720p event atmosphere plates: empty-hall stage beams and rainy-night city bokeh with no readable signs, brands or people — for event openers…",
+      "url": "https://res.tvcn.org/en/ai-assets/event-stage-night/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "event-stage-night"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Game & VTuber: neon grid horizon and particle light tunnel: CC BY 4.0 free asset pack",
+      "summary": "Two 6s 720p abstract neon plates: retrowave grid horizon and cyan-gold particle tunnel. Original abstract art with no game footage, protected characters, UI…",
+      "url": "https://res.tvcn.org/en/ai-assets/game-neon-loop/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "game-neon-loop"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "TVCN AI Original Free Assets: CC BY 4.0 packs and M01–M09 use cases",
+      "summary": "Free original assets produced alongside TVCN local AI video pipelines: themed packs under CC BY 4.0 for commercial use and adaptation, searchable by 9 use…",
+      "url": "https://res.tvcn.org/en/ai-assets/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "CC BY 4.0 licence and attribution: TVCN AI original free assets",
+      "summary": "TVCN AI original assets use CC BY 4.0: free commercial use, adaptation and redistribution with TVCN credit, licence link and change notice.",
+      "url": "https://res.tvcn.org/en/ai-assets/license/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "license"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Local life: tea steam and citrus sparkling water: CC BY 4.0 free asset pack",
+      "summary": "Two 6s 720p brand-free food atmosphere plates: tea steam in a plain white cup and citrus sparkling water macro. No storefront, menu, price, brand or hands…",
+      "url": "https://res.tvcn.org/en/ai-assets/local-food-atmosphere/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "local-food-atmosphere"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Localization & travel: cloud sea sunrise and abstract latitude light: CC BY 4.0 free asset pack",
+      "summary": "Two 6s 720p generic atmosphere plates: sea-of-clouds sunrise and abstract glowing latitude arcs with no map text — for multilingual intros, travel and…",
+      "url": "https://res.tvcn.org/en/ai-assets/localization-world-atmosphere/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "localization-world-atmosphere"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Podcast & interview: golden-blue bokeh and defocused studio: CC BY 4.0 free asset pack",
+      "summary": "Two 6s 720p 2.5D slow push plates: golden-blue bokeh waves and a dark defocused studio. Generated with zero-condition Qwen-Image 2512 plus FFmpeg motion; no…",
+      "url": "https://res.tvcn.org/en/ai-assets/podcast-abstract-light/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "podcast-abstract-light"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Interior space: sheer-curtain light and wood-stone texture: CC BY 4.0 free asset pack",
+      "summary": "Two 6s 720p generic interior light plates: morning light through a sheer curtain, and oak with travertine in diagonal light. No real listing, floor plan or…",
+      "url": "https://res.tvcn.org/en/ai-assets/property-light-texture/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "property-light-texture"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Repurposing: ink bloom and light leak transition plates: CC BY 4.0 free asset pack",
+      "summary": "Two 6s 720p transition plates: indigo ink bloom and warm orange light leak for title overlays and edit transitions. Zero-condition models; no text, brands…",
+      "url": "https://res.tvcn.org/en/ai-assets/repurpose-transitions/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "repurpose-transitions"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M04 Brand / e-commerce / local marketing: free AI original asset use case",
+      "summary": "Seasonal atmosphere, abstract product backdrops, promo countdowns and transitions Themes: seasonal atmosphere, abstract product backdrops, countdown/light…",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/brand-commerce-local/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "brand-commerce-local"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M06 Event / wedding / space / tourism atmosphere: free AI original asset use case",
+      "summary": "Weddings, celebrations, graduations, event openers and spatial mood Themes: florals, candles, fireworks, celebration, graduation season, showroom/space…",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/event-space-atmosphere/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "event-space-atmosphere"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M02 Kids story / picture book / learning backdrop: free AI original asset use case",
+      "summary": "Missing scenes and soft ambience for stories, lessons and kids content Themes: fairy-tale forest, under the sea, space, four seasons, clouds, soft ambience…",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/family-kids-background/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "family-kids-background"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M08 Game / tech / VTuber packaging: free AI original asset use case",
+      "summary": "Tech loop backdrops, UI light effects, stream overlays and SFX Themes: tech loop backdrops, particle energy, UI light effects, UI SFX, concept atmosphere…",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/game-tech-vtuber-pack/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "game-tech-vtuber-pack"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M03 Course / podcast packaging: free AI original asset use case",
+      "summary": "Course openers, chapter cards, podcast covers, abstract data backdrops Themes: abstract geometry loops, light leaks, paper textures, data backdrops, light…",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/knowledge-podcast-pack/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "knowledge-podcast-pack"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M05 Music video / drama mood shots: free AI original asset use case",
+      "summary": "Mood inserts, memory/dream visuals, song visualiser backdrops Themes: neon rain night, memory/dream, misty forest, train window, sea surface, empty room…",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/music-drama-mood/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "music-drama-mood"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M01 Personal Vlog / travel / keepsake inserts: free AI original asset use case",
+      "summary": "Missing inserts and mood for daily, travel and keepsake films Themes: sunrise/sunset, seaside, mountains, city streets, rainy window, coffee, backlight…",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/personal-vlog-travel/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "personal-vlog-travel"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M09 Public good / institution / safety backdrop: free AI original asset use case",
+      "summary": "Neutral inserts, environment/community/abstract backdrops, safety PSA backplates Themes: environment/nature, community/city inserts, abstract data…",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/public-nonprofit-background/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "public-nonprofit-background"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "M07 Recut / livestream packaging: free AI original asset use case",
+      "summary": "Missing backplates, transitions, chapter cards and short SFX for clips Themes: vertical backplates, lower thirds/transitions, chapter cards, cover…",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/repurpose-live-pack/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "repurpose-live-pack"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
     {
       "title": "Asset Credit Generator: description, end titles, on-screen",
       "summary": "Pick a source and generate three credit versions for descriptions, end titles and on-screen use, with A/B/C/D licence hints.",
@@ -17,7 +386,10 @@
         "res",
         "en",
         "attribution"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "AI-generated assets licence guide: can you use the output commercially? · Free commercial-use sourcing guide",
@@ -33,7 +405,20 @@
         "en",
         "guides",
         "ai-generated-assets"
-      ]
+      ],
+      "fmt": [
+        "kids-storybook",
+        "animation-comic",
+        "motion-graphics-loop",
+        "podcast-interview",
+        "repurpose-clips",
+        "localization-dubbing",
+        "property-interior",
+        "audiobook-audio-drama",
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "60-second campus PSA pack · Free commercial-use sourcing guide",
@@ -49,7 +434,12 @@
         "en",
         "guides",
         "campus-psa-60s"
-      ]
+      ],
+      "fmt": [
+        "public-service"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Creative Commons licences and how to write credit · Free commercial-use sourcing guide",
@@ -65,7 +455,23 @@
         "en",
         "guides",
         "cc-attribution-guide"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "talking-head-ugc",
+        "animation-comic",
+        "photo-memoir",
+        "podcast-interview",
+        "repurpose-clips",
+        "localization-dubbing",
+        "event-highlight",
+        "local-life-food",
+        "property-interior",
+        "audiobook-audio-drama",
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "90-second event recap pack · Free commercial-use sourcing guide",
@@ -81,7 +487,13 @@
         "en",
         "guides",
         "event-recap-90s"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate",
+        "event-highlight"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "45-second explainer asset pack · Free commercial-use sourcing guide",
@@ -97,7 +509,12 @@
         "en",
         "guides",
         "explainer-45s"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "How to check font licences for commercial use · Free commercial-use sourcing guide",
@@ -113,7 +530,16 @@
         "en",
         "guides",
         "font-license-guide"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate",
+        "product-ecommerce",
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Packs & Guides: source assets by video format",
@@ -128,7 +554,10 @@
         "res",
         "en",
         "guides"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "8-minute micro-documentary pack · Free commercial-use sourcing guide",
@@ -144,7 +573,12 @@
         "en",
         "guides",
         "micro-doc-8min"
-      ]
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Music licensing, Content ID and platform appeals · Free commercial-use sourcing guide",
@@ -160,7 +594,14 @@
         "en",
         "guides",
         "music-content-id-guide"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama",
+        "music-video",
+        "game-tech-trailer"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "90-second news explainer pack · Free commercial-use sourcing guide",
@@ -176,7 +617,13 @@
         "en",
         "guides",
         "news-explainer-90s"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc",
+        "explainer-tutorial"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "20-second product ad asset pack · Free commercial-use sourcing guide",
@@ -192,7 +639,15 @@
         "en",
         "guides",
         "product-20s"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate",
+        "product-ecommerce",
+        "game-tech-trailer",
+        "local-life-food"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "How to confirm public-domain assets · Free commercial-use sourcing guide",
@@ -208,7 +663,14 @@
         "en",
         "guides",
         "public-domain-guide"
-      ]
+      ],
+      "fmt": [
+        "kids-storybook",
+        "documentary-archive",
+        "photo-memoir"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "32-second vertical short-story asset pack · Free commercial-use sourcing guide",
@@ -224,7 +686,13 @@
         "en",
         "guides",
         "short-story-32s"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Stock and asset-site licence traps · Free commercial-use sourcing guide",
@@ -240,7 +708,17 @@
         "en",
         "guides",
         "stock-license-traps"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere",
+        "product-ecommerce",
+        "music-video",
+        "local-life-food",
+        "property-interior",
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "60-second talking-head asset pack · Free commercial-use sourcing guide",
@@ -256,7 +734,12 @@
         "en",
         "guides",
         "talking-head-60s"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "3-minute travel vlog asset pack · Free commercial-use sourcing guide",
@@ -272,7 +755,12 @@
         "en",
         "guides",
         "travel-vlog-3min"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "5-minute wedding highlight pack · Free commercial-use sourcing guide",
@@ -288,7 +776,12 @@
         "en",
         "guides",
         "wedding-highlight-5min"
-      ]
+      ],
+      "fmt": [
+        "event-highlight"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Free Commercial-Use Video Resources · 5-Step Finder",
@@ -302,7 +795,10 @@
       "tags": [
         "res",
         "en"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "3DTextures.me · License & Source",
@@ -318,7 +814,17 @@
         "en",
         "items",
         "3dtextures"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic",
+        "game-tech-trailer"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "99Sounds · License & Source",
@@ -334,7 +840,17 @@
         "en",
         "items",
         "99sounds"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Alibaba PuHuiTi · License & Source",
@@ -350,7 +866,17 @@
         "en",
         "items",
         "alibaba-puhuiti"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "ambientCG · License & Source",
@@ -366,7 +892,16 @@
         "en",
         "items",
         "ambientcg"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "ambientCG HDRIs · License & Source",
@@ -382,7 +917,16 @@
         "en",
         "items",
         "ambientcg-hdris"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Internet Archive Feature Films · License & Source",
@@ -398,11 +942,21 @@
         "en",
         "items",
         "archive-feature-films"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Internet Archive SFX & Historical Recordings · License & Source",
-      "summary": "Internet Archive SFX & Historical Recordings: Sound Effects from Internet Archive. License: Public Domain / CC (verify each item) (Level C), depends on item attribution.",
+      "summary": "Internet Archive SFX & Historical Recordings: Sound Effects from Internet Archive. License: Public Domain / CC (verify each item) (Level C), depends on item…",
       "url": "https://res.tvcn.org/en/items/archive-sfx/",
       "site": "res",
       "siteName": "Resources",
@@ -414,7 +968,17 @@
         "en",
         "items",
         "archive-sfx"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Art Institute of Chicago Open Access · License & Source",
@@ -430,7 +994,17 @@
         "en",
         "items",
         "artic-open-access"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Audionautix · License & Source",
@@ -446,7 +1020,17 @@
         "en",
         "items",
         "audionautix"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "BBC Sound Effects · License & Source",
@@ -462,7 +1046,17 @@
         "en",
         "items",
         "bbc-sfx"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Bensound · License & Source",
@@ -478,7 +1072,17 @@
         "en",
         "items",
         "bensound"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Blender Open Movies · License & Source",
@@ -494,7 +1098,17 @@
         "en",
         "items",
         "blender-open-movies"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Blender Studio Open Production Files · License & Source",
@@ -510,7 +1124,20 @@
         "en",
         "items",
         "blender-studio-assets"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "BlenderKit Free Assets · License & Source",
@@ -526,7 +1153,16 @@
         "en",
         "items",
         "blenderkit-free"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Bootstrap Icons · License & Source",
@@ -542,7 +1178,17 @@
         "en",
         "items",
         "bootstrap-icons"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service",
+        "brand-corporate"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Burst by Shopify · License & Source",
@@ -558,7 +1204,17 @@
         "en",
         "items",
         "burst-shopify"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Canva Free Templates · License & Source",
@@ -574,7 +1230,20 @@
         "en",
         "items",
         "canva-free"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "ccMixter · License & Source",
@@ -590,7 +1259,17 @@
         "en",
         "items",
         "ccmixter"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "CGbookcase Textures · License & Source",
@@ -606,7 +1285,16 @@
         "en",
         "items",
         "cgbookcase"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Chosic Free Music · License & Source",
@@ -622,7 +1310,17 @@
         "en",
         "items",
         "chosic"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Cleveland Museum of Art Open Access · License & Source",
@@ -638,7 +1336,17 @@
         "en",
         "items",
         "cma-open-access"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Coverr · License & Source",
@@ -654,7 +1362,17 @@
         "en",
         "items",
         "coverr"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Dareful · License & Source",
@@ -670,7 +1388,17 @@
         "en",
         "items",
         "dareful"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Europeana · License & Source",
@@ -686,7 +1414,17 @@
         "en",
         "items",
         "europeana"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Font Awesome Free · License & Source",
@@ -702,7 +1440,16 @@
         "en",
         "items",
         "fontawesome-free"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Fontsource · License & Source",
@@ -718,7 +1465,17 @@
         "en",
         "items",
         "fontsource"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Free Music Archive · License & Source",
@@ -734,7 +1491,17 @@
         "en",
         "items",
         "free-music-archive"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "FreePD · License & Source",
@@ -750,7 +1517,17 @@
         "en",
         "items",
         "freepd"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Freepik · License & Source",
@@ -766,7 +1543,17 @@
         "en",
         "items",
         "freepik"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "freeSFX Sound Effects Library · License & Source",
@@ -782,7 +1569,17 @@
         "en",
         "items",
         "freesfx"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Freesound · License & Source",
@@ -798,7 +1595,17 @@
         "en",
         "items",
         "freesound"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Free To Use Sounds · License & Source",
@@ -814,7 +1621,17 @@
         "en",
         "items",
         "freetousesounds"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "FreshLUTs · License & Source",
@@ -830,7 +1647,20 @@
         "en",
         "items",
         "freshluts"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Getty Open Content · License & Source",
@@ -846,7 +1676,17 @@
         "en",
         "items",
         "getty-open-content"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Khronos glTF Sample Assets · License & Source",
@@ -862,7 +1702,16 @@
         "en",
         "items",
         "gltf-sample-assets"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Google Fonts · License & Source",
@@ -878,7 +1727,17 @@
         "en",
         "items",
         "google-fonts"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "HarmonyOS Sans · License & Source",
@@ -894,7 +1753,17 @@
         "en",
         "items",
         "harmonyos-sans"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Heroicons · License & Source",
@@ -910,7 +1779,16 @@
         "en",
         "items",
         "heroicons"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "IBM Plex · License & Source",
@@ -926,7 +1804,17 @@
         "en",
         "items",
         "ibm-plex"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Iconify · License & Source",
@@ -942,7 +1830,16 @@
         "en",
         "items",
         "iconify"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Incompetech (Kevin MacLeod) · License & Source",
@@ -958,7 +1855,17 @@
         "en",
         "items",
         "incompetech"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Inter · License & Source",
@@ -974,7 +1881,17 @@
         "en",
         "items",
         "inter"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "IWLTBAP Free LUTs · License & Source",
@@ -990,7 +1907,20 @@
         "en",
         "items",
         "iwltbap-free-luts"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Jamendo Music · License & Source",
@@ -1006,7 +1936,17 @@
         "en",
         "items",
         "jamendo"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "JetBrains Mono · License & Source",
@@ -1022,7 +1962,17 @@
         "en",
         "items",
         "jetbrains-mono"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Kaboompics · License & Source",
@@ -1038,7 +1988,17 @@
         "en",
         "items",
         "kaboompics"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Kdenlive Project Templates · License & Source",
@@ -1054,7 +2014,20 @@
         "en",
         "items",
         "kdenlive-templates"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Kenney 3D Assets · License & Source",
@@ -1070,7 +2043,16 @@
         "en",
         "items",
         "kenney-3d"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Kenney Game Assets · License & Source",
@@ -1086,7 +2068,20 @@
         "en",
         "items",
         "kenney-assets"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Kenney Audio Packs · License & Source",
@@ -1102,7 +2097,17 @@
         "en",
         "items",
         "kenney-audio"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Library of Congress Free to Use · License & Source",
@@ -1118,7 +2123,17 @@
         "en",
         "items",
         "loc-free-to-use"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Long Cang · License & Source",
@@ -1134,11 +2149,21 @@
         "en",
         "items",
         "long-cang"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Lost and Taken Textures · License & Source",
-      "summary": "Lost and Taken Textures: Textures & Backdrops from Lost and Taken. License: Lost and Taken License (commercial use, no attribution) (Level A), not required attribution.",
+      "summary": "Lost and Taken Textures: Textures & Backdrops from Lost and Taken. License: Lost and Taken License (commercial use, no attribution) (Level A), not required…",
       "url": "https://res.tvcn.org/en/items/lostandtaken/",
       "site": "res",
       "siteName": "Resources",
@@ -1150,7 +2175,16 @@
         "en",
         "items",
         "lostandtaken"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "LottieFiles Free Animations · License & Source",
@@ -1166,7 +2200,20 @@
         "en",
         "items",
         "lottiefiles"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Lucide Icons · License & Source",
@@ -1182,7 +2229,16 @@
         "en",
         "items",
         "lucide"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Lutify.me Free LUTs · License & Source",
@@ -1198,7 +2254,20 @@
         "en",
         "items",
         "lutify-free-luts"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "LXGW WenKai · License & Source",
@@ -1214,7 +2283,17 @@
         "en",
         "items",
         "lxgw-wenkai"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Ma Shan Zheng · License & Source",
@@ -1230,7 +2309,17 @@
         "en",
         "items",
         "ma-shan-zheng"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Mazwai · License & Source",
@@ -1246,7 +2335,17 @@
         "en",
         "items",
         "mazwai"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "The Met Open Access · License & Source",
@@ -1262,7 +2361,17 @@
         "en",
         "items",
         "met-open-access"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "MiSans · License & Source",
@@ -1278,7 +2387,17 @@
         "en",
         "items",
         "misans"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Mixkit Free Music · License & Source",
@@ -1294,7 +2413,17 @@
         "en",
         "items",
         "mixkit-music"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Mixkit Sound Effects · License & Source",
@@ -1310,7 +2439,17 @@
         "en",
         "items",
         "mixkit-sfx"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Mixkit Video Templates · License & Source",
@@ -1326,7 +2465,20 @@
         "en",
         "items",
         "mixkit-templates"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Mixkit Free Stock Video · License & Source",
@@ -1342,7 +2494,17 @@
         "en",
         "items",
         "mixkit-video"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Musopen · License & Source",
@@ -1358,7 +2520,17 @@
         "en",
         "items",
         "musopen"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Nappy · License & Source",
@@ -1374,7 +2546,17 @@
         "en",
         "items",
         "nappy"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "NASA 3D Resources · License & Source",
@@ -1390,7 +2572,17 @@
         "en",
         "items",
         "nasa-3d"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "NASA Image Library · License & Source",
@@ -1406,7 +2598,17 @@
         "en",
         "items",
         "nasa-images"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "NASA Images and Media · License & Source",
@@ -1422,7 +2624,17 @@
         "en",
         "items",
         "nasa-media"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "NASA Visible Earth · License & Source",
@@ -1438,7 +2650,17 @@
         "en",
         "items",
         "nasa-visible-earth"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Noto Sans SC · License & Source",
@@ -1454,7 +2676,17 @@
         "en",
         "items",
         "noto-sans-sc"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Noto Serif SC · License & Source",
@@ -1470,7 +2702,17 @@
         "en",
         "items",
         "noto-serif-sc"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "NYPL Digital Collections · License & Source",
@@ -1486,7 +2728,17 @@
         "en",
         "items",
         "nypl-digital"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "OpenGameArt Asset Library · License & Source",
@@ -1502,7 +2754,20 @@
         "en",
         "items",
         "opengameart-assets"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "OpenGameArt CC0 Audio & Music · License & Source",
@@ -1518,7 +2783,17 @@
         "en",
         "items",
         "opengameart-cc0-audio"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "OpenGameArt Textures · License & Source",
@@ -1534,7 +2809,17 @@
         "en",
         "items",
         "opengameart-textures"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic",
+        "game-tech-trailer"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "OpenMoji · License & Source",
@@ -1550,7 +2835,17 @@
         "en",
         "items",
         "openmoji"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Openverse · License & Source",
@@ -1566,7 +2861,17 @@
         "en",
         "items",
         "openverse"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Orange Free Sounds · License & Source",
@@ -1582,7 +2887,17 @@
         "en",
         "items",
         "orangefreesounds"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "PacDV Free Sound Effects · License & Source",
@@ -1598,7 +2913,17 @@
         "en",
         "items",
         "pacdv"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Panzoid · License & Source",
@@ -1614,7 +2939,20 @@
         "en",
         "items",
         "panzoid"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Pexels Photos · License & Source",
@@ -1630,7 +2968,17 @@
         "en",
         "items",
         "pexels-photos"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Pexels Videos · License & Source",
@@ -1646,7 +2994,17 @@
         "en",
         "items",
         "pexels-videos"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Phosphor Icons · License & Source",
@@ -1662,7 +3020,16 @@
         "en",
         "items",
         "phosphor-icons"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Pixabay Images · License & Source",
@@ -1678,7 +3045,17 @@
         "en",
         "items",
         "pixabay-images"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Pixabay Music · License & Source",
@@ -1694,7 +3071,17 @@
         "en",
         "items",
         "pixabay-music"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Pixabay Sound Effects · License & Source",
@@ -1710,7 +3097,17 @@
         "en",
         "items",
         "pixabay-sfx"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Pixabay Videos · License & Source",
@@ -1726,7 +3123,17 @@
         "en",
         "items",
         "pixabay-videos"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Poly Pizza · License & Source",
@@ -1742,7 +3149,16 @@
         "en",
         "items",
         "poly-pizza"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Poly Haven HDRIs · License & Source",
@@ -1758,7 +3174,16 @@
         "en",
         "items",
         "polyhaven-hdris"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Poly Haven Models · License & Source",
@@ -1774,7 +3199,17 @@
         "en",
         "items",
         "polyhaven-models"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop",
+        "product-ecommerce"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Poly Haven Textures · License & Source",
@@ -1790,7 +3225,17 @@
         "en",
         "items",
         "polyhaven-textures"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic",
+        "product-ecommerce"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Prelinger Archives · License & Source",
@@ -1806,7 +3251,17 @@
         "en",
         "items",
         "prelinger-archives"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "PresentationGO Templates · License & Source",
@@ -1822,7 +3277,20 @@
         "en",
         "items",
         "presentationgo"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Purple Planet Music · License & Source",
@@ -1838,7 +3306,17 @@
         "en",
         "items",
         "purple-planet"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "PxHere · License & Source",
@@ -1854,7 +3332,17 @@
         "en",
         "items",
         "pxhere"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Quaternius · License & Source",
@@ -1870,7 +3358,17 @@
         "en",
         "items",
         "quaternius"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop",
+        "scenery-atmosphere"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Rawpixel Public Domain · License & Source",
@@ -1886,7 +3384,17 @@
         "en",
         "items",
         "rawpixel-public-domain"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Remix Icon · License & Source",
@@ -1902,7 +3410,16 @@
         "en",
         "items",
         "remixicon"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Renderforest Free Templates · License & Source",
@@ -1918,7 +3435,20 @@
         "en",
         "items",
         "renderforest-free"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Reshot · License & Source",
@@ -1934,7 +3464,17 @@
         "en",
         "items",
         "reshot"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Rijksmuseum · License & Source",
@@ -1950,7 +3490,17 @@
         "en",
         "items",
         "rijksmuseum"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Sarasa Gothic · License & Source",
@@ -1966,7 +3516,17 @@
         "en",
         "items",
         "sarasa-gothic"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Scott Buckley Music Library · License & Source",
@@ -1982,7 +3542,17 @@
         "en",
         "items",
         "scott-buckley"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "ShareTextures · License & Source",
@@ -1998,7 +3568,16 @@
         "en",
         "items",
         "sharetextures"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Silverman Sound Studios · License & Source",
@@ -2014,7 +3593,17 @@
         "en",
         "items",
         "silverman-sound"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Sketchfab CC Models · License & Source",
@@ -2030,7 +3619,16 @@
         "en",
         "items",
         "sketchfab-cc"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "SlidesCarnival Free Templates · License & Source",
@@ -2046,7 +3644,20 @@
         "en",
         "items",
         "slidescarnival"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Slidesgo Free Templates · License & Source",
@@ -2062,7 +3673,20 @@
         "en",
         "items",
         "slidesgo"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Smiley Sans · License & Source",
@@ -2078,7 +3702,17 @@
         "en",
         "items",
         "smiley-sans"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Smithsonian 3D · License & Source",
@@ -2094,7 +3728,17 @@
         "en",
         "items",
         "smithsonian-3d"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop",
+        "documentary-archive"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Smithsonian Open Access · License & Source",
@@ -2110,7 +3754,17 @@
         "en",
         "items",
         "smithsonian-open-access"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Sonniss GDC Game Audio · License & Source",
@@ -2126,7 +3780,17 @@
         "en",
         "items",
         "sonniss-gdc"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "SoundBible · License & Source",
@@ -2142,7 +3806,17 @@
         "en",
         "items",
         "soundbible"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "SoundCloud Creative Commons · License & Source",
@@ -2158,7 +3832,17 @@
         "en",
         "items",
         "soundcloud-cc"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Soundimage.org · License & Source",
@@ -2174,7 +3858,17 @@
         "en",
         "items",
         "soundimage"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "SoundJay Free Sound Effects · License & Source",
@@ -2190,7 +3884,17 @@
         "en",
         "items",
         "soundjay"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Source Han Sans · License & Source",
@@ -2206,7 +3910,17 @@
         "en",
         "items",
         "source-han-sans"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Source Han Serif · License & Source",
@@ -2222,7 +3936,17 @@
         "en",
         "items",
         "source-han-serif"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "StockSnap · License & Source",
@@ -2238,7 +3962,17 @@
         "en",
         "items",
         "stocksnap"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Storyset · License & Source",
@@ -2254,7 +3988,17 @@
         "en",
         "items",
         "storyset"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service",
+        "animation-comic"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Tabler Icons · License & Source",
@@ -2270,7 +4014,16 @@
         "en",
         "items",
         "tabler-icons"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Three D Scans · License & Source",
@@ -2286,7 +4039,17 @@
         "en",
         "items",
         "threedscans"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop",
+        "documentary-archive"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "TVCN Original Record Templates · License & Source",
@@ -2302,7 +4065,20 @@
         "en",
         "items",
         "tvcn-studio-templates"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Twemoji · License & Source",
@@ -2318,7 +4094,16 @@
         "en",
         "items",
         "twemoji"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "unDraw · License & Source",
@@ -2334,7 +4119,17 @@
         "en",
         "items",
         "undraw"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service",
+        "animation-comic"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Unsplash · License & Source",
@@ -2350,7 +4145,17 @@
         "en",
         "items",
         "unsplash"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Uppbeat Free Music · License & Source",
@@ -2366,7 +4171,17 @@
         "en",
         "items",
         "uppbeat"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Videezy · License & Source",
@@ -2382,7 +4197,17 @@
         "en",
         "items",
         "videezy"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Videvo · License & Source",
@@ -2398,7 +4223,17 @@
         "en",
         "items",
         "videvo"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Vidsplay · License & Source",
@@ -2414,7 +4249,17 @@
         "en",
         "items",
         "vidsplay"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Vimeo Creative Commons · License & Source",
@@ -2430,7 +4275,17 @@
         "en",
         "items",
         "vimeo-cc"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Wikimedia Commons · License & Source",
@@ -2446,7 +4301,17 @@
         "en",
         "items",
         "wikimedia-commons"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Wikimedia Commons Audio · License & Source",
@@ -2462,7 +4327,17 @@
         "en",
         "items",
         "wikimedia-commons-audio"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Wikimedia Commons Patterns · License & Source",
@@ -2478,7 +4353,16 @@
         "en",
         "items",
         "wikimedia-textures"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "YouTube Audio Library · License & Source",
@@ -2494,7 +4378,17 @@
         "en",
         "items",
         "youtube-audio-library"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Zapsplat · License & Source",
@@ -2510,7 +4404,17 @@
         "en",
         "items",
         "zapsplat"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "ZCOOL KuaiLe · License & Source",
@@ -2526,7 +4430,17 @@
         "en",
         "items",
         "zcool-kuaile"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "ZCOOL QingKe HuangYou · License & Source",
@@ -2542,7 +4456,17 @@
         "en",
         "items",
         "zcool-qingke-huangyou"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "ZCOOL XiaoWei · License & Source",
@@ -2558,7 +4482,17 @@
         "en",
         "items",
         "zcool-xiaowei"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "License Guide: A/B/C/D Levels & Attribution",
@@ -2573,7 +4507,10 @@
         "res",
         "en",
         "license"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "All Resource Sources",
@@ -2588,7 +4525,10 @@
         "res",
         "en",
         "sources"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     }
   ]
 }

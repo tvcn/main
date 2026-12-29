@@ -9,9 +9,11 @@
   var moreBtn = document.getElementById('more-btn');
   var form = document.querySelector('[data-search-form]');
   var siteBtns = [].slice.call(document.querySelectorAll('[data-site-filter]'));
+  var facetSels = [].slice.call(document.querySelectorAll('[data-facet-filter]'));
+  var FACETS = ['type', 'fmt', 'stg', 'era', 'diff'];
   var SITES = ['main', 'learn', 'watch', 'ai', 'his', 'res'];
   var L = cfg.labels || {};
-  var state = { q: '', site: 'all', page: 1, size: 24 };
+  var state = { q: '', site: 'all', page: 1, size: 24, type: 'all', fmt: 'all', stg: 'all', era: 'all', diff: 'all' };
   var manifest = null;
   var shardCache = {};
   var loadToken = 0;
@@ -94,6 +96,10 @@
       var u = new URL(location.href);
       if (state.q.trim()) u.searchParams.set('q', state.q.trim()); else u.searchParams.delete('q');
       if (state.site !== 'all') u.searchParams.set('site', state.site); else u.searchParams.delete('site');
+      for (var fi = 0; fi < FACETS.length; fi++) {
+        var fk = FACETS[fi];
+        if (state[fk] && state[fk] !== 'all') u.searchParams.set(fk, state[fk]); else u.searchParams.delete(fk);
+      }
       if (state.page > 1 && state.q.trim()) u.searchParams.set('page', String(state.page)); else u.searchParams.delete('page');
       history.replaceState(null, '', u.pathname + (u.search ? u.search : '') + u.hash);
     } catch (e) {}
@@ -104,6 +110,37 @@
       siteBtns[i].classList.toggle('is-active', on);
       siteBtns[i].setAttribute('aria-pressed', on ? 'true' : 'false');
     }
+    for (var j = 0; j < facetSels.length; j++) {
+      var key = facetSels[j].getAttribute('data-facet-filter');
+      if (key && state[key] !== undefined) facetSels[j].value = state[key];
+    }
+  }
+  function facetMatch(it) {
+    if (state.type !== 'all' && it.type !== state.type) return false;
+    if (state.diff !== 'all' && it.diff !== state.diff) return false;
+    var keys = ['fmt', 'stg', 'era'];
+    for (var k = 0; k < keys.length; k++) {
+      var f = keys[k];
+      if (state[f] !== 'all' && (it[f] || []).indexOf(state[f]) === -1) return false;
+    }
+    return true;
+  }
+  function facetTags(it) {
+    var names = cfg.facetNames || {};
+    var out = [];
+    var push = function (arr, map, max) {
+      if (!arr || !map) return;
+      var n = 0;
+      for (var i = 0; i < arr.length && n < max; i++) {
+        var label = map[arr[i]];
+        if (label) { out.push('<span class="v5-tag">' + esc(label) + '</span>'); n++; }
+      }
+    };
+    push(it.fmt, names.fmt, 2);
+    push(it.stg, names.stg, 1);
+    push(it.era, names.era, 1);
+    if (it.diff && names.diff && names.diff[it.diff]) out.push('<span class="v5-tag v5-tag-mint">' + esc(names.diff[it.diff]) + '</span>');
+    return out.join('');
   }
   function applyManifestCounts() {
     if (!manifest) return;
@@ -148,7 +185,7 @@
     var siteLabel = (cfg.siteNames[it.site] || it.siteName || it.site);
     var typeLabel = (cfg.typeNames[it.type] || it.typeName || it.type);
     var cls = (cfg.siteClass || {})[it.site] || '';
-    return '<a class="v5-search-result" href="' + esc(it.url) + '"><h3>' + title + '</h3><p>' + sum + '</p><div class="v5-res-meta"><span class="v5-tag ' + cls + '">' + esc(siteLabel) + '</span><span class="v5-tag">' + esc(typeLabel) + '</span>' + (cfg.lang !== 'en' && it.lang === 'en' ? '<span class="v5-tag v5-tag-blue">EN</span>' : '') + '</div></a>';
+    return '<a class="v5-search-result" href="' + esc(it.url) + '"><h3>' + title + '</h3><p>' + sum + '</p><div class="v5-res-meta"><span class="v5-tag ' + cls + '">' + esc(siteLabel) + '</span><span class="v5-tag">' + esc(typeLabel) + '</span>' + facetTags(it) + (cfg.lang !== 'en' && it.lang === 'en' ? '<span class="v5-tag v5-tag-blue">EN</span>' : '') + '</div></a>';
   }
   function renderPicks() {
     var picks = (manifest && manifest.picks && manifest.picks[cfg.lang]) || [];
@@ -164,6 +201,7 @@
     for (var i = 0; i < items.length; i++) {
       var it = items[i];
       if (state.site !== 'all' && it.site !== state.site) continue;
+      if (!facetMatch(it)) continue;
       var sc = score(it, tokens, q, extra);
       if (sc >= 0) ranked.push({ it: it, s: sc, order: i });
     }
@@ -174,7 +212,10 @@
       var tips = (L.suggestions || []).map(function (s) {
         return '<button type="button" class="v5-chip" data-search-suggest="' + esc(s) + '">' + esc(s) + '</button>';
       }).join(' ');
-      results.innerHTML = '<div class="v5-note v5-search-empty"><strong>' + esc(L.noResultsTitle || '') + '</strong> ' + esc(L.noResultsHint || '') + (tips ? '<div class="v5-filter-bar" style="margin-top:10px">' + tips + '</div>' : '') + '</div>';
+      var links = (cfg.emptyLinks || []).map(function (l) {
+        return '<a class="v5-btn v5-btn-sm" href="' + esc(l.href) + '">' + esc(l.label) + '</a>';
+      }).join('');
+      results.innerHTML = '<div class="v5-note v5-search-empty"><strong>' + esc(L.noResultsTitle || '') + '</strong> ' + esc(L.noResultsHint || '') + (tips ? '<div class="v5-filter-bar" style="margin-top:10px">' + tips + '</div>' : '') + (links ? '<div class="v5-row" style="margin-top:12px;flex-wrap:wrap">' + links + '</div>' : '') + '</div>';
       status.textContent = (L.zero || '').replace('{q}', state.q.trim());
       if (moreWrap) moreWrap.hidden = true;
       bindSuggest();
@@ -236,11 +277,21 @@
       run();
     });
   }
+  for (var fs = 0; fs < facetSels.length; fs++) {
+    facetSels[fs].addEventListener('change', function () {
+      var key = this.getAttribute('data-facet-filter');
+      if (key && State_facet(key)) state[key] = this.value || 'all';
+      state.page = 1;
+      run();
+    });
+  }
+  function State_facet(k) { return FACETS.indexOf(k) !== -1; }
   if (moreBtn) moreBtn.addEventListener('click', function () { state.page++; run(); });
   window.addEventListener('popstate', function () {
     var p = new URLSearchParams(location.search);
     state.q = p.get('q') || '';
     state.site = p.get('site') || 'all';
+    for (var f = 0; f < FACETS.length; f++) state[FACETS[f]] = p.get(FACETS[f]) || 'all';
     state.page = Math.max(1, parseInt(p.get('page') || '1', 10) || 1);
     if (input) input.value = state.q;
     syncButtons();
@@ -249,6 +300,7 @@
   var params = new URLSearchParams(location.search);
   state.q = params.get('q') || '';
   state.site = params.get('site') || 'all';
+  for (var fi = 0; fi < FACETS.length; fi++) state[FACETS[fi]] = params.get(FACETS[fi]) || 'all';
   state.page = Math.max(1, parseInt(params.get('page') || '1', 10) || 1);
   if (input && state.q) input.value = state.q;
   syncButtons();

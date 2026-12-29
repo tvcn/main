@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "lang": "zh",
   "site": "watch",
-  "total": 256,
+  "total": 280,
   "items": [
     {
       "title": "直播：CCTV-13 新闻",
@@ -21,7 +21,10 @@
         "央视",
         "新闻",
         "24小时"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CCTV-1 综合",
@@ -39,7 +42,10 @@
         "中文",
         "央视",
         "综合"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CCTV-4 中文国际",
@@ -58,7 +64,10 @@
         "央视",
         "国际",
         "中文"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：央视网直播大厅",
@@ -76,7 +85,10 @@
         "中文",
         "央视",
         "总入口"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CGTN 英语新闻",
@@ -95,7 +107,10 @@
         "央视",
         "English",
         "国际"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Al Jazeera English",
@@ -114,7 +129,10 @@
         "English",
         "国际",
         "中东"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：NHK WORLD-JAPAN",
@@ -133,7 +151,10 @@
         "English",
         "日本",
         "亚洲"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Sky News",
@@ -152,7 +173,10 @@
         "English",
         "英国",
         "突发"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Euronews Live",
@@ -170,7 +194,10 @@
         "English",
         "English",
         "欧洲"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CBS News Live",
@@ -188,7 +215,10 @@
         "English",
         "English",
         "美国"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：NBC News NOW",
@@ -206,7 +236,10 @@
         "English",
         "English",
         "美国"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CNA Live",
@@ -224,7 +257,10 @@
         "English",
         "English",
         "东南亚"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CBC News Live",
@@ -242,7 +278,10 @@
         "English",
         "English",
         "加拿大"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Global News Live",
@@ -260,7 +299,10 @@
         "English",
         "English",
         "加拿大"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：ABC News Australia",
@@ -278,7 +320,10 @@
         "English",
         "English",
         "澳大利亚"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CCTV-5 体育",
@@ -296,7 +341,10 @@
         "中文",
         "央视",
         "体育"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CCTV-5+ 体育赛事",
@@ -315,7 +363,10 @@
         "央视",
         "体育",
         "赛事"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CCTV-2 财经",
@@ -333,7 +384,10 @@
         "中文",
         "央视",
         "财经"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CNBC Live",
@@ -352,7 +406,10 @@
         "English",
         "财经",
         "美股"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：NASA Live",
@@ -371,7 +428,10 @@
         "English",
         "航天",
         "NASA"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：NASA+",
@@ -390,7 +450,10 @@
         "English",
         "航天",
         "点播"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：ESA Web TV",
@@ -409,7 +472,10 @@
         "English",
         "航天",
         "欧洲"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：explore.org Live Cams",
@@ -428,7 +494,10 @@
         "English",
         "慢直播",
         "动物"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Monterey Bay Aquarium Live Cams",
@@ -447,7 +516,10 @@
         "English",
         "海洋",
         "慢直播"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Smithsonian National Zoo Webcams",
@@ -466,7 +538,10 @@
         "English",
         "动物",
         "慢直播"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CCTV-11 戏曲",
@@ -485,7 +560,10 @@
         "央视",
         "戏曲",
         "文化"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CCTV-15 音乐",
@@ -504,7 +582,10 @@
         "央视",
         "音乐",
         "文化"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：France 24 English",
@@ -523,7 +604,10 @@
         "国际",
         "新闻",
         "英语"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：DW News",
@@ -542,7 +626,10 @@
         "国际",
         "新闻",
         "欧洲"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：ABC News Live",
@@ -561,7 +648,10 @@
         "美国",
         "新闻",
         "英语"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：WION Live",
@@ -580,7 +670,10 @@
         "印度",
         "国际",
         "新闻"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：TRT World Live",
@@ -599,7 +692,10 @@
         "国际",
         "新闻",
         "中东"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Arirang TV",
@@ -618,7 +714,10 @@
         "韩国",
         "国际",
         "文化"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：FIFA+",
@@ -637,7 +736,10 @@
         "足球",
         "赛事",
         "集锦"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Red Bull TV",
@@ -656,7 +758,10 @@
         "极限运动",
         "音乐",
         "直播"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Bloomberg Television Live",
@@ -675,7 +780,10 @@
         "财经",
         "市场",
         "英语"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Yahoo Finance Live",
@@ -694,7 +802,10 @@
         "财经",
         "美股",
         "直播"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：SpaceX Launch Webcast",
@@ -713,7 +824,10 @@
         "航天",
         "火箭",
         "发射"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Blue Origin Live",
@@ -732,7 +846,10 @@
         "航天",
         "火箭",
         "直播"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Rocket Lab Live",
@@ -751,7 +868,10 @@
         "航天",
         "火箭",
         "新西兰"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：San Diego Zoo Live Cams",
@@ -770,7 +890,10 @@
         "动物",
         "摄像头",
         "自然"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Houston Zoo Webcams",
@@ -789,7 +912,10 @@
         "动物",
         "摄像头",
         "自然"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Katmai Brown Bear Cams",
@@ -808,7 +934,10 @@
         "棕熊",
         "慢直播",
         "自然"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Boiler Room",
@@ -827,7 +956,10 @@
         "音乐",
         "现场",
         "DJ"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Radio France Live",
@@ -846,7 +978,10 @@
         "广播",
         "音乐",
         "法国"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CGTN Français",
@@ -865,7 +1000,10 @@
         "CGTN",
         "法语",
         "国际新闻"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CGTN Español",
@@ -884,7 +1022,10 @@
         "CGTN",
         "西语",
         "国际新闻"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CGTN العربية",
@@ -903,7 +1044,10 @@
         "CGTN",
         "阿语",
         "国际新闻"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：NHK ニュースライブ",
@@ -922,7 +1066,10 @@
         "NHK",
         "日语",
         "日本新闻"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：DW Español",
@@ -941,7 +1088,10 @@
         "DW",
         "西语",
         "欧洲新闻"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：الجزيرة مباشر",
@@ -960,7 +1110,10 @@
         "半岛",
         "阿语",
         "中东"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：ESL on Twitch",
@@ -979,7 +1132,10 @@
         "电竞",
         "CS",
         "Twitch"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：BLAST on Twitch",
@@ -998,7 +1154,10 @@
         "电竞",
         "BLAST",
         "Twitch"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：第一财经直播",
@@ -1017,7 +1176,10 @@
         "第一财经",
         "A股",
         "中文"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：东方财富直播",
@@ -1036,7 +1198,10 @@
         "东方财富",
         "股市",
         "中文"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：ARTE Concert",
@@ -1055,7 +1220,10 @@
         "ARTE",
         "音乐会",
         "欧洲"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：JAXA Live",
@@ -1074,7 +1242,10 @@
         "JAXA",
         "日本航天",
         "官方"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：ISRO Live",
@@ -1093,7 +1264,10 @@
         "ISRO",
         "印度航天",
         "官方"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Arianespace Live",
@@ -1112,7 +1286,10 @@
         "Arianespace",
         "欧洲航天",
         "发射"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：Yellowstone National Park Webcams",
@@ -1131,7 +1308,10 @@
         "国家公园",
         "黄石",
         "慢直播"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CCTV-9 纪录",
@@ -1150,7 +1330,10 @@
         "央视",
         "纪录片",
         "中文"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CCTV-10 科教",
@@ -1169,7 +1352,10 @@
         "央视",
         "科教",
         "中文"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CCTV-14 少儿",
@@ -1188,7 +1374,10 @@
         "央视",
         "少儿",
         "动画"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "直播：CBeebies Live",
@@ -1207,7 +1396,494 @@
         "BBC",
         "少儿",
         "英语"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CGTN TV（综合与纪录）",
+      "summary": "CGTN · 纪录与科教 · CGTN 官方电视频道页：新闻、专题与纪录片节目，可与 CGTN 新闻直播对照。 所属机构：CGTN；语言：English；覆盖：国际。",
+      "url": "https://watch.tvcn.org/live/category/documentary/#live-cgtn-tv",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "CGTN",
+        "国际",
+        "English",
+        "CGTN",
+        "纪录片",
+        "英文"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：哔哩哔哩纪录片频道",
+      "summary": "哔哩哔哩 · 纪录与科教 · 哔哩哔哩官方纪录片频道：版权纪录片、自制纪录片与片单集中入口。 所属机构：哔哩哔哩；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/documentary/#live-bili-doc",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "哔哩哔哩",
+        "中国大陆",
+        "中文",
+        "哔哩哔哩",
+        "纪录片",
+        "片单"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：中国纪录片网",
+      "summary": "中国纪录片网 · 纪录与科教 · 国家级纪录片新媒体平台：纪录片片库、展播与行业资讯。 所属机构：中国纪录片网；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/documentary/#live-docuchina",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中国纪录片网",
+        "中国大陆",
+        "中文",
+        "纪录片",
+        "片库",
+        "中文"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：Curiosity Stream",
+      "summary": "Curiosity Stream · 纪录与科教 · 纪录片与知识类订阅平台：科学、自然、历史与技术专题，部分内容需登录或会员。 所属机构：Curiosity Stream；语言：English；覆盖：国际。",
+      "url": "https://watch.tvcn.org/live/category/documentary/#live-curiosity-stream",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Curiosity Stream",
+        "国际",
+        "English",
+        "纪录片",
+        "订阅",
+        "科普"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：国家地理频道",
+      "summary": "National Geographic · 纪录与科教 · 国家地理电视频道官网：节目表与片段，部分直播需电视服务商账号。 所属机构：National Geographic；语言：English；覆盖：国际。",
+      "url": "https://watch.tvcn.org/live/category/documentary/#live-natgeo-tv",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "National Geographic",
+        "国际",
+        "English",
+        "国家地理",
+        "自然",
+        "科普"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：史密森尼频道",
+      "summary": "Smithsonian Networks · 纪录与科教 · 史密森尼学会相关纪录片频道：历史、科学、自然与航空纪实。 所属机构：Smithsonian Networks；语言：English；覆盖：国际。",
+      "url": "https://watch.tvcn.org/live/category/documentary/#live-smithsonian-channel",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Smithsonian Networks",
+        "国际",
+        "English",
+        "史密森尼",
+        "历史",
+        "纪录片"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：YouTube Kids",
+      "summary": "YouTube · 少儿与亲子 · 面向儿童的独立 YouTube 应用与网页，家长可设置内容与观看时长。 所属机构：YouTube；语言：多语言；覆盖：国际。",
+      "url": "https://watch.tvcn.org/live/category/kids/#live-youtubekids",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "YouTube",
+        "国际",
+        "多语言",
+        "少儿",
+        "动画",
+        "家长控制"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：Disney Junior",
+      "summary": "Disney · 少儿与亲子 · Disney Junior 官方站点：学龄前动画剧集与短片，部分地区重定向至 DisneyNOW。 所属机构：Disney；语言：English；覆盖：美国。",
+      "url": "https://watch.tvcn.org/live/category/kids/#live-disneyjr",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Disney",
+        "美国",
+        "English",
+        "少儿",
+        "学龄前",
+        "动画"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：Nickelodeon",
+      "summary": "Nickelodeon · 少儿与亲子 · Nickelodeon 官方站点：动画剧集片段、游戏与短片。 所属机构：Nickelodeon；语言：English；覆盖：美国/全球。",
+      "url": "https://watch.tvcn.org/live/category/kids/#live-nick",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Nickelodeon",
+        "美国/全球",
+        "English",
+        "少儿",
+        "动画",
+        "Nickelodeon"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：芝麻街 Sesame Street",
+      "summary": "Sesame Workshop · 少儿与亲子 · 芝麻街官方儿童学习站：动画、儿歌与亲子活动。 所属机构：Sesame Workshop；语言：English；覆盖：国际。",
+      "url": "https://watch.tvcn.org/live/category/kids/#live-sesame-street",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Sesame Workshop",
+        "国际",
+        "English",
+        "少儿",
+        "启蒙",
+        "芝麻街"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：国家地理儿童版",
+      "summary": "National Geographic · 少儿与亲子 · 国家地理儿童版：动物与科学短视频、趣味知识，适合亲子共看。 所属机构：National Geographic；语言：English；覆盖：国际。",
+      "url": "https://watch.tvcn.org/live/category/kids/#live-natgeo-kids",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "National Geographic",
+        "国际",
+        "English",
+        "少儿",
+        "科普",
+        "动物"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-3 综艺",
+      "summary": "中央广播电视总台 · 文化演出 · 央视综艺频道官方直播：晚会、音乐与文艺节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-cctv3",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "综艺",
+        "文艺"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：国家大剧院古典音乐频道",
+      "summary": "国家大剧院 · 文化演出 · 国家大剧院官方古典音乐频道：音乐会实况、歌剧与导赏。 所属机构：国家大剧院；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-ncpa-classic",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "国家大剧院",
+        "中国大陆",
+        "中文",
+        "古典音乐",
+        "音乐会",
+        "大剧院"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：medici.tv",
+      "summary": "medici.tv · 文化演出 · 古典音乐与爵士直播与点播平台：音乐节、大师班与音乐会实况，部分内容需会员。 所属机构：medici.tv；语言：多语言；覆盖：国际。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-medici-tv",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "medici.tv",
+        "国际",
+        "多语言",
+        "古典音乐",
+        "爵士",
+        "音乐节"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：OperaVision",
+      "summary": "Opera Europa · 文化演出 · Opera Europa 合作的免费歌剧流媒体：欧洲剧院制作与幕后。 所属机构：Opera Europa；语言：多语言；覆盖：欧洲。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-operavision",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Opera Europa",
+        "欧洲",
+        "多语言",
+        "歌剧",
+        "免费",
+        "欧洲"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：柏林爱乐数字音乐厅",
+      "summary": "Berlin Phil Media · 文化演出 · 柏林爱乐官方音乐会直播与档案：单场票或订阅，部分内容需登录。 所属机构：Berlin Phil Media；语言：多语言；覆盖：德国。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-digital-concert-hall",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Berlin Phil Media",
+        "德国",
+        "多语言",
+        "柏林爱乐",
+        "音乐会",
+        "订阅"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：中国载人航天工程网",
+      "summary": "中国载人航天工程办公室 · 科技太空 · 中国载人航天工程官方网站：任务进展、发射与在轨视频。 所属机构：中国载人航天工程办公室；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/tech/#live-cmse",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中国载人航天工程办公室",
+        "中国大陆",
+        "中文",
+        "航天",
+        "中国",
+        "任务"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：国家航天局",
+      "summary": "国家航天局 · 科技太空 · 国家航天局官方网站：探月、深空探测与发射任务权威发布。 所属机构：国家航天局；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/tech/#live-cnsa",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "国家航天局",
+        "中国大陆",
+        "中文",
+        "航天",
+        "探月",
+        "中国"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：熊猫频道 iPanda",
+      "summary": "央视网 · 自然探索 · 央视网熊猫频道：大熊猫直播与自然短视频，适合亲子一起看。 所属机构：央视网；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-ipanda",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "央视网",
+        "中国大陆",
+        "中文",
+        "熊猫",
+        "自然",
+        "央视网"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：国宝面对面（熊猫直播）",
+      "summary": "央视网 · 自然探索 · 熊猫频道直播专区：园区多机位实时画面。 所属机构：央视网；语言：中文；覆盖：中国大陆。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-ipanda-live",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "央视网",
+        "中国大陆",
+        "中文",
+        "熊猫",
+        "直播",
+        "慢直播"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：Africam 野生动物直播",
+      "summary": "Africam · 自然探索 · 非洲多地野生动物园与水坑的 24 小时直播摄像头。 所属机构：Africam；语言：English；覆盖：国际。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-africam",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Africam",
+        "国际",
+        "English",
+        "野生动物",
+        "慢直播",
+        "非洲"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：佐治亚水族馆直播",
+      "summary": "Georgia Aquarium · 自然探索 · 水族馆官方多机位直播：鲸鲨、白鲸、企鹅与水母缸。 所属机构：Georgia Aquarium；语言：English；覆盖：美国。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-georgia-aquarium",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Georgia Aquarium",
+        "美国",
+        "English",
+        "海洋",
+        "水族馆",
+        "直播"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：公路求生榜一第四季",
@@ -1226,7 +1902,12 @@
         "奇幻",
         "独孤求败",
         "灶台小王子"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：觉醒伪神：神明弃我我自为神10",
@@ -1245,7 +1926,12 @@
         "奇幻",
         "陈昊宇",
         "99号"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：五零崽崽：我真是一颗好蛋第6季",
@@ -1262,7 +1948,12 @@
         "漫剧",
         "漫剧",
         "家庭"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：贴地武夫，谁教他练剑起飞的！第一季",
@@ -1281,7 +1972,12 @@
         "玄幻",
         "秦关",
         "南柔"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：十年藏锋，一朝天下",
@@ -1300,7 +1996,12 @@
         "古装",
         "苏清鸢",
         "萧景珩"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：闪婚老公动了心",
@@ -1319,7 +2020,12 @@
         "爱情",
         "张旋",
         "黄云云"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：与君朝朝赴明月",
@@ -1338,7 +2044,12 @@
         "爱情",
         "马秋元",
         "沉思"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：异域新序第二季",
@@ -1357,7 +2068,12 @@
         "奇幻",
         "苏休",
         "敲门鬼"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：根本没有这种副本第四季",
@@ -1374,7 +2090,12 @@
         "漫剧",
         "漫剧",
         "奇幻"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：灵葫仙缘：凡夫问道",
@@ -1393,7 +2114,12 @@
         "玄幻",
         "二狗子",
         "沈娘"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：魔神人生：弃子问天第五季",
@@ -1412,7 +2138,12 @@
         "玄幻",
         "叶秋",
         "明月"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：满院亲戚全是上古大妖第九季",
@@ -1431,7 +2162,12 @@
         "年代",
         "涂山瑶",
         "霍云铮"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：逆天萌兽：绝世妖女倾天下了",
@@ -1450,7 +2186,12 @@
         "玄幻",
         "殷念",
         "元辛碎"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：聚宝仙盆之杂灵根才是真BOSS第十八季",
@@ -1469,7 +2210,12 @@
         "玄幻",
         "贺平生",
         "王敦"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：自掏腰包，修整空地办车场",
@@ -1488,7 +2234,12 @@
         "都市",
         "徐晓莉",
         "王彪"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：七零漂亮小媳妇不追了",
@@ -1507,7 +2258,12 @@
         "成长",
         "沈知意",
         "陆峥"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：卿本红尘却相宜",
@@ -1526,7 +2282,12 @@
         "古装",
         "韩相宜",
         "傅卿尘"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：鬼域新序",
@@ -1545,7 +2306,12 @@
         "奇幻",
         "苏休",
         "敲门鬼"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：师承家学，困厄自消",
@@ -1564,7 +2330,12 @@
         "奇幻",
         "南栀",
         "南屿"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：大唐皇外甥",
@@ -1583,7 +2354,12 @@
         "奇幻",
         "周易",
         "长孙皇后"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：八零小媳妇，我靠破烂发家致富",
@@ -1601,7 +2377,12 @@
         "年代",
         "人生转折",
         "年代创业"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：八五养娃兴家两相宜",
@@ -1619,7 +2400,12 @@
         "年代",
         "新生成长",
         "奇幻脑洞"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：初见玫瑰",
@@ -1637,7 +2423,12 @@
         "爱情",
         "都市爱情",
         "日久生情"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：春山有信，旧人不侯",
@@ -1655,7 +2446,12 @@
         "成长",
         "女性成长",
         "命运翻盘"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：此婚一别不回头",
@@ -1673,7 +2469,12 @@
         "成长",
         "女性成长",
         "咎由自取"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：大乾风云：从病秧子开始蜕变走上朝堂",
@@ -1691,7 +2492,12 @@
         "反转",
         "朝堂谋略",
         "恩怨谋略"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：大山走出来的绝代枭雄",
@@ -1709,7 +2515,12 @@
         "都市",
         "人生转折",
         "日久生情"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：大侠刘海柱",
@@ -1727,7 +2538,12 @@
         "年代",
         "年代风云",
         "势力纷争"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：废土黑作坊：从造一级弹开始",
@@ -1745,7 +2561,12 @@
         "灾难",
         "末世灾难",
         "奇幻脑洞"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：婚后娇养，偏执大佬的掌心宠第三季",
@@ -1763,7 +2584,12 @@
         "爱情",
         "都市爱情",
         "穿书"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：极品皇太子第2季",
@@ -1781,7 +2607,12 @@
         "古装",
         "朝堂谋略",
         "古装传奇"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：林玉娘传：携公婆出族致富",
@@ -1799,7 +2630,12 @@
         "家庭",
         "人生转折",
         "家庭温情"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：陆小姐高调离职，全公司都慌了",
@@ -1817,7 +2653,12 @@
         "都市",
         "都市日常",
         "正反交锋"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：南初向晴",
@@ -1835,7 +2676,12 @@
         "成长",
         "女性成长",
         "隐藏实力"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：女儿大婚当日，父亲惊艳全场",
@@ -1853,7 +2699,12 @@
         "家庭",
         "家庭伦理",
         "隐藏实力"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：炮灰女配被团宠后惊艳年代文4",
@@ -1871,7 +2722,12 @@
         "爱情",
         "年代爱情",
         "家庭温情"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：七零：西水有佳彦",
@@ -1889,7 +2745,12 @@
         "爱情",
         "年代爱情",
         "高糖甜蜜"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：七零小媳妇，婆家撑腰步步高",
@@ -1907,7 +2768,12 @@
         "爱情",
         "年代爱情",
         "先婚后爱"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：卿本红尘却相宜第二季",
@@ -1925,7 +2791,12 @@
         "古装",
         "朝堂谋略",
         "古风爱情"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：荣耀归来，这个保镖不好惹第四季",
@@ -1943,7 +2814,12 @@
         "都市",
         "警匪刑侦",
         "大男主"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：三十二块钱，养出个女状元",
@@ -1961,7 +2837,12 @@
         "家庭",
         "家庭伦理",
         "揭露阴谋"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：闪婚老公大十岁",
@@ -1979,7 +2860,12 @@
         "爱情",
         "都市爱情",
         "萌宝助攻"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：屠夫铁拳：我的女儿我来守护",
@@ -1997,7 +2883,12 @@
         "动作",
         "火拼对决",
         "打击犯罪"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：外婆的情书",
@@ -2015,7 +2906,12 @@
         "家庭",
         "家庭温情",
         "正反交锋"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：我不吃你们那套",
@@ -2033,7 +2929,12 @@
         "都市",
         "轻喜剧",
         "隐藏实力"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：小也也要",
@@ -2051,7 +2952,12 @@
         "爱情",
         "都市爱情",
         "故人重逢"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：许你向阳",
@@ -2069,7 +2975,12 @@
         "爱情",
         "都市爱情",
         "日久生情"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：幽冥渡",
@@ -2087,7 +2998,12 @@
         "奇幻",
         "奇幻脑洞",
         "玄学"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：再婚关系",
@@ -2105,7 +3021,12 @@
         "爱情",
         "都市爱情",
         "先婚后爱"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：走了二十年，我翻过那座山",
@@ -2123,7 +3044,12 @@
         "成长",
         "新生成长",
         "自我救赎"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：全球终考第一季",
@@ -2141,7 +3067,12 @@
         "奇幻",
         "奇幻脑洞",
         "高能生存"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：天道余途：苍途问道6",
@@ -2159,7 +3090,12 @@
         "玄幻",
         "玄幻仙侠",
         "势力纷争"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：大乾毒士，千古第三阳谋！十 二",
@@ -2177,7 +3113,12 @@
         "古装",
         "古装传奇",
         "朝堂谋略"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：和离后我带女儿横扫魔域",
@@ -2195,7 +3136,12 @@
         "玄幻",
         "玄幻仙侠",
         "系统"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：变废为宝，我的能力是清洗万物",
@@ -2213,7 +3159,12 @@
         "反转",
         "奇幻脑洞",
         "命运翻盘"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：天物觉醒：我能刻印一切魔法",
@@ -2231,7 +3182,12 @@
         "奇幻",
         "奇幻脑洞",
         "时空穿梭"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：从零开始的BOSS生活第二季",
@@ -2249,7 +3205,12 @@
         "奇幻",
         "奇幻脑洞",
         "时空穿梭"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：废土黑作坊：从造一级弹开始第二季",
@@ -2267,7 +3228,12 @@
         "奇幻",
         "奇幻脑洞",
         "能源危机"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：末世度假酒店第三季",
@@ -2285,7 +3251,12 @@
         "奇幻",
         "奇幻脑洞",
         "末世灾难"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：惊悚游戏：我只是身家有点厚·2",
@@ -2303,7 +3274,12 @@
         "奇幻",
         "奇幻脑洞",
         "诡秘冒险"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：擦干眼泪，我们陪乐乐慢慢长大",
@@ -2321,7 +3297,12 @@
         "爱情",
         "都市爱情",
         "日久生情"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：逐鸾",
@@ -2339,7 +3320,12 @@
         "古装",
         "朝堂谋略",
         "奇幻脑洞"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：嫁沉睡秦王，嫡小姐整顿侯府",
@@ -2357,7 +3343,12 @@
         "爱情",
         "古风爱情",
         "先婚后爱"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：蜜梨传3",
@@ -2375,7 +3366,12 @@
         "爱情",
         "古风爱情",
         "正反交锋"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：后妈养出来的省状元",
@@ -2393,7 +3389,12 @@
         "家庭",
         "家庭温情",
         "困境突破"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：姐姐求我带孩子，姐夫要我交伙食费",
@@ -2411,7 +3412,12 @@
         "成长",
         "女性成长",
         "正反交锋"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：小满下乡之顽郎亦不负流年第六季",
@@ -2429,7 +3435,12 @@
         "年代",
         "年代亲情",
         "奇幻脑洞"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：减肥系男神，减一斤一份惊喜第四季",
@@ -2447,7 +3458,12 @@
         "都市",
         "人生转折",
         "经营奋斗"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：七零靠山屯，猎户风雪救下知青",
@@ -2465,7 +3481,12 @@
         "爱情",
         "年代爱情",
         "系统"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：七零满仓过寒冬，我在林场狂炫肉",
@@ -2483,7 +3504,12 @@
         "年代",
         "年代爱情",
         "奇幻脑洞"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：战总，您太太叫你回家吃饭",
@@ -2501,7 +3527,12 @@
         "爱情",
         "都市爱情",
         "闪婚"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：一年两箱油，你上什么高速啊",
@@ -2519,7 +3550,12 @@
         "都市",
         "都市日常",
         "反套路主角"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：七零：西水有佳彦第三季",
@@ -2537,7 +3573,12 @@
         "年代",
         "年代亲情",
         "年代爱情"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：八零，我带妻女把日子过的红火",
@@ -2555,7 +3596,12 @@
         "反转",
         "年代创业",
         "日久生情"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：半块玉",
@@ -2573,7 +3619,12 @@
         "家庭",
         "家庭伦理",
         "错位人生"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：nova：新星",
@@ -2591,7 +3642,12 @@
         "成长",
         "女性成长",
         "姐妹情"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：姐妹话事人：我的婆婆我罩着",
@@ -2609,7 +3665,12 @@
         "家庭",
         "家庭伦理",
         "正反交锋"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：从欺骗神明开始第四季",
@@ -2627,7 +3688,12 @@
         "悬疑",
         "奇幻脑洞",
         "副本闯关"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：轮回日漫剧版",
@@ -2645,7 +3711,12 @@
         "悬疑",
         "悬疑推理",
         "时空逆转"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧：我捞偏门十三年",
@@ -2663,7 +3734,12 @@
         "悬疑",
         "悬疑推理",
         "大男主"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "演出与博物馆直播怎么看：官方排期、票务与免费边界 · 看视频观看指南",
@@ -2679,7 +3755,12 @@
         "zh",
         "guides",
         "culture-live-guide"
-      ]
+      ],
+      "fmt": [
+        "music-video"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "观看指南：8 篇全球直播与热播短剧观看方法",
@@ -2694,7 +3775,10 @@
         "watch",
         "zh",
         "guides"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "全球直播怎么看：入口、时区与排期指南 · 看视频观看指南",
@@ -2710,7 +3794,12 @@
         "zh",
         "guides",
         "live-guide"
-      ]
+      ],
+      "fmt": [
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧十类题材怎么看：套路、看点与避雷 · 看视频观看指南",
@@ -2726,7 +3815,12 @@
         "zh",
         "guides",
         "short-drama-genres-guide"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "竖屏短剧术语表：钩子、反转、投流、HE/BE · 看视频观看指南",
@@ -2742,7 +3836,10 @@
         "zh",
         "guides",
         "short-drama-glossary"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "热播短剧怎么看：榜单口径、十类题材与选剧方法 · 看视频观看指南",
@@ -2758,7 +3855,12 @@
         "zh",
         "guides",
         "short-drama-guide"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧官方平台怎么选：应用、网页与观看边界 · 看视频观看指南",
@@ -2774,7 +3876,12 @@
         "zh",
         "guides",
         "short-drama-platform-guide"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "体育直播怎么找官方入口：时区、排期与版权边界 · 看视频观看指南",
@@ -2790,7 +3897,10 @@
         "zh",
         "guides",
         "sports-live-guide"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "全球新闻直播怎么按地区与语言找 · 看视频观看指南",
@@ -2806,7 +3916,12 @@
         "zh",
         "guides",
         "world-news-live-guide"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "看视频 · 全球直播导航与热播短剧推荐",
@@ -2820,7 +3935,10 @@
       "tags": [
         "watch",
         "zh"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "文化演出直播导航",
@@ -2837,7 +3955,10 @@
         "live",
         "category",
         "culture"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "纪录与科教直播导航",
@@ -2854,7 +3975,10 @@
         "live",
         "category",
         "documentary"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "财经直播导航",
@@ -2871,7 +3995,10 @@
         "live",
         "category",
         "finance"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "少儿与亲子直播导航",
@@ -2888,7 +4015,10 @@
         "live",
         "category",
         "kids"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "自然探索直播导航",
@@ -2905,7 +4035,10 @@
         "live",
         "category",
         "nature"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "新闻综合直播导航",
@@ -2922,7 +4055,10 @@
         "live",
         "category",
         "news"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "体育直播导航",
@@ -2939,7 +4075,10 @@
         "live",
         "category",
         "sports"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "科技太空直播导航",
@@ -2956,7 +4095,10 @@
         "live",
         "category",
         "tech"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "全球直播导航",
@@ -2971,7 +4113,10 @@
         "watch",
         "zh",
         "live"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "使用与版权说明",
@@ -2986,7 +4131,50 @@
         "watch",
         "zh",
         "method"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "精选片单：今晚看什么、纪录片入门、学镜头、看短剧节奏",
+      "summary": "8 个主题片单、51 条编辑推荐，每条注明为什么推荐，直达官方入口。",
+      "url": "https://watch.tvcn.org/picks/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "picks"
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "平台直达：官方视频平台入口目录（按类型/地区/门槛筛选）",
+      "summary": "平台直达：40 个官方视频、直播与短剧平台入口，标明官方域名、内容类型、地区与语言、访问门槛和最近核验日期。",
+      "url": "https://watch.tvcn.org/platforms/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "platforms"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "悬疑动作短剧推荐",
@@ -3003,7 +4191,12 @@
         "shorts",
         "category",
         "action"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "职场逆袭短剧推荐",
@@ -3020,7 +4213,12 @@
         "shorts",
         "category",
         "career"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "年代奋斗短剧推荐",
@@ -3037,7 +4235,12 @@
         "shorts",
         "category",
         "era"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "家庭温情短剧推荐",
@@ -3054,7 +4257,12 @@
         "shorts",
         "category",
         "family"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "奇幻脑洞短剧推荐",
@@ -3071,7 +4279,12 @@
         "shorts",
         "category",
         "fantasy"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "女性成长短剧推荐",
@@ -3088,7 +4301,12 @@
         "shorts",
         "category",
         "growth"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "古装权谋短剧推荐",
@@ -3105,7 +4323,12 @@
         "shorts",
         "category",
         "guzhuang"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "情感恋爱短剧推荐",
@@ -3122,7 +4345,12 @@
         "shorts",
         "category",
         "romance"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "甜宠萌宝短剧推荐",
@@ -3139,7 +4367,12 @@
         "shorts",
         "category",
         "sweet"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "玄幻仙侠短剧推荐",
@@ -3156,7 +4389,12 @@
         "shorts",
         "category",
         "xuanhuan"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "卿本红尘却相宜 · 短剧详情",
@@ -3173,7 +4411,12 @@
         "shorts",
         "detail",
         "7691182205371960345"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "全球终考第一季 · 短剧详情",
@@ -3190,7 +4433,12 @@
         "shorts",
         "detail",
         "7697459724635098174"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "和离后我带女儿横扫魔域 · 短剧详情",
@@ -3207,7 +4455,12 @@
         "shorts",
         "detail",
         "7698294694886788121"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "nova：新星 · 短剧详情",
@@ -3224,7 +4477,12 @@
         "shorts",
         "detail",
         "7699513062054710296"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "灵葫仙缘：凡夫问道 · 短剧详情",
@@ -3241,7 +4499,12 @@
         "shorts",
         "detail",
         "7703596559572667454"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "七零：西水有佳彦 · 短剧详情",
@@ -3258,7 +4521,12 @@
         "shorts",
         "detail",
         "7704198280871152664"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "姐妹话事人：我的婆婆我罩着 · 短剧详情",
@@ -3275,7 +4543,12 @@
         "shorts",
         "detail",
         "7704199196974255128"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "姐姐求我带孩子，姐夫要我交伙食费 · 短剧详情",
@@ -3292,7 +4565,12 @@
         "shorts",
         "detail",
         "7704504409945803801"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "蜜梨传3 · 短剧详情",
@@ -3309,7 +4587,12 @@
         "shorts",
         "detail",
         "7704577081954274328"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "轮回日漫剧版 · 短剧详情",
@@ -3326,7 +4609,12 @@
         "shorts",
         "detail",
         "7704681967198948414"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "八零，我带妻女把日子过的红火 · 短剧详情",
@@ -3343,7 +4631,12 @@
         "shorts",
         "detail",
         "7705824595416190014"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "卿本红尘却相宜第二季 · 短剧详情",
@@ -3360,7 +4653,12 @@
         "shorts",
         "detail",
         "7706077062456413209"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "许你向阳 · 短剧详情",
@@ -3377,7 +4675,12 @@
         "shorts",
         "detail",
         "7706160633519033369"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "逆天萌兽：绝世妖女倾天下了 · 短剧详情",
@@ -3394,7 +4697,12 @@
         "shorts",
         "detail",
         "7706374619741047832"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "逐鸾 · 短剧详情",
@@ -3411,7 +4719,12 @@
         "shorts",
         "detail",
         "7706535329108347929"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "废土黑作坊：从造一级弹开始 · 短剧详情",
@@ -3428,7 +4741,12 @@
         "shorts",
         "detail",
         "7707978318166903833"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "女儿大婚当日，父亲惊艳全场 · 短剧详情",
@@ -3445,7 +4763,12 @@
         "shorts",
         "detail",
         "7709043707021904921"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "八五养娃兴家两相宜 · 短剧详情",
@@ -3462,7 +4785,12 @@
         "shorts",
         "detail",
         "7709066952097926168"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "闪婚老公大十岁 · 短剧详情",
@@ -3479,7 +4807,12 @@
         "shorts",
         "detail",
         "7709512254240066584"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "初见玫瑰 · 短剧详情",
@@ -3496,7 +4829,12 @@
         "shorts",
         "detail",
         "7710503618658454553"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "此婚一别不回头 · 短剧详情",
@@ -3513,7 +4851,12 @@
         "shorts",
         "detail",
         "7710529905368239166"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "从欺骗神明开始第四季 · 短剧详情",
@@ -3530,7 +4873,12 @@
         "shorts",
         "detail",
         "7711301764292561944"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "贴地武夫，谁教他练剑起飞的！第一季 · 短剧详情",
@@ -3547,7 +4895,12 @@
         "shorts",
         "detail",
         "7711686067681758270"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "废土黑作坊：从造一级弹开始第二季 · 短剧详情",
@@ -3564,7 +4917,12 @@
         "shorts",
         "detail",
         "7711747072818416665"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "屠夫铁拳：我的女儿我来守护 · 短剧详情",
@@ -3581,7 +4939,12 @@
         "shorts",
         "detail",
         "7711923910102502425"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "荣耀归来，这个保镖不好惹第四季 · 短剧详情",
@@ -3598,7 +4961,12 @@
         "shorts",
         "detail",
         "7711953701363010622"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "鬼域新序 · 短剧详情",
@@ -3615,7 +4983,12 @@
         "shorts",
         "detail",
         "7712033187060255768"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "战总，您太太叫你回家吃饭 · 短剧详情",
@@ -3632,7 +5005,12 @@
         "shorts",
         "detail",
         "7712060374287125566"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "大乾风云：从病秧子开始蜕变走上朝堂 · 短剧详情",
@@ -3649,7 +5027,12 @@
         "shorts",
         "detail",
         "7712731937495845913"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "七零：西水有佳彦第三季 · 短剧详情",
@@ -3666,7 +5049,12 @@
         "shorts",
         "detail",
         "7712747464637287448"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "再婚关系 · 短剧详情",
@@ -3683,7 +5071,12 @@
         "shorts",
         "detail",
         "7712756416481610777"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "七零靠山屯，猎户风雪救下知青 · 短剧详情",
@@ -3700,7 +5093,12 @@
         "shorts",
         "detail",
         "7712784076955978777"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "半块玉 · 短剧详情",
@@ -3717,7 +5115,12 @@
         "shorts",
         "detail",
         "7712851756568284185"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "我捞偏门十三年 · 短剧详情",
@@ -3734,7 +5137,12 @@
         "shorts",
         "detail",
         "7712873662495329304"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "大山走出来的绝代枭雄 · 短剧详情",
@@ -3751,7 +5159,12 @@
         "shorts",
         "detail",
         "7712876502823488536"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "七零满仓过寒冬，我在林场狂炫肉 · 短剧详情",
@@ -3768,7 +5181,12 @@
         "shorts",
         "detail",
         "7713551972216884286"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "外婆的情书 · 短剧详情",
@@ -3785,7 +5203,12 @@
         "shorts",
         "detail",
         "7713889777463856153"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "极品皇太子第2季 · 短剧详情",
@@ -3802,7 +5225,12 @@
         "shorts",
         "detail",
         "7713949814647426073"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "师承家学，困厄自消 · 短剧详情",
@@ -3819,7 +5247,12 @@
         "shorts",
         "detail",
         "7713964856067492926"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "婚后娇养，偏执大佬的掌心宠第三季 · 短剧详情",
@@ -3836,7 +5269,12 @@
         "shorts",
         "detail",
         "7714002574868761624"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "大侠刘海柱 · 短剧详情",
@@ -3853,7 +5291,12 @@
         "shorts",
         "detail",
         "7714194373080009752"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "自掏腰包，修整空地办车场 · 短剧详情",
@@ -3870,7 +5313,12 @@
         "shorts",
         "detail",
         "7714261511379618840"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "幽冥渡 · 短剧详情",
@@ -3887,7 +5335,12 @@
         "shorts",
         "detail",
         "7714334117793369112"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "南初向晴 · 短剧详情",
@@ -3904,7 +5357,12 @@
         "shorts",
         "detail",
         "7714343577165253657"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "与君朝朝赴明月 · 短剧详情",
@@ -3921,7 +5379,12 @@
         "shorts",
         "detail",
         "7714345386122431512"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "擦干眼泪，我们陪乐乐慢慢长大 · 短剧详情",
@@ -3938,7 +5401,12 @@
         "shorts",
         "detail",
         "7714355432025754648"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "三十二块钱，养出个女状元 · 短剧详情",
@@ -3955,7 +5423,12 @@
         "shorts",
         "detail",
         "7714542672223947801"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "惊悚游戏：我只是身家有点厚·2 · 短剧详情",
@@ -3972,7 +5445,12 @@
         "shorts",
         "detail",
         "7714630826830351422"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "大唐皇外甥 · 短剧详情",
@@ -3989,7 +5467,12 @@
         "shorts",
         "detail",
         "7714661157558045720"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "一年两箱油，你上什么高速啊 · 短剧详情",
@@ -4006,7 +5489,12 @@
         "shorts",
         "detail",
         "7714722959281114136"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "七零漂亮小媳妇不追了 · 短剧详情",
@@ -4023,7 +5511,12 @@
         "shorts",
         "detail",
         "7714901876327599128"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "我不吃你们那套 · 短剧详情",
@@ -4040,7 +5533,12 @@
         "shorts",
         "detail",
         "7714941179023871038"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "小也也要 · 短剧详情",
@@ -4057,7 +5555,12 @@
         "shorts",
         "detail",
         "7715003027941248025"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "陆小姐高调离职，全公司都慌了 · 短剧详情",
@@ -4074,7 +5577,12 @@
         "shorts",
         "detail",
         "7715039361833634878"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "十年藏锋，一朝天下 · 短剧详情",
@@ -4091,7 +5599,12 @@
         "shorts",
         "detail",
         "7715133848593386521"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "天道余途：苍途问道6 · 短剧详情",
@@ -4108,7 +5621,12 @@
         "shorts",
         "detail",
         "7715335778825423896"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "大乾毒士，千古第三阳谋！十 二 · 短剧详情",
@@ -4125,7 +5643,12 @@
         "shorts",
         "detail",
         "7715750212689480728"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "变废为宝，我的能力是清洗万物 · 短剧详情",
@@ -4142,7 +5665,12 @@
         "shorts",
         "detail",
         "7715787143934643262"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "春山有信，旧人不侯 · 短剧详情",
@@ -4159,7 +5687,12 @@
         "shorts",
         "detail",
         "7715848793123458073"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "闪婚老公动了心 · 短剧详情",
@@ -4176,7 +5709,12 @@
         "shorts",
         "detail",
         "7716027118269778969"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "满院亲戚全是上古大妖第九季 · 短剧详情",
@@ -4193,7 +5731,12 @@
         "shorts",
         "detail",
         "7716102616635149374"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "小满下乡之顽郎亦不负流年第六季 · 短剧详情",
@@ -4210,7 +5753,12 @@
         "shorts",
         "detail",
         "7716397252754820158"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "从零开始的BOSS生活第二季 · 短剧详情",
@@ -4227,7 +5775,12 @@
         "shorts",
         "detail",
         "7716492726895660094"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "七零小媳妇，婆家撑腰步步高 · 短剧详情",
@@ -4244,7 +5797,12 @@
         "shorts",
         "detail",
         "7716492785905306686"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "林玉娘传：携公婆出族致富 · 短剧详情",
@@ -4261,7 +5819,12 @@
         "shorts",
         "detail",
         "7716508242787978264"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "魔神人生：弃子问天第五季 · 短剧详情",
@@ -4278,7 +5841,12 @@
         "shorts",
         "detail",
         "7716780478744759358"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "炮灰女配被团宠后惊艳年代文4 · 短剧详情",
@@ -4295,7 +5863,12 @@
         "shorts",
         "detail",
         "7716845865192672318"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "异域新序第二季 · 短剧详情",
@@ -4312,7 +5885,12 @@
         "shorts",
         "detail",
         "7717114600717569048"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "聚宝仙盆之杂灵根才是真BOSS第十八季 · 短剧详情",
@@ -4329,7 +5907,12 @@
         "shorts",
         "detail",
         "7717144511784176702"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "嫁沉睡秦王，嫡小姐整顿侯府 · 短剧详情",
@@ -4346,7 +5929,12 @@
         "shorts",
         "detail",
         "7717145787175554072"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "后妈养出来的省状元 · 短剧详情",
@@ -4363,7 +5951,12 @@
         "shorts",
         "detail",
         "7717169493528562750"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "减肥系男神，减一斤一份惊喜第四季 · 短剧详情",
@@ -4380,7 +5973,12 @@
         "shorts",
         "detail",
         "7717175195319929918"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "走了二十年，我翻过那座山 · 短剧详情",
@@ -4397,7 +5995,12 @@
         "shorts",
         "detail",
         "7717219491817475096"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "觉醒伪神：神明弃我我自为神10 · 短剧详情",
@@ -4414,7 +6017,12 @@
         "shorts",
         "detail",
         "7717656028162051134"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "公路求生榜一第四季 · 短剧详情",
@@ -4431,7 +6039,12 @@
         "shorts",
         "detail",
         "7717682679008742424"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "天物觉醒：我能刻印一切魔法 · 短剧详情",
@@ -4448,7 +6061,12 @@
         "shorts",
         "detail",
         "7717711678774709310"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "末世度假酒店第三季 · 短剧详情",
@@ -4465,7 +6083,12 @@
         "shorts",
         "detail",
         "7718287829192690750"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "根本没有这种副本第四季 · 短剧详情",
@@ -4482,7 +6105,12 @@
         "shorts",
         "detail",
         "7718297401026432062"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "五零崽崽：我真是一颗好蛋第6季 · 短剧详情",
@@ -4499,7 +6127,12 @@
         "shorts",
         "detail",
         "7718390600701070398"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "八零小媳妇，我靠破烂发家致富 · 短剧详情",
@@ -4516,7 +6149,12 @@
         "shorts",
         "detail",
         "7719033944179493950"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "热播短剧推荐",
@@ -4531,7 +6169,12 @@
         "watch",
         "zh",
         "shorts"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短剧观看、巡检与版权方法 · 看视频",
@@ -4547,7 +6190,12 @@
         "zh",
         "shorts",
         "method"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     }
   ]
 }

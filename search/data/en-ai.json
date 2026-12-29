@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "lang": "en",
   "site": "ai",
-  "total": 82,
+  "total": 91,
   "items": [
     {
-      "title": "About and editorial standards",
-      "summary": "How the TVCN AI Video Field Guide writes, reviews, limits AI and corrects errors.",
+      "title": "About and editorial standards: how we write AI video guides",
+      "summary": "Editorial rules behind AI Video: free commercial use comes first, quality second; local runs, plans and illustrations are labelled separately; numbers are…",
       "url": "https://ai.tvcn.org/en/about/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -16,7 +16,10 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "AI Video knowledge map: five reading paths and the full index",
@@ -30,11 +33,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Brand / mood film: empty shots, B-roll and one unified grade",
-      "summary": "No dialogue, no people — just 5–8 empty shots and one music track. It looks like the easiest format, yet it depends entirely on unity: colour, camera movement, texture and rhythm. Miss one and it becomes a stock-footage collage.",
+      "summary": "A dialogue-free brand film stands on five visual parameters, a six-shot structure and one sound bed. This page breaks down the mood board, shot order, local…",
       "url": "https://ai.tvcn.org/en/brand/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -44,11 +50,26 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate",
+        "product-ecommerce"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "keyframes",
+        "generation",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
     },
     {
-      "title": "Export, platform specs and 12-point QC",
-      "summary": "A video is not done when it looks good in the editor. It is done when it uploads, reads on a phone, and the captions do not cover a face. Run 12 checks before you publish.",
+      "title": "Delivery and export: platform specs, encoding settings and file naming",
+      "summary": "Finishing the cut is half the job; delivery still has to clear platform specs, encoding, subtitles, naming and rights. This page gives checked platform…",
       "url": "https://ai.tvcn.org/en/deliver/export/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -58,7 +79,28 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "product-ecommerce",
+        "talking-head-ugc",
+        "vertical-drama",
+        "kids-storybook",
+        "animation-comic",
+        "music-video",
+        "explainer-tutorial",
+        "documentary-archive",
+        "photo-memoir",
+        "motion-graphics-loop",
+        "game-tech-trailer",
+        "public-service"
+      ],
+      "stg": [
+        "finish",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Delivery &amp; Export",
@@ -72,11 +114,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Build dialogue, lip sync and a four-track mix in the right order",
-      "summary": "An audience may forgive soft pictures longer than wrong sound. Lock dialogue, repair lip sync, add ambience and effects, then introduce music. Reversing that order makes every line change expensive.",
+      "summary": "An audience may forgive soft pictures longer than wrong sound. Lock dialogue, repair lip sync, add ambience and effects, then introduce music. Reversing…",
       "url": "https://ai.tvcn.org/en/drama/audio/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -86,11 +131,19 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [
+        "sound",
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Build a character reference pack that survives sixteen shots",
-      "summary": "Generating many faces is easy. Making the last face resemble the first is the job. Replace a vague description with visible anchors, a master reference and a repeatable consistency test.",
+      "summary": "Generating many faces is easy. Making the last face resemble the first is the job. Replace a vague description with visible anchors, a master reference and…",
       "url": "https://ai.tvcn.org/en/drama/character/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -100,11 +153,18 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "Character and Scene Continuity Check: No New Face in Shot 7",
-      "summary": "Mid-drama generations often flip clothing, hair or light direction. Use a six-column continuity table to check every shot after locking references, light side and prop positions.",
+      "summary": "Mid-drama generations often flip clothing, hair or light direction. Use a six-column continuity table to check every shot after locking references, light…",
       "url": "https://ai.tvcn.org/en/drama/continuity-check/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -114,11 +174,20 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [
+        "keyframes",
+        "generation",
+        "editing"
+      ],
+      "era": []
     },
     {
       "title": "Cut sixteen clips into a 90-second episode that survives delivery",
-      "summary": "Editing is not dragging sixteen clips into order. Lock information and rhythm in the rough cut, refine reactions and pauses, then finish subtitles, mix, colour and export. Hard cuts should not need decoration.",
+      "summary": "Editing is not dragging sixteen clips into order. Lock information and rhythm in the rough cut, refine reactions and pauses, then finish subtitles, mix…",
       "url": "https://ai.tvcn.org/en/drama/edit/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -128,7 +197,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [
+        "editing"
+      ],
+      "era": []
     },
     {
       "title": "Make a 90-second AI drama with one person",
@@ -142,11 +218,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Write a 90-second script that can actually be shot",
-      "summary": "A script is not finished when the prose is polished. It is finished when one logline, five beats, sixteen shots and every spoken line fit a 90-second timeline without improvisation.",
+      "summary": "A script is not finished when the prose is polished. It is finished when one logline, five beats, sixteen shots and every spoken line fit a 90-second…",
       "url": "https://ai.tvcn.org/en/drama/script/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -156,11 +235,19 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [
+        "story",
+        "script"
+      ],
+      "era": []
     },
     {
       "title": "Generate sixteen usable shots with three passes and a retry cap",
-      "summary": "Do not force one model through every shot. Prove composition and identity at 480p, choose performance at 720p, then spend on 1080p only for shots that already cut together.",
+      "summary": "Do not force one model through every shot. Prove composition and identity at 480p, choose performance at 720p, then spend on 1080p only for shots that…",
       "url": "https://ai.tvcn.org/en/drama/shots/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -170,11 +257,18 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Build a 16-row storyboard that generation and edit can share",
-      "summary": "A storyboard is not a beautiful drawing. It is the execution contract between an approved script and sixteen trackable shots: fifteen fields, one timeline and no guessing at the moment of generation.",
+      "summary": "A storyboard is not a beautiful drawing. It is the execution contract between an approved script and sixteen trackable shots: fifteen fields, one timeline…",
       "url": "https://ai.tvcn.org/en/drama/storyboard/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -184,11 +278,19 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [
+        "script",
+        "storyboard"
+      ],
+      "era": []
     },
     {
       "title": "Vertical Drama Hook: Conflict First, Context Second",
-      "summary": "Vertical viewers may swipe at second two. Do not open with a title card or scenery: start on a visible conflict, an odd action or a line with a cost, then supply relationships by seconds four to eight.",
+      "summary": "Vertical viewers may swipe at second two. Do not open with a title card or scenery: start on a visible conflict, an odd action or a line with a cost, then…",
       "url": "https://ai.tvcn.org/en/drama/vertical-hook/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -198,11 +300,20 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "editing"
+      ],
+      "era": []
     },
     {
-      "title": "Tutorial / explainer: screen capture + AI inserts + voice-over",
-      "summary": "An explainer is led by information, not by beauty shots. Screen capture keeps it accurate; AI only provides inserts and metaphors; voice-over and captions keep it clear.",
+      "title": "Explainer / tutorial: screen capture, analogy inserts and synced voice-over",
+      "summary": "A tutorial fails when it looks pretty but explains nothing. This page gives a local-first recipe: 60–70% faithful screen capture, 20–30% AI analogy inserts…",
       "url": "https://ai.tvcn.org/en/explainer/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -212,11 +323,41 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "motion-graphics-loop"
+      ],
+      "stg": [
+        "story",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
+    },
+    {
+      "title": "Full films: six locally generated finished films",
+      "summary": "Six finished local AI films: Ferry Cold Brew Tea (Chinese and English), the 48-second Last Tram MV, two Echo Post Office episodes and The Ferry Lamp…",
+      "url": "https://ai.tvcn.org/en/films/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Compression and Recompression Softness: Diagnose Before Export",
-      "summary": "Soft exports can come from low bitrate, long keyframe intervals, over-sharpening or platform recompression. Use a five-item table to locate the cause before re-exporting, relighting or changing motion.",
+      "summary": "Soft exports can come from low bitrate, long keyframe intervals, over-sharpening or platform recompression. Use a five-item table to locate the cause before…",
       "url": "https://ai.tvcn.org/en/fix/compression/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -226,11 +367,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "AI video fix desk: hands, faces, flicker, text and sync",
-      "summary": "Fix the symptom, not the whole pipeline. Reproduce the failure, isolate one variable, change one thing, and run three takes. If the same failure survives three takes, change the model or the shot.",
+      "summary": "Fix the symptom, not the whole pipeline. Reproduce the failure, isolate one variable, change one thing, and run three takes. If the same failure survives…",
       "url": "https://ai.tvcn.org/en/fix/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -240,11 +384,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Watermark, Copyright and Asset Provenance Troubleshooting",
-      "summary": "When an unknown watermark appears, a licence expires or a client asks for provenance, do not erase the mark first. Trace source, licence, generation record and replacement in four steps and keep an audit trail.",
+      "summary": "When an unknown watermark appears, a licence expires or a client asks for provenance, do not erase the mark first. Trace source, licence, generation record…",
       "url": "https://ai.tvcn.org/en/fix/watermark-license/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -254,11 +401,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "AI Video · Make AI video you can deliver",
-      "summary": "TVCN AI Video: 15 local AI video pipelines (P0-P14) plus the ten-station Studio textbook and section deep dives, with 152 bilingual Markdown pages (76 English + 76 Chinese). Choose a pipeline by film type and see candidates, primary picks, zero-condition fallbacks and gates at every station.",
+      "summary": "TVCN AI Video: 23 local AI video pipelines (P0-P22) plus the ten-station Studio textbook and section deep dives, with 168 bilingual Markdown pages (84…",
       "url": "https://ai.tvcn.org/en/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -268,11 +418,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "AI Voice and Voice Cloning Limits: What Is Usable",
-      "summary": "AI voice saves a recording booth, but delivery, proper-noun pronunciation and cloning consent each need separate checks. Separate TTS, stock voices and human cloning before picking a tool.",
+      "summary": "AI voice saves a recording booth, but delivery, proper-noun pronunciation and cloning consent each need separate checks. Separate TTS, stock voices and…",
       "url": "https://ai.tvcn.org/en/knowledge/ai-voice/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -282,11 +435,23 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "talking-head-ugc",
+        "vertical-drama",
+        "documentary-archive",
+        "kids-storybook"
+      ],
+      "stg": [
+        "sound",
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "AI Subtitles and Translation Delivery: Five Checks After Auto-Generation",
-      "summary": "Auto captions save most of the transcription time, yet numbers, names, line breaks and reading speed still need review. Deliver SRT and VTT through five steps: transcript, cueing, translation, styling, export.",
+      "summary": "Auto captions save most of the transcription time, yet numbers, names, line breaks and reading speed still need review. Deliver SRT and VTT through five…",
       "url": "https://ai.tvcn.org/en/knowledge/subtitles/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -296,11 +461,23 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "vertical-drama",
+        "documentary-archive",
+        "photo-memoir",
+        "narrative-short"
+      ],
+      "stg": [
+        "sound",
+        "finish"
+      ],
+      "era": []
     },
     {
-      "title": "AI lab: three demo recipes + a 10-second tool picker",
-      "summary": "A demo is not a fake finished film. It is a shot sheet you can actually run. Three recipes are broken into timed beats; four questions return a tool stack. No real footage; explanatory diagrams only when they clarify the task.",
+      "title": "AI Lab: three tested recipes and a ten-second route picker",
+      "summary": "The lab is not a showreel of tricks; it breaks real local runs into timing, shot size, models, sound and gates. Three recipes ran on this machine on 29…",
       "url": "https://ai.tvcn.org/en/lab/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -310,11 +487,26 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate",
+        "music-video",
+        "vertical-drama"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "MiniMax H3: native audio, 9 references, and the 2K cloud line",
-      "summary": "H3 is the dialogue/product workhorse: native audio, up to 9 images + 3 videos + 3 audio references, 5–15s, 768p local / 2K cloud. It is not a 30s model and not a budget 4K model. Its licence is conditional free commercial — no release or display in the US, EU, UK or Korea, under US$20M revenue, visible “Powered by MiniMax H3” credit — not a zero-condition licence.",
+      "summary": "H3 is the dialogue/product workhorse: native audio, up to 9 images + 3 videos + 3 audio references, 5–15s, 768p local / 2K cloud. It is not a 30s model and…",
       "url": "https://ai.tvcn.org/en/models/h3/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -324,11 +516,25 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc",
+        "product-ecommerce",
+        "brand-corporate",
+        "narrative-short",
+        "explainer-tutorial",
+        "vertical-drama"
+      ],
+      "stg": [
+        "keyframes",
+        "generation",
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "Model Atlas: 42 commercial candidates, licence terms and local readiness",
-      "summary": "AI Video model atlas: licence register, dual-flagship trade-offs, local weight readiness and use across 15 pipelines.",
+      "summary": "AI Video model atlas: licence register, flagship licence boundaries, local weight readiness and use across 23 pipelines.",
       "url": "https://ai.tvcn.org/en/models/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -338,11 +544,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Seedance 2.5 vs Kling 4.0: 30 seconds, action, and character consistency",
-      "summary": "Seedance wins on 4–30s, many references and editable shots. Kling wins on action, bodies, 4K mode and lip sync. The right question is not 'which is stronger' but 'which shot is this'.",
+      "summary": "Seedance wins on 4–30s, many references and editable shots. Kling wins on action, bodies, 4K mode and lip sync. The right question is not 'which is…",
       "url": "https://ai.tvcn.org/en/models/seedance-kling/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -352,11 +561,23 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "vertical-drama",
+        "game-tech-trailer",
+        "music-video",
+        "animation-comic"
+      ],
+      "stg": [
+        "generation",
+        "editing"
+      ],
+      "era": []
     },
     {
       "title": "Wan, LTX or Hunyuan: choosing local, long-take and 4K models",
-      "summary": "Local video is not one model to rule them all. Wan 2.2 5B is the entry point, 14B fits social media, Wan 3.0 on cloud fills the 30-second gap, LTX-2.5 handles 4K and long takes, and Hunyuan 1.5 gives a local cinematic look.",
+      "summary": "Local video is not one model to rule them all. Wan 2.2 5B is the entry point, 14B fits social media, Wan 3.0 on cloud fills the 30-second gap, LTX-2.5…",
       "url": "https://ai.tvcn.org/en/models/wan-ltx/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -366,11 +587,24 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere",
+        "narrative-short",
+        "documentary-archive",
+        "vertical-drama",
+        "motion-graphics-loop"
+      ],
+      "stg": [
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
     },
     {
-      "title": "Music video / concept piece: beats, style and transitions",
-      "summary": "A music video is not 'a song slapped onto footage' — the picture follows the beat. Build a beat map first, then 4–8 shots; every cut needs a musical reason.",
+      "title": "Music video: write the song first, then the shots",
+      "summary": "An MV is not stock footage laid over a track. Write and generate the song first, cut it into verse, chorus and bridge, lock character and location anchors…",
       "url": "https://ai.tvcn.org/en/music-video/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -380,11 +614,26 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "music-video",
+        "animation-comic"
+      ],
+      "stg": [
+        "story",
+        "script",
+        "storyboard",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Animation Short &amp; Motion Comic: Local AI Video Pipeline (P7)",
-      "summary": "Limited animation first: a style bible, Qwen-Image-Layered cut-outs, Blender 2.5D parallax and a small amount of low-motion Wan 2.2 5B keep lines stable and faces intact while finishing a real animated short or motion comic.",
+      "summary": "Limited animation first: a style bible, Qwen-Image-Layered cut-outs, Blender 2.5D parallax and a small amount of low-motion Wan 2.2 5B keep lines stable and…",
       "url": "https://ai.tvcn.org/en/pipelines/animation-comic/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -394,11 +643,53 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "storyboard",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
+    },
+    {
+      "title": "Audiobook &amp; Audio Drama: Local AI Video Pipeline (P21)",
+      "summary": "Turn original or public-domain text into 5-20 minute multi-character audio chapters: chaptering, casting, multi-voice synthesis, SFX/score, loudness and ASR…",
+      "url": "https://ai.tvcn.org/en/pipelines/audiobook-audio-drama/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "fmt": [
+        "audiobook-audio-drama"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "storyboard",
+        "sound",
+        "finish",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Corporate &amp; Brand Film: Local AI Video Pipeline (P2)",
-      "summary": "A 30/60/120-second corporate and brand pipeline where real interviews and evidence stay the backbone, and local AI only fills unfilmable B-roll and transitions. Includes fact-checking, brand-safety zones, an interview-first sound strategy and clear AI-shot labelling.",
+      "summary": "A 30/60/120-second corporate and brand pipeline where real interviews and evidence stay the backbone, and local AI only fills unfilmable B-roll and…",
       "url": "https://ai.tvcn.org/en/pipelines/brand-corporate/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -408,11 +699,25 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "keyframes",
+        "generation",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Comparison &amp; branch centre: LTX-2.5 vs MiniMax H3 and image models on the same scene",
-      "summary": "Dual-flagship video A/B, image-model storyboard comparisons and multi-branch samples across 15 pipelines.",
+      "summary": "Dual-flagship video A/B, image-model storyboard comparisons and multi-branch samples across 23 pipelines.",
       "url": "https://ai.tvcn.org/en/pipelines/compare/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -422,11 +727,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Humanities Documentary &amp; Archive: Local AI Video Pipeline (P10)",
-      "summary": "Facts before atmosphere: restore archive photos without redrawing faces, label every AI shot as illustrative or re-creation, and log archive rights, oral-history consent, maps and timelines in a source table.",
+      "summary": "Facts before atmosphere: restore archive photos without redrawing faces, label every AI shot as illustrative or re-creation, and log archive rights…",
       "url": "https://ai.tvcn.org/en/pipelines/documentary-archive/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -436,11 +744,54 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "storyboard",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
+    },
+    {
+      "title": "Event, Wedding &amp; Performance Highlights: Local AI Video Pipeline (P18)",
+      "summary": "Real multi-camera or phone footage with cleared music becomes a 45-90 second event, wedding or performance highlight: sync and select first, then use AI for…",
+      "url": "https://ai.tvcn.org/en/pipelines/event-highlight/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "fmt": [
+        "event-highlight"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "storyboard",
+        "sound",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Explainer, Tutorial &amp; Science: Local AI Video Pipeline (P9)",
-      "summary": "Accuracy outranks spectacle: real screen recordings and SVG diagrams carry the structure while local AI only supplies concept illustrations and metaphor shots. Covers question-chain scripts, term pronunciation, citations and version dating.",
+      "summary": "Accuracy outranks spectacle: real screen recordings and SVG diagrams carry the structure while local AI only supplies concept illustrations and metaphor…",
       "url": "https://ai.tvcn.org/en/pipelines/explainer-tutorial/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -450,11 +801,54 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "storyboard",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
+    },
+    {
+      "title": "Game Highlights, Streams &amp; Virtual Presenters: Local AI Video Pipeline (P22)",
+      "summary": "Use owned or licensed screen recordings and livestream replays to cut 30-90 second highlights or presenter segments: local ASR captions, event/highlight…",
+      "url": "https://ai.tvcn.org/en/pipelines/game-stream-vtuber/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "fmt": [
+        "game-stream-vtuber"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "storyboard",
+        "sound",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Game, App &amp; Tech Concept Trailer: Local AI Video Pipeline (P13)",
-      "summary": "A 30-90 second trailer pipeline where real gameplay capture and actual UI lead, and AI concept shots exist only for world-building and atmosphere with a persistent concept-demo label. MiniMax H3 leads concept shots by default for the Shanghai-based operator (under US$20M, credit), with LTX-2.5 atmosphere A/B and Wan Animate character action; all UI is real capture and every launch claim is verified.",
+      "summary": "A 30-90 second trailer pipeline where real gameplay capture and actual UI lead, and AI concept shots exist only for world-building and atmosphere with a…",
       "url": "https://ai.tvcn.org/en/pipelines/game-tech-trailer/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -464,11 +858,25 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer"
+      ],
+      "stg": [
+        "initiation",
+        "script",
+        "storyboard",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
     },
     {
-      "title": "Local AI Video Pipelines: 15 film-type workflows with ten-station specs (P0-P14)",
-      "summary": "Fifteen local AI video pipelines with ten-station selection tables: candidates, primary models, zero-condition fallbacks, reasons and acceptance gates, plus a four-step selector and Studio station guides.",
+      "title": "Local AI Video Pipelines: 23 film-type workflows with ten-station specs (P0-P22)",
+      "summary": "23 local AI video pipelines with ten-station selection tables: candidates, primary models, zero-condition fallbacks, reasons and acceptance gates, plus a…",
       "url": "https://ai.tvcn.org/en/pipelines/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -478,11 +886,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Kids, Family &amp; Storybook: Local AI Video Pipeline (P6)",
-      "summary": "A gentle, age-appropriate pipeline for 1-3 minute family storybook films: short warm narration, slow storyboards, low-motion Wan 2.2 5B shots, soft sound, bright consistent characters and a parent review sheet.",
+      "summary": "A gentle, age-appropriate pipeline for 1-3 minute family storybook films: short warm narration, slow storyboards, low-motion Wan 2.2 5B shots, soft sound…",
       "url": "https://ai.tvcn.org/en/pipelines/kids-storybook/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -492,11 +903,82 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "kids-storybook"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "storyboard",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
+    },
+    {
+      "title": "Local Life, Food &amp; Store Visits: Local AI Video Pipeline (P19)",
+      "summary": "Real store and dish footage leads, with AI only filling unfilmable atmosphere and information graphics: 15-60 second store visits, group-buy ads or recipes…",
+      "url": "https://ai.tvcn.org/en/pipelines/local-life-food/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "fmt": [
+        "local-life-food"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "storyboard",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
+    },
+    {
+      "title": "Multilingual Dubbing &amp; Localisation: Local AI Video Pipeline (P17)",
+      "summary": "Turn owned films into multilingual subtitles, dubbing tracks and optional lip-sync versions: terminology, timing, cultural adaptation, TTS dubbing and…",
+      "url": "https://ai.tvcn.org/en/pipelines/localization-dubbing/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "fmt": [
+        "localization-dubbing"
+      ],
+      "stg": [
+        "initiation",
+        "script",
+        "sound",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Motion Graphics, Abstract &amp; Loop: Local AI Video Pipeline (P12)",
-      "summary": "The lightest and most controllable pipeline: SVG/Inkscape, Blender and FFmpeg carry the structure while type, numbers and logos never touch a model. AI only supplies textures, RGBA design elements and atmospheric backdrops.",
+      "summary": "The lightest and most controllable pipeline: SVG/Inkscape, Blender and FFmpeg carry the structure while type, numbers and logos never touch a model. AI only…",
       "url": "https://ai.tvcn.org/en/pipelines/motion-graphics-loop/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -506,11 +988,24 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop"
+      ],
+      "stg": [
+        "initiation",
+        "script",
+        "storyboard",
+        "keyframes",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Music Video &amp; Music Visuals: Local AI Video Pipeline (P8)",
-      "summary": "Sound and picture are generated locally end to end: compose the original song with MIT-licensed ACE-Step 1.5 XL, design the look with Qwen-Image 2512, generate shots with LTX-2.5 (atmosphere) and MiniMax H3 (performance/sync A/B; Shanghai-operator default, under US$20M, credit), and finish with FFmpeg beat cuts and bilingual lyric subtitles. Qwen3-ForcedAligner word timing is a plan only (not installed locally; the sample uses ACE-Step beat timing plus manual cuts). No ready-made MV or outside licensed track is required.",
+      "summary": "Sound and picture are generated locally end to end: compose the original song with MIT-licensed ACE-Step 1.5 XL, design the look with Qwen-Image 2512…",
       "url": "https://ai.tvcn.org/en/pipelines/music-video/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -520,11 +1015,27 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "music-video"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "storyboard",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Narrative Short Film: Local AI Video Pipeline (P0 Baseline)",
-      "summary": "The validated 50-second landscape baseline The Ferry Lamp: a three-act story, ten five-second shots, five narration lines and no dialogue, documented station by station with candidates, primary picks, licence-safe fallbacks and acceptance checks.",
+      "summary": "The validated 50-second landscape baseline The Ferry Lamp: a three-act story, ten five-second shots, five narration lines and no dialogue, documented…",
       "url": "https://ai.tvcn.org/en/pipelines/narrative-short/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -534,11 +1045,27 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "storyboard",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Photo Memoir &amp; Family Album: Local AI Video Pipeline (P11)",
-      "summary": "Original pixels first and never redraw a face: build a 2-6 minute wedding, family or growth memoir from real photos, light SeedVR2 restoration, 2.5D album camera moves, restrained narration and cleared music.",
+      "summary": "Original pixels first and never redraw a face: build a 2-6 minute wedding, family or growth memoir from real photos, light SeedVR2 restoration, 2.5D album…",
       "url": "https://ai.tvcn.org/en/pipelines/photo-memoir/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -548,11 +1075,53 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
+    },
+    {
+      "title": "Podcast, Interview &amp; Roundtable: Local AI Video Pipeline (P15)",
+      "summary": "Turn multi-person recordings or filmed interviews into a listenable audio episode, a subtitled video and vertical clips: protect the real speakers and…",
+      "url": "https://ai.tvcn.org/en/pipelines/podcast-interview/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "fmt": [
+        "podcast-interview"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "storyboard",
+        "sound",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Product &amp; E-commerce Ad: Local AI Video Pipeline (P3)",
-      "summary": "A 15/30-second e-commerce pipeline built around real product plates: AI handles only micro-motion, lighting and backgrounds, while every label, price and claim stays under human control. Covers 6-12 shot structure, multi-ratio safe zones, foley rhythm and ad compliance.",
+      "summary": "A 15/30-second e-commerce pipeline built around real product plates: AI handles only micro-motion, lighting and backgrounds, while every label, price and…",
       "url": "https://ai.tvcn.org/en/pipelines/product-ecommerce/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -562,11 +1131,55 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "product-ecommerce"
+      ],
+      "stg": [
+        "initiation",
+        "script",
+        "storyboard",
+        "keyframes",
+        "generation",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
+    },
+    {
+      "title": "Interior, Property &amp; Space Tours: Local AI Video Pipeline (P20)",
+      "summary": "Use real floor plans, listings or self-shot spaces as the backbone for a 30-60 second continuous tour and before/after comparison: dimensions, orientation…",
+      "url": "https://ai.tvcn.org/en/pipelines/property-interior/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "fmt": [
+        "property-interior"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "storyboard",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Public Service, Safety &amp; Policy: Local AI Video Pipeline (P14)",
-      "summary": "Authoritative text and sign-off come first: real footage and infographics lead, dramatised scenes are labelled, official symbols and real people are never faked, and every legal reference, hotline, date and help channel is verified against the source.",
+      "summary": "Authoritative text and sign-off come first: real footage and infographics lead, dramatised scenes are labelled, official symbols and real people are never…",
       "url": "https://ai.tvcn.org/en/pipelines/public-service/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -576,11 +1189,51 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "public-service"
+      ],
+      "stg": [
+        "initiation",
+        "script",
+        "storyboard",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
+    },
+    {
+      "title": "Long-Video &amp; Livestream Recuts: Local AI Video Pipeline (P16)",
+      "summary": "Turn owned long videos, courses or livestream replays into 3-30 vertical clips of 15-45 seconds: local ASR and LLMs propose highlights, humans protect…",
+      "url": "https://ai.tvcn.org/en/pipelines/repurpose-clips/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "fmt": [
+        "repurpose-clips"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Scenery, Atmosphere &amp; Travel: Local AI Video Pipeline (P1)",
-      "summary": "An emotion-led pipeline for 30-90 second scenery and travel films: location anchor boards, four shot families, layered ambience and patient cutting, with clear boundaries for LTX-2.5, Wan 2.2, LongCat and HunyuanVideo.",
+      "summary": "An emotion-led pipeline for 30-90 second scenery and travel films: location anchor boards, four shot families, layered ambience and patient cutting, with…",
       "url": "https://ai.tvcn.org/en/pipelines/scenery-atmosphere/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -590,11 +1243,23 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "keyframes",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Talking Head, Avatar &amp; UGC: Local AI Video Pipeline (P4)",
-      "summary": "Rights first, cloning second: a vertical talking-head and UGC pipeline covering three-line storyboards, avatar anchors, voice-clone boundaries, the choice between H3, Wan 2.2 S2V and Kandinsky 6.0, and ad-compliance plus takedown records.",
+      "summary": "Rights first, cloning second: a vertical talking-head and UGC pipeline covering three-line storyboards, avatar anchors, voice-clone boundaries, the choice…",
       "url": "https://ai.tvcn.org/en/pipelines/talking-head-ugc/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -604,11 +1269,25 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Vertical Micro-Drama Series: Local AI Video Pipeline (P5)",
-      "summary": "A 90-second-per-episode vertical drama pipeline built on character bibles, five-part scripts, 16-shot boards and a dual-flagship dialogue strategy: when MiniMax H3 applies to the Shanghai-based operator (under US$20M, with credit).",
+      "summary": "A 90-second-per-episode vertical drama pipeline built on character bibles, five-part scripts, 16-shot boards and a dual-flagship dialogue strategy: when…",
       "url": "https://ai.tvcn.org/en/pipelines/vertical-drama/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -618,11 +1297,27 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "storyboard",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Search AI Video",
-      "summary": "Search all TVCN AI Video guides.",
+      "summary": "Search all TVCN AI Video guides, pipelines, Studio stations and model notes in one index.",
       "url": "https://ai.tvcn.org/en/search/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -632,7 +1327,10 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Your first 15-second vertical video",
@@ -646,11 +1344,24 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc",
+        "product-ecommerce",
+        "narrative-short"
+      ],
+      "stg": [
+        "script",
+        "storyboard",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Beauty Product Short: Texture, Hands and Compliant Claims",
-      "summary": "A beauty film is not about a pretty model; it is about showing texture, dose and visible change. Use three texture shots and two hand actions in 15 seconds while avoiding absolute efficacy claims.",
+      "summary": "A beauty film is not about a pretty model; it is about showing texture, dose and visible change. Use three texture shots and two hand actions in 15 seconds…",
       "url": "https://ai.tvcn.org/en/short/beauty-product/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -660,11 +1371,24 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "product-ecommerce",
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "script",
+        "storyboard",
+        "keyframes",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Restaurant Dish Short: Steam, Colour and Menu Consistency",
-      "summary": "Food videos often look far better than the plate and create a let-down at the table. Use 20 seconds and four shots to make name, portion, key action and true colour clear.",
+      "summary": "Food videos often look far better than the plate and create a let-down at the table. Use 20 seconds and four shots to make name, portion, key action and…",
       "url": "https://ai.tvcn.org/en/short/food-menu/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -674,11 +1398,23 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "product-ecommerce",
+        "brand-corporate"
+      ],
+      "stg": [
+        "script",
+        "keyframes",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Short-form AI video: 15s, product and talking-head recipes",
-      "summary": "Three short formats, three different jobs. Pick one, run three shots, and do not turn a 15-second clip into a ten-shot trailer. Each recipe below is a starting structure, not a model demo.",
+      "summary": "Three short formats, three different jobs. Pick one, run three shots, and do not turn a 15-second clip into a ten-shot trailer. Each recipe below is a…",
       "url": "https://ai.tvcn.org/en/short/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -688,11 +1424,26 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "product-ecommerce",
+        "talking-head-ugc",
+        "narrative-short"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "keyframes",
+        "generation",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Product ad: preserve the bottle, label and material",
-      "summary": "Release criterion: viewers must still recognize the same product. Build a verifiable product reference first; if generated package lettering fails, composite approved artwork onto a clean plate instead of hiding corrupt text with subtitles.",
+      "summary": "Release criterion: viewers must still recognize the same product. Build a verifiable product reference first; if generated package lettering fails…",
       "url": "https://ai.tvcn.org/en/short/product/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -702,11 +1453,24 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "product-ecommerce"
+      ],
+      "stg": [
+        "script",
+        "storyboard",
+        "keyframes",
+        "generation",
+        "editing",
+        "finish",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Talking head: clear rights first, script before avatar",
-      "summary": "Release criterion: permission, script length, voice, lip sync, captions and platform disclosure must all pass. A convincing likeness cannot substitute for any one of them.",
+      "summary": "Release criterion: permission, script length, voice, lip sync, captions and platform disclosure must all pass. A convincing likeness cannot substitute for…",
       "url": "https://ai.tvcn.org/en/short/talking-head/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -716,11 +1480,24 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "story",
+        "script",
+        "keyframes",
+        "sound",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Hardware and budget: cloud, local or hybrid",
-      "summary": "Do not budget by GPU price. Budget by usable finished seconds: generation × retries + voice + music + edit + subscriptions + electricity. This page gives three configurations and a payback formula.",
+      "summary": "Do not budget by GPU price. Budget by usable finished seconds: generation × retries + voice + music + edit + subscriptions + electricity. This page gives…",
       "url": "https://ai.tvcn.org/en/start/budget/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -730,11 +1507,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Client Brief Breakdown: One Page Decides the Deliverable",
-      "summary": "When a client says “make something cool”, do not open a generator yet. Turn one sentence into five boxes: deliverable, platform, duration, prohibitions and approver. Fill the gaps before discussing models or budget.",
+      "summary": "When a client says “make something cool”, do not open a generator yet. Turn one sentence into five boxes: deliverable, platform, duration, prohibitions and…",
       "url": "https://ai.tvcn.org/en/start/client-brief/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -744,11 +1524,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Commercial Use and Rights Check for AI Video",
-      "summary": "A tool can generate a clip, but that does not prove commercial clearance. Tick six items before publishing: account plan, model terms, reference assets, music and voice, likeness and platform rules.",
+      "summary": "A tool can generate a clip, but that does not prove commercial clearance. Tick six items before publishing: account plan, model terms, reference assets…",
       "url": "https://ai.tvcn.org/en/start/rights-clearance/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -758,7 +1541,10 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Pick your first AI video route in 10 minutes",
@@ -772,11 +1558,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Local benchmarks: The Ferry Lamp 50-second landscape film end to end",
-      "summary": "Studio benchmarks page: on 2026-12-27 an RTX 5090 Laptop 24GB reference machine measured the whole 50-second landscape sample The Ferry Lamp: Qwen-Image 2512 ran 19 tasks (157.8 s, peak 23,678 MiB), Qwen3-TTS 15 takes (245.9 s) and ACE-Step 1.5 two score takes (20.3 s), LTX-2.5 ran 25 takes at 1280×704 (1,566.1 s, peak 23,936 MiB), FFmpeg cut in 14.4 s, final encode in 22.09 s, two-pass loudnorm, final measured −14.23 LUFS / TP −1.29 dBTP / LRA 6.40, QC 7/7. Includes stage tables, fair-comparison rules and how to write your own numbers to bench.jsonl.",
+      "summary": "Studio benchmarks page: on 2026-12-27 an RTX 5090 Laptop 24GB reference machine measured the whole 50-second landscape sample The Ferry Lamp: Qwen-Image…",
       "url": "https://ai.tvcn.org/en/studio/benchmarks/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -786,11 +1575,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Station 00 Brief: lock the brief, the hardware and the licence in 30 minutes",
-      "summary": "Studio station 0: use a one-page brief to fix the delivery spec, scope limits, acceptance gates and budget; run the read-only check script for real hardware numbers; fill in license-ledger.csv before downloading models or recording voice. Finish these three documents before Station 01 Story and save half of the later rework.",
+      "summary": "Studio station 0: use a one-page brief to fix the delivery spec, scope limits, acceptance gates and budget; run the read-only check script for real hardware…",
       "url": "https://ai.tvcn.org/en/studio/brief/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -800,11 +1592,18 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "initiation"
+      ],
+      "era": []
     },
     {
       "title": "System and hardware selector: your local AI stack in five steps",
-      "summary": "Answer five questions about operating system, GPU, VRAM, RAM, disk and creative goals to get a local AI stack: Qwen2.5 (optional), Qwen-Image 2512, LTX-2.5 under its logged free-commercial terms with Wan 2.2 5B as the zero-condition fallback, Qwen3-TTS 0.6B CustomVoice, ACE-Step 1.5 (MIT) and faster-whisper. Includes the licence order (free commercial first → quality → fit, reputation and fewer conditions), tier rules, read-only checks and a private in-browser selector.",
+      "summary": "Answer five questions about operating system, GPU, VRAM, RAM, disk and creative goals to get a local AI stack: Qwen2.5 (optional), Qwen-Image 2512, LTX-2.5…",
       "url": "https://ai.tvcn.org/en/studio/choose/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -814,11 +1613,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Station 09 Delivery and archive: six deliverables, a SHA-256 manifest and the licence ledger",
-      "summary": "The last Studio station: pack The Ferry Lamp into a deliverable package that can be checked, reproduced and cleared for commercial use. Use the 00–09 folder structure; the six core deliverables are final.mp4, final.srt, cover.png, poster, timeline.json and the QC report. Every file gets bytes and SHA-256 hashes in manifest.json and SHA256SUMS.txt; licence-ledger.csv registers every model, font, score and effect. Measured zip sizes, verification commands and an acceptance checklist.",
+      "summary": "The last Studio station: pack The Ferry Lamp into a deliverable package that can be checked, reproduced and cleared for commercial use. Use the 00–09 folder…",
       "url": "https://ai.tvcn.org/en/studio/deliver/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -828,11 +1630,18 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Downloads: templates, scripts, workflows, benchmark data and The Ferry Lamp sample kit",
-      "summary": "Studio downloads: local-ai-film-pack.zip (v2.2.0) holds 24 templates (12 per language), 2 read-only self-check scripts, 4 Node production scripts (run-comfy-workflow, render-cut, mix-audio, qc-report), 4 ComfyUI API workflows plus models.json, the 50-second The Ferry Lamp timeline.json, V2 end-to-end measurements and 38 original SVG diagrams. Includes ferry-lamp-sample-kit.zip (77 files / 30.16 MiB: 480p preview, 3 selected 5 s takes, 10 final first frames, 5 boards, audio stems and real logs). All templates, workflows, diagrams and benchmarks now use The Ferry Lamp ten-shot V2 spec; the old portrait example has been removed.",
+      "summary": "Studio downloads: local-ai-film-pack.zip (v2.2.0) holds 24 templates (12 per language), 2 read-only self-check scripts, 4 Node production scripts…",
       "url": "https://ai.tvcn.org/en/studio/downloads/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -842,11 +1651,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Station 07 Editing: cut ten shots into a 50-second rough cut with an FFmpeg script",
-      "summary": "Studio station 7: a command-line editing route. The single timeline source of truth, timeline.json, fixes ten 5-second shots and cut points 0/5/…/50. render-cut.mjs scales each good shot to fill 1920×1080, normalises to 24 fps, strips audio and hard-cuts a 50.000-second edit_v1.mp4, with a log. DaVinci Resolve / Kdenlive are optional for viewing only.",
+      "summary": "Studio station 7: a command-line editing route. The single timeline source of truth, timeline.json, fixes ten 5-second shots and cut points 0/5/…/50…",
       "url": "https://ai.tvcn.org/en/studio/edit/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -856,11 +1668,18 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "editing"
+      ],
+      "era": []
     },
     {
       "title": "Station 08 Subtitles, mix and export: one pipeline to final.mp4, final.srt and qc.md",
-      "summary": "Studio station 8: mix-audio.mjs places five narration lines, the score, dynamic ambience and ten effects from timeline.json into a 50-second 48 kHz/24-bit stereo mix; FFmpeg loudnorm runs twice to reach −14 LUFS and true peak ≤ −1 dBTP; final.mp4 is exported at 1920×1080 24 fps, H.264 High 10–14 Mbps, AAC 192k/48k with a cool-shadow warm-highlight grade, title card and five subtitles; qc-report.mjs runs all 7 checks. Includes measured numbers and an acceptance checklist.",
+      "summary": "Studio station 8: mix-audio.mjs places five narration lines, the score, dynamic ambience and ten effects from timeline.json into a 50-second 48 kHz/24-bit…",
       "url": "https://ai.tvcn.org/en/studio/finish/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -870,11 +1689,18 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "Studio: the local AI filmmaking workflow hub (50 s landscape main sample, The Ferry Lamp)",
-      "summary": "Studio is the third AI Video track: one fixed project (The Ferry Lamp), ten stations and a local-first workflow. Pick a system and VRAM tier, install ComfyUI, build landscape keyframes with Qwen-Image 2512, shoot shots with LTX-2.5, add voice, score and effects, finish in FFmpeg and keep a licence ledger. Includes the 2026-12-27 ten-station reference-machine run, the 50 s landscape main sample The Ferry Lamp and a downloadable sample kit.",
+      "summary": "Studio is the third AI Video track: one fixed project (The Ferry Lamp), ten stations and a local-first workflow. Pick a system and VRAM tier, install…",
       "url": "https://ai.tvcn.org/en/studio/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -884,11 +1710,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Station 04 Keyframes: lock boards first, then render ten landscape first frames",
-      "summary": "Studio station 4: use the Qwen-Image 2512 ComfyUI workflow (Apache-2.0, 1280×720 landscape) to generate five reference boards (Lao Zhou ×2, Ahai, dusk dock, storm dock) and ten first frames; four shots (S03/S04/S05/S10) get a second q2 pass. Includes exact prompts, negatives, seeds, selection reasons, the 19-task reference-machine measurements and an acceptance checklist.",
+      "summary": "Studio station 4: use the Qwen-Image 2512 ComfyUI workflow (Apache-2.0, 1280×720 landscape) to generate five reference boards (Lao Zhou ×2, Ahai, dusk dock…",
       "url": "https://ai.tvcn.org/en/studio/keyframes/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -898,11 +1727,18 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
     },
     {
       "title": "The Ferry Lamp: the 50-second landscape main sample project",
-      "summary": "Studio's main sample The Ferry Lamp: 50 s landscape 16:9, 1920×1080, 24 fps, 10 shots × 5 s, five narration lines and no dialogue; two leads (Lao Zhou, Ahai), one ferry dock, one brass storm lamp. Contains the three-act ten-beat story, ten-shot table, five narration lines, 00–10 folder tree and completion gates that all ten stations reuse.",
+      "summary": "Studio's main sample The Ferry Lamp: 50 s landscape 16:9, 1920×1080, 24 fps, 10 shots × 5 s, five narration lines and no dialogue; two leads (Lao Zhou…",
       "url": "https://ai.tvcn.org/en/studio/project/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -912,11 +1748,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Reference run log: The Ferry Lamp, a 50 s landscape sample from 00 to 09",
-      "summary": "On an RTX 5090 Laptop 24 GB reference machine, the ten Studio stations were re-run for a landscape main sample, The Ferry Lamp: 16:9 / 1920×1080 / 24 fps / 50 s / 10 shots × 5 s / 5 narration lines. Qwen-Image 2512 ran 19 landscape jobs (15 first pass + 4 q2 retries) for 5 boards and 10 final first frames; Qwen3-TTS made 15 takes, 5 kept; ACE-Step 1.5 made two 50 s music beds; a 50 s adaptive ambience bed and ten action effects were synthesised; LTX-2.5 made 25 takes at 1280×704 (24 first-round + 1 no-person S03 re-roll); FFmpeg mixed five sound groups, two-pass loudnorm, grade, open-font title and subtitles, and seven QC checks. The film, subtitles, keyframes, stems, logs and sample kit are downloadable.",
+      "summary": "On an RTX 5090 Laptop 24 GB reference machine, the ten Studio stations were re-run for a landscape main sample, The Ferry Lamp: 16:9 / 1920×1080 / 24 fps /…",
       "url": "https://ai.tvcn.org/en/studio/run/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -926,11 +1765,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Station 02 Script: turn ten beats into three shootable scenes, timecodes and subtitle cards",
-      "summary": "Studio station 2: turn the beat sheet into a shootable script and narration table: three scenes (dusk ferry, storm night, dawn), five narration lines with measured in/out points, five subtitle cards and writing limits. Includes three copy-ready prompts, the full The Ferry Lamp script and an acceptance checklist.",
+      "summary": "Studio station 2: turn the beat sheet into a shootable script and narration table: three scenes (dusk ferry, storm night, dawn), five narration lines with…",
       "url": "https://ai.tvcn.org/en/studio/script/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -940,11 +1782,18 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "script"
+      ],
+      "era": []
     },
     {
       "title": "Local hardware and systems: three tiers, three operating systems, one read-only check",
-      "summary": "The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the zero-condition fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.",
+      "summary": "The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with…",
       "url": "https://ai.tvcn.org/en/studio/stack/hardware/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -954,11 +1803,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Install and integration: eight checkpoints from bare machine to local AI studio",
-      "summary": "Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512 (Apache-2.0), video model Wan 2.2 5B (Apache-2.0, zero-condition) or LTX-2.5 (used in the sample under logged conditional free-commercial terms), narration Qwen3-TTS 0.6B CustomVoice and faster-whisper (MIT), then editing, mixing and QC scripts. Includes ready-to-submit landscape workflows, one runner, a read-only check script and reference readings.",
+      "summary": "Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512…",
       "url": "https://ai.tvcn.org/en/studio/stack/install/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -968,11 +1820,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Licensing and compliance: how to keep four ledgers for models, fonts, music and effects",
-      "summary": "A practical licensing page for local AI filmmaking using the 2026-12-28 policy: pass the “free commercial” gate first (revenue, territory, credit and AI-disclosure conditions are allowed only when logged and checked clause by clause), then rank by quality and output, then by pipeline fit, community reputation and fewer conditions. Apache-2.0/MIT models remain zero-condition fallbacks; non-commercial or research licences are banned. Covers LTX-2.5, MiniMax H3, FLUX 3 Klein, Stable Audio 3, HunyuanVideo 1.5 and the banned list, plus The Ferry Lamp ledger, a fillable license-ledger.csv template and a pre-publication checklist.",
+      "summary": "A practical licensing page for local AI filmmaking using the 2026-12-28 policy: pass the “free commercial” gate first (revenue, territory, credit and…",
       "url": "https://ai.tvcn.org/en/studio/stack/licenses/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -982,11 +1837,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Local models and licences: pass the free-commercial gate first, then pick quality",
-      "summary": "Local AI filmmaking model matrix (2026-12-28 policy): the first gate is free commercial use — conditional terms (revenue, territory, credit, AI disclosure) are allowed only when checked and logged; within that pool quality and output win, then pipeline fit, community reputation and fewer conditions. Apache-2.0/MIT models remain zero-condition fallbacks; non-commercial or research licences are banned. Video: LTX-2.5 as the sample's main pick under logged conditions and Wan 2.2 5B as zero-condition fallback, plus MiniMax H3 only where its market and revenue terms fit; image Qwen-Image 2512; narration Qwen3-TTS 0.6B CustomVoice; score ACE-Step 1.5 (MIT); subtitles and ASR faster-whisper. Includes 24GB reference measurements, VRAM and the exclusion list.",
+      "summary": "Local AI filmmaking model matrix (2026-12-28 policy): the first gate is free commercial use — conditional terms (revenue, territory, credit, AI disclosure)…",
       "url": "https://ai.tvcn.org/en/studio/stack/models/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -996,11 +1854,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Station 01 Story: turn the brief into three acts, ten beats and five narration lines",
-      "summary": "Studio station 1: build a 50-second story that actually holds: three acts, ten beats of 5 seconds each and five narration lines that push the plot. Includes the full The Ferry Lamp beat sheet, measured narration durations, copy-ready local LLM prompts for Qwen2.5 in Ollama (optional), and hard checks for timing and story logic. The sample story was written by hand; no LLM was called.",
+      "summary": "Studio station 1: build a 50-second story that actually holds: three acts, ten beats of 5 seconds each and five narration lines that push the plot. Includes…",
       "url": "https://ai.tvcn.org/en/studio/story/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -1010,11 +1871,18 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "story"
+      ],
+      "era": []
     },
     {
       "title": "Station 03 Storyboard: a 10-row, 11-column shot list before any generation",
-      "summary": "Studio station 3: turn the script into a 10-row, 11-column shotlist.csv and the single-source timeline.json: shot ID, start, end, duration, shot size, camera move, beat, keyframe, video take quota, key visual and narration. Includes column rules, splitting rules, a copy-ready checklist prompt, the full The Ferry Lamp shot list with 24 first-round takes plus one S03 rerun, and a ready-to-use CSV template.",
+      "summary": "Studio station 3: turn the script into a 10-row, 11-column shotlist.csv and the single-source timeline.json: shot ID, start, end, duration, shot size…",
       "url": "https://ai.tvcn.org/en/studio/storyboard/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -1024,11 +1892,18 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "storyboard"
+      ],
+      "era": []
     },
     {
       "title": "Station 06 Shot generation: pass the licence gate first, then pick the best takes",
-      "summary": "Studio station 6: choose video models by the free-commercial gate first (log every condition) → quality and output → fit, reputation and fewer conditions. The Ferry Lamp uses LTX-2.5 landscape image-to-video (1280×704, 121 frames, 24 fps; conditional free commercial under US$10M revenue, no direct competition, AI disclosure, logged). Wan 2.2 5B (Apache-2.0) is the zero-condition fallback; MiniMax H3 is not used in this film (only outside the US/EU/UK/Korea, under US$20M revenue, with “Powered by MiniMax H3” credit). 25 takes: 24 first round plus one S03 no-people rerun; 10 shots selected.",
+      "summary": "Studio station 6: choose video models by the free-commercial gate first (log every condition) → quality and output → fit, reputation and fewer conditions…",
       "url": "https://ai.tvcn.org/en/studio/video/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -1038,11 +1913,18 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "Station 05 Voice and sound: narration, score, ambience and effects on four separate stems",
-      "summary": "Studio station 5: use Qwen3-TTS 0.6B CustomVoice (Apache-2.0, CPU) to generate three takes for each of five narration lines and pick the best; ACE-Step 1.5 turbo (MIT) for two 50-second score candidates; numpy/scipy to synthesise a dynamic 50-second weather bed and ten action effects. All stems are 48 kHz / 24-bit WAV with a timecode table, voice-rights logging, ASR playback checks and copy-ready prompts.",
+      "summary": "Studio station 5: use Qwen3-TTS 0.6B CustomVoice (Apache-2.0, CPU) to generate three takes for each of five narration lines and pick the best; ACE-Step 1.5…",
       "url": "https://ai.tvcn.org/en/studio/voice/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -1052,11 +1934,18 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": []
     },
     {
       "title": "AI auto-editing: it removes grunt work, not the director",
-      "summary": "Auto-editors handle transcription, rough cuts, captions, clip splitting and beat sync. They cannot tell which performance is best, build a narrative or mix your sound. The right loop is AI rough cut → human selects → human fine cut.",
+      "summary": "Auto-editors handle transcription, rough cuts, captions, clip splitting and beat sync. They cannot tell which performance is best, build a narrative or mix…",
       "url": "https://ai.tvcn.org/en/tools/auto-edit/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -1066,11 +1955,23 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc",
+        "explainer-tutorial",
+        "documentary-archive",
+        "vertical-drama",
+        "music-video"
+      ],
+      "stg": [
+        "editing",
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "ComfyUI for video: install order, first 5s, and when to stop",
-      "summary": "ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If you have less than 16GB VRAM, do not start here.",
+      "summary": "ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If…",
       "url": "https://ai.tvcn.org/en/tools/comfyui/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -1080,11 +1981,24 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere",
+        "narrative-short",
+        "vertical-drama",
+        "music-video",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "stg": [
+        "keyframes",
+        "generation"
+      ],
+      "era": []
     },
     {
       "title": "21 AI video tools: what each one is actually for",
-      "summary": "Tools are not a personality. Use the smallest set that gets your deliverable out: one generator, one editor, one audio tool. Add ComfyUI only when you need local control.",
+      "summary": "Tools are not a personality. Use the smallest set that gets your deliverable out: one generator, one editor, one audio tool. Add ComfyUI only when you need…",
       "url": "https://ai.tvcn.org/en/tools/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -1094,11 +2008,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
-      "title": "Travel / space: location board, light and spatial continuity",
-      "summary": "What gives away an AI travel film is rarely the face — it is the space: a door flips sides, the view outside changes, furniture jumps. Draw the floor plan before you chase beauty.",
+      "title": "Travel and space: place identity, route logic and a six-shot structure",
+      "summary": "Travel films are not judged by sharpness alone; credibility depends on six shots sharing one building, light direction and route. This page gives a six-shot…",
       "url": "https://ai.tvcn.org/en/travel/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -1108,11 +2025,26 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere",
+        "documentary-archive",
+        "photo-memoir"
+      ],
+      "stg": [
+        "initiation",
+        "script",
+        "storyboard",
+        "keyframes",
+        "generation",
+        "editing",
+        "finish"
+      ],
+      "era": []
     },
     {
       "title": "December 2026 Update",
-      "summary": "AI Video December 2026 update: 152 guides now live as open Markdown, including 15 local AI video pipelines, in the local-ai-video-production repository.",
+      "summary": "AI Video December 2026 update: 168 guides now live as open Markdown, including 23 local AI video pipelines (P0–P22), in the local-ai-video-production…",
       "url": "https://ai.tvcn.org/en/updates/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -1122,11 +2054,14 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Project, assets, versions and backup: find anything in 10 minutes",
-      "summary": "A short drama is not one file; it is a pile of shots, references, versions and licences. Without naming rules and backups, by day three you will be opening twenty files called 'final'.",
+      "summary": "A short drama is not one file; it is a pile of shots, references, versions and licences. Without naming rules and backups, by day three you will be opening…",
       "url": "https://ai.tvcn.org/en/workflow/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -1136,11 +2071,26 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial",
+        "music-video",
+        "documentary-archive"
+      ],
+      "stg": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     },
     {
       "title": "Small-Team Review and Version Naming: One 30-Minute Revision Loop",
-      "summary": "The worst review note is “it feels off”. Give each round three fixed questions, timecoded comments and one version number so notes land on specific shots instead of reopening the whole direction.",
+      "summary": "The worst review note is “it feels off”. Give each round three fixed questions, timecoded comments and one version number so notes land on specific shots…",
       "url": "https://ai.tvcn.org/en/workflow/team-review/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -1150,7 +2100,21 @@
       "tags": [
         "AI",
         "视频"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial",
+        "music-video",
+        "documentary-archive"
+      ],
+      "stg": [
+        "storyboard",
+        "editing",
+        "delivery"
+      ],
+      "era": []
     }
   ]
 }

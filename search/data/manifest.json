@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-28",
-  "total": 2582,
+  "generatedAt": "2026-12-29",
+  "total": 2832,
   "langs": {
     "zh": {
-      "total": 1405,
+      "total": 1541,
       "sites": {
-        "main": 77,
-        "watch": 256,
+        "main": 151,
+        "watch": 280,
         "learn": 685,
-        "ai": 82,
-        "his": 143,
-        "res": 162
+        "ai": 91,
+        "his": 153,
+        "res": 181
       }
     },
     "en": {
-      "total": 1177,
+      "total": 1291,
       "sites": {
-        "main": 77,
-        "watch": 28,
+        "main": 151,
+        "watch": 30,
         "learn": 685,
-        "ai": 82,
-        "his": 143,
-        "res": 162
+        "ai": 91,
+        "his": 153,
+        "res": 181
       }
     }
   },
@@ -40,7 +40,13 @@
           "first-film",
           "start",
           "入门友好"
-        ]
+        ],
+        "fmt": [],
+        "stg": [
+          "initiation"
+        ],
+        "era": [],
+        "diff": "beginner"
       },
       {
         "title": "实战片场 Studio：本地 AI 出片工作流总入口（50 秒横屏主样片《渡口的灯》）",
@@ -54,7 +60,10 @@
         "tags": [
           "AI",
           "视频"
-        ]
+        ],
+        "fmt": [],
+        "stg": [],
+        "era": []
       },
       {
         "title": "热播短剧推荐",
@@ -69,7 +78,12 @@
           "watch",
           "zh",
           "shorts"
-        ]
+        ],
+        "fmt": [
+          "vertical-drama"
+        ],
+        "stg": [],
+        "era": []
       },
       {
         "title": "素材包与指南：按成片类型配齐素材",
@@ -84,7 +98,10 @@
           "res",
           "zh",
           "guides"
-        ]
+        ],
+        "fmt": [],
+        "stg": [],
+        "era": []
       },
       {
         "title": "中国影像史专题 · 从定军山到 AI 影像",
@@ -99,7 +116,10 @@
           "his",
           "zh",
           "china"
-        ]
+        ],
+        "fmt": [],
+        "stg": [],
+        "era": []
       },
       {
         "title": "学习路径",
@@ -114,7 +134,10 @@
           "main",
           "zh",
           "paths"
-        ]
+        ],
+        "fmt": [],
+        "stg": [],
+        "era": []
       }
     ],
     "en": [
@@ -131,11 +154,17 @@
           "first-film",
           "start",
           "入门友好"
-        ]
+        ],
+        "fmt": [],
+        "stg": [
+          "initiation"
+        ],
+        "era": [],
+        "diff": "beginner"
       },
       {
         "title": "Studio: the local AI filmmaking workflow hub (50 s landscape main sample, The Ferry Lamp)",
-        "summary": "Studio is the third AI Video track: one fixed project (The Ferry Lamp), ten stations and a local-first workflow. Pick a system and VRAM tier, install ComfyUI, build landscape keyframes with Qwen-Image 2512, shoot shots with LTX-2.5, add voice, score and effects, finish in FFmpeg and keep a licence ledger. Includes the 2026-12-27 ten-station reference-machine run, the 50 s landscape main sample The Ferry Lamp and a downloadable sample kit.",
+        "summary": "Studio is the third AI Video track: one fixed project (The Ferry Lamp), ten stations and a local-first workflow. Pick a system and VRAM tier, install…",
         "url": "https://ai.tvcn.org/en/studio/",
         "site": "ai",
         "siteName": "AI 做视频",
@@ -145,7 +174,10 @@
         "tags": [
           "AI",
           "视频"
-        ]
+        ],
+        "fmt": [],
+        "stg": [],
+        "era": []
       },
       {
         "title": "Watch · English Live TV & International Short Dramas",
@@ -159,7 +191,10 @@
         "tags": [
           "watch",
           "en"
-        ]
+        ],
+        "fmt": [],
+        "stg": [],
+        "era": []
       },
       {
         "title": "Packs & Guides: source assets by video format",
@@ -174,11 +209,14 @@
           "res",
           "en",
           "guides"
-        ]
+        ],
+        "fmt": [],
+        "stg": [],
+        "era": []
       },
       {
         "title": "China on Screen · Special Timeline",
-        "summary": "China on Screen special: 14 bilingual in-depth articles and a timeline covering early cinema, Shanghai studios, left-wing film, New China cinema, TV, the Fifth Generation, documentary and Chinese animation.",
+        "summary": "China on Screen special: 14 bilingual in-depth articles and a timeline covering early cinema, Shanghai studios, left-wing film, New China cinema, TV, the…",
         "url": "https://his.tvcn.org/en/china/",
         "site": "his",
         "siteName": "History",
@@ -189,7 +227,10 @@
           "his",
           "en",
           "china"
-        ]
+        ],
+        "fmt": [],
+        "stg": [],
+        "era": []
       },
       {
         "title": "Learning Paths",
@@ -204,7 +245,10 @@
           "main",
           "en",
           "paths"
-        ]
+        ],
+        "fmt": [],
+        "stg": [],
+        "era": []
       }
     ]
   },

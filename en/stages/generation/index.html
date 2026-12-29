@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>Stage 07 · Shot Generation: goal, done criteria and lessons · TVCN</title>
+<meta name="description" content="Pick models per shot, write prompts, log seeds, generate shot by shot and accept by checking frames.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../en/manifest.webmanifest">
+<link rel="canonical" href="https://tvcn.org/en/stages/generation/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stage 07 · Shot Generation: goal, done criteria and lessons · TVCN">
+<meta property="og:description" content="Pick models per shot, write prompts, log seeds, generate shot by shot and accept by checking frames.">
+<meta property="og:url" content="https://tvcn.org/en/stages/generation/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Shot Generation: stage 7 of 10 in video production","description":"Pick models per shot, write prompts, log seeds, generate shot by shot and accept by checking frames.","url":"https://tvcn.org/en/stages/generation/","inLanguage":"en","step":7}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../../assets/v5.css?v=7297b4aa">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+</head>
+<body class="v5-page v5-standalone v5-site-main ">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://tvcn.org/en/" aria-label="TVCN home">
+      <span class="v5-brand-badge" aria-hidden="true">☀</span>
+      <span class="v5-brand-text">TVCN<small>Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/" aria-current="page"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="https://tvcn.org/stages/generation/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap">
+<div class="v5-breadcrumb-line"><a href="../../../en/">Home</a><span>/</span><a href="../../../en/stages/">10 stages</a><span>/</span><span>Shot Generation</span></div>
+<section class="v5-watch-hero" style="padding-top:8px">
+  <p class="v5-eyebrow">STAGE 07 / 10 · Studio 06 · video</p>
+  <h1><span style="display:inline-block;width:14px;height:14px;border-radius:4px;background:#36C98E;margin-right:10px;vertical-align:middle" aria-hidden="true"></span>Shot Generation</h1>
+  <p class="v5-hero-deck">Pick models per shot, write prompts, log seeds, generate shot by shot and accept by checking frames.</p>
+  <div class="v5-filter-bar"><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://ai.tvcn.org/en/studio/video/">Do this station in the AI studio →</a><a class="v5-btn v5-btn-sm" href="../../../en/formats/">See which formats use it →</a></div>
+</section>
+
+<section class="v5-section" id="goal">
+  <div class="v5-grid v5-grid-2">
+    <div class="v5-card"><span class="v5-tag v5-tag-blue">What this station hands over (done criteria)</span><p style="margin:10px 0 0;line-height:1.8;font-weight:700">Each shot has two or three takes with a selection note; model, seed, prompt and rejection reasons are all traceable.</p><p class="v5-small v5-muted" style="margin:10px 0 0">Self-check against this before leaving the station.</p></div>
+    <div class="v5-card"><span class="v5-tag v5-tag-yellow">Common mistakes</span><ul style="margin:10px 0 0;padding-left:18px;line-height:1.9"><li>Accepting the first take with no alternates</li><li>No seed or prompt log, so results cannot be reproduced</li><li>Judging by thumbnails instead of checking hands and text frame by frame</li></ul></div>
+  </div>
+</section>
+
+<section class="v5-section" id="learn">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">LEARN</p><h2>Build the craft for this station first</h2><p>Read at least these 5 lessons before producing this station's deliverable.</p></div></div>
+  <div class="v5-grid v5-grid-2">
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/en/article/ai-video-tool/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Learn Video · tools</span>
+  <h3 style="margin:10px 0 6px;font-size:18px;line-height:1.45">AI Video Tool: Controllability First</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14px;line-height:1.6">'Check controllability: can it lock character, camera, duration? Demo reels</p>
+  <span class="v5-go" style="margin-top:10px">Read →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/en/article/camera-move/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Learn Video · shoot</span>
+  <h3 style="margin:10px 0 6px;font-size:18px;line-height:1.45">Camera Movement: Ask Why Before How</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14px;line-height:1.6">Turn camera movement into a verifiable change in information or emotion: choose follow, rev…</p>
+  <span class="v5-go" style="margin-top:10px">Read →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/en/article/shot-size/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Learn Video · shoot</span>
+  <h3 style="margin:10px 0 6px;font-size:18px;line-height:1.45">Shot-Size Record: Match Information, Frame Crop and Viewing Distance</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14px;line-height:1.6">Name what this cut must reveal, then choose shot size from subject occupancy, crop boundari…</p>
+  <span class="v5-go" style="margin-top:10px">Read →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/en/article/method-ai-consistency/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Learn Video · tools</span>
+  <h3 style="margin:10px 0 6px;font-size:18px;line-height:1.45">AI Character and Shot Consistency</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14px;line-height:1.6">Lock character, scene, prop, lighting and camera references, then run same-condition regres…</p>
+  <span class="v5-go" style="margin-top:10px">Read →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/en/article/deep-camera-move/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Learn Video · shoot</span>
+  <h3 style="margin:10px 0 6px;font-size:18px;line-height:1.45">Camera move: handheld, stabiliser, coverage</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14px;line-height:1.6">Camera movement is not motion for its own sake; it serves blocking, coverage and the cut.</p>
+  <span class="v5-go" style="margin-top:10px">Read →</span>
+</a>
+</div>
+</section>
+<div class="v5-card" style="margin-top:14px"><span class="v5-sticker">Tools & templates</span><div class="v5-row" style="margin-top:10px"><a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/en/article/tool-ai-shot-continuity/">🧰 Shot continuity checklist template: live baseline vs AI regeneration</a><a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/en/article/tool-ai-hybrid-call-sheet/">🧰 Live + AI hybrid call sheet template: one row says who does what and when</a></div></div>
+
+<section class="v5-section" id="studio">
+  <div class="v5-grid v5-grid-2">
+    <div class="v5-card" style="background:var(--v5-paper-2)"><span class="v5-sticker" style="background:#8B6CFF33">Real run case</span><h3 style="margin:10px 0 6px;font-size:19px">This station in The Ferry Lamp</h3><p style="margin:0;line-height:1.7">See station 06 of The Ferry Lamp: 25 takes for ten shots, frame-checked, with GPU time and peak VRAM logged.</p><div class="v5-row" style="margin-top:12px"><a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/en/studio/video/">Open Studio 06 · video →</a><a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/en/studio/run/">Watch the film & run record →</a></div></div>
+    <div class="v5-card"><span class="v5-sticker" style="background:#36C98E33">Assets & tools for this station</span><p style="margin:10px 0 8px;color:var(--v5-ink-2);line-height:1.65">If generated shots lack ambience or plates, find commercially usable video and textures in Resources.</p><div class="v5-filter-bar"><a class="v5-chip" href="https://res.tvcn.org/en/">Video &amp; footage</a><a class="v5-chip" href="https://res.tvcn.org/en/">Textures &amp; backgrounds</a></div><p class="v5-small v5-muted" style="margin:10px 0 0">Assets are graded A/B/C/D; check attribution requirements before commercial use.</p></div>
+  </div>
+</section>
+
+<section class="v5-section" id="related">
+  <div class="v5-card"><span class="v5-sticker" style="background:#258B8233">Where the craft comes from</span><div class="v5-row" style="margin-top:10px"><a class="v5-btn v5-btn-sm" href="https://his.tvcn.org/en/article/ai-video-history/">🕰️ AI Video Prehistory: From Automatic Processing to Traceable Generation</a><a class="v5-btn v5-btn-sm" href="https://his.tvcn.org/en/article/open-video-model-history/">🕰️ Open Video Models: From Demos to Local GPUs</a></div><span class="v5-sticker" style="background:#FF8A5B33;margin-top:16px">Formats that use this station</span><div class="v5-filter-bar" style="margin-top:10px"><a class="v5-chip" href="../../../en/formats/narrative-short/">Narrative Short</a><a class="v5-chip" href="../../../en/formats/scenery-atmosphere/">Scenery &amp; Atmosphere</a><a class="v5-chip" href="../../../en/formats/brand-corporate/">Brand &amp; Corporate</a><a class="v5-chip" href="../../../en/formats/product-ecommerce/">Product &amp; E-commerce</a><a class="v5-chip" href="../../../en/formats/talking-head-ugc/">Talking-Head UGC</a><a class="v5-chip" href="../../../en/formats/vertical-drama/">Vertical Drama</a><a class="v5-chip" href="../../../en/formats/kids-storybook/">Kids Storybook</a><a class="v5-chip" href="../../../en/formats/animation-comic/">Animation &amp; Motion Comic</a><a class="v5-chip" href="../../../en/formats/music-video/">Music Video</a><a class="v5-chip" href="../../../en/formats/explainer-tutorial/">Explainer &amp; Tutorial</a><a class="v5-chip" href="../../../en/formats/documentary-archive/">Documentary &amp; Archive</a><a class="v5-chip" href="../../../en/formats/photo-memoir/">Photo Memoir</a><a class="v5-chip" href="../../../en/formats/motion-graphics-loop/">Motion Graphics &amp; Loop</a><a class="v5-chip" href="../../../en/formats/game-tech-trailer/">Game &amp; Tech Trailer</a><a class="v5-chip" href="../../../en/formats/public-service/">Public Service</a><a class="v5-chip" href="../../../en/formats/local-life-food/">Local Life &amp; Food</a><a class="v5-chip" href="../../../en/formats/property-interior/">Property &amp; Interior Tours</a></div><span class="v5-sticker" style="background:#8B6CFF33;margin-top:16px">AI Video columns for this station (18)</span><div class="v5-grid v5-grid-2" style="margin-top:14px">
+<a class="v5-card v5-card-hover" href="https://ai.tvcn.org/en/drama/shots/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#8B6CFF33">AI Video · column deep dive</span>
+  <h3 style="margin:10px 0 6px;font-size:18px;line-height:1.45">Generate sixteen usable shots with three passes and a retry cap</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14px;line-height:1.6">Do not force one model through every shot. Prove composition and identity at 480p, choo…</p>
+  <span class="v5-go" style="margin-top:10px">Read →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://ai.tvcn.org/en/models/seedance-kling/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#8B6CFF33">AI Video · column deep dive</span>
+  <h3 style="margin:10px 0 6px;font-size:18px;line-height:1.45">Seedance 2.5 vs Kling 4.0: 30 seconds, action, and character consistency</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14px;line-height:1.6">Seedance wins on 4–30s, many references and editable shots. Kling wins on action, bodie…</p>
+  <span class="v5-go" style="margin-top:10px">Read →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://ai.tvcn.org/en/models/wan-ltx/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#8B6CFF33">AI Video · column deep dive</span>
+  <h3 style="margin:10px 0 6px;font-size:18px;line-height:1.45">Wan, LTX or Hunyuan: choosing local, long-take and 4K models</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14px;line-height:1.6">Local video is not one model to rule them all. Wan 2.2 5B is the entry point, 14B fits …</p>
+  <span class="v5-go" style="margin-top:10px">Read →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://ai.tvcn.org/en/brand/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#8B6CFF33">AI Video · column deep dive</span>
+  <h3 style="margin:10px 0 6px;font-size:18px;line-height:1.45">Brand / mood film: empty shots, B-roll and one unified grade</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14px;line-height:1.6">A dialogue-free brand film stands on five visual parameters, a six-shot structure and o…</p>
+  <span class="v5-go" style="margin-top:10px">Read →</span>
+</a>
+</div>
+<p class="v5-small v5-muted" style="margin:10px 0 0">14 more tagged column articles on the <a href="https://ai.tvcn.org/en/articles/">AI Video article index</a>.</p></div>
+</section>
+
+<nav class="v5-row" aria-label="Adjacent stages" style="margin:6px 0 26px;justify-content:space-between">
+  <a class="v5-btn" href="../../../en/stages/sound/">← Sound</a>
+  <a class="v5-btn v5-btn-ghost" href="../../../en/stages/">All 10 stages</a>
+  <a class="v5-btn" href="../../../en/stages/editing/">Editing →</a>
+</nav>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">☀</span><span>TVCN · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://tvcn.org/en/finder/">Needs finder (38 film scenes · 9 asset uses)</a></li>
+      <li><a href="https://tvcn.org/en/formats/">Formats (23)</a></li>
+      <li><a href="https://tvcn.org/en/stages/">Production stages (10)</a></li>
+      <li><a href="https://res.tvcn.org/en/ai-assets/">Free AI original assets (CC BY 4.0)</a></li>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/glossary/">Glossary</a></li>
+      <li><a href="https://tvcn.org/en/topics/">Topics</a></li>
+      <li><a href="https://tvcn.org/en/recent/">Recent updates</a></li>
+      <li><a href="https://tvcn.org/en/articles/">All articles</a></li>
+      <li><a href="https://tvcn.org/en/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
+      <li><a href="https://github.com/tvcn/main/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Learn Video course</a>
+    <a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">🤖 AI video production (local-first)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">📺 Watch guides, live & short-drama data</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & licences</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (five open content repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-29 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab is-active" href="https://tvcn.org/en/" aria-current="page" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab" href="https://ai.tvcn.org/en/" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
+<script src="../../../assets/v5.js?v=e59b7b65" defer></script>
+
+</body>
+</html>

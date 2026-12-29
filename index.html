@@ -21,7 +21,7 @@
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"TVCN","url":"https://tvcn.org/","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":"https://tvcn.org/search/?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
 <link rel="stylesheet" href="./assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="./assets/v5.css?v=70fc3258">
+<link rel="stylesheet" href="./assets/v5.css?v=7297b4aa">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 </head>
@@ -48,15 +48,15 @@
     <div>
       <p class="v5-eyebrow">TVCN · 视频知识全家桶</p>
       <h1>把视频世界，<br>整理成一条<em>好走的路</em>。</h1>
-      <p class="v5-hero-deck">想看直播和短剧、想学拍片、想用 AI 做视频、想懂影像史、想找免费可商用素材——五个分站，一个入口。小光陪你从「想看」走到「会拍、会做、会判断」。</p>
-      <form class="v5-search-box" action="search/" method="get" role="search" style="max-width:560px">
-        <input type="search" name="q" placeholder="搜：对白 / 调色 / 奇幻短剧 / NASA / 免署名字体…" aria-label="搜索全站" data-v5-home-search>
-        <button class="v5-btn v5-btn-primary" type="submit">🔍 全站搜索</button>
-      </form>
-      <div class="v5-hero-actions">
-        <a class="v5-btn" href="#sites">👀 五个分站怎么逛</a>
-        <a class="v5-btn v5-btn-ghost" href="#routes">🧭 4 条跨站路线</a>
+      <p class="v5-hero-deck">看视频、学视频、AI 做视频、影像史、素材——六个站按你的目的和片型串成一条线。不用先弄懂我们分了几个站，点一个你现在想做的事就行。</p>
+      <div class="v5-hero-actions" style="gap:10px;flex-wrap:wrap">
+        <a class="v5-btn v5-btn-primary" href="https://watch.tvcn.org/" style="display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;line-height:1.3"><span style="font-weight:900">📺 我想看点什么</span><span style="font-size:12px;opacity:.78;font-weight:600">直播、短剧、平台直达</span></a>
+        <a class="v5-btn " href="https://learn.tvcn.org/" style="display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;line-height:1.3"><span style="font-weight:900">🎓 我想学做视频</span><span style="font-size:12px;opacity:.78;font-weight:600">675 组主题，从第一条片到交付</span></a>
+        <a class="v5-btn " href="https://ai.tvcn.org/" style="display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;line-height:1.3"><span style="font-weight:900">🤖 我想用 AI 做片</span><span style="font-size:12px;opacity:.78;font-weight:600">23 条本地管线 + 实战片场</span></a>
+        <a class="v5-btn " href="https://his.tvcn.org/timeline/" style="display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;line-height:1.3"><span style="font-weight:900">🏛️ 我想查影像史</span><span style="font-size:12px;opacity:.78;font-weight:600">9 个时代 · 54 个节点</span></a>
+        <a class="v5-btn " href="https://res.tvcn.org/" style="display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;line-height:1.3"><span style="font-weight:900">🧩 我想找可商用素材</span><span style="font-size:12px;opacity:.78;font-weight:600">141 条按许可分级</span></a>
       </div>
+      <p class="v5-small" style="margin-top:16px">直接进入：<a href="formats/"><strong>片型</strong></a> · <a href="stages/"><strong>工位</strong></a> · <a href="https://his.tvcn.org/timeline/"><strong>时间</strong></a> · <a href="https://watch.tvcn.org/platforms/"><strong>平台直达</strong></a> · <a href="search/"><strong>全站搜索</strong></a></p>
     </div>
     <div class="v5-hero-art" aria-hidden="true"><span class="v5-hero-blob"></span><span class="v5-spark s1">✦</span><span class="v5-spark s2">🎬</span><span class="v5-spark s3">💡</span><div class="v5-mascot" style="width:190px"><svg viewBox="0 0 200 200" role="img" aria-label="小光——TVCN 的小太阳向导">
   <g stroke="#25213B" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
@@ -72,69 +72,405 @@
 </svg></div></div>
   </div>
   <div class="v5-stats">
-    <div class="v5-stat"><b>5</b><span>个分站，一个入口</span></div>
-    <div class="v5-stat"><b>1,776</b><span>篇内容（含 152 篇 AI 课程）</span></div>
-    <div class="v5-stat"><b>64</b><span>个官方直播入口</span></div>
+    <div class="v5-stat"><b>23 × 10</b><span>种片型 × 个制作工位</span></div>
+    <div class="v5-stat"><b>1,792</b><span>篇内容（含 168 篇 AI 课程）</span></div>
+    <div class="v5-stat"><b>86</b><span>个官方直播入口</span></div>
     <div class="v5-stat"><b>141</b><span>条可商用素材来源</span></div>
   </div>
 </section>
-
-<section class="v5-section" id="sites">
-  <div class="v5-section-head"><div><p class="v5-eyebrow">五个分站 · SITES</p><h2>按你此刻想做的事，挑一个分站进去</h2><p>每个分站都有自己的三级域名和主色，但导航、搜索、明暗模式和移动底栏完全一致。</p></div></div>
-  <div class="v5-grid v5-grid-2">
-    <a class="v5-site-card" href="https://watch.tvcn.org/" style="--sc:#FF6B4A">
-      <div class="v5-site-card-top"><span class="v5-site-icon" aria-hidden="true">📺</span><span class="v5-sticker" style="background:#FF6B4A33;transform:rotate(1.5deg)">watch.tvcn.org</span></div>
-      <h3>看视频</h3>
-      <p><strong>全球直播导航 + 热播短剧分类推荐</strong></p>
-      <p>64 个官方直播入口、80 部热播短剧，按 10 类题材整理；英文版独立呈现 42 个英语直播、8 个国际短剧平台与 8 篇英文指南；不托管、不盗链，直达官方来源。</p>
-      <div class="v5-row" style="margin-top:2px"><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">全球直播</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">热播短剧</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">英文独立版</span></div>
-      <span class="v5-go">去看视频 →</span>
+<section class="v5-section" id="formats">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">按片型找 · FORMATS</p><h2>你现在想做什么片？</h2><p>23 种片型，每种一张策展页：先看样片与参考 → 查来路 → 学方法 → 用本地 AI 管线做 → 找素材与验收。芯片标了对应的管线编号（P0–P22）。</p></div><a class="v5-btn v5-btn-sm" href="formats/">全部片型 →</a></div>
+  <div style="display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
+<a class="v5-card v5-card-hover" href="formats/narrative-short/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#FF8A5B33;white-space:nowrap">P0 · 30–90 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">10 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">叙事短片</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">用 30–90 秒讲完一个有转折的小故事</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
     </a>
-<a class="v5-site-card" href="https://learn.tvcn.org/" style="--sc:#F2A93B">
-      <div class="v5-site-card-top"><span class="v5-site-icon" aria-hidden="true">🎓</span><span class="v5-sticker" style="background:#F2A93B33;transform:rotate(1.5deg)">learn.tvcn.org</span></div>
-      <h3>学视频</h3>
-      <p><strong>从第一条片到专业交付的完整视频课</strong></p>
-      <p>7 大栏目、675 组中英双语主题（1,350 篇）：故事、拍摄、后期、片型、动画与工具模板；入门好读，专业内容折叠。</p>
-      <div class="v5-row" style="margin-top:2px"><span class="v5-tag" style="background:#F2A93B22;color:var(--v5-ink)">7 大栏目</span><span class="v5-tag" style="background:#F2A93B22;color:var(--v5-ink)">675 组主题</span><span class="v5-tag" style="background:#F2A93B22;color:var(--v5-ink)">工具内嵌</span></div>
-      <span class="v5-go">去学视频 →</span>
+<a class="v5-card v5-card-hover" href="formats/scenery-atmosphere/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#4FB6A633;white-space:nowrap">P1 · 15–60 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">6 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">风景氛围</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">没有强情节，用画面序列和声音建立感受</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
     </a>
-<a class="v5-site-card" href="https://ai.tvcn.org/" style="--sc:#8B6CFF">
-      <div class="v5-site-card-top"><span class="v5-site-icon" aria-hidden="true">🤖</span><span class="v5-sticker" style="background:#8B6CFF33;transform:rotate(1.5deg)">ai.tvcn.org</span></div>
-      <h3>AI 做视频</h3>
-      <p><strong>把 AI 视频做成能交付的作品</strong></p>
-      <p>76 篇中文 + 76 篇英文内容：基础课、系统课与「实战片场 Studio」；围绕 50 秒横屏主样片《渡口的灯》，10 个工位从故事、关键帧、视频、声音到剪辑交付，本地路线一步步跟做。</p>
-      <div class="v5-row" style="margin-top:2px"><span class="v5-tag" style="background:#8B6CFF22;color:var(--v5-ink)">实战片场 V2</span><span class="v5-tag" style="background:#8B6CFF22;color:var(--v5-ink)">《渡口的灯》</span><span class="v5-tag" style="background:#8B6CFF22;color:var(--v5-ink)">40 页工位教材</span></div>
-      <span class="v5-go">去做 AI 视频 →</span>
+<a class="v5-card v5-card-hover" href="formats/brand-corporate/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#8B6CFF33;white-space:nowrap">P2 · 30–120 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">8 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">品牌企业片</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">用 30–120 秒讲清一家机构或品牌的主张</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
     </a>
-<a class="v5-site-card" href="https://his.tvcn.org/" style="--sc:#258B82">
-      <div class="v5-site-card-top"><span class="v5-site-icon" aria-hidden="true">🏛️</span><span class="v5-sticker" style="background:#258B8233;transform:rotate(1.5deg)">his.tvcn.org</span></div>
-      <h3>影像史</h3>
-      <p><strong>从暗箱到流媒体，读懂影像的来路</strong></p>
-      <p>137 组主题（274 篇）：影像史长廊、动画史话、素养与合规；把技术史与今天做影像要守的边界放在一起看。</p>
-      <div class="v5-row" style="margin-top:2px"><span class="v5-tag" style="background:#258B8222;color:var(--v5-ink)">时间线</span><span class="v5-tag" style="background:#258B8222;color:var(--v5-ink)">动画史话</span><span class="v5-tag" style="background:#258B8222;color:var(--v5-ink)">合规素养</span></div>
-      <span class="v5-go">去影像史 →</span>
+<a class="v5-card v5-card-hover" href="formats/product-ecommerce/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#F2A93B33;white-space:nowrap">P3 · 10–30 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">8 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">产品电商</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">10–30 秒让一件产品被看清、被记住</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
     </a>
-<a class="v5-site-card" href="https://res.tvcn.org/" style="--sc:#36C98E">
-      <div class="v5-site-card-top"><span class="v5-site-icon" aria-hidden="true">🧩</span><span class="v5-sticker" style="background:#36C98E33;transform:rotate(1.5deg)">res.tvcn.org</span></div>
-      <h3>素材</h3>
-      <p><strong>免费可商用视频素材，按许可分级选</strong></p>
-      <p>141 条逐条核验来源：视频、配乐、音效、图片、字体与模板；A/B/C/D 许可分级、五步筛选向导，另配 16 份成片素材包与许可指南。</p>
-      <div class="v5-row" style="margin-top:2px"><span class="v5-tag" style="background:#36C98E22;color:var(--v5-ink)">141 条来源</span><span class="v5-tag" style="background:#36C98E22;color:var(--v5-ink)">许可分级</span><span class="v5-tag" style="background:#36C98E22;color:var(--v5-ink)">素材包 + 署名</span></div>
-      <span class="v5-go">去找素材 →</span>
+<a class="v5-card v5-card-hover" href="formats/talking-head-ugc/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#FF6B8B33;white-space:nowrap">P4 · 30–60 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">8 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">口播 UGC</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">一个人对镜头把观点、教程或带货说清楚</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/vertical-drama/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#3D8BFF33;white-space:nowrap">P5 · 30–90 秒 / 集</span><span class="v5-small v5-muted" style="white-space:nowrap">10 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">竖屏短剧</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">30–90 秒一集，开场即钩子、集集有反转</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/kids-storybook/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#36C98E33;white-space:nowrap">P6 · 30–90 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">9 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">亲子绘本</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">给孩子看的 30–90 秒绘本动画或旁白故事</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/animation-comic/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#B57BFF33;white-space:nowrap">P7 · 30–90 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">9 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">动画动态漫画</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">用 2D 动画或动态漫画讲 30–90 秒小故事</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/music-video/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#F25C5433;white-space:nowrap">P8 · 30–60 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">9 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">音乐 MV</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">让一首 30–60 秒的音乐被看见</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/explainer-tutorial/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#2F9E9A33;white-space:nowrap">P9 · 45–180 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">9 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">知识解说</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">45–180 秒把一个概念、流程或工具讲明白</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/documentary-archive/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#8A6A4F33;white-space:nowrap">P10 · 45–180 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">10 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">纪录档案</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">用档案影像、实物与旁白还原一段有来源的小历史</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/photo-memoir/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#E2A23A33;white-space:nowrap">P11 · 30–90 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">8 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">老照片回忆</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">让一张或一组老照片动起来，讲一段家庭或地方记忆</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/motion-graphics-loop/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#5B7CFA33;white-space:nowrap">P12 · 5–20 秒（可循环）</span><span class="v5-small v5-muted" style="white-space:nowrap">7 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">动态图形/循环</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">5–20 秒图形与文字动效，传达一个概念或信号</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/game-tech-trailer/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#12A59433;white-space:nowrap">P13 · 15–30 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">8 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">游戏科技预告</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">15–30 秒把游戏、App 或科技产品的核心卖点剪成预告</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/public-service/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#E2574C33;white-space:nowrap">P14 · 30–60 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">9 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">公益短片</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">30–60 秒把一个公共安全或公益信息讲准、讲清</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/podcast-interview/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#FF8A5B33;white-space:nowrap">P15 · 20–60 分钟音频，切片 30–90 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">8 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">播客访谈</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">多人录音/访谈实拍做成可听、可切片的对谈节目</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/repurpose-clips/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#4FB6A633;white-space:nowrap">P16 · 原片 5–120 分钟 → 10–30 条 15–90 秒切片</span><span class="v5-small v5-muted" style="white-space:nowrap">5 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">长视频切条</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">把长视频或直播回放拆成多条保留上下文的竖屏切片</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/localization-dubbing/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#8B6CFF33;white-space:nowrap">P17 · 15 秒–10 分钟，按原片时长</span><span class="v5-small v5-muted" style="white-space:nowrap">6 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">多语言配音</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">把已有成片做成多语字幕、配音音轨与本地化版本</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/event-highlight/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#F2A93B33;white-space:nowrap">P18 · 45–90 秒快剪；纪念版 1–3 分钟</span><span class="v5-small v5-muted" style="white-space:nowrap">7 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">活动快剪</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">把活动、婚礼或演出的多机位/手机素材剪成情绪快剪</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/local-life-food/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#FF6B8B33;white-space:nowrap">P19 · 15 秒团购版 / 60 秒探店版；食谱 30–90 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">10 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">本地生活探店</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">门店/菜品实拍做探店、团购或食谱，价格与规则逐项可核验</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/property-interior/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#3D8BFF33;white-space:nowrap">P20 · 30–90 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">10 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">空间漫游</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">户型图/实景/空房照片做成空间连贯的看房或家装漫游</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/audiobook-audio-drama/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#36C98E33;white-space:nowrap">P21 · 5–20 分钟/章节</span><span class="v5-small v5-muted" style="white-space:nowrap">7 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">有声书广播剧</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">原创/授权文本做成多角色音频章节，交付 MP3/M4B/V…</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="formats/game-stream-vtuber/" style="text-decoration:none;color:inherit;display:block;padding:16px">
+      <div class="v5-row" style="justify-content:space-between;gap:6px;flex-wrap:nowrap"><span class="v5-sticker" style="background:#B57BFF33;white-space:nowrap">P22 · 30–90 秒高光；口播段 15–60 秒</span><span class="v5-small v5-muted" style="white-space:nowrap">8 站</span></div>
+      <h3 style="margin:12px 0 4px;font-size:18px">游戏实况直播</h3>
+      <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">自有/授权录屏与直播回放做成高光切片或虚拟主播口播</p>
+      <div class="v5-row" style="margin-top:10px;gap:6px"><span class="v5-tag" style="background:#FF6B4A22">可看</span><span class="v5-tag" style="background:#F2A93B22">可学</span><span class="v5-tag" style="background:#8B6CFF22">可做</span></div>
     </a>
   </div>
 </section>
-
-<section class="v5-section" id="whats-new">
-  <div class="v5-section-head"><div><p class="v5-eyebrow">最新更新 · WHAT'S NEW</p><h2>最近全站补了什么、改了什么</h2><p>先把这轮变化放在前面：AI 实战片场换上 V2 主样片，看视频英文版独立成稿，学视频、影像史、素材与主站同步补齐。</p></div><a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/studio/" style="white-space:nowrap">进入 AI 实战片场 →</a></div>
+<section class="v5-section" id="stages">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">按工位找 · STAGES</p><h2>卡在哪一步？按工位找下一步</h2><p>不管你做什么片型，活都落在下面这 10 站里。每一站写清：要解决什么、完成标准、至少 3 篇课程、Studio 工位、素材、常见错误和《渡口的灯》里的实跑案例。</p></div><a class="v5-btn v5-btn-sm" href="stages/">全部工位 →</a></div>
   <div class="v5-grid v5-grid-2">
-    <a class="v5-card v5-card-hover" href="https://ai.tvcn.org/studio/run/" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker" style="background:#8B6CFF33">最新 · AI 做视频</span><h3 style="margin:12px 0 6px;font-size:20px">AI 实战片场 V2：《渡口的灯》</h3><p style="margin:0;color:var(--v5-ink-2);line-height:1.65">50 秒横屏主样片 + 10 个工位实跑记录：从故事、关键帧、镜头生成、配音配乐到剪辑交付；中英 40 页教材、24 份模板与样例包同步切换，本地路线一步步跟做。</p><p style="margin:12px 0 0;font-weight:900;color:var(--site-ink)">看成片与实跑记录 →</p></a>
-    <a class="v5-card v5-card-hover" href="https://watch.tvcn.org/en/" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker" style="background:#FF6B4A33">更新 · 看视频</span><h3 style="margin:12px 0 6px;font-size:20px">看视频英文版独立上线</h3><p style="margin:0;color:var(--v5-ink-2);line-height:1.65">不是中文榜单的翻译：42 个英语官方直播、8 个国际短剧官方平台与 8 篇英文观看指南，按英语环境重新选材与写作。</p><p style="margin:12px 0 0;font-weight:900;color:var(--site-ink)">打开英文版 →</p></a>
-    <div class="v5-card" style="display:flex;flex-direction:column"><span class="v5-sticker" style="background:#F2A93B33">更新 · 学视频 / 影像史</span><h3 style="margin:12px 0 6px;font-size:20px">双语内容库补齐</h3><p style="margin:0 0 14px;color:var(--v5-ink-2);line-height:1.65">学视频 675 组主题（1,350 篇）、影像史 137 组主题（274 篇）；英文页按英语读者习惯独立成稿，全部可检索、可引用。</p><div class="v5-row" style="margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/">去学视频 →</a><a class="v5-btn v5-btn-sm" href="https://his.tvcn.org/">去影像史 →</a></div></div>
-    <a class="v5-card v5-card-hover" href="https://res.tvcn.org/guides/" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker" style="background:#36C98E33">更新 · 素材</span><h3 style="margin:12px 0 6px;font-size:20px">素材来源与成片指南同步补齐</h3><p style="margin:0;color:var(--v5-ink-2);line-height:1.65">141 条逐条核验来源、A/B/C/D 许可分级，配 16 份成片素材包与许可指南；署名生成器支持 6 种格式并可直接下载 TXT。</p><p style="margin:12px 0 0;font-weight:900;color:var(--site-ink)">打开成片素材包 →</p></a>
+<div class="v5-card" style="padding:16px">
+      <div class="v5-row" style="justify-content:space-between;align-items:flex-start;gap:8px">
+        <h3 style="margin:0;font-size:19px"><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#FF8A5B;margin-right:8px" aria-hidden="true"></span><a href="stages/initiation/" style="color:inherit">01 · 立项</a></h3>
+        <span class="v5-sticker" style="background:#FF8A5B22;white-space:nowrap">Studio 00</span>
+      </div>
+      <p style="margin:8px 0 12px;color:var(--v5-ink-2);line-height:1.6;font-size:14.5px">把“为什么做、给谁看、交付什么”写成一张纸，先把范围锁住。</p>
+      <div class="v5-row" style="gap:8px;flex-wrap:wrap">
+        <a class="v5-btn v5-btn-sm" href="stages/initiation/">看这一站 →</a>
+        <a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/first-film/">学视频</a>
+        <a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/studio/brief/">AI 实战场</a>
+        <a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://res.tvcn.org/">素材</a>
+      </div>
+    </div>
+<div class="v5-card" style="padding:16px">
+      <div class="v5-row" style="justify-content:space-between;align-items:flex-start;gap:8px">
+        <h3 style="margin:0;font-size:19px"><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#4FB6A6;margin-right:8px" aria-hidden="true"></span><a href="stages/story/" style="color:inherit">02 · 故事</a></h3>
+        <span class="v5-sticker" style="background:#4FB6A622;white-space:nowrap">Studio 01</span>
+      </div>
+      <p style="margin:8px 0 12px;color:var(--v5-ink-2);line-height:1.6;font-size:14.5px">把模糊想法压成一句话故事，并找到人物目标、阻力与变化。</p>
+      <div class="v5-row" style="gap:8px;flex-wrap:wrap">
+        <a class="v5-btn v5-btn-sm" href="stages/story/">看这一站 →</a>
+        <a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/logline/">学视频</a>
+        <a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/studio/story/">AI 实战场</a>
+        <a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://res.tvcn.org/">素材</a>
+      </div>
+    </div>
+<div class="v5-card" style="padding:16px">
+      <div class="v5-row" style="justify-content:space-between;align-items:flex-start;gap:8px">
+        <h3 style="margin:0;font-size:19px"><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#8B6CFF;margin-right:8px" aria-hidden="true"></span><a href="stages/script/" style="color:inherit">03 · 剧本</a></h3>
+        <span class="v5-sticker" style="background:#8B6CFF22;white-space:nowrap">Studio 02</span>
+      </div>
+      <p style="margin:8px 0 12px;color:var(--v5-ink-2);line-height:1.6;font-size:14.5px">把故事节拍写成可拍的场景、对白、动作与时长，并定下旁白。</p>
+      <div class="v5-row" style="gap:8px;flex-wrap:wrap">
+        <a class="v5-btn v5-btn-sm" href="stages/script/">看这一站 →</a>
+        <a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/script-format/">学视频</a>
+        <a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/studio/script/">AI 实战场</a>
+        <a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://res.tvcn.org/">素材</a>
+      </div>
+    </div>
+<div class="v5-card" style="padding:16px">
+      <div class="v5-row" style="justify-content:space-between;align-items:flex-start;gap:8px">
+        <h3 style="margin:0;font-size:19px"><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#F2A93B;margin-right:8px" aria-hidden="true"></span><a href="stages/storyboard/" style="color:inherit">04 · 分镜</a></h3>
+        <span class="v5-sticker" style="background:#F2A93B22;white-space:nowrap">Studio 03</span>
+      </div>
+      <p style="margin:8px 0 12px;color:var(--v5-ink-2);line-height:1.6;font-size:14.5px">把剧本拆成有信息任务的镜头，并定时长、景别、运镜与声音。</p>
+      <div class="v5-row" style="gap:8px;flex-wrap:wrap">
+        <a class="v5-btn v5-btn-sm" href="stages/storyboard/">看这一站 →</a>
+        <a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/storyboard/">学视频</a>
+        <a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/studio/storyboard/">AI 实战场</a>
+        <a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://res.tvcn.org/">素材</a>
+      </div>
+    </div>
+<div class="v5-card" style="padding:16px">
+      <div class="v5-row" style="justify-content:space-between;align-items:flex-start;gap:8px">
+        <h3 style="margin:0;font-size:19px"><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#FF6B8B;margin-right:8px" aria-hidden="true"></span><a href="stages/keyframes/" style="color:inherit">05 · 定妆与关键帧</a></h3>
+        <span class="v5-sticker" style="background:#FF6B8B22;white-space:nowrap">Studio 04</span>
+      </div>
+      <p style="margin:8px 0 12px;color:var(--v5-ink-2);line-height:1.6;font-size:14.5px">用锚点图锁定角色、场景、产品与光线方向，再出每镜首帧。</p>
+      <div class="v5-row" style="gap:8px;flex-wrap:wrap">
+        <a class="v5-btn v5-btn-sm" href="stages/keyframes/">看这一站 →</a>
+        <a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/ai-video-tool/">学视频</a>
+        <a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/studio/keyframes/">AI 实战场</a>
+        <a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://res.tvcn.org/">素材</a>
+      </div>
+    </div>
+<div class="v5-card" style="padding:16px">
+      <div class="v5-row" style="justify-content:space-between;align-items:flex-start;gap:8px">
+        <h3 style="margin:0;font-size:19px"><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#3D8BFF;margin-right:8px" aria-hidden="true"></span><a href="stages/sound/" style="color:inherit">06 · 声音</a></h3>
+        <span class="v5-sticker" style="background:#3D8BFF22;white-space:nowrap">Studio 05</span>
+      </div>
+      <p style="margin:8px 0 12px;color:var(--v5-ink-2);line-height:1.6;font-size:14.5px">做旁白、对白、音乐、环境声与音效，并把授权记清楚。</p>
+      <div class="v5-row" style="gap:8px;flex-wrap:wrap">
+        <a class="v5-btn v5-btn-sm" href="stages/sound/">看这一站 →</a>
+        <a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/voice-over/">学视频</a>
+        <a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/studio/voice/">AI 实战场</a>
+        <a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://res.tvcn.org/">素材</a>
+      </div>
+    </div>
+<div class="v5-card" style="padding:16px">
+      <div class="v5-row" style="justify-content:space-between;align-items:flex-start;gap:8px">
+        <h3 style="margin:0;font-size:19px"><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#36C98E;margin-right:8px" aria-hidden="true"></span><a href="stages/generation/" style="color:inherit">07 · 镜头生成</a></h3>
+        <span class="v5-sticker" style="background:#36C98E22;white-space:nowrap">Studio 06</span>
+      </div>
+      <p style="margin:8px 0 12px;color:var(--v5-ink-2);line-height:1.6;font-size:14.5px">按镜头表选模型、写提示词、记录 seed，逐镜生成并抽帧验收。</p>
+      <div class="v5-row" style="gap:8px;flex-wrap:wrap">
+        <a class="v5-btn v5-btn-sm" href="stages/generation/">看这一站 →</a>
+        <a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/ai-video-tool/">学视频</a>
+        <a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/studio/video/">AI 实战场</a>
+        <a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://res.tvcn.org/">素材</a>
+      </div>
+    </div>
+<div class="v5-card" style="padding:16px">
+      <div class="v5-row" style="justify-content:space-between;align-items:flex-start;gap:8px">
+        <h3 style="margin:0;font-size:19px"><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#B57BFF;margin-right:8px" aria-hidden="true"></span><a href="stages/editing/" style="color:inherit">08 · 剪辑</a></h3>
+        <span class="v5-sticker" style="background:#B57BFF22;white-space:nowrap">Studio 07</span>
+      </div>
+      <p style="margin:8px 0 12px;color:var(--v5-ink-2);line-height:1.6;font-size:14.5px">先把结构剪成立，再调节奏、转场、字幕与画面包装。</p>
+      <div class="v5-row" style="gap:8px;flex-wrap:wrap">
+        <a class="v5-btn v5-btn-sm" href="stages/editing/">看这一站 →</a>
+        <a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/rough-cut/">学视频</a>
+        <a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/studio/edit/">AI 实战场</a>
+        <a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://res.tvcn.org/">素材</a>
+      </div>
+    </div>
+<div class="v5-card" style="padding:16px">
+      <div class="v5-row" style="justify-content:space-between;align-items:flex-start;gap:8px">
+        <h3 style="margin:0;font-size:19px"><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#F25C54;margin-right:8px" aria-hidden="true"></span><a href="stages/finish/" style="color:inherit">09 · 字幕混音导出</a></h3>
+        <span class="v5-sticker" style="background:#F25C5422;white-space:nowrap">Studio 08</span>
+      </div>
+      <p style="margin:8px 0 12px;color:var(--v5-ink-2);line-height:1.6;font-size:14.5px">把字幕、混音、响度、编码与平台规格一次做对。</p>
+      <div class="v5-row" style="gap:8px;flex-wrap:wrap">
+        <a class="v5-btn v5-btn-sm" href="stages/finish/">看这一站 →</a>
+        <a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/subtitles/">学视频</a>
+        <a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/studio/finish/">AI 实战场</a>
+        <a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://res.tvcn.org/">素材</a>
+      </div>
+    </div>
+<div class="v5-card" style="padding:16px">
+      <div class="v5-row" style="justify-content:space-between;align-items:flex-start;gap:8px">
+        <h3 style="margin:0;font-size:19px"><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#2F9E9A;margin-right:8px" aria-hidden="true"></span><a href="stages/delivery/" style="color:inherit">10 · 交付归档</a></h3>
+        <span class="v5-sticker" style="background:#2F9E9A22;white-space:nowrap">Studio 09</span>
+      </div>
+      <p style="margin:8px 0 12px;color:var(--v5-ink-2);line-height:1.6;font-size:14.5px">按约定交付成片、工程文件、许可清单与归档包，并拿到回执。</p>
+      <div class="v5-row" style="gap:8px;flex-wrap:wrap">
+        <a class="v5-btn v5-btn-sm" href="stages/delivery/">看这一站 →</a>
+        <a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/delivery-gate/">学视频</a>
+        <a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/studio/deliver/">AI 实战场</a>
+        <a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://res.tvcn.org/">素材</a>
+      </div>
+    </div>
   </div>
 </section>
-
+<section class="v5-section" id="timeline">
+  <div class="v5-grid v5-grid-2">
+    <div class="v5-card" style="padding:20px">
+      <p class="v5-eyebrow">按时间查 · HISTORY</p>
+      <h2 style="margin:4px 0 6px;font-size:24px">影像史长卷：从暗箱到 AI</h2>
+      <p style="margin:0 0 12px;color:var(--v5-ink-2);line-height:1.65">9 个时代、54 个时间轴节点、85 篇影像史与动画史话——每个时代一页，按时间排开，可以像卷轴一样一直读下去。</p>
+      <ol style="list-style:none;padding:0;margin:0"><li style="margin:0"><a href="https://his.tvcn.org/era/prehistory-camera-obscura/" style="display:flex;gap:10px;align-items:baseline;padding:7px 0;text-decoration:none;color:inherit;border-bottom:1px dashed var(--v5-line, #e6e0d4)"><span class="v5-sticker" style="background:#258B8222;white-space:nowrap">古代—1838</span><span style="font-weight:800">前史与暗箱</span><span class="v5-small v5-muted" style="margin-left:auto;white-space:nowrap">1 个节点</span></a></li>
+<li style="margin:0"><a href="https://his.tvcn.org/era/photography-moving-image/" style="display:flex;gap:10px;align-items:baseline;padding:7px 0;text-decoration:none;color:inherit;border-bottom:1px dashed var(--v5-line, #e6e0d4)"><span class="v5-sticker" style="background:#258B8222;white-space:nowrap">1839—1894</span><span style="font-weight:800">摄影与活动影像</span><span class="v5-small v5-muted" style="margin-left:auto;white-space:nowrap">3 个节点</span></a></li>
+<li style="margin:0"><a href="https://his.tvcn.org/era/silent-cinema/" style="display:flex;gap:10px;align-items:baseline;padding:7px 0;text-decoration:none;color:inherit;border-bottom:1px dashed var(--v5-line, #e6e0d4)"><span class="v5-sticker" style="background:#258B8222;white-space:nowrap">1895—1927</span><span style="font-weight:800">无声电影与蒙太奇</span><span class="v5-small v5-muted" style="margin-left:auto;white-space:nowrap">7 个节点</span></a></li>
+<li style="margin:0"><a href="https://his.tvcn.org/era/sound-color-studio/" style="display:flex;gap:10px;align-items:baseline;padding:7px 0;text-decoration:none;color:inherit;border-bottom:1px dashed var(--v5-line, #e6e0d4)"><span class="v5-sticker" style="background:#258B8222;white-space:nowrap">1927—1945</span><span style="font-weight:800">有声、彩色与制片厂时代</span><span class="v5-small v5-muted" style="margin-left:auto;white-space:nowrap">5 个节点</span></a></li>
+<li style="margin:0"><a href="https://his.tvcn.org/era/television-auteur/" style="display:flex;gap:10px;align-items:baseline;padding:7px 0;text-decoration:none;color:inherit;border-bottom:1px dashed var(--v5-line, #e6e0d4)"><span class="v5-sticker" style="background:#258B8222;white-space:nowrap">1945—1960 年代</span><span style="font-weight:800">战后、电视与作者电影</span><span class="v5-small v5-muted" style="margin-left:auto;white-space:nowrap">13 个节点</span></a></li>
+<li style="margin:0"><a href="https://his.tvcn.org/era/new-waves-blockbusters/" style="display:flex;gap:10px;align-items:baseline;padding:7px 0;text-decoration:none;color:inherit;border-bottom:1px dashed var(--v5-line, #e6e0d4)"><span class="v5-sticker" style="background:#258B8222;white-space:nowrap">1960 年代—1980 年代</span><span style="font-weight:800">新浪潮、大片与全球市场</span><span class="v5-small v5-muted" style="margin-left:auto;white-space:nowrap">8 个节点</span></a></li>
+<li style="margin:0"><a href="https://his.tvcn.org/era/video-digital/" style="display:flex;gap:10px;align-items:baseline;padding:7px 0;text-decoration:none;color:inherit;border-bottom:1px dashed var(--v5-line, #e6e0d4)"><span class="v5-sticker" style="background:#258B8222;white-space:nowrap">1980 年代—1990 年代</span><span style="font-weight:800">录像、MV 与数字转型</span><span class="v5-small v5-muted" style="margin-left:auto;white-space:nowrap">7 个节点</span></a></li>
+<li style="margin:0"><a href="https://his.tvcn.org/era/internet-streaming-microdrama/" style="display:flex;gap:10px;align-items:baseline;padding:7px 0;text-decoration:none;color:inherit;border-bottom:1px dashed var(--v5-line, #e6e0d4)"><span class="v5-sticker" style="background:#258B8222;white-space:nowrap">2000 年代—2020 年代</span><span style="font-weight:800">互联网、流媒体与短剧</span><span class="v5-small v5-muted" style="margin-left:auto;white-space:nowrap">7 个节点</span></a></li>
+<li style="margin:0"><a href="https://his.tvcn.org/era/ai-generated-image/" style="display:flex;gap:10px;align-items:baseline;padding:7px 0;text-decoration:none;color:inherit;border-bottom:1px dashed var(--v5-line, #e6e0d4)"><span class="v5-sticker" style="background:#258B8222;white-space:nowrap">2020 年代—</span><span style="font-weight:800">AI 影像与生成时代</span><span class="v5-small v5-muted" style="margin-left:auto;white-space:nowrap">3 个节点</span></a></li></ol>
+      <div class="v5-row" style="margin-top:14px"><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://his.tvcn.org/timeline/">打开完整时间轴（54 个节点）→</a><a class="v5-btn v5-btn-sm" href="https://his.tvcn.org/articles/">全部 85 篇 →</a></div>
+    </div>
+    <div class="v5-card" style="padding:20px">
+      <p class="v5-eyebrow">直接看 · WATCH NOW</p>
+      <h2 style="margin:4px 0 6px;font-size:24px">少跳转，直接点到官方入口</h2>
+      <p style="margin:0 0 12px;color:var(--v5-ink-2);line-height:1.65">看视频站只做官方入口导航与公开榜单整理，不托管、不盗链；每个入口都标了官方域名与最近核验日期。</p>
+      <ul style="list-style:none;padding:0;margin:0">
+        <li style="margin:0"><a href="https://watch.tvcn.org/live/" style="display:flex;gap:12px;align-items:center;padding:10px 0;text-decoration:none;color:inherit;border-bottom:1px dashed var(--v5-line, #e6e0d4)"><span style="font-size:20px" aria-hidden="true">📡</span><span style="flex:1"><strong style="display:block">正在直播</strong><span class="v5-small v5-muted">86 个官方直播入口 · 8 类</span></span><span class="v5-go">→</span></a></li>
+        <li style="margin:0"><a href="https://watch.tvcn.org/platforms/" style="display:flex;gap:12px;align-items:center;padding:10px 0;text-decoration:none;color:inherit;border-bottom:1px dashed var(--v5-line, #e6e0d4)"><span style="font-size:20px" aria-hidden="true">🔗</span><span style="flex:1"><strong style="display:block">平台直达</strong><span class="v5-small v5-muted">按官方域名直接过去看</span></span><span class="v5-go">→</span></a></li>
+        <li style="margin:0"><a href="https://watch.tvcn.org/picks/" style="display:flex;gap:12px;align-items:center;padding:10px 0;text-decoration:none;color:inherit;border-bottom:1px dashed var(--v5-line, #e6e0d4)"><span style="font-size:20px" aria-hidden="true">🎯</span><span style="flex:1"><strong style="display:block">精选片单</strong><span class="v5-small v5-muted">按主题挑片，不用自己找</span></span><span class="v5-go">→</span></a></li>
+        <li style="margin:0"><a href="https://watch.tvcn.org/shorts/" style="display:flex;gap:12px;align-items:center;padding:10px 0;text-decoration:none;color:inherit;border-bottom:1px dashed var(--v5-line, #e6e0d4)"><span style="font-size:20px" aria-hidden="true">🔥</span><span style="flex:1"><strong style="display:block">热播短剧</strong><span class="v5-small v5-muted">80 部 · 10 类题材</span></span><span class="v5-go">→</span></a></li>
+        <li style="margin:0"><a href="https://watch.tvcn.org/guides/" style="display:flex;gap:12px;align-items:center;padding:10px 0;text-decoration:none;color:inherit;border-bottom:1px dashed var(--v5-line, #e6e0d4)"><span style="font-size:20px" aria-hidden="true">🧭</span><span style="flex:1"><strong style="display:block">观看指南</strong><span class="v5-small v5-muted">8 篇：官方入口、时区与排期</span></span><span class="v5-go">→</span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="v5-section" id="routes">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">按身份选路线 · ROUTES</p><h2>第一次来？先挑一条最像你的路线</h2><p>每条路线 4–6 步，每一步都跨站：学视频补方法、看视频找参照、AI 实战片场动手、影像史查来路、素材站配许可。</p></div><a class="v5-btn v5-btn-sm" href="paths/">查看全部路径 →</a></div>
+  <div class="v5-grid v5-grid-3">
+    <div class="v5-card" style="padding:18px">
+      <span style="font-size:24px" aria-hidden="true">🌱</span>
+      <h3 style="margin:8px 0 4px;font-size:19px">新手第一次做视频</h3>
+      <p style="margin:0 0 10px;color:var(--v5-ink-2);font-size:14px;line-height:1.6">没拍过片，想先用 7 天做出第一条能交的 60 秒。</p>
+      <ol style="margin:0;padding-left:20px;line-height:1.8;font-size:14px">
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">学</span> <a href="https://learn.tvcn.org/article/path-first-format/">7 天选片型并拍第一条片</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">定片型</span> <a href="formats/narrative-short/">叙事短片：先判断要不要做</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">学</span> <a href="https://learn.tvcn.org/article/first-film/">7 天第一条片：定题到交付</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">学</span> <a href="https://learn.tvcn.org/article/path-live-film/">14 天真人短片：从剧本到成片</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">工位</span> <a href="stages/storyboard/">分镜：每镜只做一件事</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">做</span> <a href="https://ai.tvcn.org/studio/">AI 实战片场《渡口的灯》</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">验收</span> <a href="stages/finish/">字幕混音导出：母版唯一</a></li>
+      </ol>
+    </div>
+<div class="v5-card" style="padding:18px">
+      <span style="font-size:24px" aria-hidden="true">🎬</span>
+      <h3 style="margin:8px 0 4px;font-size:19px">独立创作者</h3>
+      <p style="margin:0 0 10px;color:var(--v5-ink-2);font-size:14px;line-height:1.6">一个人做口播、Vlog 或竖屏短剧，想把选题、拍摄、发布跑顺。</p>
+      <ol style="margin:0;padding-left:20px;line-height:1.8;font-size:14px">
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">定片型</span> <a href="formats/talking-head-ugc/">口播 UGC：单观点、单卖点</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">学</span> <a href="https://learn.tvcn.org/article/talking-head/">口播：一个人对镜头说清楚</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">看</span> <a href="https://watch.tvcn.org/shorts/">热播短剧：看别人怎么留钩子</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">做</span> <a href="formats/vertical-drama/">竖屏短剧：管线 P5</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">素材</span> <a href="https://res.tvcn.org/guides/talking-head-60s/">60 秒口播素材包</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">查</span> <a href="https://his.tvcn.org/article/live-streaming-history/">直播与短视频的来路</a></li>
+      </ol>
+    </div>
+<div class="v5-card" style="padding:18px">
+      <span style="font-size:24px" aria-hidden="true">💼</span>
+      <h3 style="margin:8px 0 4px;font-size:19px">职业接单</h3>
+      <p style="margin:0 0 10px;color:var(--v5-ink-2);font-size:14px;line-height:1.6">靠接单吃饭：报价、交付、合规和品牌片都要拿得出手。</p>
+      <ol style="margin:0;padding-left:20px;line-height:1.8;font-size:14px">
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">学</span> <a href="https://learn.tvcn.org/article/path-career/">职业与接单：从作品集到复购</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">学</span> <a href="https://learn.tvcn.org/article/delivery-gate/">交付闸门：没过不许发片</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">定片型</span> <a href="formats/brand-corporate/">品牌企业片：主张要能被证明</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">工位</span> <a href="stages/delivery/">交付归档：6 类文件与 SHA-256</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">素材</span> <a href="https://res.tvcn.org/guides/stock-license-traps/">图库许可陷阱清单</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">做</span> <a href="https://ai.tvcn.org/models/">本地模型许可登记表</a></li>
+      </ol>
+    </div>
+<div class="v5-card" style="padding:18px">
+      <span style="font-size:24px" aria-hidden="true">🎞️</span>
+      <h3 style="margin:8px 0 4px;font-size:19px">纪录片作者</h3>
+      <p style="margin:0 0 10px;color:var(--v5-ink-2);font-size:14px;line-height:1.6">想拍真实的人和事，在乎来源、伦理与旁白的分寸。</p>
+      <ol style="margin:0;padding-left:20px;line-height:1.8;font-size:14px">
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">定片型</span> <a href="formats/documentary-archive/">纪录档案：有来源、有边界的小历史</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">学</span> <a href="https://learn.tvcn.org/article/path-documentary/">纪录片作者路径：调研到放映</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">看</span> <a href="https://watch.tvcn.org/live/category/documentary/">纪录与科教直播</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">查</span> <a href="https://his.tvcn.org/article/documentary-history/">纪录片的来路：从纳努克到今天</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">做</span> <a href="https://ai.tvcn.org/pipelines/documentary-archive/">管线 P10：纪录档案</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">素材</span> <a href="https://res.tvcn.org/guides/micro-doc-8min/">8 分钟微纪录素材包</a></li>
+      </ol>
+    </div>
+<div class="v5-card" style="padding:18px">
+      <span style="font-size:24px" aria-hidden="true">📚</span>
+      <h3 style="margin:8px 0 4px;font-size:19px">教师与知识视频作者</h3>
+      <p style="margin:0 0 10px;color:var(--v5-ink-2);font-size:14px;line-height:1.6">要把一节课、一个概念或一个工具讲到别人能学会。</p>
+      <ol style="margin:0;padding-left:20px;line-height:1.8;font-size:14px">
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">定片型</span> <a href="formats/explainer-tutorial/">知识解说：一条主线、一个可验收点</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">学</span> <a href="https://learn.tvcn.org/article/deep-course-video/">课程视频深读：目标—步骤—例子—自测</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">做</span> <a href="https://ai.tvcn.org/pipelines/explainer-tutorial/">管线 P9：知识解说</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">工位</span> <a href="stages/script/">剧本：把讲解写成可拍的话</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">素材</span> <a href="https://res.tvcn.org/guides/explainer-45s/">45 秒知识解说素材包</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">看</span> <a href="https://watch.tvcn.org/live/category/tech/">科技与太空直播参照</a></li>
+      </ol>
+    </div>
+<div class="v5-card" style="padding:18px">
+      <span style="font-size:24px" aria-hidden="true">🍿</span>
+      <h3 style="margin:8px 0 4px;font-size:19px">只想看片的人</h3>
+      <p style="margin:0 0 10px;color:var(--v5-ink-2);font-size:14px;line-height:1.6">不制作，只想少跳转、直接点到官方入口看直播、短剧和好片。</p>
+      <ol style="margin:0;padding-left:20px;line-height:1.8;font-size:14px">
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">看</span> <a href="https://watch.tvcn.org/live/">直播大厅：官方信号一站直达</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">直达</span> <a href="https://watch.tvcn.org/platforms/">平台直达：按官方域名过去看</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">片单</span> <a href="https://watch.tvcn.org/picks/">精选片单：按主题挑片</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">短剧</span> <a href="https://watch.tvcn.org/shorts/">热播短剧：10 类题材</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">指南</span> <a href="https://watch.tvcn.org/guides/">观看指南：时区、排期与官方入口</a></li>
+        <li><span class="v5-tag" style="background:#F2A93B22;font-size:11px">查</span> <a href="https://his.tvcn.org/timeline/">影像史时间轴：从暗箱到 AI</a></li>
+      </ol>
+    </div>
+  </div>
+</section>
 <section class="v5-section" id="recent-updates">
   <div class="v5-section-head"><div><p class="v5-eyebrow">最近复核 · RECENTLY UPDATED</p><h2>编辑台刚复核、改写或补深的页面</h2><p>这份清单在每次构建时从内容仓的 last_verified 自动汇总，只列最近复核过的文章，不写死标题。</p></div><a class="v5-btn v5-btn-sm" href="recent/">全部更新记录 →</a></div>
   <div class="v5-grid v5-grid-3">
@@ -176,37 +512,15 @@
     </a>
   </div>
 </section>
-
-<section class="v5-section" id="routes">
-  <div class="v5-section-head"><div><p class="v5-eyebrow">四条跨站路线 · ROUTES</p><h2>第一次来？先挑一条路线照做</h2><p>主站只放 4 条最常用路线；全部 27 条路径在学视频与影像史里。</p></div><a class="v5-btn v5-btn-sm" href="paths/">查看全部路径 →</a></div>
+<section class="v5-section" id="whats-new">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">编辑精选 · EDITOR'S PICKS</p><h2>这轮最值得先看的几件事</h2><p>AI 实战片场 V2 主样片、看视频英文版、双语内容库与素材许可——不知道从哪进的时候，先从这四张卡挑。</p></div><a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/studio/" style="white-space:nowrap">进入 AI 实战片场 →</a></div>
   <div class="v5-grid v5-grid-2">
-    <a class="v5-card v5-card-hover v5-route-card" href="https://learn.tvcn.org/article/first-film/" style="text-decoration:none;color:inherit;display:block">
-      <span class="v5-sticker">学习路径</span>
-      <h3 style="margin:12px 0 6px;font-size:21px">7 天第一条片</h3>
-      <p style="margin:0;color:var(--v5-ink-2);line-height:1.65">把第一条片拆成七天：用手机或轻便相机完成定题、八格分镜、拍摄、粗剪与交付；附 75 秒计划例子、拍摄记录模板和逐项验收。</p>
-      <p style="margin:12px 0 0;font-weight:900;color:var(--site-ink)">开始这条路线 →</p>
-    </a>
-<a class="v5-card v5-card-hover v5-route-card" href="https://learn.tvcn.org/article/path-live-film/" style="text-decoration:none;color:inherit;display:block">
-      <span class="v5-sticker">学习路径</span>
-      <h3 style="margin:12px 0 6px;font-size:21px">14 天真人短片</h3>
-      <p style="margin:0;color:var(--v5-ink-2);line-height:1.65">用 2–4 人小组、一台相机和一支麦，在 14 天里走完定范围、分镜、勘景、通告、拍摄、后期和交付。</p>
-      <p style="margin:12px 0 0;font-weight:900;color:var(--site-ink)">开始这条路线 →</p>
-    </a>
-<a class="v5-card v5-card-hover v5-route-card" href="https://learn.tvcn.org/article/path-documentary/" style="text-decoration:none;color:inherit;display:block">
-      <span class="v5-sticker">学习路径</span>
-      <h3 style="margin:12px 0 6px;font-size:21px">纪录片作者路径</h3>
-      <p style="margin:0;color:var(--v5-ink-2);line-height:1.65">从调研、知情同意、场景观察、采访、结构到声音与放映复盘，走完一部 8–15 分钟短片纪录片的完整流程。</p>
-      <p style="margin:12px 0 0;font-weight:900;color:var(--site-ink)">开始这条路线 →</p>
-    </a>
-<a class="v5-card v5-card-hover v5-route-card" href="https://learn.tvcn.org/article/path-career/" style="text-decoration:none;color:inherit;display:block">
-      <span class="v5-sticker">学习路径</span>
-      <h3 style="margin:12px 0 6px;font-size:21px">职业与接单</h3>
-      <p style="margin:0;color:var(--v5-ink-2);line-height:1.65">从作品集、showreel、报价、合同到交付和复购，把“会拍”变成可持续接单。</p>
-      <p style="margin:12px 0 0;font-weight:900;color:var(--site-ink)">开始这条路线 →</p>
-    </a>
+    <a class="v5-card v5-card-hover" href="https://ai.tvcn.org/studio/run/" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker" style="background:#8B6CFF33">最新 · AI 做视频</span><h3 style="margin:12px 0 6px;font-size:20px">AI 实战片场 V2：《渡口的灯》</h3><p style="margin:0;color:var(--v5-ink-2);line-height:1.65">50 秒横屏主样片 + 10 个工位实跑记录：从故事、关键帧、镜头生成、配音配乐到剪辑交付；中英 40 页教材、24 份模板与样例包同步切换，本地路线一步步跟做。</p><p style="margin:12px 0 0;font-weight:900;color:var(--site-ink)">看成片与实跑记录 →</p></a>
+    <a class="v5-card v5-card-hover" href="https://watch.tvcn.org/en/" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker" style="background:#FF6B4A33">更新 · 看视频</span><h3 style="margin:12px 0 6px;font-size:20px">看视频英文版独立上线</h3><p style="margin:0;color:var(--v5-ink-2);line-height:1.65">不是中文榜单的翻译：42 个英语官方直播、8 个国际短剧官方平台与 8 篇英文观看指南，按英语环境重新选材与写作。</p><p style="margin:12px 0 0;font-weight:900;color:var(--site-ink)">打开英文版 →</p></a>
+    <div class="v5-card" style="display:flex;flex-direction:column"><span class="v5-sticker" style="background:#F2A93B33">更新 · 学视频 / 影像史</span><h3 style="margin:12px 0 6px;font-size:20px">双语内容库补齐</h3><p style="margin:0 0 14px;color:var(--v5-ink-2);line-height:1.65">学视频 675 组主题（1,350 篇）、影像史 137 组主题（274 篇）；英文页按英语读者习惯独立成稿，全部可检索、可引用。</p><div class="v5-row" style="margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/">去学视频 →</a><a class="v5-btn v5-btn-sm" href="https://his.tvcn.org/">去影像史 →</a></div></div>
+    <a class="v5-card v5-card-hover" href="https://res.tvcn.org/guides/" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker" style="background:#36C98E33">更新 · 素材</span><h3 style="margin:12px 0 6px;font-size:20px">素材来源与成片指南同步补齐</h3><p style="margin:0;color:var(--v5-ink-2);line-height:1.65">141 条逐条核验来源、A/B/C/D 许可分级，配 16 份成片素材包与许可指南；署名生成器支持 6 种格式并可直接下载 TXT。</p><p style="margin:12px 0 0;font-weight:900;color:var(--site-ink)">打开成片素材包 →</p></a>
   </div>
 </section>
-
 <section class="v5-section" id="topics">
   <div class="v5-section-head"><div><p class="v5-eyebrow">跨站专题 · TOPIC HUBS</p><h2>想做成一件具体的事？从这 8 个专题进</h2><p>每个专题把学视频的路径与关键文章、影像史背景、素材包、看视频参照和工具清单放在同一页，只放站内真实链接。</p></div></div>
   <div class="v5-grid v5-grid-3">
@@ -220,7 +534,6 @@
 <a class="v5-section-card" href="topic/course-video/" style="text-decoration:none;color:inherit;display:block"><span class="v5-sec-icon" style="background:#3E9B5733">📚</span><h3>课程与知识视频</h3><p>课程视频的目标不是“讲完”，而是“让观众学会”。从 6 分钟一节课的四段结构、动画解说、信息图到字幕与交付，这一页串起课程片的方法、案例与素材。</p><span class="v5-sec-count">进入专题 →</span></a>
   </div>
 </section>
-
 <section class="v5-section" id="local-ai">
   <div class="v5-section-head"><div><p class="v5-eyebrow">本地 AI 出片 · LOCAL AI ROUTE</p><h2>用本地 AI 做一支片：4 步照着走</h2><p>整套片场现在围绕 50 秒横屏主样片《渡口的灯》展开：10 个工位从立项走到交付，附成片实跑记录、基准、模板与可下载样例包；先补前置课，再选路线，最后按许可配素材。</p></div><div class="v5-row"><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://ai.tvcn.org/studio/">进入 AI 实战片场 →</a><a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/studio/run/">看成片与实跑记录 →</a></div></div>
   <div style="display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
@@ -230,27 +543,69 @@
     <a class="v5-card v5-card-hover" href="https://res.tvcn.org/guides/" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker">第 4 步 · 配素材</span><h3 style="margin:12px 0 6px;font-size:19px">成片素材包与署名生成器</h3><p style="margin:0;color:var(--v5-ink-2);line-height:1.6">按许可挑配乐、音效、字体与模板；需要署名时用署名生成器直接复制。</p><p style="margin:10px 0 0;font-weight:900;color:var(--site-ink)">打开成片素材包 →</p></a>
   </div>
 </section>
-
 <section class="v5-section" id="tools">
-  <div class="v5-section-head"><div><p class="v5-eyebrow">常用工具 · QUICK TOOLS</p><h2>工具不单独成站，哪里需要就在哪里</h2><p>这些是大家最常用的工具与模板；完整的 214 条工具/模板/清单都在学视频的「工具与模板」栏目。</p></div><a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/section/tools/">全部工具与模板 →</a></div>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">常用工具 · QUICK TOOLS</p><h2>工具不单独成站，哪里需要就在哪里</h2><p>这些是大家最常用的工具与模板；完整的 214 条工具/模板/清单都在学视频的「工具与模板」栏目，模型与软件许可见 AI 站的登记表。</p></div><div class="v5-row"><a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/section/tools/">全部工具与模板 →</a><a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/models/">🔐 本地模型许可登记表 →</a></div></div>
   <div class="v5-row"><a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/method-phone-only/">🧰 只有手机</a><a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/tool-card-basic-kit/">🧰 最低设备组合</a><a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/tool-card-lighting-kit/">🧰 单灯组合</a><a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/nle-compare/">🧰 剪辑软件怎么选：项目先定</a><a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/davinci-node/">🧰 达芬奇节点：节点不是滤镜</a><a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/ai-video-tool/">🧰 AI 视频工具：先看可控性</a><a class="v5-btn v5-btn-sm" href="https://his.tvcn.org/article/tool-release-check/">🧰 发布前版权与授权自检表：12 项逐条过</a><a class="v5-btn v5-btn-sm" href="https://learn.tvcn.org/article/method-ai-rights/">🧰 AI 素材与商用权利核对</a></div>
 </section>
-
+<section class="v5-section" id="sites">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">五个分站 · SITES</p><h2>已经知道要去哪？五个分站直接进</h2><p>每个分站都有自己的三级域名和主色，但导航、搜索、明暗模式和移动底栏完全一致。</p></div></div>
+  <div class="v5-grid v5-grid-2">
+    <a class="v5-site-card" href="https://watch.tvcn.org/" style="--sc:#FF6B4A">
+      <div class="v5-site-card-top"><span class="v5-site-icon" aria-hidden="true">📺</span><span class="v5-sticker" style="background:#FF6B4A33;transform:rotate(1.5deg)">watch.tvcn.org</span></div>
+      <h3>看视频</h3>
+      <p><strong>全球直播导航 + 热播短剧分类推荐</strong></p>
+      <p>86 个官方直播入口、80 部热播短剧，按 10 类题材整理；英文版独立呈现 42 个英语直播、8 个国际短剧平台与 8 篇英文指南；不托管、不盗链，直达官方来源。</p>
+      <div class="v5-row" style="margin-top:2px"><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">全球直播</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">热播短剧</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">英文独立版</span></div>
+      <span class="v5-go">去看视频 →</span>
+    </a>
+<a class="v5-site-card" href="https://learn.tvcn.org/" style="--sc:#F2A93B">
+      <div class="v5-site-card-top"><span class="v5-site-icon" aria-hidden="true">🎓</span><span class="v5-sticker" style="background:#F2A93B33;transform:rotate(1.5deg)">learn.tvcn.org</span></div>
+      <h3>学视频</h3>
+      <p><strong>从第一条片到专业交付的完整视频课</strong></p>
+      <p>7 大栏目、675 组中英双语主题（1,350 篇）：故事、拍摄、后期、片型、动画与工具模板；入门好读，专业内容折叠。</p>
+      <div class="v5-row" style="margin-top:2px"><span class="v5-tag" style="background:#F2A93B22;color:var(--v5-ink)">7 大栏目</span><span class="v5-tag" style="background:#F2A93B22;color:var(--v5-ink)">675 组主题</span><span class="v5-tag" style="background:#F2A93B22;color:var(--v5-ink)">工具内嵌</span></div>
+      <span class="v5-go">去学视频 →</span>
+    </a>
+<a class="v5-site-card" href="https://ai.tvcn.org/" style="--sc:#8B6CFF">
+      <div class="v5-site-card-top"><span class="v5-site-icon" aria-hidden="true">🤖</span><span class="v5-sticker" style="background:#8B6CFF33;transform:rotate(1.5deg)">ai.tvcn.org</span></div>
+      <h3>AI 做视频</h3>
+      <p><strong>把 AI 视频做成能交付的作品</strong></p>
+      <p>84 篇中文 + 84 篇英文内容：基础课、系统课与「实战片场 Studio」；围绕 50 秒横屏主样片《渡口的灯》，10 个工位从故事、关键帧、视频、声音到剪辑交付，本地路线一步步跟做。</p>
+      <div class="v5-row" style="margin-top:2px"><span class="v5-tag" style="background:#8B6CFF22;color:var(--v5-ink)">实战片场 V2</span><span class="v5-tag" style="background:#8B6CFF22;color:var(--v5-ink)">《渡口的灯》</span><span class="v5-tag" style="background:#8B6CFF22;color:var(--v5-ink)">40 页工位教材</span></div>
+      <span class="v5-go">去做 AI 视频 →</span>
+    </a>
+<a class="v5-site-card" href="https://his.tvcn.org/" style="--sc:#258B82">
+      <div class="v5-site-card-top"><span class="v5-site-icon" aria-hidden="true">🏛️</span><span class="v5-sticker" style="background:#258B8233;transform:rotate(1.5deg)">his.tvcn.org</span></div>
+      <h3>影像史</h3>
+      <p><strong>从暗箱到流媒体，读懂影像的来路</strong></p>
+      <p>137 组主题（274 篇）：影像史长廊、动画史话、素养与合规；把技术史与今天做影像要守的边界放在一起看。</p>
+      <div class="v5-row" style="margin-top:2px"><span class="v5-tag" style="background:#258B8222;color:var(--v5-ink)">时间线</span><span class="v5-tag" style="background:#258B8222;color:var(--v5-ink)">动画史话</span><span class="v5-tag" style="background:#258B8222;color:var(--v5-ink)">合规素养</span></div>
+      <span class="v5-go">去影像史 →</span>
+    </a>
+<a class="v5-site-card" href="https://res.tvcn.org/" style="--sc:#36C98E">
+      <div class="v5-site-card-top"><span class="v5-site-icon" aria-hidden="true">🧩</span><span class="v5-sticker" style="background:#36C98E33;transform:rotate(1.5deg)">res.tvcn.org</span></div>
+      <h3>素材</h3>
+      <p><strong>免费可商用视频素材，按许可分级选</strong></p>
+      <p>141 条逐条核验来源：视频、配乐、音效、图片、字体与模板；A/B/C/D 许可分级、五步筛选向导，另配 16 份成片素材包与许可指南。</p>
+      <div class="v5-row" style="margin-top:2px"><span class="v5-tag" style="background:#36C98E22;color:var(--v5-ink)">141 条来源</span><span class="v5-tag" style="background:#36C98E22;color:var(--v5-ink)">许可分级</span><span class="v5-tag" style="background:#36C98E22;color:var(--v5-ink)">素材包 + 署名</span></div>
+      <span class="v5-go">去找素材 →</span>
+    </a>
+  </div>
+</section>
 <section class="v5-section" id="open-source">
   <div class="v5-section-head"><div><p class="v5-eyebrow">OPEN SOURCE · 开源内容仓</p><h2>不用打开网站，也能在 GitHub 阅读和引用</h2><p>学视频、AI 做视频、影像史、看视频与免费视频素材数据分别放在五个公开的 GitHub 内容仓里；Markdown 与 JSON 可直接阅读、检索、引用和提 PR。</p></div><a class="v5-btn v5-btn-sm" href="about/#open-source">了解开源内容仓 →</a></div>
   <div class="v5-grid v5-grid-3">
     <a class="v5-card v5-card-hover" href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker">学视频</span><h3 style="margin:12px 0 6px;font-size:20px">video-production-course</h3><p style="margin:0;color:var(--v5-ink-2)">学视频 1,350 篇 Markdown 课程，中英双语，覆盖入门、故事、拍摄、后期、片型、动画与工具，CC BY-SA 4.0。</p><p style="margin:10px 0 0;font-weight:900;color:var(--site-ink)">打开学视频内容仓 →</p></a>
-    <a class="v5-card v5-card-hover" href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker">AI 做视频</span><h3 style="margin:12px 0 6px;font-size:20px">local-ai-video-production</h3><p style="margin:0;color:var(--v5-ink-2)">AI 做视频 152 篇 Markdown：本地实战片场 Studio《渡口的灯》、短剧与工作流课程，中英双语。</p><p style="margin:10px 0 0;font-weight:900;color:var(--site-ink)">打开 AI 做视频内容仓 →</p></a>
+    <a class="v5-card v5-card-hover" href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker">AI 做视频</span><h3 style="margin:12px 0 6px;font-size:20px">local-ai-video-production</h3><p style="margin:0;color:var(--v5-ink-2)">AI 做视频 168 篇 Markdown：本地实战片场 Studio《渡口的灯》、短剧与工作流课程，中英双语。</p><p style="margin:10px 0 0;font-weight:900;color:var(--site-ink)">打开 AI 做视频内容仓 →</p></a>
     <a class="v5-card v5-card-hover" href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker">影像史</span><h3 style="margin:12px 0 6px;font-size:20px">visual-media-history</h3><p style="margin:0;color:var(--v5-ink-2)">274 篇影像史、动画史话与媒介素养 Markdown 知识，中英双语。</p><p style="margin:10px 0 0;font-weight:900;color:var(--site-ink)">打开影像史内容仓 →</p></a>
-    <a class="v5-card v5-card-hover" href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker">看视频</span><h3 style="margin:12px 0 6px;font-size:20px">video-watch-guide</h3><p style="margin:0;color:var(--v5-ink-2)">64 个官方直播入口、80 部热播短剧与 8 份观看指南；英文版独立收录 42 个英语直播、8 个国际短剧平台。</p><p style="margin:10px 0 0;font-weight:900;color:var(--site-ink)">打开看视频内容仓 →</p></a>
+    <a class="v5-card v5-card-hover" href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker">看视频</span><h3 style="margin:12px 0 6px;font-size:20px">video-watch-guide</h3><p style="margin:0;color:var(--v5-ink-2)">86 个官方直播入口、80 部热播短剧与 8 份观看指南；英文版独立收录 42 个英语直播、8 个国际短剧平台。</p><p style="margin:10px 0 0;font-weight:900;color:var(--site-ink)">打开看视频内容仓 →</p></a>
     <a class="v5-card v5-card-hover" href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker">素材数据</span><h3 style="margin:12px 0 6px;font-size:20px">free-video-resources</h3><p style="margin:0;color:var(--v5-ink-2)">141 条可商用素材来源、16 份成片素材包与许可指南、6 种署名格式，A/B/C/D 许可分级。</p><p style="margin:10px 0 0;font-weight:900;color:var(--site-ink)">打开素材内容仓 →</p></a>
   </div>
 </section>
-
 <section class="v5-section">
   <div class="v5-card" style="background:var(--v5-paper-2);display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
-    <div style="flex:1 1 320px"><h2 style="margin:0 0 6px;font-size:23px">不知道想看什么？先看热播短剧或全球直播</h2><p style="margin:0;color:var(--v5-ink-2)">奇幻脑洞、古装权谋、情感恋爱、女性成长……10 类题材共 80 部；或者直接打开央视、NASA、NHK 等 64 个官方直播入口。</p></div>
-    <div class="v5-row"><a class="v5-btn v5-btn-primary" href="https://watch.tvcn.org/shorts/">🔥 热播短剧</a><a class="v5-btn" href="https://watch.tvcn.org/live/">📺 全球直播</a></div>
+    <div style="flex:1 1 320px"><h2 style="margin:0 0 6px;font-size:23px">不知道想看什么？先看热播短剧或全球直播</h2><p style="margin:0;color:var(--v5-ink-2)">奇幻脑洞、古装权谋、情感恋爱、女性成长……10 类题材共 80 部；或者直接打开央视、NASA、NHK 等 86 个官方直播入口。</p></div>
+    <div class="v5-row"><a class="v5-btn v5-btn-primary" href="https://watch.tvcn.org/shorts/">🔥 热播短剧</a><a class="v5-btn" href="https://watch.tvcn.org/live/">📺 全球直播</a><a class="v5-btn" href="https://watch.tvcn.org/picks/">🎯 精选片单</a></div>
   </div>
   <p class="v5-note" style="margin-top:16px"><strong>关于版权与来源：</strong>TVCN 文字与原创图解采用 CC BY-SA 4.0，代码 MIT；看视频站只做官方入口导航与公开榜单整理，不托管、不盗链视频；素材站只收录许可条款公开可查的来源并保留官方许可链接。详见 <a href="about/">关于与编辑标准</a>、<a href="image-credits/">历史图片说明</a> 与 <a href="photos/">真实图片库与版权台账</a>（119 张逐张核验的可商用真实照片，含作者、许可与 SHA-256）。</p>
 </section>
@@ -265,6 +620,10 @@
     </div>
     <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
     <div><h3>学习与工具</h3><ul>
+      <li><a href="https://tvcn.org/finder/">按需求找（38 成片场景 · 9 素材用途）</a></li>
+      <li><a href="https://tvcn.org/formats/">按片型找（23 种）</a></li>
+      <li><a href="https://tvcn.org/stages/">按工位找（10 站）</a></li>
+      <li><a href="https://res.tvcn.org/ai-assets/">免费 AI 原创素材（CC BY 4.0）</a></li>
       <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
       <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
       <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
@@ -293,7 +652,7 @@
   </div>
   <div class="v5-footer-note">
     <span>内容与目录 CC BY-SA 4.0（五个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
-    <span>更新 2026-12-28 · TVCN V5</span>
+    <span>更新 2026-12-29 · TVCN V5</span>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab is-active" href="./" aria-current="page" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>

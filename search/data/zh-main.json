@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "lang": "zh",
   "site": "main",
-  "total": 77,
+  "total": 151,
   "items": [
     {
       "title": "专题：从零做短剧",
@@ -22,7 +22,10 @@
         "影像史",
         "素材",
         "看视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "专题：本地 AI 出片",
@@ -42,7 +45,10 @@
         "影像史",
         "素材",
         "看视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "专题：采访与口播",
@@ -62,7 +68,10 @@
         "影像史",
         "素材",
         "看视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "专题：婚礼视频",
@@ -82,7 +91,10 @@
         "影像史",
         "素材",
         "看视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "专题：纪录片",
@@ -102,7 +114,10 @@
         "影像史",
         "素材",
         "看视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "专题：品牌与广告视频",
@@ -122,7 +137,10 @@
         "影像史",
         "素材",
         "看视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "专题：旅行 Vlog",
@@ -142,7 +160,10 @@
         "影像史",
         "素材",
         "看视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "专题：课程与知识视频",
@@ -162,7 +183,10 @@
         "影像史",
         "素材",
         "看视频"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "关于与编辑标准",
@@ -177,7 +201,10 @@
         "main",
         "zh",
         "about"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "创作工具箱",
@@ -192,7 +219,10 @@
         "main",
         "zh",
         "app"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "内容入口 · 全部栏目",
@@ -207,7 +237,1251 @@
         "main",
         "zh",
         "articles"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "需求查找器：38 个成片场景与 9 个素材用途",
+      "summary": "按 9 个需求域、8 种输入、画幅/时长、5 种做法与风险边界五问筛选 38 个成片场景（Vlog、短剧、播客、探店、空间漫游、切片、游戏实况等）与 9 个免费素材使用场景，直达片型、AI 管线与工位。",
+      "url": "https://tvcn.org/finder/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Vlog / 日常记录：场景路线与 AI 管线",
+      "summary": "手机实拍/素材 → 30–120 秒竖/横。生活经历不编造；AI 空镜标示意",
+      "url": "https://tvcn.org/finder/s01/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s01"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "旅行攻略 / 城市漫步 / 酒店民宿体验：场景路线与 AI 管线",
+      "summary": "实拍 + 路线/价格信息 → 45–90 秒。AI 风景不能冒充实景或真实房型",
+      "url": "https://tvcn.org/finder/s02/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s02"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "个人作品集 / 求职简介：场景路线与 AI 管线",
+      "summary": "实拍/作品图 + 履历 → 30–90 秒。履历、雇主、数据必须真实可核",
+      "url": "https://tvcn.org/finder/s03/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s03"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "宠物日常 / 萌宠内容：场景路线与 AI 管线",
+      "summary": "宠物实拍 → 15–60 秒。不用 AI 宠物冒充用户真实宠物；不做医疗诊断",
+      "url": "https://tvcn.org/finder/s04/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s04"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "婚礼 / 毕业 / 生日纪念：场景路线与 AI 管线",
+      "summary": "多机位/手机实拍 + 照片 → 1–3 分钟。宾客肖像/音乐版权；现场声不造假",
+      "url": "https://tvcn.org/finder/s05/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s05"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "家庭相册 / 老照片回忆：场景路线与 AI 管线",
+      "summary": "老照片 + 口述 → 1–3 分钟。不重绘模糊五官成陌生人；原图留档",
+      "url": "https://tvcn.org/finder/s06/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s06"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "儿童绘本 / 睡前故事：场景路线与 AI 管线",
+      "summary": "原创故事 + 插画 → 30–90 秒/章节。儿童安全、音量与惊吓控制；版权清晰",
+      "url": "https://tvcn.org/finder/s07/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s07"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "儿歌 / 启蒙动画：场景路线与 AI 管线",
+      "summary": "原创/授权儿歌 → 30–60 秒。歌曲与角色原创/授权，不模仿受保护 IP",
+      "url": "https://tvcn.org/finder/s08/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s08"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "知识口播 / 个人 IP：场景路线与 AI 管线",
+      "summary": "讲稿/真人出镜 → 30–180 秒。专业领域须专业审校；数字人必须披露",
+      "url": "https://tvcn.org/finder/s09/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s09"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "微课 / 课程 / 企业内训：场景路线与 AI 管线",
+      "summary": "课件/录屏/讲稿 → 3–10 分钟。课件版权、术语表；不冒充专家本人",
+      "url": "https://tvcn.org/finder/s10/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s10"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "深度解说 / 视频论文 / 历史科普：场景路线与 AI 管线",
+      "summary": "长稿 + 档案/图表 → 5–15 分钟。每条事实有来源；AI 画面明确标示意",
+      "url": "https://tvcn.org/finder/s11/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s11"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "播客 / 访谈 / 圆桌：场景路线与 AI 管线",
+      "summary": "多人录音/访谈实拍 → 音频 + 竖屏切片。嘉宾授权；多人分离与上下文准确",
+      "url": "https://tvcn.org/finder/s12/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s12"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "品牌形象 / 招商招聘：场景路线与 AI 管线",
+      "summary": "真实采访/团队/数据 → 30–120 秒。资质、客户、员工、数据真实；不伪造证言",
+      "url": "https://tvcn.org/finder/s13/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s13"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "产品广告 / 电商主图与详情：场景路线与 AI 管线",
+      "summary": "产品图/实拍 → 15–45 秒。产品一致性；功效/对比不得虚假",
+      "url": "https://tvcn.org/finder/s14/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s14"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "开箱测评 / 对比避坑：场景路线与 AI 管线",
+      "summary": "实拍 + 观点稿 → 1–3 分钟。披露利益关系；测试数据真实；不造谣竞品",
+      "url": "https://tvcn.org/finder/s15/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s15"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "信息流广告 / 多版本投放：场景路线与 AI 管线",
+      "summary": "产品素材 + 卖点 → 6–15 秒多版本。广告法、平台规格、不虚假促销；归因数据真实",
+      "url": "https://tvcn.org/finder/s16/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s16"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "本地生活 / 探店 / 团购获客：场景路线与 AI 管线",
+      "summary": "门店/菜品实拍 + 套餐/价格 → 15–60 秒。门店/菜品/价格/团购规则逐项核验；不造排队/评价",
+      "url": "https://tvcn.org/finder/s17/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s17"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "叙事短片 / 微电影：场景路线与 AI 管线",
+      "summary": "原创剧本 → 30–180 秒。原创/授权剧本；虚构声明；未成年人保护",
+      "url": "https://tvcn.org/finder/s18/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s18"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "竖屏微短剧 / 连载：场景路线与 AI 管线",
+      "summary": "剧本/角色设定 → 30–90 秒/集。跨集角色一致；不抄袭影视名场面/台词",
+      "url": "https://tvcn.org/finder/s19/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s19"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "动画短片 / 动态漫画：场景路线与 AI 管线",
+      "summary": "分镜/原创漫画 → 30–120 秒。画风、角色、漫画原作授权；不冒充手绘稿",
+      "url": "https://tvcn.org/finder/s20/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s20"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "人文纪录 / 历史档案：场景路线与 AI 管线",
+      "summary": "档案/口述/实拍 → 3–10 分钟。档案来源与授权；历史重建画面标注",
+      "url": "https://tvcn.org/finder/s21/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s21"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "音乐 MV / 歌曲可视化：场景路线与 AI 管线",
+      "summary": "原创/授权歌曲 → 30–60 秒。歌曲/歌词/演唱版权；声音克隆须授权",
+      "url": "https://tvcn.org/finder/s22/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s22"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "有声书 / 广播剧 / 音频故事：场景路线与 AI 管线",
+      "summary": "原创/授权文本 → 5–20 分钟章节。文本版权、声音授权；不伪造真人声线",
+      "url": "https://tvcn.org/finder/s23/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s23"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "活动 / 演出 / 展会快剪：场景路线与 AI 管线",
+      "summary": "多机位/手机实拍 → 45–90 秒。主办/表演者/观众授权；音乐版权；不造假现场",
+      "url": "https://tvcn.org/finder/s24/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s24"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "家装 / 房产 / 民宿空间漫游：场景路线与 AI 管线",
+      "summary": "户型图/实景/空房照 → 30–90 秒。房源面积/价格/朝向真实；AI 改造标示意",
+      "url": "https://tvcn.org/finder/s25/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s25"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "美食 / 烹饪 / 食谱教程：场景路线与 AI 管线",
+      "summary": "实拍 + 配方 → 30–90 秒/步骤。配方/过敏原/卫生；不伪造餐厅菜品",
+      "url": "https://tvcn.org/finder/s26/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s26"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "博物馆 / 非遗 / 文旅导览：场景路线与 AI 管线",
+      "summary": "授权资料 + 实拍 → 1–5 分钟。文物/非遗/民俗表述审校；尊重文化语境",
+      "url": "https://tvcn.org/finder/s27/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s27"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "长视频 / 直播切片 / 多平台分发：场景路线与 AI 管线",
+      "summary": "长视频/直播回放 → 10–30 条竖屏切片。原片版权；不篡改原意/不断章取义",
+      "url": "https://tvcn.org/finder/s28/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s28"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "多语言配音 / 出海本地化：场景路线与 AI 管线",
+      "summary": "原片 + 授权译稿 → 多语字幕/音轨/口型。翻译校对、文化改写；口型/配音授权；未测语种不宣称",
+      "url": "https://tvcn.org/finder/s29/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s29"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "老录像 / 老照片修复、上色、微动效：场景路线与 AI 管线",
+      "summary": "老照片/录像带 → 修复纪念片。原片留档；不重绘真人；上色是推断须标注",
+      "url": "https://tvcn.org/finder/s30/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s30"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "课程 / 发布会 / 播客内容重剪：场景路线与 AI 管线",
+      "summary": "长内容 + 台本 → 切片/合集/多语。讲师授权；多人说话人分离；上下文完整",
+      "url": "https://tvcn.org/finder/s31/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s31"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "游戏 / App / 科技概念预告：场景路线与 AI 管线",
+      "summary": "概念/截图/卖点 → 15–30 秒。非实机画面标「概念预告」；商标与素材授权",
+      "url": "https://tvcn.org/finder/s32/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s32"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "游戏实况 / 直播高光 / 虚拟主播：场景路线与 AI 管线",
+      "summary": "录屏/直播回放 → 30–90 秒高光/口播。游戏画面/音乐/直播授权；不伪造实机与战绩",
+      "url": "https://tvcn.org/finder/s33/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s33"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "硬件 / 工业产品演示 / 数据可视化：场景路线与 AI 管线",
+      "summary": "CAD/产品图/实测参数 → 30–60 秒。参数/性能须实测或官方资料；安全操作需专业审核",
+      "url": "https://tvcn.org/finder/s34/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s34"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "科技发布 / 交互装置 / 背景 LOOP：场景路线与 AI 管线",
+      "summary": "品牌视觉/概念 → 10–30 秒循环。发布会事实核验；不把概念动效冒成真实功能",
+      "url": "https://tvcn.org/finder/s35/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s35"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "公益 / 安全 / 政策宣传：场景路线与 AI 管线",
+      "summary": "官方口径/脚本 → 15–90 秒。政策/安全内容须官方或专业审校；不模拟危险动作",
+      "url": "https://tvcn.org/finder/s36/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s36"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "新闻资讯 / 数据播报包装（仅真实素材）：场景路线与 AI 管线",
+      "summary": "真实素材 + 数据 → 30–90 秒。不做全 AI 新闻/现场；事实核验、来源、时效",
+      "url": "https://tvcn.org/finder/s37/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s37"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "公共机构 / 学校 / 医院形象片：场景路线与 AI 管线",
+      "summary": "真实采访/素材 → 60–120 秒。资质/疗效/数据不夸大；真实人物授权；不做医疗建议",
+      "url": "https://tvcn.org/finder/s38/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s38"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "动画动态漫画：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "用 2D 动画或动态漫画讲一个 30–90 秒的小故事：靠分镜、限定动作与节奏，而不是逐帧炫技。",
+      "url": "https://tvcn.org/formats/animation-comic/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "animation-comic"
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "有声书广播剧：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "音频故事没有画面兜底，读音、停顿、音色一致就是全部体验。先确认文本和音色授权，做章节与角色表，合成后用 ASR 回核多音字/数字/漏读，再逐章混音响度。",
+      "url": "https://tvcn.org/formats/audiobook-audio-drama/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "audiobook-audio-drama"
+      ],
+      "fmt": [
+        "audiobook-audio-drama"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "品牌企业片：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "用 30–120 秒把一家机构或品牌的主张讲清楚：先有可信的证据，再有统一的视觉与节奏。",
+      "url": "https://tvcn.org/formats/brand-corporate/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "brand-corporate"
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "纪录档案：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "用 45–180 秒的档案影像、实物特写与旁白，还原一段有来源、有边界的小历史。",
+      "url": "https://tvcn.org/formats/documentary-archive/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "documentary-archive"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "活动快剪：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "活动快剪的说服力是“现场真的发生了”：用真实仪式、表情、掌声与环境声做骨架，靠节奏和音乐推进情绪，不补造假现场、不编造不存在的环节。",
+      "url": "https://tvcn.org/formats/event-highlight/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "event-highlight"
+      ],
+      "fmt": [
+        "event-highlight"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "知识解说：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "用 45–180 秒把一个概念、流程或工具讲明白：一条主线、一个可验收的学习点、图解与例子配合。",
+      "url": "https://tvcn.org/formats/explainer-tutorial/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "explainer-tutorial"
+      ],
+      "fmt": [
+        "explainer-tutorial"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "游戏实况直播：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "游戏实况靠真实操作与真实反应成立：用事件日志/音轨峰值找高光，人工复核上下文，再快剪、字幕、竖屏追踪与授权虚拟形象包装；绝不伪造实机、战绩或真实主播。",
+      "url": "https://tvcn.org/formats/game-stream-vtuber/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "game-stream-vtuber"
+      ],
+      "fmt": [
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "游戏科技预告：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "用 15–30 秒把一款游戏、App 或科技产品的世界观、核心玩法或关键卖点剪成可传播的预告。",
+      "url": "https://tvcn.org/formats/game-tech-trailer/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "game-tech-trailer"
+      ],
+      "fmt": [
+        "game-tech-trailer"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "23 种片型：从叙事短片到公共机构形象片",
+      "summary": "TVCN 23 种视频片型指南：从叙事短片、风景氛围、品牌企业片到本地生活、空间漫游、有声书与游戏实况，每种配片型页。",
+      "url": "https://tvcn.org/formats/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "亲子绘本：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "面向儿童与家庭的 30–90 秒绘本动画或旁白故事：画面温柔、节奏舒缓、语言安全。",
+      "url": "https://tvcn.org/formats/kids-storybook/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "kids-storybook"
+      ],
+      "fmt": [
+        "kids-storybook"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "本地生活探店：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "本地生活片的第一原则是“到店不翻车”：菜品、门店、价格、套餐规则必须真实可核验；AI 只做标“示意”的氛围空镜和原创信息动效，不替代实拍证据。",
+      "url": "https://tvcn.org/formats/local-life-food/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "local-life-food"
+      ],
+      "fmt": [
+        "local-life-food"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "多语言配音：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "出海本地化先做“看得懂的字幕”，再做“听得顺的配音”。翻译要审校，术语和人名要统一，配音要按目标语言重排停顿；没有实测的语种和口型能力不对外承诺。",
+      "url": "https://tvcn.org/formats/localization-dubbing/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "localization-dubbing"
+      ],
+      "fmt": [
+        "localization-dubbing"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "动态图形/循环：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "用 5–20 秒的图形、文字与抽象运动传达一个概念或品牌信号，常做成可无缝循环。",
+      "url": "https://tvcn.org/formats/motion-graphics-loop/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "motion-graphics-loop"
+      ],
+      "fmt": [
+        "motion-graphics-loop"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "音乐 MV：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "让一首 30–60 秒的原创或授权音乐被看见：用视觉节奏回应旋律与歌词，而不是把歌词逐句拍出来。",
+      "url": "https://tvcn.org/formats/music-video/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "music-video"
+      ],
+      "fmt": [
+        "music-video"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "叙事短片：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "用 30–90 秒讲完一个有开端、转折和收束的虚构小故事：靠人物目标和障碍推动，而不是靠画面堆叠。",
+      "url": "https://tvcn.org/formats/narrative-short/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "narrative-short"
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "老照片回忆：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "用 30–90 秒让一张或一组老照片“动起来”，配旁白与氛围音，讲清一段家庭或地方记忆。",
+      "url": "https://tvcn.org/formats/photo-memoir/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "photo-memoir"
+      ],
+      "fmt": [
+        "photo-memoir"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "播客访谈：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "播客/访谈片型靠“真问题、真回答、可引用”的对话推进；先保声音和信息完整，再用章节、封面与竖屏切片做分发，不用花哨画面替代内容。",
+      "url": "https://tvcn.org/formats/podcast-interview/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "podcast-interview"
+      ],
+      "fmt": [
+        "podcast-interview"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "产品电商：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "在 10–30 秒里让一件产品被看清、被记住、被下单：主体一致、卖点单一、节奏利落。",
+      "url": "https://tvcn.org/formats/product-ecommerce/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "product-ecommerce"
+      ],
+      "fmt": [
+        "product-ecommerce"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "空间漫游：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "空间片的核心是“空间关系说得通”：进门往哪看、客厅怎么连阳台、层高采光是否一致。AI 只能做清晰标注的改造风格示意，真实房源证据必须来自实拍或授权图。",
+      "url": "https://tvcn.org/formats/property-interior/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "property-interior"
+      ],
+      "fmt": [
+        "property-interior"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "公益短片：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "用 30–60 秒把一个公共安全或公益信息讲准、讲清、让人愿意行动：信息准确优先于煽情。",
+      "url": "https://tvcn.org/formats/public-service/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "public-service"
+      ],
+      "fmt": [
+        "public-service"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "长视频切条：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "长视频切条不是“按语音随机截 30 秒”，而是从完整长内容里挑出能独立成立的观点/冲突/步骤，保留前提与落点，再按平台节奏重排字幕与构图。",
+      "url": "https://tvcn.org/formats/repurpose-clips/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "repurpose-clips"
+      ],
+      "fmt": [
+        "repurpose-clips"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "风景氛围：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "以自然或城市风景为主体、以情绪与节奏为卖点的氛围短片；没有强情节，靠画面序列和声音建立感受。",
+      "url": "https://tvcn.org/formats/scenery-atmosphere/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "scenery-atmosphere"
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "口播 UGC：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "一个人对着镜头把观点、教程或带货信息说清楚；画面可以简单，但观点、证据与声音必须成立。",
+      "url": "https://tvcn.org/formats/talking-head-ugc/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "talking-head-ugc"
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "竖屏短剧：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "用 30–90 秒一集的高密度竖屏剧集：开场即钩子、每集一个反转、结尾留续看理由。",
+      "url": "https://tvcn.org/formats/vertical-drama/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "vertical-drama"
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "AI 影像术语",
@@ -223,7 +1497,10 @@
         "zh",
         "glossary",
         "ai"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "动画术语",
@@ -239,7 +1516,10 @@
         "zh",
         "glossary",
         "animation"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "影像史与素养术语",
@@ -255,7 +1535,10 @@
         "zh",
         "glossary",
         "context"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "片型术语",
@@ -271,7 +1554,10 @@
         "zh",
         "glossary",
         "formats"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "影像制作术语表",
@@ -286,7 +1572,10 @@
         "main",
         "zh",
         "glossary"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "主站术语",
@@ -301,7 +1590,10 @@
         "main",
         "zh",
         "glossary"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "后期术语",
@@ -317,7 +1609,10 @@
         "zh",
         "glossary",
         "post"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "拍摄术语",
@@ -333,7 +1628,10 @@
         "zh",
         "glossary",
         "shoot"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "故事与编剧术语",
@@ -349,7 +1647,10 @@
         "zh",
         "glossary",
         "story"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "工具术语",
@@ -365,7 +1666,10 @@
         "zh",
         "glossary",
         "tools"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "图片来源与许可（第 10/14 页）",
@@ -381,7 +1685,10 @@
         "zh",
         "image-credits",
         "10"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "图片来源与许可（第 11/14 页）",
@@ -397,7 +1704,10 @@
         "zh",
         "image-credits",
         "11"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "图片来源与许可（第 12/14 页）",
@@ -413,7 +1723,10 @@
         "zh",
         "image-credits",
         "12"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "图片来源与许可（第 13/14 页）",
@@ -429,7 +1742,10 @@
         "zh",
         "image-credits",
         "13"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "图片来源与许可（第 14/14 页）",
@@ -445,7 +1761,10 @@
         "zh",
         "image-credits",
         "14"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "图片来源与许可（第 2/14 页）",
@@ -461,7 +1780,10 @@
         "zh",
         "image-credits",
         "2"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "图片来源与许可（第 3/14 页）",
@@ -477,7 +1799,10 @@
         "zh",
         "image-credits",
         "3"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "图片来源与许可（第 4/14 页）",
@@ -493,7 +1818,10 @@
         "zh",
         "image-credits",
         "4"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "图片来源与许可（第 5/14 页）",
@@ -509,7 +1837,10 @@
         "zh",
         "image-credits",
         "5"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "图片来源与许可（第 6/14 页）",
@@ -525,7 +1856,10 @@
         "zh",
         "image-credits",
         "6"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "图片来源与许可（第 7/14 页）",
@@ -541,7 +1875,10 @@
         "zh",
         "image-credits",
         "7"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "图片来源与许可（第 8/14 页）",
@@ -557,7 +1894,10 @@
         "zh",
         "image-credits",
         "8"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "图片来源与许可（第 9/14 页）",
@@ -573,7 +1913,10 @@
         "zh",
         "image-credits",
         "9"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "图片来源与许可（第 1/14 页）",
@@ -588,7 +1931,10 @@
         "main",
         "zh",
         "image-credits"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "TVCN · 看视频、学视频、AI 做视频、影像史与素材",
@@ -602,7 +1948,10 @@
       "tags": [
         "main",
         "zh"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "学习路径",
@@ -617,7 +1966,10 @@
         "main",
         "zh",
         "paths"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "真实图片库与版权台账",
@@ -632,7 +1984,10 @@
         "main",
         "zh",
         "photos"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "最近更新",
@@ -647,7 +2002,10 @@
         "main",
         "zh",
         "recent"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "全站搜索",
@@ -662,7 +2020,238 @@
         "main",
         "zh",
         "search"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "工位 10 · 交付归档：目标、完成标准与课程",
+      "summary": "按约定交付成片、工程文件、许可清单与归档包，并拿到回执。",
+      "url": "https://tvcn.org/stages/delivery/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "stages",
+        "delivery"
+      ],
+      "fmt": [],
+      "stg": [
+        "delivery"
+      ],
+      "era": []
+    },
+    {
+      "title": "工位 08 · 剪辑：目标、完成标准与课程",
+      "summary": "先把结构剪成立，再调节奏、转场、字幕与画面包装。",
+      "url": "https://tvcn.org/stages/editing/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "stages",
+        "editing"
+      ],
+      "fmt": [],
+      "stg": [
+        "editing"
+      ],
+      "era": []
+    },
+    {
+      "title": "工位 09 · 字幕混音导出：目标、完成标准与课程",
+      "summary": "把字幕、混音、响度、编码与平台规格一次做对。",
+      "url": "https://tvcn.org/stages/finish/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "stages",
+        "finish"
+      ],
+      "fmt": [],
+      "stg": [
+        "finish"
+      ],
+      "era": []
+    },
+    {
+      "title": "工位 07 · 镜头生成：目标、完成标准与课程",
+      "summary": "按镜头表选模型、写提示词、记录 seed，逐镜生成并抽帧验收。",
+      "url": "https://tvcn.org/stages/generation/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "stages",
+        "generation"
+      ],
+      "fmt": [],
+      "stg": [
+        "generation"
+      ],
+      "era": []
+    },
+    {
+      "title": "10 个工位：从立项、故事到交付归档",
+      "summary": "视频制作 10 个工位的中文说明页：每站目标、完成标准、课程、工具、常见错误与实跑案例。",
+      "url": "https://tvcn.org/stages/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "stages"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "工位 01 · 立项：目标、完成标准与课程",
+      "summary": "把“为什么做、给谁看、交付什么”写成一张纸，先把范围锁住。",
+      "url": "https://tvcn.org/stages/initiation/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "stages",
+        "initiation"
+      ],
+      "fmt": [],
+      "stg": [
+        "initiation"
+      ],
+      "era": []
+    },
+    {
+      "title": "工位 05 · 定妆与关键帧：目标、完成标准与课程",
+      "summary": "用锚点图锁定角色、场景、产品与光线方向，再出每镜首帧。",
+      "url": "https://tvcn.org/stages/keyframes/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "stages",
+        "keyframes"
+      ],
+      "fmt": [],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
+    },
+    {
+      "title": "工位 03 · 剧本：目标、完成标准与课程",
+      "summary": "把故事节拍写成可拍的场景、对白、动作与时长，并定下旁白。",
+      "url": "https://tvcn.org/stages/script/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "stages",
+        "script"
+      ],
+      "fmt": [],
+      "stg": [
+        "script"
+      ],
+      "era": []
+    },
+    {
+      "title": "工位 06 · 声音：目标、完成标准与课程",
+      "summary": "做旁白、对白、音乐、环境声与音效，并把授权记清楚。",
+      "url": "https://tvcn.org/stages/sound/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "stages",
+        "sound"
+      ],
+      "fmt": [],
+      "stg": [
+        "sound"
+      ],
+      "era": []
+    },
+    {
+      "title": "工位 02 · 故事：目标、完成标准与课程",
+      "summary": "把模糊想法压成一句话故事，并找到人物目标、阻力与变化。",
+      "url": "https://tvcn.org/stages/story/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "stages",
+        "story"
+      ],
+      "fmt": [],
+      "stg": [
+        "story"
+      ],
+      "era": []
+    },
+    {
+      "title": "工位 04 · 分镜：目标、完成标准与课程",
+      "summary": "把剧本拆成有信息任务的镜头，并定时长、景别、运镜与声音。",
+      "url": "https://tvcn.org/stages/storyboard/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "stages",
+        "storyboard"
+      ],
+      "fmt": [],
+      "stg": [
+        "storyboard"
+      ],
+      "era": []
     },
     {
       "title": "二维动画",
@@ -678,7 +2267,10 @@
         "zh",
         "topics",
         "animation-2d"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "三维与管线",
@@ -694,7 +2286,10 @@
         "zh",
         "topics",
         "animation-3d"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "动作与表演",
@@ -710,7 +2305,10 @@
         "zh",
         "topics",
         "animation-motion"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "动画原理",
@@ -726,7 +2324,10 @@
         "zh",
         "topics",
         "animation-principles"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "AI 与披露",
@@ -742,7 +2343,10 @@
         "zh",
         "topics",
         "context-ai"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "影像史主题",
@@ -758,7 +2362,10 @@
         "zh",
         "topics",
         "context-history"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "版权与合规",
@@ -774,7 +2381,10 @@
         "zh",
         "topics",
         "context-law"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "媒介与伦理",
@@ -790,7 +2400,10 @@
         "zh",
         "topics",
         "context-literacy"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "广告与品牌",
@@ -806,7 +2419,10 @@
         "zh",
         "topics",
         "formats-brand"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "纪录与活动",
@@ -822,7 +2438,10 @@
         "zh",
         "topics",
         "formats-doc"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "产品与带货",
@@ -838,7 +2457,10 @@
         "zh",
         "topics",
         "formats-product"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "短视频与直播",
@@ -854,7 +2476,10 @@
         "zh",
         "topics",
         "formats-social"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "主题索引",
@@ -869,7 +2494,10 @@
         "main",
         "zh",
         "topics"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "业务与交付",
@@ -885,7 +2513,10 @@
         "zh",
         "topics",
         "main-business"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "客户与项目交付",
@@ -901,7 +2532,10 @@
         "zh",
         "topics",
         "main-client"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "手艺与判断",
@@ -917,7 +2551,10 @@
         "zh",
         "topics",
         "main-craft"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "第一次拍片",
@@ -933,7 +2570,10 @@
         "zh",
         "topics",
         "main-firstfilm"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "声音后期与字幕",
@@ -949,7 +2589,10 @@
         "zh",
         "topics",
         "post-audio"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "调色与合成",
@@ -965,7 +2608,10 @@
         "zh",
         "topics",
         "post-color"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "交付与质检",
@@ -981,7 +2627,10 @@
         "zh",
         "topics",
         "post-delivery"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "剪辑与节奏",
@@ -997,7 +2646,10 @@
         "zh",
         "topics",
         "post-edit"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "后期流程与归档",
@@ -1013,7 +2665,10 @@
         "zh",
         "topics",
         "post-workflow"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "曝光与构图",
@@ -1029,7 +2684,10 @@
         "zh",
         "topics",
         "shoot-exposure"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "现场应变",
@@ -1045,7 +2703,10 @@
         "zh",
         "topics",
         "shoot-field"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "采访拍摄",
@@ -1061,7 +2722,10 @@
         "zh",
         "topics",
         "shoot-interview"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "灯光",
@@ -1077,7 +2741,10 @@
         "zh",
         "topics",
         "shoot-light"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "现场声音",
@@ -1093,7 +2760,10 @@
         "zh",
         "topics",
         "shoot-sound"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "对白与潜台词",
@@ -1109,7 +2779,10 @@
         "zh",
         "topics",
         "story-dialogue"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "结构与分镜",
@@ -1125,7 +2798,10 @@
         "zh",
         "topics",
         "story-structure"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "编剧与人物",
@@ -1141,7 +2817,10 @@
         "zh",
         "topics",
         "story-writing"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "选购与预算",
@@ -1157,7 +2836,10 @@
         "zh",
         "topics",
         "tools-buy"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "现场计算器",
@@ -1173,7 +2855,10 @@
         "zh",
         "topics",
         "tools-calc"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "机身与镜头",
@@ -1189,7 +2874,10 @@
         "zh",
         "topics",
         "tools-camera"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "灯光与录音",
@@ -1205,7 +2893,10 @@
         "zh",
         "topics",
         "tools-light-audio"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "导出与软件",
@@ -1221,7 +2912,10 @@
         "zh",
         "topics",
         "tools-post"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "存储与备份",
@@ -1237,7 +2931,10 @@
         "zh",
         "topics",
         "tools-storage"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "支撑与稳定",
@@ -1253,7 +2950,10 @@
         "zh",
         "topics",
         "tools-support"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     }
   ]
 }

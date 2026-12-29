@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "lang": "en",
   "site": "main",
-  "total": 77,
+  "total": 151,
   "items": [
     {
       "title": "Topic: Make a Short Drama from Scratch",
@@ -22,7 +22,10 @@
         "history",
         "resources",
         "watch"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Topic: Local AI Filmmaking",
@@ -42,7 +45,10 @@
         "history",
         "resources",
         "watch"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Topic: Interviews & Talking Head",
@@ -62,7 +68,10 @@
         "history",
         "resources",
         "watch"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Topic: Wedding Films",
@@ -82,7 +91,10 @@
         "history",
         "resources",
         "watch"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Topic: Documentary",
@@ -102,7 +114,10 @@
         "history",
         "resources",
         "watch"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Topic: Brand & Advertising Video",
@@ -122,7 +137,10 @@
         "history",
         "resources",
         "watch"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Topic: Travel Vlog",
@@ -142,7 +160,10 @@
         "history",
         "resources",
         "watch"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Topic: Course & Explainer Video",
@@ -162,7 +183,10 @@
         "history",
         "resources",
         "watch"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "About and editorial standards",
@@ -177,7 +201,10 @@
         "main",
         "en",
         "about"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Creator Toolbox",
@@ -192,7 +219,10 @@
         "main",
         "en",
         "app"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Content Entry · All Sections",
@@ -207,7 +237,1251 @@
         "main",
         "en",
         "articles"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Needs finder: 38 film scenes and 9 asset use cases",
+      "summary": "Filter 38 film scenes across 9 domains, 8 inputs, aspect/length, 5 modes and risk boundaries, plus 9 free asset use cases, linking to formats, AI pipelines…",
+      "url": "https://tvcn.org/en/finder/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Vlog / daily record: scene route and AI pipeline",
+      "summary": "Phone footage/assets to 30-120s vertical/horizontal. Do not invent life events; label AI inserts illustrative",
+      "url": "https://tvcn.org/en/finder/s01/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s01"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Travel guide / city walk / hotel stay: scene route and AI pipeline",
+      "summary": "Live footage + route/price info to 45-90s. AI scenery never passes as real footage or actual room",
+      "url": "https://tvcn.org/en/finder/s02/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s02"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Portfolio / job intro: scene route and AI pipeline",
+      "summary": "Live footage/work stills + CV to 30-90s. CV, employers and data must be verifiable",
+      "url": "https://tvcn.org/en/finder/s03/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s03"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Pet daily / pet content: scene route and AI pipeline",
+      "summary": "Pet footage to 15-60s. Never use an AI pet as the owner’s real pet; no medical diagnosis",
+      "url": "https://tvcn.org/en/finder/s04/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s04"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Wedding / graduation / birthday keepsake: scene route and AI pipeline",
+      "summary": "Multicam/phone footage + photos to 1-3 min. Guest likeness and music rights; never fake live sound",
+      "url": "https://tvcn.org/en/finder/s05/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s05"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Family album / old-photo memoir: scene route and AI pipeline",
+      "summary": "Old photos + oral history to 1-3 min. Never redraw blurry faces into strangers; keep originals",
+      "url": "https://tvcn.org/en/finder/s06/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s06"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Kids storybook / bedtime story: scene route and AI pipeline",
+      "summary": "Original story + illustrations to 30-90s per chapter. Child safety, gentle volume/scares, clear rights",
+      "url": "https://tvcn.org/en/finder/s07/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s07"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Nursery rhyme / early-learning animation: scene route and AI pipeline",
+      "summary": "Original/licensed song to 30-60s. Original/licensed songs and characters; no copying protected IP",
+      "url": "https://tvcn.org/en/finder/s08/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s08"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Explainer talk / personal brand: scene route and AI pipeline",
+      "summary": "Script/on-camera to 30-180s. Specialist topics need expert review; disclose digital humans",
+      "url": "https://tvcn.org/en/finder/s09/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s09"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Micro-course / training: scene route and AI pipeline",
+      "summary": "Slides/screen recording/script to 3-10 min. Slide rights and glossary; never impersonate the expert",
+      "url": "https://tvcn.org/en/finder/s10/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s10"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Deep explainer / video essay / history: scene route and AI pipeline",
+      "summary": "Long script + archives/charts to 5-15 min. Every fact sourced; AI visuals labelled illustrative",
+      "url": "https://tvcn.org/en/finder/s11/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s11"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Podcast / interview / roundtable: scene route and AI pipeline",
+      "summary": "Multi-voice recording/live interview to audio + vertical clips. Guest releases; accurate diarisation and context",
+      "url": "https://tvcn.org/en/finder/s12/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s12"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Brand film / recruitment & partnerships: scene route and AI pipeline",
+      "summary": "Real interviews/team/data to 30-120s. Qualifications, clients, staff and data truthful; no fake testimonials",
+      "url": "https://tvcn.org/en/finder/s13/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s13"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Product ad / e-commerce detail: scene route and AI pipeline",
+      "summary": "Product stills/footage to 15-45s. Product consistency; no false efficacy or comparison claims",
+      "url": "https://tvcn.org/en/finder/s14/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s14"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Unboxing review / comparison: scene route and AI pipeline",
+      "summary": "Live footage + opinion script to 1-3 min. Disclose conflicts; real test data; no competitor smears",
+      "url": "https://tvcn.org/en/finder/s15/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s15"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Feed ad / multi-version campaign: scene route and AI pipeline",
+      "summary": "Product assets + selling points to 6-15s variants. Ad law, platform spec, no fake promotions; truthful attribution",
+      "url": "https://tvcn.org/en/finder/s16/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s16"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Local life / store visit / group-buy leads: scene route and AI pipeline",
+      "summary": "Store/dish footage + deal/price to 15-60s. Verify store/dishes/prices/deal rules; no fake queues/reviews",
+      "url": "https://tvcn.org/en/finder/s17/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s17"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Narrative short / micro film: scene route and AI pipeline",
+      "summary": "Original script to 30-180s. Original/licensed script; fiction notice; child protection",
+      "url": "https://tvcn.org/en/finder/s18/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s18"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Vertical micro-drama / series: scene route and AI pipeline",
+      "summary": "Script/character bible to 30-90s per episode. Cross-episode character consistency; no copied scenes/lines",
+      "url": "https://tvcn.org/en/finder/s19/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s19"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Animated short / motion comic: scene route and AI pipeline",
+      "summary": "Storyboard/original comic to 30-120s. Style/character/comic rights; never claim hand-drawn frames",
+      "url": "https://tvcn.org/en/finder/s20/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s20"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Humanities doc / historical archive: scene route and AI pipeline",
+      "summary": "Archives/oral history/live footage to 3-10 min. Archive provenance and rights; label reconstructions",
+      "url": "https://tvcn.org/en/finder/s21/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s21"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Music video / song visualiser: scene route and AI pipeline",
+      "summary": "Original/licensed song to 30-60s. Song/lyric/vocal rights; voice cloning needs consent",
+      "url": "https://tvcn.org/en/finder/s22/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s22"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Audiobook / audio drama / audio story: scene route and AI pipeline",
+      "summary": "Original/licensed text to 5-20 min chapters. Text and voice rights; never fake real voices",
+      "url": "https://tvcn.org/en/finder/s23/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s23"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Event / show / expo highlight: scene route and AI pipeline",
+      "summary": "Multicam/phone footage to 45-90s. Organiser/performer/audience releases; music rights; no fake event",
+      "url": "https://tvcn.org/en/finder/s24/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s24"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Interior / property / B&B tour: scene route and AI pipeline",
+      "summary": "Floor plan/live footage/empty-room photos to 30-90s. Area/price/orientation truthful; label AI renovation",
+      "url": "https://tvcn.org/en/finder/s25/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s25"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Food / cooking / recipe tutorial: scene route and AI pipeline",
+      "summary": "Live footage + recipe to 30-90s per step. Recipe/allergens/hygiene; no fake restaurant dishes",
+      "url": "https://tvcn.org/en/finder/s26/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s26"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Museum / heritage / tourism guide: scene route and AI pipeline",
+      "summary": "Licensed material + live footage to 1-5 min. Reviewed heritage/folklore wording; respect cultural context",
+      "url": "https://tvcn.org/en/finder/s27/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s27"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Long video / stream clips / distribution: scene route and AI pipeline",
+      "summary": "Long video/replay to 10-30 vertical clips. Source rights; no distortion or out-of-context cuts",
+      "url": "https://tvcn.org/en/finder/s28/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s28"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Multilingual dubbing / localisation: scene route and AI pipeline",
+      "summary": "Source + licensed translation to multilingual subs/tracks/lip-sync. Reviewed translation and cultural adaptation; lip-sync/dub rights; only tested language",
+      "url": "https://tvcn.org/en/finder/s29/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s29"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Old video/photo restoration, colourisation, motion: scene route and AI pipeline",
+      "summary": "Old photos/tapes to restored keepsake film. Keep originals; never redraw real people; label colourisation as inference",
+      "url": "https://tvcn.org/en/finder/s30/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s30"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Course / launch / podcast recuts: scene route and AI pipeline",
+      "summary": "Long content + transcript to clips/collections/multilingual. Lecturer releases; diarisation; full context",
+      "url": "https://tvcn.org/en/finder/s31/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s31"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Game / app / tech concept trailer: scene route and AI pipeline",
+      "summary": "Concept/screenshots/selling points to 15-30s. Non-gameplay labelled concept trailer; trademark/asset rights",
+      "url": "https://tvcn.org/en/finder/s32/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s32"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Gameplay / stream highlights / VTuber: scene route and AI pipeline",
+      "summary": "Capture/replay to 30-90s highlights/commentary. Game/music/stream rights; no fake gameplay or records",
+      "url": "https://tvcn.org/en/finder/s33/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s33"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Hardware / industrial demo / data visualisation: scene route and AI pipeline",
+      "summary": "CAD/product images/measured specs to 30-60s. Specs/performance from tests or official docs; safety review",
+      "url": "https://tvcn.org/en/finder/s34/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s34"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Tech launch / interactive installation / backdrop loop: scene route and AI pipeline",
+      "summary": "Brand visuals/concept to 10-30s loop. Verify launch facts; concept motion is not real functionality",
+      "url": "https://tvcn.org/en/finder/s35/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s35"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Public good / safety / policy PSA: scene route and AI pipeline",
+      "summary": "Official guidance/script to 15-90s. Official/expert review; never simulate dangerous actions",
+      "url": "https://tvcn.org/en/finder/s36/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s36"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "News / data broadcast packaging (real footage only): scene route and AI pipeline",
+      "summary": "Real footage + data to 30-90s. No all-AI news or scenes; verify facts, sources and timeliness",
+      "url": "https://tvcn.org/en/finder/s37/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s37"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Public body / school / hospital profile film: scene route and AI pipeline",
+      "summary": "Real interviews/footage to 60-120s. No inflated credentials/outcomes/data; real-person releases; no medical advice",
+      "url": "https://tvcn.org/en/finder/s38/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s38"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Animation & Motion Comic: format guide · watch, learn, make with AI",
+      "summary": "Tell a 30–90 second story through 2D animation or motion comic: storyboard, limited animation and timing matter more than frame-by-frame showmanship.",
+      "url": "https://tvcn.org/en/formats/animation-comic/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "animation-comic"
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Audiobook & Audio Drama: format guide · watch, learn, make with AI",
+      "summary": "Audio drama has no picture to hide flaws: pronunciation, pauses and voice consistency are the experience. Clear text and voice rights, build chapter a",
+      "url": "https://tvcn.org/en/formats/audiobook-audio-drama/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "audiobook-audio-drama"
+      ],
+      "fmt": [
+        "audiobook-audio-drama"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Brand & Corporate: format guide · watch, learn, make with AI",
+      "summary": "A 30–120 second film that states an institution's or brand's claim with credible proof and a consistent look.",
+      "url": "https://tvcn.org/en/formats/brand-corporate/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "brand-corporate"
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Documentary & Archive: format guide · watch, learn, make with AI",
+      "summary": "Reconstruct a small, sourced and bounded piece of history in 45–180 seconds using archive images, object close-ups and narration.",
+      "url": "https://tvcn.org/en/formats/documentary-archive/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "documentary-archive"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Event Highlights: format guide · watch, learn, make with AI",
+      "summary": "Event highlights work when the event really happened: use real rituals, faces, applause and ambience as the backbone, let rhythm and music carry emoti",
+      "url": "https://tvcn.org/en/formats/event-highlight/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "event-highlight"
+      ],
+      "fmt": [
+        "event-highlight"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Explainer & Tutorial: format guide · watch, learn, make with AI",
+      "summary": "Explain one concept, process or tool in 45–180 seconds: one through-line, one testable takeaway, diagrams and examples working together.",
+      "url": "https://tvcn.org/en/formats/explainer-tutorial/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "explainer-tutorial"
+      ],
+      "fmt": [
+        "explainer-tutorial"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Game Stream & VTuber: format guide · watch, learn, make with AI",
+      "summary": "Gameplay highlights stand on real play and reactions: find moments from event logs or audio peaks, human-check context, then cut fast with captions, v",
+      "url": "https://tvcn.org/en/formats/game-stream-vtuber/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "game-stream-vtuber"
+      ],
+      "fmt": [
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Game & Tech Trailer: format guide · watch, learn, make with AI",
+      "summary": "Cut the world, core loop or key selling point of a game, app or tech product into a shareable 15–30 second trailer.",
+      "url": "https://tvcn.org/en/formats/game-tech-trailer/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "game-tech-trailer"
+      ],
+      "fmt": [
+        "game-tech-trailer"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "23 video formats: from narrative shorts to public-service films",
+      "summary": "TVCN guide to 23 video formats, each with a dedicated page: watch, origin, lessons, AI pipeline and checklist.",
+      "url": "https://tvcn.org/en/formats/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Kids Storybook: format guide · watch, learn, make with AI",
+      "summary": "A gentle 30–90 second picture-book animation or narrated story for children and families: soft visuals, calm pacing, safe language.",
+      "url": "https://tvcn.org/en/formats/kids-storybook/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "kids-storybook"
+      ],
+      "fmt": [
+        "kids-storybook"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Local Life & Food: format guide · watch, learn, make with AI",
+      "summary": "Local-life videos live or die on whether the visit matches the video: dishes, store, prices and deal rules must be verifiable; AI only supplies labell",
+      "url": "https://tvcn.org/en/formats/local-life-food/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "local-life-food"
+      ],
+      "fmt": [
+        "local-life-food"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Localisation & Dubbing: format guide · watch, learn, make with AI",
+      "summary": "Localisation starts with subtitles people understand, then dubbing that sounds natural. Translation needs review, terminology and names stay consisten",
+      "url": "https://tvcn.org/en/formats/localization-dubbing/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "localization-dubbing"
+      ],
+      "fmt": [
+        "localization-dubbing"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Motion Graphics & Loop: format guide · watch, learn, make with AI",
+      "summary": "Use 5–20 seconds of shapes, type and abstract motion to carry one concept or brand signal, often as a seamless loop.",
+      "url": "https://tvcn.org/en/formats/motion-graphics-loop/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "motion-graphics-loop"
+      ],
+      "fmt": [
+        "motion-graphics-loop"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Music Video: format guide · watch, learn, make with AI",
+      "summary": "Make a 30–60 second original or licensed song visible: answer its rhythm and lyric with visual rhythm instead of illustrating every line.",
+      "url": "https://tvcn.org/en/formats/music-video/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "music-video"
+      ],
+      "fmt": [
+        "music-video"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Narrative Short: format guide · watch, learn, make with AI",
+      "summary": "A self-contained fictional story in 30–90 seconds driven by a character's goal and obstacle rather than a pile of pretty shots.",
+      "url": "https://tvcn.org/en/formats/narrative-short/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "narrative-short"
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Photo Memoir: format guide · watch, learn, make with AI",
+      "summary": "Bring one or a set of old photographs to life in 30–90 seconds with narration and ambience to tell a family or local memory.",
+      "url": "https://tvcn.org/en/formats/photo-memoir/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "photo-memoir"
+      ],
+      "fmt": [
+        "photo-memoir"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Podcast & Interview: format guide · watch, learn, make with AI",
+      "summary": "Podcast and interview formats run on real questions, real answers and quotable exchanges. Protect the audio and context first, then distribute with ch",
+      "url": "https://tvcn.org/en/formats/podcast-interview/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "podcast-interview"
+      ],
+      "fmt": [
+        "podcast-interview"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Product & E-commerce: format guide · watch, learn, make with AI",
+      "summary": "Make a single product readable, memorable and buyable in 10–30 seconds: consistent subject, one selling point, brisk rhythm.",
+      "url": "https://tvcn.org/en/formats/product-ecommerce/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "product-ecommerce"
+      ],
+      "fmt": [
+        "product-ecommerce"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Property & Interior Tours: format guide · watch, learn, make with AI",
+      "summary": "Spatial tours must make spatial sense: sightline on entry, how living room meets balcony, consistent ceiling height and light. AI is only a clearly la",
+      "url": "https://tvcn.org/en/formats/property-interior/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "property-interior"
+      ],
+      "fmt": [
+        "property-interior"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Public Service: format guide · watch, learn, make with AI",
+      "summary": "Make a public-safety or cause message accurate, clear and actionable in 30–60 seconds: accuracy comes before emotion.",
+      "url": "https://tvcn.org/en/formats/public-service/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "public-service"
+      ],
+      "fmt": [
+        "public-service"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Long-video Recuts: format guide · watch, learn, make with AI",
+      "summary": "Recutting is not cutting random 30-second chunks by transcript. It picks moments that stand alone (an argument, conflict or step), keeps the premise a",
+      "url": "https://tvcn.org/en/formats/repurpose-clips/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "repurpose-clips"
+      ],
+      "fmt": [
+        "repurpose-clips"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Scenery & Atmosphere: format guide · watch, learn, make with AI",
+      "summary": "An atmospheric short built on landscape or city imagery, selling mood and rhythm rather than plot.",
+      "url": "https://tvcn.org/en/formats/scenery-atmosphere/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "scenery-atmosphere"
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Talking-Head UGC: format guide · watch, learn, make with AI",
+      "summary": "One person delivers a point, lesson or pitch to camera; the picture can be simple but the claim, proof and sound must hold.",
+      "url": "https://tvcn.org/en/formats/talking-head-ugc/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "talking-head-ugc"
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Vertical Drama: format guide · watch, learn, make with AI",
+      "summary": "High-density vertical episodes of 30–90 seconds: a hook up front, one reversal per episode and a reason to keep watching.",
+      "url": "https://tvcn.org/en/formats/vertical-drama/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "vertical-drama"
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "AI Video glossary",
@@ -223,7 +1497,10 @@
         "en",
         "glossary",
         "ai"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Animation glossary",
@@ -239,7 +1516,10 @@
         "en",
         "glossary",
         "animation"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "History & Literacy glossary",
@@ -255,7 +1535,10 @@
         "en",
         "glossary",
         "context"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Formats glossary",
@@ -271,7 +1554,10 @@
         "en",
         "glossary",
         "formats"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Video production glossary",
@@ -286,7 +1572,10 @@
         "main",
         "en",
         "glossary"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Main glossary",
@@ -301,7 +1590,10 @@
         "main",
         "en",
         "glossary"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Post glossary",
@@ -317,7 +1609,10 @@
         "en",
         "glossary",
         "post"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Shooting glossary",
@@ -333,7 +1628,10 @@
         "en",
         "glossary",
         "shoot"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Story & Screenwriting glossary",
@@ -349,7 +1647,10 @@
         "en",
         "glossary",
         "story"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Tools glossary",
@@ -365,7 +1666,10 @@
         "en",
         "glossary",
         "tools"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Image Credits & Licences (page 10 of 14)",
@@ -381,7 +1685,10 @@
         "en",
         "image-credits",
         "10"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Image Credits & Licences (page 11 of 14)",
@@ -397,7 +1704,10 @@
         "en",
         "image-credits",
         "11"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Image Credits & Licences (page 12 of 14)",
@@ -413,7 +1723,10 @@
         "en",
         "image-credits",
         "12"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Image Credits & Licences (page 13 of 14)",
@@ -429,7 +1742,10 @@
         "en",
         "image-credits",
         "13"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Image Credits & Licences (page 14 of 14)",
@@ -445,7 +1761,10 @@
         "en",
         "image-credits",
         "14"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Image Credits & Licences (page 2 of 14)",
@@ -461,7 +1780,10 @@
         "en",
         "image-credits",
         "2"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Image Credits & Licences (page 3 of 14)",
@@ -477,7 +1799,10 @@
         "en",
         "image-credits",
         "3"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Image Credits & Licences (page 4 of 14)",
@@ -493,7 +1818,10 @@
         "en",
         "image-credits",
         "4"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Image Credits & Licences (page 5 of 14)",
@@ -509,7 +1837,10 @@
         "en",
         "image-credits",
         "5"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Image Credits & Licences (page 6 of 14)",
@@ -525,7 +1856,10 @@
         "en",
         "image-credits",
         "6"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Image Credits & Licences (page 7 of 14)",
@@ -541,7 +1875,10 @@
         "en",
         "image-credits",
         "7"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Image Credits & Licences (page 8 of 14)",
@@ -557,7 +1894,10 @@
         "en",
         "image-credits",
         "8"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Image Credits & Licences (page 9 of 14)",
@@ -573,7 +1913,10 @@
         "en",
         "image-credits",
         "9"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Image Credits & Licences (page 1 of 14)",
@@ -588,11 +1931,14 @@
         "main",
         "en",
         "image-credits"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Video Knowledge Hub · English",
-      "summary": "TVCN English entry: independent English-edition Watch, 675 paired Learn Video topics, Studio V2 AI filmmaking around The Ferry Lamp, Image History and 141 free Resources.",
+      "summary": "TVCN English entry: independent English-edition Watch, 675 paired Learn Video topics, Studio V2 AI filmmaking around The Ferry Lamp, Image History and 141…",
       "url": "https://tvcn.org/en/",
       "site": "main",
       "siteName": "TVCN Main",
@@ -602,7 +1948,10 @@
       "tags": [
         "main",
         "en"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Learning Paths",
@@ -617,7 +1966,10 @@
         "main",
         "en",
         "paths"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Real Photo Library & Licence Ledger",
@@ -632,7 +1984,10 @@
         "main",
         "en",
         "photos"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Recently updated",
@@ -647,7 +2002,10 @@
         "main",
         "en",
         "recent"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Search all of TVCN",
@@ -662,7 +2020,238 @@
         "main",
         "en",
         "search"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Stage 10 · Delivery & Archive: goal, done criteria and lessons",
+      "summary": "Deliver the film, project files, licence log and archive pack as agreed, and get a receipt.",
+      "url": "https://tvcn.org/en/stages/delivery/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "stages",
+        "delivery"
+      ],
+      "fmt": [],
+      "stg": [
+        "delivery"
+      ],
+      "era": []
+    },
+    {
+      "title": "Stage 08 · Editing: goal, done criteria and lessons",
+      "summary": "Make the structure work first, then shape pacing, transitions, captions and on-screen polish.",
+      "url": "https://tvcn.org/en/stages/editing/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "stages",
+        "editing"
+      ],
+      "fmt": [],
+      "stg": [
+        "editing"
+      ],
+      "era": []
+    },
+    {
+      "title": "Stage 09 · Captions, Mix & Export: goal, done criteria and lessons",
+      "summary": "Get captions, mix, loudness, encoding and platform specs right in one pass.",
+      "url": "https://tvcn.org/en/stages/finish/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "stages",
+        "finish"
+      ],
+      "fmt": [],
+      "stg": [
+        "finish"
+      ],
+      "era": []
+    },
+    {
+      "title": "Stage 07 · Shot Generation: goal, done criteria and lessons",
+      "summary": "Pick models per shot, write prompts, log seeds, generate shot by shot and accept by checking frames.",
+      "url": "https://tvcn.org/en/stages/generation/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "stages",
+        "generation"
+      ],
+      "fmt": [],
+      "stg": [
+        "generation"
+      ],
+      "era": []
+    },
+    {
+      "title": "10 production stages: from brief to delivery",
+      "summary": "Ten video production stages explained: goal, done criteria, lessons, tools, common mistakes and a real run case.",
+      "url": "https://tvcn.org/en/stages/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "stages"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Stage 01 · Initiation: goal, done criteria and lessons",
+      "summary": "Write why the film exists, who it is for and what gets delivered on one page, locking scope first.",
+      "url": "https://tvcn.org/en/stages/initiation/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "stages",
+        "initiation"
+      ],
+      "fmt": [],
+      "stg": [
+        "initiation"
+      ],
+      "era": []
+    },
+    {
+      "title": "Stage 05 · Keyframes & Character Lock: goal, done criteria and lessons",
+      "summary": "Lock characters, locations, products and light direction with anchor images, then produce a first frame per shot.",
+      "url": "https://tvcn.org/en/stages/keyframes/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "stages",
+        "keyframes"
+      ],
+      "fmt": [],
+      "stg": [
+        "keyframes"
+      ],
+      "era": []
+    },
+    {
+      "title": "Stage 03 · Script: goal, done criteria and lessons",
+      "summary": "Turn beats into shootable scenes, dialogue, action and durations, and write the narration.",
+      "url": "https://tvcn.org/en/stages/script/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "stages",
+        "script"
+      ],
+      "fmt": [],
+      "stg": [
+        "script"
+      ],
+      "era": []
+    },
+    {
+      "title": "Stage 06 · Sound: goal, done criteria and lessons",
+      "summary": "Produce narration, dialogue, music, ambience and effects, and record the rights.",
+      "url": "https://tvcn.org/en/stages/sound/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "stages",
+        "sound"
+      ],
+      "fmt": [],
+      "stg": [
+        "sound"
+      ],
+      "era": []
+    },
+    {
+      "title": "Stage 02 · Story: goal, done criteria and lessons",
+      "summary": "Compress a vague idea into a one-line story with a character's want, obstacle and change.",
+      "url": "https://tvcn.org/en/stages/story/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "stages",
+        "story"
+      ],
+      "fmt": [],
+      "stg": [
+        "story"
+      ],
+      "era": []
+    },
+    {
+      "title": "Stage 04 · Storyboard: goal, done criteria and lessons",
+      "summary": "Break the script into shots with information tasks, each with duration, framing, movement and sound.",
+      "url": "https://tvcn.org/en/stages/storyboard/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "stages",
+        "storyboard"
+      ],
+      "fmt": [],
+      "stg": [
+        "storyboard"
+      ],
+      "era": []
     },
     {
       "title": "2D animation",
@@ -678,7 +2267,10 @@
         "en",
         "topics",
         "animation-2d"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "3D and pipeline",
@@ -694,7 +2286,10 @@
         "en",
         "topics",
         "animation-3d"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Motion and acting",
@@ -710,7 +2305,10 @@
         "en",
         "topics",
         "animation-motion"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Animation principles",
@@ -726,7 +2324,10 @@
         "en",
         "topics",
         "animation-principles"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "AI and disclosure",
@@ -742,7 +2343,10 @@
         "en",
         "topics",
         "context-ai"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Image history topic",
@@ -758,7 +2362,10 @@
         "en",
         "topics",
         "context-history"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Rights and compliance",
@@ -774,7 +2381,10 @@
         "en",
         "topics",
         "context-law"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Media and ethics",
@@ -790,7 +2400,10 @@
         "en",
         "topics",
         "context-literacy"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Ads and brands",
@@ -806,7 +2419,10 @@
         "en",
         "topics",
         "formats-brand"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Documentary and events",
@@ -822,7 +2438,10 @@
         "en",
         "topics",
         "formats-doc"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Product and commerce",
@@ -838,7 +2457,10 @@
         "en",
         "topics",
         "formats-product"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Short form and live",
@@ -854,7 +2476,10 @@
         "en",
         "topics",
         "formats-social"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Topic index",
@@ -869,7 +2494,10 @@
         "main",
         "en",
         "topics"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Business and delivery",
@@ -885,7 +2513,10 @@
         "en",
         "topics",
         "main-business"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Clients and project delivery",
@@ -901,7 +2532,10 @@
         "en",
         "topics",
         "main-client"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Craft and judgement",
@@ -917,7 +2551,10 @@
         "en",
         "topics",
         "main-craft"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "First film",
@@ -933,7 +2570,10 @@
         "en",
         "topics",
         "main-firstfilm"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Post audio and subtitles",
@@ -949,7 +2589,10 @@
         "en",
         "topics",
         "post-audio"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Color and compositing",
@@ -965,7 +2608,10 @@
         "en",
         "topics",
         "post-color"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Delivery and QC",
@@ -981,7 +2627,10 @@
         "en",
         "topics",
         "post-delivery"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Editing and pace",
@@ -997,7 +2646,10 @@
         "en",
         "topics",
         "post-edit"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Post workflow and archive",
@@ -1013,7 +2665,10 @@
         "en",
         "topics",
         "post-workflow"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Exposure and frame",
@@ -1029,7 +2684,10 @@
         "en",
         "topics",
         "shoot-exposure"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Field craft",
@@ -1045,7 +2703,10 @@
         "en",
         "topics",
         "shoot-field"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Interview shooting",
@@ -1061,7 +2722,10 @@
         "en",
         "topics",
         "shoot-interview"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Lighting",
@@ -1077,7 +2741,10 @@
         "en",
         "topics",
         "shoot-light"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Location sound",
@@ -1093,7 +2760,10 @@
         "en",
         "topics",
         "shoot-sound"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Dialogue and subtext",
@@ -1109,7 +2779,10 @@
         "en",
         "topics",
         "story-dialogue"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Structure and boards",
@@ -1125,7 +2798,10 @@
         "en",
         "topics",
         "story-structure"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Writing and character",
@@ -1141,7 +2817,10 @@
         "en",
         "topics",
         "story-writing"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Buying and budget",
@@ -1157,7 +2836,10 @@
         "en",
         "topics",
         "tools-buy"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Field calculators",
@@ -1173,7 +2855,10 @@
         "en",
         "topics",
         "tools-calc"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Bodies and lenses",
@@ -1189,7 +2874,10 @@
         "en",
         "topics",
         "tools-camera"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Light and sound gear",
@@ -1205,7 +2893,10 @@
         "en",
         "topics",
         "tools-light-audio"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Export and software",
@@ -1221,7 +2912,10 @@
         "en",
         "topics",
         "tools-post"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Storage and backup",
@@ -1237,7 +2931,10 @@
         "en",
         "topics",
         "tools-storage"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Support and stability",
@@ -1253,7 +2950,10 @@
         "en",
         "topics",
         "tools-support"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     }
   ]
 }

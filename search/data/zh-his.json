@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "lang": "zh",
   "site": "his",
-  "total": 143,
+  "total": 153,
   "items": [
     {
       "title": "从赛璐珞到数码上色：动画制作流程的 3 次迁移",
@@ -17,7 +17,15 @@
         "history-cel-to-digital",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "定格动画技术演进：从逐帧摆拍到数字合成",
@@ -32,7 +40,15 @@
         "history-stop-motion-evolution",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "AI 动画风格与授权边界：交付前要查的 3 层证据",
@@ -47,7 +63,11 @@
         "literacy-ai-animation-rights",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "动画演示里的夸大识别：3 个问题拆穿效果示意",
@@ -62,7 +82,11 @@
         "literacy-animation-claim",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "10 天档案纪录片学习路径",
@@ -77,7 +101,15 @@
         "path-archive-doc",
         "history",
         "入门友好"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "beginner"
     },
     {
       "title": "7 天校园媒体项目合规路径",
@@ -92,7 +124,11 @@
         "path-media-project",
         "literacy",
         "入门友好"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "beginner"
     },
     {
       "title": "AI 生成镜头进广告：3 道标识与授权核对怎么留痕",
@@ -107,7 +143,11 @@
         "context-ai-label-workflow",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "项目归档保留：原始素材、工程与成片各留多久怎么定",
@@ -122,7 +162,17 @@
         "context-archive-retention",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [
+        "delivery"
+      ],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "改片条款：合同里 2 轮修改怎么写清不扯皮",
@@ -137,7 +187,11 @@
         "context-contract-revisions",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "众筹短片回报与版权：支持者要成片还是署名怎么约定",
@@ -152,7 +206,11 @@
         "context-crowdfunding-rights",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "拍摄素材里的个人信息：车牌、门牌与屏幕怎么打码",
@@ -167,7 +225,11 @@
         "context-data-privacy-footage",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "新闻视频事实核对：发布前 4 个时间与来源锚点",
@@ -182,7 +244,11 @@
         "context-fact-check-video",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "字体商用授权：片头标题用错字体怎么赔",
@@ -197,7 +263,11 @@
         "context-font-license-video",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "品牌合作披露：短视频里 3 种广告标识怎么写",
@@ -212,7 +282,11 @@
         "context-influencer-disclosure",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "拍摄器材保险：3 类常见不赔情形怎么提前避开",
@@ -227,7 +301,11 @@
         "context-insurance-coverage",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "街拍与场地许可：3 种场地要哪一级书面同意",
@@ -242,7 +320,11 @@
         "context-location-permit-guerilla",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "未成年人出镜授权：监护人同意书要写清的 5 个字段",
@@ -257,7 +339,11 @@
         "context-model-release-minor",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "配乐买断与同步权：1 首曲子 3 种授权范围怎么区分",
@@ -272,7 +358,11 @@
         "context-music-sync-buyout",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "画面里的商标与品牌：3 种处理不侵权也不失真",
@@ -287,7 +377,11 @@
         "context-trademark-background",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "档案伦理：修复、删改与署名",
@@ -302,7 +396,19 @@
         "deep-archive-ethics",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "documentary-archive",
+        "photo-memoir",
+        "repurpose-clips"
+      ],
+      "stg": [
+        "delivery"
+      ],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "平台史：从频道到推荐流",
@@ -317,7 +423,15 @@
         "deep-platform-history",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "AI 合规：标识、深伪、数据",
@@ -332,7 +446,11 @@
         "deep-ai-regulation",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "版权链：版权、合同、音乐",
@@ -347,7 +465,17 @@
         "deep-copyright-chain",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [
+        "delivery"
+      ],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "影像史：1839、1895、摄影史",
@@ -362,7 +490,15 @@
         "deep-image-history",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir"
+      ],
+      "stg": [],
+      "era": [
+        "photography-moving-image"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "媒介素养：素养、来源、算法",
@@ -377,7 +513,11 @@
         "deep-media-literacy",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "动画史：从赛璐珞到 3D",
@@ -392,7 +532,15 @@
         "animation-history",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "1895：把电影史变成可执行的制作检查",
@@ -407,7 +555,15 @@
         "1895",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "从银版到手机：摄影的五次转身",
@@ -422,7 +578,16 @@
         "photo-history",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere",
+        "photo-memoir"
+      ],
+      "stg": [],
+      "era": [
+        "photography-moving-image"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "AI 内容标识：技术标识、平台披露与地区法律",
@@ -437,7 +602,11 @@
         "ai-label-law",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "合同范围：把“再改一版”写进价格之前",
@@ -452,7 +621,11 @@
         "contract-scope",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "器材与制作保险：按保单核对，不猜赔付",
@@ -467,7 +640,11 @@
         "insurance-equipment",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "跨境制作发票与税务：合同、发票、代扣代缴",
@@ -482,7 +659,11 @@
         "invoice-tax-cross-border",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "音乐授权：同步权、表演权与平台曲库",
@@ -497,7 +678,11 @@
         "music-license",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "肖像、场地与未成年人授权：一张 Release 要写什么",
@@ -512,7 +697,11 @@
         "portrait-rights",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "媒介素养：一条视频的五个问题",
@@ -527,7 +716,11 @@
         "media-literacy",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "版权核查：把地区、期限和证据写进发布决定",
@@ -542,7 +735,11 @@
         "copyright",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "屏幕尺寸与观看距离：先算，再定景别",
@@ -557,7 +754,11 @@
         "screen-size",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "发布前版权与授权自检表：12 项逐条过",
@@ -572,7 +773,11 @@
         "tool-release-check",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "案例拆解：社区口述史短片的 4 份授权与档案交接",
@@ -587,7 +792,11 @@
         "case-community-oral-history",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "案例拆解：众筹纪录短片的预算与授权账",
@@ -602,7 +811,11 @@
         "case-crowdfunded-doc",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "案例拆解：60 秒新闻短片的 3 信源核实流程",
@@ -617,7 +830,11 @@
         "case-news-verify-video",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "社区口述史采集与归档复盘",
@@ -632,7 +849,15 @@
         "case-oral-history-archive",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "16mm：电影从影院走到教室",
@@ -647,7 +872,15 @@
         "16mm",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "AI 影像前史：从自动处理走到可追溯生成",
@@ -662,7 +895,15 @@
         "ai-video-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [
+        "generation"
+      ],
+      "era": [
+        "ai-generated-image"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "暗箱：图像先学会倒过来",
@@ -677,7 +918,13 @@
         "camera-obscura",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "prehistory-camera-obscura"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "数字影院：胶片退场",
@@ -692,7 +939,15 @@
         "digital-cinema",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "单反拍视频：电影感下沉",
@@ -707,7 +962,15 @@
         "dslr-video",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "爱迪生 Kinetoscope：一个人看的电影",
@@ -722,7 +985,15 @@
         "edison-kinetoscope",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir"
+      ],
+      "stg": [],
+      "era": [
+        "photography-moving-image"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "新闻短片形态演变：从影院新闻片到竖屏快讯",
@@ -737,7 +1008,15 @@
         "history-newsreel",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "字幕技术演变：从影院字幕到自动字幕的 3 个阶段",
@@ -752,7 +1031,23 @@
         "history-subtitle-culture",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "public-service",
+        "podcast-interview",
+        "localization-dubbing",
+        "local-life-food",
+        "property-interior",
+        "audiobook-audio-drama"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "卢米埃尔：火车进站吓到观众",
@@ -767,7 +1062,17 @@
         "lumiere",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "scenery-atmosphere",
+        "property-interior"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "蒙太奇：镜头开始有因果",
@@ -782,7 +1087,18 @@
         "montage",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "storyboard",
+        "editing"
+      ],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "迈布里奇：马跑起来的那一秒",
@@ -797,7 +1113,15 @@
         "muybridge",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir"
+      ],
+      "stg": [],
+      "era": [
+        "photography-moving-image"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "1839：摄影第一次变成可复制的图像",
@@ -812,7 +1136,15 @@
         "1839",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir"
+      ],
+      "stg": [],
+      "era": [
+        "photography-moving-image"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "手机影像：人人都有摄影机",
@@ -827,7 +1159,15 @@
         "smartphone-video",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "有声片：观众第一次听见对白",
@@ -842,7 +1182,17 @@
         "sound-era",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "流媒体：观看从频道变成列表",
@@ -857,7 +1207,15 @@
         "streaming",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "localization-dubbing"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "特艺彩色：颜色变成卖点",
@@ -872,7 +1230,17 @@
         "technicolor",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "product-ecommerce"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "特效史：从玻璃绘景到 CG",
@@ -887,7 +1255,15 @@
         "vfx-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "录像带：电视可以重播",
@@ -902,7 +1278,15 @@
         "video-tape",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "music-video"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "无障碍字幕：让听不见的人也跟上",
@@ -917,7 +1301,11 @@
         "accessibility-caption",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "素材安全：客户隐私与泄露",
@@ -932,7 +1320,11 @@
         "data-security",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "纪录片伦理：拍脆弱的人",
@@ -947,7 +1339,11 @@
         "documentary-ethics",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "场地许可：纸要写什么",
@@ -962,7 +1358,11 @@
         "location-release",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "隐私与打码：什么时候必须处理",
@@ -977,7 +1377,11 @@
         "privacy-blur",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "算法推荐：为什么你总看到同一种",
@@ -992,7 +1396,11 @@
         "algorithm-feed",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "标题党：标题承诺了什么，正文给了什么",
@@ -1007,7 +1415,11 @@
         "clickbait",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "深伪识别：看脸之外看什么",
@@ -1022,7 +1434,11 @@
         "deepfake",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "剪辑操控：删掉哪一句改变了意思",
@@ -1037,7 +1453,11 @@
         "edit-manipulation",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "标题与缩略图证据核查：3 步判断有没有夸大",
@@ -1052,7 +1472,11 @@
         "literacy-headline-test",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "合成声音识别：3 个线索与 1 次求证",
@@ -1067,7 +1491,11 @@
         "literacy-synthetic-voice",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "新闻视频：现场、二手信源与核实",
@@ -1082,7 +1510,11 @@
         "news-video",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "平台规则：什么会被限流",
@@ -1097,7 +1529,11 @@
         "platform-rules",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "来源核查：这条视频最初是谁发的",
@@ -1112,7 +1548,11 @@
         "source-check",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "赞助披露：广告要让人看见",
@@ -1127,7 +1567,11 @@
         "sponsorship-disclosure",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "数据视频：图表有没有骗人",
@@ -1142,7 +1586,11 @@
         "statistics-video",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "1905 年《定军山》：中国电影从哪里开始",
@@ -1157,7 +1605,15 @@
         "china-cinema-1905",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "上海无声片时代：明星、联华与城市观众",
@@ -1172,7 +1628,15 @@
         "china-cinema-shanghai-silent",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "1930 年代左翼电影与抗战影像：把现实拍进类型片",
@@ -1187,7 +1651,17 @@
         "china-left-wing-cinema",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "script"
+      ],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "新中国电影与国营制片体系（1949–1966）",
@@ -1202,7 +1676,15 @@
         "china-cinema-new-era-1949",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "1958 年中国电视开播：从简陋演播室到家庭屏幕",
@@ -1217,7 +1699,18 @@
         "china-tv-1958",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc",
+        "explainer-tutorial",
+        "podcast-interview",
+        "audiobook-audio-drama"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "1983 年首届春晚：直播晚会如何成为家庭仪式",
@@ -1232,7 +1725,15 @@
         "china-spring-festival-gala",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "第五代导演与 1980 年代电影语言革新",
@@ -1247,7 +1748,15 @@
         "china-fifth-generation",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "中国纪录片：从新闻纪录到纪实表达",
@@ -1262,7 +1771,15 @@
         "china-documentary",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "上海美术电影制片厂与“中国动画学派”",
@@ -1277,7 +1794,15 @@
         "animation-china-sfm",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "水墨动画：从《小蝌蚪找妈妈》到《山水情》",
@@ -1292,7 +1817,15 @@
         "animation-china-ink",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "kids-storybook"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "《大闹天宫》与《哪吒闹海》：手绘长片的两座高峰",
@@ -1307,7 +1840,15 @@
         "animation-china-havoc-nezha",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "剪纸片与木偶片：平面关节和实体重量",
@@ -1322,7 +1863,15 @@
         "animation-china-paper-puppet",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "kids-storybook"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "1980 年代动画多元风格：《九色鹿》《三个和尚》《天书奇谭》",
@@ -1337,7 +1886,15 @@
         "animation-china-1980s",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "《葫芦兄弟》与电视动画：系列化、市场化与代工时代",
@@ -1352,7 +1909,15 @@
         "animation-china-tv-series",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "动画十二法则与时间节奏：从迪士尼到数字动画",
@@ -1367,7 +1932,15 @@
         "animation-principles",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop"
+      ],
+      "stg": [],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "3D 动画管线：从《玩具总动员》到实时渲染",
@@ -1382,7 +1955,15 @@
         "animation-3d-pipeline",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "1937–1945 抗战时期的中国电影：迁徙、纪录与多中心",
@@ -1397,7 +1978,15 @@
         "china-wartime-cinema",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "1945–1949：战后中国电影的经典年代",
@@ -1412,7 +2001,17 @@
         "china-postwar-classics",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "story"
+      ],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "少数民族题材与地域电影：从 1950 年代到新世纪的银幕视角",
@@ -1427,7 +2026,15 @@
         "china-ethnic-cinema",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "1980–1999：国产电视剧如何成为全民叙事",
@@ -1442,7 +2049,15 @@
         "china-tv-series-reform",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "1990 年代以来：中国新纪录片运动的现场与方法",
@@ -1457,7 +2072,15 @@
         "china-new-documentary",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "中国动画学派：1957–1979 的三次制作机制跃迁",
@@ -1472,7 +2095,15 @@
         "china-animation-school",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "1990 年代中国纪录片：同期声、普通人与栏目化",
@@ -1487,7 +2118,15 @@
         "china-documentary-1990s",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "中国电影市场化改革：1993–2002 的四次制度拆墙",
@@ -1502,7 +2141,17 @@
         "china-cinema-market-reform",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [
+        "initiation"
+      ],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "开源视频生成模型简史：从研究演示到本地可跑",
@@ -1517,7 +2166,17 @@
         "open-video-model-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": [
+        "ai-generated-image"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "生成式后期：AI 进入修复、合成与重制的边界",
@@ -1532,7 +2191,13 @@
         "generative-vfx",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "ai-generated-image"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "中国短片简史：从学院作业到影展与网络爆款",
@@ -1547,7 +2212,15 @@
         "china-short-film",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "中国微短剧简史：从投流生意到千亿市场与分类监管",
@@ -1562,7 +2235,15 @@
         "china-microdrama",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "中国译制片与配音简史：从翻译片组到 AI 声音",
@@ -1577,7 +2258,16 @@
         "china-dubbing",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "localization-dubbing",
+        "audiobook-audio-drama"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "影院多声道与沉浸声简史：从 Dolby Stereo 到 Atmos 与 ITU 标准",
@@ -1592,7 +2282,17 @@
         "surround-sound-tech",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "法国新浪潮：从影评人到外景地",
@@ -1607,7 +2307,15 @@
         "french-new-wave",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "意大利新现实主义：在废墟里拍普通人的事",
@@ -1622,7 +2330,15 @@
         "italian-neorealism",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "德国表现主义电影：把心理画在布景上",
@@ -1637,7 +2353,15 @@
         "german-expressionism",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "日本电影黄金时代：三种导演方法并存",
@@ -1652,7 +2376,15 @@
         "japanese-cinema-golden-age",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "好莱坞制片厂体系：不是导演一个人的电影",
@@ -1667,7 +2399,16 @@
         "hollywood-studio-system",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "新好莱坞：当旧片厂遇到青年观众",
@@ -1682,7 +2423,15 @@
         "new-hollywood",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "印度电影史：不是一个宝莱坞",
@@ -1697,7 +2446,15 @@
         "indian-cinema-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "纪录片史：真实不是一种拍法",
@@ -1712,7 +2469,16 @@
         "documentary-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "documentary-archive",
+        "event-highlight"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "香港电影：片厂、类型与城市身份",
@@ -1727,7 +2493,15 @@
         "hong-kong-cinema",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "台湾新电影：把日常时间放回银幕",
@@ -1742,7 +2516,15 @@
         "taiwan-new-cinema",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "第六代导演：独立制作与城市边缘",
@@ -1757,7 +2539,15 @@
         "china-sixth-generation",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "中国大片时代：票房、档期与电影工业",
@@ -1772,7 +2562,15 @@
         "china-blockbuster-era",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "国产电视剧类型变迁：四十年四个阶段",
@@ -1787,7 +2585,15 @@
         "china-tv-drama-genres",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "中国广告与 MV：从电视广告歌到品牌微电影",
@@ -1802,7 +2608,19 @@
         "china-advertising-mv-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate",
+        "product-ecommerce",
+        "music-video",
+        "public-service",
+        "local-life-food"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "中国电影节展：从上海到平遥",
@@ -1817,7 +2635,15 @@
         "china-film-festivals",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "迪士尼动画史：从短片到长片，再到 3D 转型",
@@ -1832,7 +2658,15 @@
         "disney-animation-history",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "kids-storybook"
+      ],
+      "stg": [],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "日本动画史：有限动画、作者工作室与制作委员会",
@@ -1847,7 +2681,15 @@
         "japan-anime-history",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "CGI 动画技术史：从像素实验到 3D 长片",
@@ -1862,7 +2704,15 @@
         "cgi-animation-history",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "实验动画史：当动画不只用来讲故事",
@@ -1877,7 +2727,16 @@
         "experimental-animation-history",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "VR 与沉浸式影像史：为什么它反复回来又反复受限",
@@ -1892,7 +2751,15 @@
         "vr-immersive-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "游戏引擎与虚拟制作：实时渲染如何进入片场",
@@ -1907,7 +2774,16 @@
         "game-engine-cinema",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "短视频平台史：竖屏如何成为主流媒介",
@@ -1922,7 +2798,22 @@
         "short-video-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "product-ecommerce",
+        "talking-head-ugc",
+        "vertical-drama",
+        "repurpose-clips",
+        "event-highlight",
+        "local-life-food",
+        "property-interior",
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "直播史：从秀场打赏到游戏、赛事与电商",
@@ -1937,7 +2828,19 @@
         "live-streaming-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc",
+        "podcast-interview",
+        "repurpose-clips",
+        "event-highlight",
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "动作捕捉与数字演员：技术如何变成表演方法",
@@ -1952,7 +2855,15 @@
         "motion-capture-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "电影放映与影院体验史：观众为什么还去电影院",
@@ -1967,7 +2878,15 @@
         "cinema-exhibition-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "合理使用、二创与影视解说边界：先判断，再发布",
@@ -1982,7 +2901,11 @@
         "fair-use-remix",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "视频论文与混剪素材清单：哪些能用、怎么留证",
@@ -1997,7 +2920,11 @@
         "video-essay-copyright",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "广告法极限词与特殊行业广告：文案替代表",
@@ -2012,7 +2939,11 @@
         "ad-law-extremes",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "无人机空域与航拍合规：起飞前的四类检查",
@@ -2027,7 +2958,11 @@
         "drone-airspace",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "开源模型、权重与数据许可：别把“开源”当“随便商用”",
@@ -2042,7 +2977,11 @@
         "open-model-license",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "未成年人出镜与校园拍摄：同意书不是万能免责",
@@ -2057,7 +2996,11 @@
         "minor-filming",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "全部文章索引",
@@ -2072,7 +3015,10 @@
         "his",
         "zh",
         "articles"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "中国影像史专题 · 从定军山到 AI 影像",
@@ -2087,6 +3033,198 @@
         "his",
         "zh",
         "china"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "AI 影像与生成时代（2020 年代—）：影像史第 9 章",
+      "summary": "从 GAN、扩散模型到开源视频模型，生成与后期修复的边界被重写；留证、披露和许可成为新工序。",
+      "url": "https://his.tvcn.org/era/ai-generated-image/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh",
+        "era",
+        "ai-generated-image"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "ai-generated-image"
+      ]
+    },
+    {
+      "title": "互联网、流媒体与短剧（2000 年代—2020 年代）：影像史第 8 章",
+      "summary": "流媒体、手机拍摄、短视频与微短剧把“观看”变成列表和推荐流，影像生产的门槛降到人人可拍。",
+      "url": "https://his.tvcn.org/era/internet-streaming-microdrama/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh",
+        "era",
+        "internet-streaming-microdrama"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ]
+    },
+    {
+      "title": "新浪潮、大片与全球市场（1960 年代—1980 年代）：影像史第 6 章",
+      "summary": "法国新浪潮与好莱坞新电影更新了电影语言；港台新电影、中国第五代与电视剧、春晚共同扩大观众面。",
+      "url": "https://his.tvcn.org/era/new-waves-blockbusters/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh",
+        "era",
+        "new-waves-blockbusters"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ]
+    },
+    {
+      "title": "摄影与活动影像（1839—1894）：影像史第 2 章",
+      "summary": "1839 年摄影让图像第一次可以稳定复制；随后迈布里奇与爱迪生把一连串瞬间变成可播放的“活动影像”。",
+      "url": "https://his.tvcn.org/era/photography-moving-image/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh",
+        "era",
+        "photography-moving-image"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "photography-moving-image"
+      ]
+    },
+    {
+      "title": "前史与暗箱（古代—1838）：影像史第 1 章",
+      "summary": "在摄影术之前，人们已经用暗箱和小孔成像观察光、描摹世界：影像第一次变得可以追踪，但还不能被固定下来。",
+      "url": "https://his.tvcn.org/era/prehistory-camera-obscura/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh",
+        "era",
+        "prehistory-camera-obscura"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "prehistory-camera-obscura"
+      ]
+    },
+    {
+      "title": "无声电影与蒙太奇（1895—1927）：影像史第 3 章",
+      "summary": "从卢米埃尔的第一场公开放映到蒙太奇与德国表现主义，电影在无声中学会了叙事、剪辑和画框美学；中国电影从 1905 年《定军山》起步。",
+      "url": "https://his.tvcn.org/era/silent-cinema/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh",
+        "era",
+        "silent-cinema"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ]
+    },
+    {
+      "title": "有声、彩色与制片厂时代（1927—1945）：影像史第 4 章",
+      "summary": "同步声音与彩色先后成为卖点，好莱坞制片厂把电影变成流水线工业；中国左翼电影与抗战影像把现实拍进类型片。",
+      "url": "https://his.tvcn.org/era/sound-color-studio/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh",
+        "era",
+        "sound-color-studio"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "sound-color-studio"
+      ]
+    },
+    {
+      "title": "战后、电视与作者电影（1945—1960 年代）：影像史第 5 章",
+      "summary": "战后意大利新现实主义与日本黄金时代把摄影机带上街头与家庭；电视、录像带和中国国营制片体系、上海美影厂同时成形。",
+      "url": "https://his.tvcn.org/era/television-auteur/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh",
+        "era",
+        "television-auteur"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ]
+    },
+    {
+      "title": "录像、MV 与数字转型（1980 年代—1990 年代）：影像史第 7 章",
+      "summary": "录像带、纪录片新浪潮、市场改革与 CGI 一起把影像从胶片和国营体系推向数字化与市场化。",
+      "url": "https://his.tvcn.org/era/video-digital/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh",
+        "era",
+        "video-digital"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "video-digital"
       ]
     },
     {
@@ -2101,7 +3239,10 @@
       "tags": [
         "his",
         "zh"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "动画史话 · 影像史",
@@ -2117,7 +3258,10 @@
         "zh",
         "section",
         "animation"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "影像史长廊 · 影像史",
@@ -2133,7 +3277,10 @@
         "zh",
         "section",
         "history"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "素养与合规 · 影像史",
@@ -2149,7 +3296,28 @@
         "zh",
         "section",
         "literacy"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "影像史长卷：从暗箱到 AI 影像（编年时间轴）",
+      "summary": "按时间看技术、电影、中国影像、动画和观看方式如何互相推动：9 个时代、54 个时间节点。",
+      "url": "https://his.tvcn.org/timeline/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "page",
+      "typeName": "影像史",
+      "lang": "zh",
+      "tags": [
+        "his",
+        "zh",
+        "timeline"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     }
   ]
 }

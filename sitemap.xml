@@ -8,6 +8,30 @@
   <url><loc>https://tvcn.org/en/about/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/en/app/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/en/articles/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/animation-comic/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/audiobook-audio-drama/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/brand-corporate/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/documentary-archive/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/event-highlight/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/explainer-tutorial/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/game-stream-vtuber/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/game-tech-trailer/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/kids-storybook/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/local-life-food/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/localization-dubbing/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/motion-graphics-loop/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/music-video/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/narrative-short/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/photo-memoir/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/podcast-interview/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/product-ecommerce/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/property-interior/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/public-service/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/repurpose-clips/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/scenery-atmosphere/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/talking-head-ugc/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/formats/vertical-drama/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/en/glossary/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/en/glossary/ai/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/en/glossary/animation/</loc><lastmod>2026-12-17</lastmod></url>
@@ -35,6 +59,17 @@
   <url><loc>https://tvcn.org/en/paths/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/en/recent/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/en/search/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/stages/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/stages/delivery/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/stages/editing/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/stages/finish/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/stages/generation/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/stages/initiation/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/stages/keyframes/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/stages/script/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/stages/sound/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/stages/story/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/stages/storyboard/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/en/topic/brand-advertising/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/en/topic/course-video/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/en/topic/documentary/</loc><lastmod>2026-12-17</lastmod></url>
@@ -80,6 +115,30 @@
   <url><loc>https://tvcn.org/en/topics/tools-post/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/en/topics/tools-storage/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/en/topics/tools-support/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/animation-comic/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/audiobook-audio-drama/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/brand-corporate/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/documentary-archive/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/event-highlight/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/explainer-tutorial/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/game-stream-vtuber/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/game-tech-trailer/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/kids-storybook/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/local-life-food/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/localization-dubbing/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/motion-graphics-loop/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/music-video/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/narrative-short/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/photo-memoir/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/podcast-interview/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/product-ecommerce/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/property-interior/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/public-service/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/repurpose-clips/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/scenery-atmosphere/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/talking-head-ugc/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/formats/vertical-drama/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/glossary/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/glossary/ai/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/glossary/animation/</loc><lastmod>2026-12-17</lastmod></url>
@@ -107,6 +166,17 @@
   <url><loc>https://tvcn.org/paths/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/recent/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/search/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/stages/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/stages/delivery/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/stages/editing/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/stages/finish/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/stages/generation/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/stages/initiation/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/stages/keyframes/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/stages/script/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/stages/sound/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/stages/story/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/stages/storyboard/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/topic/brand-advertising/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/topic/course-video/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/topic/documentary/</loc><lastmod>2026-12-17</lastmod></url>
@@ -152,4 +222,84 @@
   <url><loc>https://tvcn.org/topics/tools-post/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/topics/tools-storage/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://tvcn.org/topics/tools-support/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s01/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s02/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s03/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s04/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s05/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s06/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s07/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s08/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s09/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s10/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s11/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s12/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s13/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s14/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s15/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s16/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s17/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s18/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s19/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s20/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s21/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s22/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s23/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s24/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s25/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s26/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s27/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s28/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s29/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s30/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s31/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s32/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s33/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s34/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s35/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s36/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s37/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/finder/s38/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/en/photos/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s01/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s02/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s03/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s04/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s05/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s06/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s07/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s08/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s09/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s10/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s11/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s12/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s13/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s14/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s15/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s16/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s17/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s18/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s19/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s20/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s21/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s22/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s23/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s24/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s25/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s26/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s27/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s28/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s29/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s30/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s31/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s32/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s33/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s34/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s35/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s36/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s37/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/finder/s38/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://tvcn.org/photos/</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>

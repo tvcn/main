@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "lang": "en",
   "site": "his",
-  "total": 143,
+  "total": 153,
   "items": [
     {
       "title": "From cel to digital paint: 3 shifts in animation production",
@@ -17,7 +17,15 @@
         "history-cel-to-digital",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Stop-motion evolution: from frame-by-frame posing to digital compositing",
@@ -32,7 +40,15 @@
         "history-stop-motion-evolution",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "AI animation style and rights boundaries: 3 evidence layers before delivery",
@@ -47,7 +63,11 @@
         "literacy-ai-animation-rights",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Spotting exaggeration in animation demos: 3 questions for visual claims",
@@ -62,7 +82,11 @@
         "literacy-animation-claim",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "10-day archive documentary learning path",
@@ -77,7 +101,15 @@
         "path-archive-doc",
         "history",
         "入门友好"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "beginner"
     },
     {
       "title": "7-day compliance path for a campus media project",
@@ -92,7 +124,11 @@
         "path-media-project",
         "literacy",
         "入门友好"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "beginner"
     },
     {
       "title": "AI-generated shots in ads: a three-check label and rights trail",
@@ -107,7 +143,11 @@
         "context-ai-label-workflow",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Project archive retention: how long to keep originals, projects and masters",
@@ -122,7 +162,17 @@
         "context-archive-retention",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [
+        "delivery"
+      ],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "Revision clauses: writing two rounds of edits so scope stays clear",
@@ -137,7 +187,11 @@
         "context-contract-revisions",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Crowdfunding film rewards and rights: whether backers get a copy or a credit",
@@ -152,7 +206,11 @@
         "context-crowdfunding-rights",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Personal data in footage: masking plates, door numbers and screens",
@@ -167,7 +225,11 @@
         "context-data-privacy-footage",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Fact-checking news video: four time and source anchors before publishing",
@@ -182,7 +244,11 @@
         "context-fact-check-video",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Commercial font licensing: the cost of the wrong title font",
@@ -197,7 +263,11 @@
         "context-font-license-video",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Influencer disclosure: three ad labels for short video",
@@ -212,7 +282,11 @@
         "context-influencer-disclosure",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Production gear insurance: three common exclusions and how to avoid them",
@@ -227,7 +301,11 @@
         "context-insurance-coverage",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Street shooting and location permits: three site types and their written consent level",
@@ -242,7 +320,11 @@
         "context-location-permit-guerilla",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Minors on camera: five fields every guardian consent needs",
@@ -257,7 +339,11 @@
         "context-model-release-minor",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Music buyouts and sync rights: telling three licence scopes apart",
@@ -272,7 +358,11 @@
         "context-music-sync-buyout",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Trademarks in frame: three treatments that stay lawful and honest",
@@ -287,7 +377,11 @@
         "context-trademark-background",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Archive Ethics: Restoration, Alteration, Credit",
@@ -302,7 +396,19 @@
         "deep-archive-ethics",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "documentary-archive",
+        "photo-memoir",
+        "repurpose-clips"
+      ],
+      "stg": [
+        "delivery"
+      ],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "Platform History: From Channels to Feeds",
@@ -317,7 +423,15 @@
         "deep-platform-history",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "AI compliance: labelling, deepfakes, data",
@@ -332,7 +446,11 @@
         "deep-ai-regulation",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Copyright chain: copyright, contract, music",
@@ -347,7 +465,17 @@
         "deep-copyright-chain",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [
+        "delivery"
+      ],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "Image history: 1839, 1895, photography",
@@ -362,7 +490,15 @@
         "deep-image-history",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir"
+      ],
+      "stg": [],
+      "era": [
+        "photography-moving-image"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "Media literacy: literacy, sources, algorithms",
@@ -377,7 +513,11 @@
         "deep-media-literacy",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Animation History: From Cels to 3D",
@@ -392,7 +532,15 @@
         "animation-history",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "1895: Turn Film History into a Production Check",
@@ -407,7 +555,15 @@
         "1895",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "From Daguerreotype to Phone: Five Turns in Photography",
@@ -422,7 +578,16 @@
         "photo-history",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere",
+        "photo-memoir"
+      ],
+      "stg": [],
+      "era": [
+        "photography-moving-image"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "AI Content Labels: Technical Marks, Platform Disclosure and Regional Law",
@@ -437,7 +602,11 @@
         "ai-label-law",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Contract Scope: Price the \"One More Revision\" Before It Happens",
@@ -452,7 +621,11 @@
         "contract-scope",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Equipment and Production Insurance: Check the Policy, Do Not Guess Payout",
@@ -467,7 +640,11 @@
         "insurance-equipment",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Cross-border Production Invoices and Tax: Contract, Invoice, Withholding",
@@ -482,7 +659,11 @@
         "invoice-tax-cross-border",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Music Licensing: Sync, Performance, and Platform Libraries",
@@ -497,7 +678,11 @@
         "music-license",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Likeness, Location, and Minors: What a Release Must Say",
@@ -512,7 +697,11 @@
         "portrait-rights",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Media Literacy: Five Questions for Any Video",
@@ -527,7 +716,11 @@
         "media-literacy",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Rights Check: Put Territory, Dates and Evidence into the Release Decision",
@@ -542,7 +735,11 @@
         "copyright",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Screen Size and Viewing Distance: Calculate Before Framing",
@@ -557,7 +754,11 @@
         "screen-size",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Pre-release copyright and rights self-check: 12 items to clear",
@@ -572,7 +773,11 @@
         "tool-release-check",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Case breakdown: 4 releases and archive handoff for a community oral-history short",
@@ -587,7 +792,11 @@
         "case-community-oral-history",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Case breakdown: budget and rights ledger for a crowdfunded documentary short",
@@ -602,7 +811,11 @@
         "case-crowdfunded-doc",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Case breakdown: a 3-source verification flow for a 60-second news short",
@@ -617,7 +830,11 @@
         "case-news-verify-video",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Community Oral History Capture and Archiving Review",
@@ -632,7 +849,15 @@
         "case-oral-history-archive",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "16mm: Cinema Left the Theater",
@@ -647,7 +872,15 @@
         "16mm",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "AI Video Prehistory: From Automatic Processing to Traceable Generation",
@@ -662,7 +895,15 @@
         "ai-video-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [
+        "generation"
+      ],
+      "era": [
+        "ai-generated-image"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Camera Obscura: The Image Learned to Stand Upside Down",
@@ -677,7 +918,13 @@
         "camera-obscura",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "prehistory-camera-obscura"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Digital Cinema: Film Left the Projector",
@@ -692,7 +939,15 @@
         "digital-cinema",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "DSLR Video: The Cinematic Look Went Downmarket",
@@ -707,7 +962,15 @@
         "dslr-video",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Edison''s Kinetoscope: Cinema for One",
@@ -722,7 +985,15 @@
         "edison-kinetoscope",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir"
+      ],
+      "stg": [],
+      "era": [
+        "photography-moving-image"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "News short-form evolution: from cinema newsreels to vertical briefs",
@@ -737,7 +1008,15 @@
         "history-newsreel",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Subtitle technology evolution: from cinema titles to automatic captions",
@@ -752,7 +1031,23 @@
         "history-subtitle-culture",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "explainer-tutorial",
+        "public-service",
+        "podcast-interview",
+        "localization-dubbing",
+        "local-life-food",
+        "property-interior",
+        "audiobook-audio-drama"
+      ],
+      "stg": [
+        "finish"
+      ],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Lumière: The Train That Made People Flinch",
@@ -767,7 +1062,17 @@
         "lumiere",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "scenery-atmosphere",
+        "property-interior"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Montage: Shots Learned to Mean",
@@ -782,7 +1087,18 @@
         "montage",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "storyboard",
+        "editing"
+      ],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Muybridge: The Second a Horse Ran",
@@ -797,7 +1113,15 @@
         "muybridge",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir"
+      ],
+      "stg": [],
+      "era": [
+        "photography-moving-image"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "1839: Photography Becomes a Reproducible Image",
@@ -812,7 +1136,15 @@
         "1839",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "photo-memoir"
+      ],
+      "stg": [],
+      "era": [
+        "photography-moving-image"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Smartphone Video: Everyone Has a Camera",
@@ -827,7 +1159,15 @@
         "smartphone-video",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Sound Era: The Voice Arrived",
@@ -842,7 +1182,17 @@
         "sound-era",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Streaming: Watching Became a List",
@@ -857,7 +1207,15 @@
         "streaming",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "localization-dubbing"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Technicolor: Color Became a Selling Point",
@@ -872,7 +1230,17 @@
         "technicolor",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "product-ecommerce"
+      ],
+      "stg": [
+        "keyframes"
+      ],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "VFX History: From Glass Paintings to CG",
@@ -887,7 +1255,15 @@
         "vfx-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Video Tape: Television Could Replay",
@@ -902,7 +1278,15 @@
         "video-tape",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "music-video"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Accessible Captions: Let People Who Cannot Hear Follow",
@@ -917,7 +1301,11 @@
         "accessibility-caption",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Data Security: Client Privacy and Leaks",
@@ -932,7 +1320,11 @@
         "data-security",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Documentary Ethics: Filming Vulnerable People",
@@ -947,7 +1339,11 @@
         "documentary-ethics",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Location Release: What the Paper Says",
@@ -962,7 +1358,11 @@
         "location-release",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Privacy and Blurring: When It Is Required",
@@ -977,7 +1377,11 @@
         "privacy-blur",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Algorithm Feed: Why the Same Thing Again?",
@@ -992,7 +1396,11 @@
         "algorithm-feed",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Clickbait: What the Title Promises, What the Body Gives",
@@ -1007,7 +1415,11 @@
         "clickbait",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Deepfake Detection: Look Beyond the Face",
@@ -1022,7 +1434,11 @@
         "deepfake",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Edit Manipulation: Which Sentence Was Cut?",
@@ -1037,7 +1453,11 @@
         "edit-manipulation",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Headline and thumbnail evidence check: 3 steps to spot exaggeration",
@@ -1052,7 +1472,11 @@
         "literacy-headline-test",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Recognizing synthetic voice: 3 clues and 1 verification step",
@@ -1067,7 +1491,11 @@
         "literacy-synthetic-voice",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "News Video: Scene, Secondhand Source, Verification",
@@ -1082,7 +1510,11 @@
         "news-video",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Platform Rules: What Gets Throttled",
@@ -1097,7 +1529,11 @@
         "platform-rules",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Source Check: Who Posted It First?",
@@ -1112,7 +1548,11 @@
         "source-check",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Sponsorship Disclosure: Make the Ad Visible",
@@ -1127,7 +1567,11 @@
         "sponsorship-disclosure",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "Statistics Video: Did the Chart Lie?",
@@ -1142,7 +1586,11 @@
         "statistics-video",
         "literacy",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "advanced"
     },
     {
       "title": "1905 Dingjunshan: where Chinese cinema began",
@@ -1157,7 +1605,15 @@
         "china-cinema-1905",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "Shanghai’s silent era: studios, stars and urban audiences",
@@ -1172,7 +1628,15 @@
         "china-cinema-shanghai-silent",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "Left-wing and wartime cinema in 1930s China: reality inside genre",
@@ -1187,7 +1651,17 @@
         "china-left-wing-cinema",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "script"
+      ],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "New China’s studio system, 1949–1966",
@@ -1202,7 +1676,15 @@
         "china-cinema-new-era-1949",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "China’s TV launch in 1958: from a makeshift studio to the family screen",
@@ -1217,7 +1699,18 @@
         "china-tv-1958",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc",
+        "explainer-tutorial",
+        "podcast-interview",
+        "audiobook-audio-drama"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "The 1983 Spring Festival Gala: how a live show became a family ritual",
@@ -1232,7 +1725,15 @@
         "china-spring-festival-gala",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "China’s Fifth Generation and the 1980s reinvention of film language",
@@ -1247,7 +1748,15 @@
         "china-fifth-generation",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "Chinese documentary: from newsreel to independent observation",
@@ -1262,7 +1771,15 @@
         "china-documentary",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "Shanghai Animation Film Studio and the “Chinese animation school”",
@@ -1277,7 +1794,15 @@
         "animation-china-sfm",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Ink-wash animation: from Baby Tadpoles to Feeling from Mountain and Water",
@@ -1292,7 +1817,15 @@
         "animation-china-ink",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "kids-storybook"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Havoc in Heaven and Nezha Conquers the Dragon King: two peaks of hand-drawn feature animation",
@@ -1307,7 +1840,15 @@
         "animation-china-havoc-nezha",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Paper-cut and puppet animation: flat joints and physical weight",
@@ -1322,7 +1863,15 @@
         "animation-china-paper-puppet",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "kids-storybook"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "1980s animation pluralism: The Nine-Coloured Deer, Three Monks and Legend of Sealed Book",
@@ -1337,7 +1886,15 @@
         "animation-china-1980s",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Hulu Brothers and TV animation: serialisation, marketisation and the outsourcing era",
@@ -1352,7 +1909,15 @@
         "animation-china-tv-series",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "The twelve principles and timing: from Disney to digital animation",
@@ -1367,7 +1932,15 @@
         "animation-principles",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "motion-graphics-loop"
+      ],
+      "stg": [],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "The 3D animation pipeline: from Toy Story to real-time rendering",
@@ -1382,7 +1955,15 @@
         "animation-3d-pipeline",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Chinese cinema at war, 1937–1945: migration, documentary and multiple centres",
@@ -1397,7 +1978,15 @@
         "china-wartime-cinema",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "1945–1949: the classic years of postwar Chinese cinema",
@@ -1412,7 +2001,17 @@
         "china-postwar-classics",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [
+        "story"
+      ],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "Ethnic-minority and regional cinema in China: from the 1950s to the 2000s",
@@ -1427,7 +2026,15 @@
         "china-ethnic-cinema",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "1980–1999: how Chinese TV drama became a national narrative",
@@ -1442,7 +2049,15 @@
         "china-tv-series-reform",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "Since the 1990s: the field and method of China’s New Documentary movement",
@@ -1457,7 +2072,15 @@
         "china-new-documentary",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "The Chinese Animation School: three production shifts, 1957–1979",
@@ -1472,7 +2095,15 @@
         "china-animation-school",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "Chinese documentary in the 1990s: sync sound, ordinary people and the rise of the slot",
@@ -1487,7 +2118,15 @@
         "china-documentary-1990s",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "Market reform in Chinese cinema, 1993–2002: four walls come down",
@@ -1502,7 +2141,17 @@
         "china-cinema-market-reform",
         "history",
         "进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [
+        "initiation"
+      ],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "intermediate"
     },
     {
       "title": "Open Video Models: From Demos to Local GPUs",
@@ -1517,7 +2166,17 @@
         "open-video-model-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer"
+      ],
+      "stg": [
+        "generation"
+      ],
+      "era": [
+        "ai-generated-image"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Generative Post: Where AI Helps Restoration, Compositing and Remakes",
@@ -1532,7 +2191,13 @@
         "generative-vfx",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "ai-generated-image"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Chinese Short Film: From Film-School Exercises to Festivals and Viral Web Hits",
@@ -1547,7 +2212,15 @@
         "china-short-film",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Chinese Micro-Drama: From Ad-Funded Mini-Programs to a 100-Billion-Yuan Market",
@@ -1562,7 +2235,15 @@
         "china-microdrama",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Dubbing in China: From Translation Groups to AI Voices",
@@ -1577,7 +2258,16 @@
         "china-dubbing",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "localization-dubbing",
+        "audiobook-audio-drama"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Cinema Multichannel and Immersive Sound: From Dolby Stereo to Atmos and ITU Standards",
@@ -1592,7 +2282,17 @@
         "surround-sound-tech",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [
+        "sound"
+      ],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "French New Wave: from critics to location shoots",
@@ -1607,7 +2307,15 @@
         "french-new-wave",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Italian Neorealism: ordinary lives filmed among ruins",
@@ -1622,7 +2330,15 @@
         "italian-neorealism",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "German Expressionist cinema: painting psychology into the set",
@@ -1637,7 +2353,15 @@
         "german-expressionism",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Japanese cinema golden age: three directing methods side by side",
@@ -1652,7 +2376,15 @@
         "japanese-cinema-golden-age",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Hollywood studio system: not a director’s cinema alone",
@@ -1667,7 +2399,16 @@
         "hollywood-studio-system",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short",
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "New Hollywood: when old studios met youth audiences",
@@ -1682,7 +2423,15 @@
         "new-hollywood",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Indian cinema history: not one Bollywood",
@@ -1697,7 +2446,15 @@
         "indian-cinema-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Documentary history: truth is not one method",
@@ -1712,7 +2469,16 @@
         "documentary-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "documentary-archive",
+        "event-highlight"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Hong Kong cinema: studios, genres and urban identity",
@@ -1727,7 +2493,15 @@
         "hong-kong-cinema",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Taiwan New Cinema: returning everyday time to the screen",
@@ -1742,7 +2516,15 @@
         "taiwan-new-cinema",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Sixth Generation directors: independent production and urban margins",
@@ -1757,7 +2539,15 @@
         "china-sixth-generation",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Chinese blockbuster era: market, release slots and industry",
@@ -1772,7 +2562,15 @@
         "china-blockbuster-era",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Chinese TV drama genres: four decades, four phases",
@@ -1787,7 +2585,15 @@
         "china-tv-drama-genres",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Chinese advertising and MV: from TV jingles to brand films",
@@ -1802,7 +2608,19 @@
         "china-advertising-mv-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "brand-corporate",
+        "product-ecommerce",
+        "music-video",
+        "public-service",
+        "local-life-food"
+      ],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Film festivals in China: from Shanghai to Pingyao",
@@ -1817,7 +2635,15 @@
         "china-film-festivals",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Disney animation history: from shorts to features and the 3D turn",
@@ -1832,7 +2658,15 @@
         "disney-animation-history",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "kids-storybook"
+      ],
+      "stg": [],
+      "era": [
+        "sound-color-studio"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Japanese anime history: limited TV animation, auteur studios and committees",
@@ -1847,7 +2681,15 @@
         "japan-anime-history",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "CGI animation history: from pixel tests to 3D feature pipeline",
@@ -1862,7 +2704,15 @@
         "cgi-animation-history",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Experimental animation history: materials, abstraction and craft",
@@ -1877,7 +2727,16 @@
         "experimental-animation-history",
         "animation",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "VR and immersive media history: why it returns and keeps hitting limits",
@@ -1892,7 +2751,15 @@
         "vr-immersive-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Game engines and virtual production: how real-time rendering reached set",
@@ -1907,7 +2774,16 @@
         "game-engine-cinema",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "game-tech-trailer",
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Short-video platform history: how vertical video became mainstream",
@@ -1922,7 +2798,22 @@
         "short-video-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "product-ecommerce",
+        "talking-head-ugc",
+        "vertical-drama",
+        "repurpose-clips",
+        "event-highlight",
+        "local-life-food",
+        "property-interior",
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Live streaming history: from show tipping to games, sport and commerce",
@@ -1937,7 +2828,19 @@
         "live-streaming-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc",
+        "podcast-interview",
+        "repurpose-clips",
+        "event-highlight",
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Motion capture and digital performers: when technique became acting method",
@@ -1952,7 +2855,15 @@
         "motion-capture-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "animation-comic"
+      ],
+      "stg": [],
+      "era": [
+        "video-digital"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Cinema exhibition history: why audiences still go out to the movies",
@@ -1967,7 +2878,15 @@
         "cinema-exhibition-history",
         "history",
         "专业进阶"
-      ]
+      ],
+      "fmt": [
+        "scenery-atmosphere"
+      ],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ],
+      "diff": "advanced"
     },
     {
       "title": "Fair use, remix and film commentary: judge before you publish",
@@ -1982,7 +2901,11 @@
         "fair-use-remix",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Video essay and mashup asset checklist: what to use and how to document it",
@@ -1997,7 +2920,11 @@
         "video-essay-copyright",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Advertising compliance: absolute claims and regulated sectors",
@@ -2012,7 +2939,11 @@
         "ad-law-extremes",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Drone airspace and aerial filming compliance: four checks before takeoff",
@@ -2027,7 +2958,11 @@
         "drone-airspace",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Open model, weights and data licences: “open” does not mean free commercial use",
@@ -2042,7 +2977,11 @@
         "open-model-license",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "Filming minors and schools: consent is not blanket immunity",
@@ -2057,7 +2996,11 @@
         "minor-filming",
         "literacy",
         "进阶"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [],
+      "diff": "intermediate"
     },
     {
       "title": "All Articles · Image History English",
@@ -2072,11 +3015,14 @@
         "his",
         "en",
         "articles"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "China on Screen · Special Timeline",
-      "summary": "China on Screen special: 14 bilingual in-depth articles and a timeline covering early cinema, Shanghai studios, left-wing film, New China cinema, TV, the Fifth Generation, documentary and Chinese animation.",
+      "summary": "China on Screen special: 14 bilingual in-depth articles and a timeline covering early cinema, Shanghai studios, left-wing film, New China cinema, TV, the…",
       "url": "https://his.tvcn.org/en/china/",
       "site": "his",
       "siteName": "History",
@@ -2087,6 +3033,198 @@
         "his",
         "en",
         "china"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "AI-Generated Image Era (2020s–): chapter 9 of image history",
+      "summary": "From GANs and diffusion models to open video models, the line between generation and post-production is being rewritten; provenance, disclosure and l…",
+      "url": "https://his.tvcn.org/en/era/ai-generated-image/",
+      "site": "his",
+      "siteName": "History",
+      "type": "page",
+      "typeName": "Hub page · EN",
+      "lang": "en",
+      "tags": [
+        "his",
+        "en",
+        "era",
+        "ai-generated-image"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "ai-generated-image"
+      ]
+    },
+    {
+      "title": "Internet, Streaming & Micro-Drama (2000s–2020s): chapter 8 of image history",
+      "summary": "Streaming, phone cameras, short video and micro-drama turned viewing into lists and feeds and lowered the barrier to production to almost anyone.",
+      "url": "https://his.tvcn.org/en/era/internet-streaming-microdrama/",
+      "site": "his",
+      "siteName": "History",
+      "type": "page",
+      "typeName": "Hub page · EN",
+      "lang": "en",
+      "tags": [
+        "his",
+        "en",
+        "era",
+        "internet-streaming-microdrama"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "internet-streaming-microdrama"
+      ]
+    },
+    {
+      "title": "New Waves, Blockbusters & Global Markets (1960s–1980s): chapter 6 of image history",
+      "summary": "The French New Wave and New Hollywood renewed film language, while Hong Kong and Taiwan new cinemas, China's Fifth Generation, TV drama and the Sprin…",
+      "url": "https://his.tvcn.org/en/era/new-waves-blockbusters/",
+      "site": "his",
+      "siteName": "History",
+      "type": "page",
+      "typeName": "Hub page · EN",
+      "lang": "en",
+      "tags": [
+        "his",
+        "en",
+        "era",
+        "new-waves-blockbusters"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "new-waves-blockbusters"
+      ]
+    },
+    {
+      "title": "Photography & Moving Image (1839–1894): chapter 2 of image history",
+      "summary": "Photography made images reliably reproducible in 1839; then Muybridge and Edison turned sequences of instants into playable moving pictures.",
+      "url": "https://his.tvcn.org/en/era/photography-moving-image/",
+      "site": "his",
+      "siteName": "History",
+      "type": "page",
+      "typeName": "Hub page · EN",
+      "lang": "en",
+      "tags": [
+        "his",
+        "en",
+        "era",
+        "photography-moving-image"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "photography-moving-image"
+      ]
+    },
+    {
+      "title": "Prehistory & Camera Obscura (Antiquity–1838): chapter 1 of image history",
+      "summary": "Long before photography, the camera obscura let people trace light and study how images form: an image became traceable, but not yet fixed.",
+      "url": "https://his.tvcn.org/en/era/prehistory-camera-obscura/",
+      "site": "his",
+      "siteName": "History",
+      "type": "page",
+      "typeName": "Hub page · EN",
+      "lang": "en",
+      "tags": [
+        "his",
+        "en",
+        "era",
+        "prehistory-camera-obscura"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "prehistory-camera-obscura"
+      ]
+    },
+    {
+      "title": "Silent Cinema & Montage (1895–1927): chapter 3 of image history",
+      "summary": "From the Lumière screenings to montage and German Expressionism, silent cinema learned storytelling, editing and frame aesthetics; Chinese film began…",
+      "url": "https://his.tvcn.org/en/era/silent-cinema/",
+      "site": "his",
+      "siteName": "History",
+      "type": "page",
+      "typeName": "Hub page · EN",
+      "lang": "en",
+      "tags": [
+        "his",
+        "en",
+        "era",
+        "silent-cinema"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "silent-cinema"
+      ]
+    },
+    {
+      "title": "Sound, Color & Studio Era (1927–1945): chapter 4 of image history",
+      "summary": "Synchronised sound and colour became selling points while Hollywood studios industrialised filmmaking; Chinese left-wing and wartime cinema brought r…",
+      "url": "https://his.tvcn.org/en/era/sound-color-studio/",
+      "site": "his",
+      "siteName": "History",
+      "type": "page",
+      "typeName": "Hub page · EN",
+      "lang": "en",
+      "tags": [
+        "his",
+        "en",
+        "era",
+        "sound-color-studio"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "sound-color-studio"
+      ]
+    },
+    {
+      "title": "Postwar, TV & Auteur Cinema (1945–1960s): chapter 5 of image history",
+      "summary": "Postwar Italian neorealism and Japan's golden age took cameras to the street and the home, while television, videotape, China's state studio system a…",
+      "url": "https://his.tvcn.org/en/era/television-auteur/",
+      "site": "his",
+      "siteName": "History",
+      "type": "page",
+      "typeName": "Hub page · EN",
+      "lang": "en",
+      "tags": [
+        "his",
+        "en",
+        "era",
+        "television-auteur"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ]
+    },
+    {
+      "title": "Video, MV & Digital Transition (1980s–1990s): chapter 7 of image history",
+      "summary": "Videotape, the new documentary movement, market reform and CGI pushed moving images from film and state systems toward digital production and markets.",
+      "url": "https://his.tvcn.org/en/era/video-digital/",
+      "site": "his",
+      "siteName": "History",
+      "type": "page",
+      "typeName": "Hub page · EN",
+      "lang": "en",
+      "tags": [
+        "his",
+        "en",
+        "era",
+        "video-digital"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": [
+        "video-digital"
       ]
     },
     {
@@ -2101,7 +3239,10 @@
       "tags": [
         "his",
         "en"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Animation History · Image History",
@@ -2117,7 +3258,10 @@
         "en",
         "section",
         "animation"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "History of the Moving Image · Image History",
@@ -2133,7 +3277,10 @@
         "en",
         "section",
         "history"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Literacy & Compliance · Image History",
@@ -2149,7 +3296,28 @@
         "en",
         "section",
         "literacy"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Image History Timeline: From Camera Obscura to AI",
+      "summary": "How technology, cinema, Chinese screens, animation and viewing habits pushed each other: 9 eras, 54 timeline nodes.",
+      "url": "https://his.tvcn.org/en/timeline/",
+      "site": "his",
+      "siteName": "History",
+      "type": "page",
+      "typeName": "Hub page · EN",
+      "lang": "en",
+      "tags": [
+        "his",
+        "en",
+        "timeline"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     }
   ]
 }

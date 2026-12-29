@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "lang": "en",
   "site": "watch",
-  "total": 28,
+  "total": 30,
   "items": [
     {
       "title": "How to watch concerts and performances online: official streams and schedules · Watch viewing guide",
@@ -18,11 +18,16 @@
         "en",
         "guides",
         "culture-live-guide"
-      ]
+      ],
+      "fmt": [
+        "music-video"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Viewing Guides: English live TV and international short dramas",
-      "summary": "English viewing guides for official English-language live TV, world news, sports rights, concerts and performances, plus vertical short-drama genres, glossary and eight official international platforms.",
+      "summary": "English viewing guides for official English-language live TV, world news, sports rights, concerts and performances, plus vertical short-drama genres…",
       "url": "https://watch.tvcn.org/en/guides/",
       "site": "watch",
       "siteName": "Watch",
@@ -33,7 +38,10 @@
         "watch",
         "en",
         "guides"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "How to watch English live TV: official entries, time zones and geo-blocks · Watch viewing guide",
@@ -49,7 +57,12 @@
         "en",
         "guides",
         "live-guide"
-      ]
+      ],
+      "fmt": [
+        "game-stream-vtuber"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Vertical short-drama genres explained: romance, revenge, werewolf and more · Watch viewing guide",
@@ -65,7 +78,12 @@
         "en",
         "guides",
         "short-drama-genres-guide"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Short-drama glossary: 26 terms English viewers actually see · Watch viewing guide",
@@ -81,7 +99,10 @@
         "en",
         "guides",
         "short-drama-glossary"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "What are vertical short dramas? A spoiler-free guide for English viewers · Watch viewing guide",
@@ -97,7 +118,12 @@
         "en",
         "guides",
         "short-drama-guide"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Where to watch English short dramas: 8 official platforms compared · Watch viewing guide",
@@ -113,7 +139,12 @@
         "en",
         "guides",
         "short-drama-platform-guide"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "How to watch sports live legally: official rights, blackouts and schedules · Watch viewing guide",
@@ -129,7 +160,10 @@
         "en",
         "guides",
         "sports-live-guide"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "How to follow world news live across regions and time zones · Watch viewing guide",
@@ -145,7 +179,12 @@
         "en",
         "guides",
         "world-news-live-guide"
-      ]
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Watch · English Live TV & International Short Dramas",
@@ -159,11 +198,14 @@
       "tags": [
         "watch",
         "en"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Music & Performance Live TV · English Edition",
-      "summary": "Live music, DJ sets and concert streams from official culture platforms; schedules and regional availability follow the official page. Official live entries only; 2 checked entries.",
+      "summary": "Live music, DJ sets and concert streams from official culture platforms; schedules and regional availability follow the official page. Official live entries…",
       "url": "https://watch.tvcn.org/en/live/category/culture/",
       "site": "watch",
       "siteName": "Watch",
@@ -176,11 +218,14 @@
         "live",
         "category",
         "culture"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Business & Markets Live TV · English Edition",
-      "summary": "Live market coverage from CNBC, Bloomberg and Yahoo Finance — trading hours, sign-in rules and regional availability vary. Official live entries only; 3 checked entries.",
+      "summary": "Live market coverage from CNBC, Bloomberg and Yahoo Finance — trading hours, sign-in rules and regional availability vary. Official live entries only; 3…",
       "url": "https://watch.tvcn.org/en/live/category/finance/",
       "site": "watch",
       "siteName": "Watch",
@@ -193,11 +238,14 @@
         "live",
         "category",
         "finance"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Kids & Family Live TV · English Edition",
-      "summary": "Official children’s programming — check region, parental controls and account requirements before watching with children. Official live entries only; 1 checked entries.",
+      "summary": "Official children’s programming — check region, parental controls and account requirements before watching with children. Official live entries only; 1…",
       "url": "https://watch.tvcn.org/en/live/category/kids/",
       "site": "watch",
       "siteName": "Watch",
@@ -210,11 +258,14 @@
         "live",
         "category",
         "kids"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Nature & Wildlife Live TV · English Edition",
-      "summary": "Official animal cams and park webcams — calm, always-on viewing for a desk backdrop or a quiet break. Wildlife is never guaranteed. Official live entries only; 7 checked entries.",
+      "summary": "Official animal cams and park webcams — calm, always-on viewing for a desk backdrop or a quiet break. Wildlife is never guaranteed. Official live entries…",
       "url": "https://watch.tvcn.org/en/live/category/nature/",
       "site": "watch",
       "siteName": "Watch",
@@ -227,11 +278,14 @@
         "live",
         "category",
         "nature"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "News & Current Affairs Live TV · English Edition",
-      "summary": "English-language rolling news from public broadcasters and international newsrooms — compare how stories are framed across regions. Official live entries only; 17 checked entries.",
+      "summary": "English-language rolling news from public broadcasters and international newsrooms — compare how stories are framed across regions. Official live entries…",
       "url": "https://watch.tvcn.org/en/live/category/news/",
       "site": "watch",
       "siteName": "Watch",
@@ -244,11 +298,14 @@
         "live",
         "category",
         "news"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Sports & Esports Live TV · English Edition",
-      "summary": "Official leagues, free sports channels and esports streams; schedules, regional rights and blackout rules vary by event. Official live entries only; 4 checked entries.",
+      "summary": "Official leagues, free sports channels and esports streams; schedules, regional rights and blackout rules vary by event. Official live entries only; 4…",
       "url": "https://watch.tvcn.org/en/live/category/sports/",
       "site": "watch",
       "siteName": "Watch",
@@ -261,11 +318,14 @@
         "live",
         "category",
         "sports"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Science & Space Live TV · English Edition",
-      "summary": "Space agencies and launch providers — launches, spacewalks, mission briefings and science events, usually with official countdowns. Official live entries only; 8 checked entries.",
+      "summary": "Space agencies and launch providers — launches, spacewalks, mission briefings and science events, usually with official countdowns. Official live entries…",
       "url": "https://watch.tvcn.org/en/live/category/tech/",
       "site": "watch",
       "siteName": "Watch",
@@ -278,11 +338,14 @@
         "live",
         "category",
         "tech"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "English Live TV Guide · Official Streams",
-      "summary": "Official English-language live TV entries across 7 categories: news, sports and esports, business and markets, science and space, nature, music and performance, kids.",
+      "summary": "Official English-language live TV entries across 7 categories: news, sports and esports, business and markets, science and space, nature, music and…",
       "url": "https://watch.tvcn.org/en/live/",
       "site": "watch",
       "siteName": "Watch",
@@ -293,7 +356,10 @@
         "watch",
         "en",
         "live"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "How It Works & Copyright · English Edition",
@@ -308,11 +374,54 @@
         "watch",
         "en",
         "method"
-      ]
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Curated Picks: What to Watch, Documentary, Shot Study and More",
+      "summary": "8 thematic lists and 51 editor picks with a reason and an official entry.",
+      "url": "https://watch.tvcn.org/en/picks/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "picks"
+      ],
+      "fmt": [
+        "narrative-short"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Platform Directory: Official Video & Live Sites",
+      "summary": "40 official video, live and short-drama platforms with domain, content types, region, language, access terms and last check date.",
+      "url": "https://watch.tvcn.org/en/platforms/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "English Short Dramas · 8 Official International Platforms",
-      "summary": "Official international short-drama platforms with English websites: DramaBox, DramaWave, FlareFlow, GoodShort, Kalos TV, NetShort, ReelShort, ShortMax. Alphabetical directory, not ranked; official links only.",
+      "summary": "Official international short-drama platforms with English websites: DramaBox, DramaWave, FlareFlow, GoodShort, Kalos TV, NetShort, ReelShort, ShortMax…",
       "url": "https://watch.tvcn.org/en/shorts/",
       "site": "watch",
       "siteName": "Watch",
@@ -323,7 +432,12 @@
         "watch",
         "en",
         "shorts"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "DramaBox · English Short-Drama Platform",
@@ -340,7 +454,12 @@
         "shorts",
         "platform",
         "dramabox"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "DramaWave · English Short-Drama Platform",
@@ -357,7 +476,12 @@
         "shorts",
         "platform",
         "dramawave"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "FlareFlow · English Short-Drama Platform",
@@ -374,7 +498,12 @@
         "shorts",
         "platform",
         "flareflow"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "GoodShort · English Short-Drama Platform",
@@ -391,7 +520,12 @@
         "shorts",
         "platform",
         "goodshort"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "Kalos TV · English Short-Drama Platform",
@@ -408,7 +542,12 @@
         "shorts",
         "platform",
         "kalostv"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "NetShort · English Short-Drama Platform",
@@ -425,7 +564,12 @@
         "shorts",
         "platform",
         "netshort"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "ReelShort · English Short-Drama Platform",
@@ -442,7 +586,12 @@
         "shorts",
         "platform",
         "reelshort"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     },
     {
       "title": "ShortMax · English Short-Drama Platform",
@@ -459,7 +608,12 @@
         "shorts",
         "platform",
         "shortmax"
-      ]
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
     }
   ]
 }
