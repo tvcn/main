@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "lang": "zh",
   "site": "his",
   "total": 153,
@@ -1280,7 +1280,8 @@
         "专业进阶"
       ],
       "fmt": [
-        "music-video"
+        "music-video",
+        "instrumental-score"
       ],
       "stg": [],
       "era": [
@@ -2614,7 +2615,8 @@
         "product-ecommerce",
         "music-video",
         "public-service",
-        "local-life-food"
+        "local-life-food",
+        "instrumental-score"
       ],
       "stg": [],
       "era": [

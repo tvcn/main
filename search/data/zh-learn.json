@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "lang": "zh",
   "site": "learn",
   "total": 685,
@@ -6629,7 +6629,8 @@
         "game-tech-trailer",
         "localization-dubbing",
         "event-highlight",
-        "audiobook-audio-drama"
+        "audiobook-audio-drama",
+        "instrumental-score"
       ],
       "stg": [
         "sound",
@@ -9259,7 +9260,8 @@
         "入门友好"
       ],
       "fmt": [
-        "music-video"
+        "music-video",
+        "instrumental-score"
       ],
       "stg": [
         "initiation",
@@ -9873,7 +9875,8 @@
         "进阶"
       ],
       "fmt": [
-        "music-video"
+        "music-video",
+        "instrumental-score"
       ],
       "stg": [
         "initiation",
@@ -9904,7 +9907,8 @@
         "入门友好"
       ],
       "fmt": [
-        "music-video"
+        "music-video",
+        "instrumental-score"
       ],
       "stg": [
         "initiation",

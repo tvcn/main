@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "lang": "en",
   "site": "ai",
-  "total": 91,
+  "total": 93,
   "items": [
     {
       "title": "About and editorial standards: how we write AI video guides",
@@ -408,7 +408,7 @@
     },
     {
       "title": "AI Video · Make AI video you can deliver",
-      "summary": "TVCN AI Video: 23 local AI video pipelines (P0-P22) plus the ten-station Studio textbook and section deep dives, with 168 bilingual Markdown pages (84…",
+      "summary": "TVCN AI Video: 24 local AI video pipelines (P0-P23) plus the ten-station Studio textbook and section deep dives, with 172 bilingual Markdown pages (86…",
       "url": "https://ai.tvcn.org/en/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -501,6 +501,34 @@
         "generation",
         "editing",
         "finish"
+      ],
+      "era": []
+    },
+    {
+      "title": "Audio models &amp; scoped comparison: 3 vocal models (ACE-Step / MiniMax Music 3 / ACE Music V1 Flash) + 4 instrumental models (incl. Stable Audio 3 Medium)",
+      "summary": "Local runs per 2026-12-30 scope: V01–V08 vocal 3 models on shared lyrics (72 candidates) and B01–B10 instrumental 4 models with Stable Audio 3 Medium (120…",
+      "url": "https://ai.tvcn.org/en/models/audio/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "fmt": [
+        "instrumental-score",
+        "music-video",
+        "audiobook-audio-drama",
+        "explainer-tutorial",
+        "podcast-interview"
+      ],
+      "stg": [
+        "sound",
+        "editing",
+        "finish",
+        "delivery"
       ],
       "era": []
     },
@@ -656,7 +684,8 @@
         "sound",
         "generation",
         "editing",
-        "finish"
+        "finish",
+        "delivery"
       ],
       "era": []
     },
@@ -814,7 +843,8 @@
         "sound",
         "generation",
         "editing",
-        "finish"
+        "finish",
+        "delivery"
       ],
       "era": []
     },
@@ -870,13 +900,14 @@
         "sound",
         "generation",
         "editing",
-        "finish"
+        "finish",
+        "delivery"
       ],
       "era": []
     },
     {
-      "title": "Local AI Video Pipelines: 23 film-type workflows with ten-station specs (P0-P22)",
-      "summary": "23 local AI video pipelines with ten-station selection tables: candidates, primary models, zero-condition fallbacks, reasons and acceptance gates, plus a…",
+      "title": "Local AI Video Pipelines: 24 film-type workflows with ten-station specs (P0-P23)",
+      "summary": "24 local AI video pipelines with ten-station selection tables: candidates, primary models, zero-condition fallbacks, reasons and acceptance gates, plus a…",
       "url": "https://ai.tvcn.org/en/pipelines/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -889,6 +920,35 @@
       ],
       "fmt": [],
       "stg": [],
+      "era": []
+    },
+    {
+      "title": "Instrumental Score / BGM / LOOP: Local AI Video Pipeline (P23)",
+      "summary": "For music without vocals: score, background beds, sonic idents and looping BGM. One bilingual brief runs through four local models — ACE-Step 1.5 XL Turbo…",
+      "url": "https://ai.tvcn.org/en/pipelines/instrumental-score/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "fmt": [
+        "instrumental-score"
+      ],
+      "stg": [
+        "initiation",
+        "story",
+        "script",
+        "storyboard",
+        "sound",
+        "generation",
+        "editing",
+        "finish",
+        "delivery"
+      ],
       "era": []
     },
     {
@@ -916,7 +976,8 @@
         "sound",
         "generation",
         "editing",
-        "finish"
+        "finish",
+        "delivery"
       ],
       "era": []
     },
@@ -999,13 +1060,14 @@
         "keyframes",
         "generation",
         "editing",
-        "finish"
+        "finish",
+        "delivery"
       ],
       "era": []
     },
     {
       "title": "Music Video &amp; Music Visuals: Local AI Video Pipeline (P8)",
-      "summary": "Sound and picture are generated locally end to end: compose the original song with MIT-licensed ACE-Step 1.5 XL, design the look with Qwen-Image 2512…",
+      "summary": "Sound and picture are generated locally end to end: for sung songs, ① ACE-Step 1.5 XL Turbo, ② MiniMax Music 3 and ③ ACE Music V1 Flash all generate…",
       "url": "https://ai.tvcn.org/en/pipelines/music-video/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -1028,7 +1090,8 @@
         "sound",
         "generation",
         "editing",
-        "finish"
+        "finish",
+        "delivery"
       ],
       "era": [],
       "diff": "advanced"
@@ -1087,7 +1150,8 @@
         "sound",
         "generation",
         "editing",
-        "finish"
+        "finish",
+        "delivery"
       ],
       "era": []
     },
@@ -1253,7 +1317,8 @@
         "keyframes",
         "generation",
         "editing",
-        "finish"
+        "finish",
+        "delivery"
       ],
       "era": []
     },
@@ -1281,7 +1346,8 @@
         "sound",
         "generation",
         "editing",
-        "finish"
+        "finish",
+        "delivery"
       ],
       "era": []
     },
@@ -2044,7 +2110,7 @@
     },
     {
       "title": "December 2026 Update",
-      "summary": "AI Video December 2026 update: 168 guides now live as open Markdown, including 23 local AI video pipelines (P0–P22), in the local-ai-video-production…",
+      "summary": "AI Video December 2026 update: 172 guides now live as open Markdown, including 24 local AI video pipelines (P0–P23), in the local-ai-video-production…",
       "url": "https://ai.tvcn.org/en/updates/",
       "site": "ai",
       "siteName": "AI 做视频",

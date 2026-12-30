@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "lang": "en",
   "site": "watch",
   "total": 30,
@@ -20,7 +20,8 @@
         "culture-live-guide"
       ],
       "fmt": [
-        "music-video"
+        "music-video",
+        "instrumental-score"
       ],
       "stg": [],
       "era": []

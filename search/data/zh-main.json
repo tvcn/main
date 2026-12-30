@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "lang": "zh",
   "site": "main",
-  "total": 151,
+  "total": 224,
   "items": [
     {
       "title": "专题：从零做短剧",
@@ -243,8 +243,248 @@
       "era": []
     },
     {
-      "title": "需求查找器：38 个成片场景与 9 个素材用途",
-      "summary": "按 9 个需求域、8 种输入、画幅/时长、5 种做法与风险边界五问筛选 38 个成片场景（Vlog、短剧、播客、探店、空间漫游、切片、游戏实况等）与 9 个免费素材使用场景，直达片型、AI 管线与工位。",
+      "title": "品牌与商业：需求域路线总览",
+      "summary": "品牌、产品、客户案例与数据故事：目标是可信地展示真实价值，而不是用夸张词和假证言堆信任。 品牌方、商家、电商、本地门店",
+      "url": "https://tvcn.org/finder/domains/brand-business/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "domains",
+        "brand-business"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "电商增长与跨境：需求域路线总览",
+      "summary": "电商增长与跨境内容：用真实商品、真实价格与真实规则做转化素材；多语翻译、规格认证与广告标识必须可核。 电商运营、品牌卖家、外贸工厂、门店与达人联盟",
+      "url": "https://tvcn.org/finder/domains/commerce-growth/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "domains",
+        "commerce-growth"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "文艺叙事与音乐：需求域路线总览",
+      "summary": "叙事、动画、纪录、音乐与声音内容：文艺表达可以虚构，但权利链、角色一致性与 AI 披露必须真实清楚。 编剧、短剧团队、动画作者、音乐人、出版方",
+      "url": "https://tvcn.org/finder/domains/culture-music/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "domains",
+        "culture-music"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "活动与空间：需求域路线总览",
+      "summary": "把线下活动、空间、美食、展馆与文旅目的地整理成可传播的短片：现场声与事实不能造，空间与价格信息要可核。 活动团队、婚礼/演出、房产家装、文旅与餐饮",
+      "url": "https://tvcn.org/finder/domains/event-space/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "domains",
+        "event-space"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "家庭亲子与儿童：需求域路线总览",
+      "summary": "面向家庭记忆、儿童内容与亲子教育：真实记录优先，儿童安全、音量、隐私和版权四条红线不能破。 家长、儿童内容创作者、教师",
+      "url": "https://tvcn.org/finder/domains/family-kids/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "domains",
+        "family-kids"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "游戏科技与二次元：需求域路线总览",
+      "summary": "游戏、软件与科技产品内容：实机/功能证据优先；概念画面、预告与自制演示必须标注，绝不伪造实机、战绩或性能。 游戏发行、UP 主、主播、科技品牌、工业厂商",
+      "url": "https://tvcn.org/finder/domains/game-tech/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "domains",
+        "game-tech"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "健康运动与生活方式：需求域路线总览",
+      "summary": "健康、运动、饮食、家居与身心放松内容：把可执行方法和安全边界讲清楚，不做医疗诊断，不夸大功效，不用焦虑营销。 健身与瑜伽教练、营养与轻食创作者、家居生活博主、普通家庭",
+      "url": "https://tvcn.org/finder/domains/health-lifestyle/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "domains",
+        "health-lifestyle"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "知识与对话：需求域路线总览",
+      "summary": "把讲稿、课件、录音或长稿变成可看懂的知识内容：事实与来源先过关，再用口播、录屏、图表和对话节奏降低理解成本。 知识博主、教师、培训者、播客主",
+      "url": "https://tvcn.org/finder/domains/knowledge-dialogue/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "domains",
+        "knowledge-dialogue"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "个人记录与纪念：需求域路线总览",
+      "summary": "把手机里的真实素材整理成能留住记忆的 30–120 秒成片或 1–3 分钟纪念片；核心是事实准确、原片留档、AI 只补示意空镜。 个人、家庭、旅行者、宠物主",
+      "url": "https://tvcn.org/finder/domains/personal-memory/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "domains",
+        "personal-memory"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "公共与机构：需求域路线总览",
+      "summary": "公共机构、政策、公益与安全内容：官方口径和专业审校优先，不能用 AI 编政策、造现场或模拟危险动作。 公益组织、公共机构、学校、医院、企业合规",
+      "url": "https://tvcn.org/finder/domains/public-institution/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "domains",
+        "public-institution"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "存量内容增值：需求域路线总览",
+      "summary": "把已有长内容、直播回放、老素材与多平台成片变成更多可用版本：原版权先确认，切条不改原意，多语与竖屏重构要保上下文。 MCN、课程方、直播运营、出海团队、家庭",
+      "url": "https://tvcn.org/finder/domains/repurpose/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "domains",
+        "repurpose"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "职场与专业服务：需求域路线总览",
+      "summary": "求职、企业培训、专业服务与机构活动内容：履历与数据必须真实，专业意见需执业审校，企业材料要脱敏并按流程版本核对。 职场人、企业培训师、咨询/法律/财税/房产从业者、行业协会",
+      "url": "https://tvcn.org/finder/domains/work-career/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "domains",
+        "work-career"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "需求查找器：98 个成片场景与 12 个素材用途",
+      "summary": "按 12 个需求域、8 种输入、画幅/时长、声音形态、做法与风险边界六问筛选 98 个成片场景，直达片型、AI 管线与工位；12 个免费素材使用场景与 116 个真实素材包。",
       "url": "https://tvcn.org/finder/",
       "site": "main",
       "siteName": "TVCN 主站",
@@ -983,6 +1223,1146 @@
       "era": []
     },
     {
+      "title": "个人口述史 / 家族记忆 / 老照片故事：场景路线与 AI 管线",
+      "summary": "老照片/录音/文字 → 1–3 分钟纪念片或音频。不重绘模糊五官；不编造家族事实；AI 画面标示意",
+      "url": "https://tvcn.org/finder/s39/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s39"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "兴趣技能 / 收藏 / 手作 / 乐器 / 绘画展示：场景路线与 AI 管线",
+      "summary": "作品照片/实拍 + 讲解 → 30–90 秒。作品必须本人/授权；AI 补空镜标示意",
+      "url": "https://tvcn.org/finder/s40/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s40"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "年度回顾 / 日常氛围 / 生活仪式：场景路线与 AI 管线",
+      "summary": "年度素材/照片 → 30–90 秒竖/横。时间线与事件真实；不把拼贴当完整记录",
+      "url": "https://tvcn.org/finder/s41/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s41"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "搬家 / 新居 / 新城市 / 人生转折记录：场景路线与 AI 管线",
+      "summary": "实拍/照片 + 口述 → 45–90 秒。新居/新城市体验不夸大；AI 场景标示意",
+      "url": "https://tvcn.org/finder/s42/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s42"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "宝宝成长 / 孕产 / 周岁 / 亲子里程碑：场景路线与 AI 管线",
+      "summary": "照片/视频 + 记录 → 1–3 分钟。未成年人隐私；不把合成画面当真实成长记录",
+      "url": "https://tvcn.org/finder/s43/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s43"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "亲子旅行 / 周末户外 / 研学记录：场景路线与 AI 管线",
+      "summary": "实拍 + 路线/知识 → 45–120 秒。攻略/安全信息真实；AI 空镜标示意",
+      "url": "https://tvcn.org/finder/s44/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s44"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "家庭菜谱 / 节日习俗 / 家风口述：场景路线与 AI 管线",
+      "summary": "实拍/照片/口述 → 30–90 秒。配方/过敏原准确；不伪造传统习俗来源",
+      "url": "https://tvcn.org/finder/s45/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s45"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "儿童习惯 / 安全教育 / 情绪认知 / 启蒙课堂：场景路线与 AI 管线",
+      "summary": "原创脚本/插画 → 30–90 秒。安全内容按官方口径；不模拟危险动作；避免吓人画面",
+      "url": "https://tvcn.org/finder/s46/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s46"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "软件 / SaaS / App 操作教程与功能演示：场景路线与 AI 管线",
+      "summary": "录屏/讲稿 → 1–5 分钟。界面与功能真实；不得把概念界面冒充已上线功能",
+      "url": "https://tvcn.org/finder/s47/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s47"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "科学 / 数学 / 工程原理可视化：场景路线与 AI 管线",
+      "summary": "脚本/图表/数据 → 1–3 分钟。公式/单位/实验条件须核验；危险实验不演示",
+      "url": "https://tvcn.org/finder/s48/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s48"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "语言学习 / 双语情景 / 口语跟读：场景路线与 AI 管线",
+      "summary": "脚本/对话 → 30–120 秒或系列。译文与发音审校；不虚构母语者认证",
+      "url": "https://tvcn.org/finder/s49/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s49"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "读书拆解 / 知识卡片 / 备考复习：场景路线与 AI 管线",
+      "summary": "书摘/笔记/讲稿 → 30–90 秒系列。引用注明来源；不整段搬运受版权保护内容",
+      "url": "https://tvcn.org/finder/s50/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s50"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "客户案例 / 证言 / B2B 信任片：场景路线与 AI 管线",
+      "summary": "真实采访/数据/过程 → 60–120 秒。客户授权；业绩数据可核；不伪造客户/证言",
+      "url": "https://tvcn.org/finder/s51/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s51"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "服装 / 美妆 / 时尚造型 / 试色展示：场景路线与 AI 管线",
+      "summary": "产品图/实拍/模特授权 → 15–45 秒。试色/效果不夸大；模特与音乐授权；不虚假功效",
+      "url": "https://tvcn.org/finder/s52/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s52"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "年度报告 / 融资路演 / 数据故事：场景路线与 AI 管线",
+      "summary": "报告/数据/图表 → 60–180 秒。数字、口径、时间范围真实；预测标假设",
+      "url": "https://tvcn.org/finder/s53/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s53"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "散文诗 / 实验影像 / 视觉随笔：场景路线与 AI 管线",
+      "summary": "原创文本/意象 → 30–120 秒。文学/影像素材原创或授权；明确艺术虚构",
+      "url": "https://tvcn.org/finder/s54/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s54"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "原创歌曲 demo / 歌词视频 / 专辑预告：场景路线与 AI 管线",
+      "summary": "原创词曲/歌曲 → 30–90 秒。词曲/演唱权利清晰；不模仿受保护 MV 或真人歌手",
+      "url": "https://tvcn.org/finder/s55/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s55"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "无人声纯音乐 / 配乐 / BGM / LOOP：场景路线与 AI 管线",
+      "summary": "音乐 brief/时长/氛围 → 15 秒–8 分钟器乐或循环。必须无人声/无歌词；模型许可逐项标注；不冒充真人演奏/版权曲",
+      "url": "https://tvcn.org/finder/s56/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s56"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "体育赛事 / 运动会 / 健身活动集锦：场景路线与 AI 管线",
+      "summary": "授权实拍/多机位 → 45–90 秒。赛事/肖像/音乐授权；真实成绩；不伪造赛况",
+      "url": "https://tvcn.org/finder/s57/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s57"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "会议 / 论坛 / 发布会 / 课程活动回顾：场景路线与 AI 管线",
+      "summary": "实拍/录音/PPT → 60–120 秒。嘉宾授权；观点不失真；不伪造出席/数据",
+      "url": "https://tvcn.org/finder/s58/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s58"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "演出 / 音乐节 / 戏剧 / 舞蹈快剪：场景路线与 AI 管线",
+      "summary": "授权实拍/录音 → 45–90 秒。演出/音乐/肖像授权；现场声不造假",
+      "url": "https://tvcn.org/finder/s59/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s59"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "景点 / 城市 / 乡村 / 露营文旅目的地：场景路线与 AI 管线",
+      "summary": "实拍/授权素材 + 路线 → 45–120 秒。景点/价格/开放信息真实；AI 风景标示意",
+      "url": "https://tvcn.org/finder/s60/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s60"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "建筑 / 工地 / 工厂 / 园区 / 工业参观导览：场景路线与 AI 管线",
+      "summary": "实拍/CAD/图纸 → 60–180 秒。安全/保密审核；参数真实；不拍未授权厂区/工地",
+      "url": "https://tvcn.org/finder/s61/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s61"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "文章 / PPT / 网页 / PDF 转讲解视频：场景路线与 AI 管线",
+      "summary": "文字/课件/网页 → 1–5 分钟讲解片。版权与引用；不自动编造数据；网页内容须核实",
+      "url": "https://tvcn.org/finder/s62/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s62"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "竖屏重构 / 横改竖 / 多平台裁切：场景路线与 AI 管线",
+      "summary": "横屏成片 → 9:16 / 1:1 / 16:9 多版本。主体不切头；字幕安全区；不改变原意",
+      "url": "https://tvcn.org/finder/s63/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s63"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播带货 / 选品 / 优惠机制切片：场景路线与 AI 管线",
+      "summary": "直播回放 + 商品信息 → 15–45 秒切片。价格/优惠/库存时效核实；不造假销量/评价",
+      "url": "https://tvcn.org/finder/s64/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s64"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "跨平台合集 / 年度精选 / 系列化重剪：场景路线与 AI 管线",
+      "summary": "多个成片/系列 → 合集/回顾/栏目化。各素材授权覆盖再剪辑；统一风格但不伪装新拍",
+      "url": "https://tvcn.org/finder/s65/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s65"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "游戏教程 / 攻略 / 版本更新 / 开发者日志：场景路线与 AI 管线",
+      "summary": "录屏/讲稿/版本说明 → 1–5 分钟。版本/数值/时间准确；不冒充官方；剧透标注",
+      "url": "https://tvcn.org/finder/s66/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s66"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "独立游戏 / 众筹 / 商店页 / 新品预约：场景路线与 AI 管线",
+      "summary": "概念/截图/实机 → 30–90 秒。众筹/发售信息真实；非实机标概念；不伪造评价",
+      "url": "https://tvcn.org/finder/s67/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s67"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "SaaS / AI 工具 / 开发者产品演示：场景路线与 AI 管线",
+      "summary": "录屏/讲稿/数据 → 30–120 秒。功能真实可复现；不夸大 AI 能力/效果对比",
+      "url": "https://tvcn.org/finder/s68/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s68"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "电竞赛事 / 杯赛 / 战队宣传：场景路线与 AI 管线",
+      "summary": "授权赛事/选手素材 → 45–90 秒。赛事/战队/选手/音乐授权；不伪造比分与高光",
+      "url": "https://tvcn.org/finder/s69/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s69"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "政务 / 政策 / 社区通知 / 办事指南：场景路线与 AI 管线",
+      "summary": "官方文件/流程 → 30–90 秒。文件条款/窗口/材料逐项核验；不做政策解读替代官方",
+      "url": "https://tvcn.org/finder/s70/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s70"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "应急 / 消防 / 交通 / 反诈 / 校园安全培训：场景路线与 AI 管线",
+      "summary": "官方口径/授权演示 → 30–90 秒。只按官方安全口径；不生成危险动作/逃生错误步骤",
+      "url": "https://tvcn.org/finder/s71/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s71"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "环保 / 气候 / 动物保护 / 社区治理倡导：场景路线与 AI 管线",
+      "summary": "调研/脚本/授权素材 → 30–90 秒。数据来源可核；不伪造灾害/动物受害现场；不摆拍救助",
+      "url": "https://tvcn.org/finder/s72/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s72"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "慈善募捐 / 公益年报 / 志愿者招募 / 项目反馈：场景路线与 AI 管线",
+      "summary": "真实项目素材/数据 → 60–120 秒。募捐资质/去向/金额真实；受益者隐私与授权；不消费苦难",
+      "url": "https://tvcn.org/finder/s73/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s73"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "健康科普 / 疾病预防 / 心理健康教育：场景路线与 AI 管线",
+      "summary": "专业审校脚本/图表 → 30–120 秒。须专业审校；不做诊断/用药建议；不冒充医生；危机资源真实",
+      "url": "https://tvcn.org/finder/s74/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s74"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "健身 / 力量 / 有氧 / 普拉提 / 瑜伽教程：场景路线与 AI 管线",
+      "summary": "动作实拍 + 讲稿 → 30–90 秒/组。动作安全与禁忌须专业审校；不生成危险动作；标注非医疗建议",
+      "url": "https://tvcn.org/finder/s75/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s75"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "跑步 / 骑行 / 徒步 / 登山 / 露营记录：场景路线与 AI 管线",
+      "summary": "运动实拍 + 数据 → 30–90 秒。路线/天气/安全信息真实；不鼓励无准备冒险；AI 空镜标示意",
+      "url": "https://tvcn.org/finder/s76/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s76"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "营养 / 轻食 / 家庭健康食谱：场景路线与 AI 管线",
+      "summary": "实拍 + 配方 → 30–90 秒。营养/过敏原/热量不夸大；不宣称治疗功效",
+      "url": "https://tvcn.org/finder/s77/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s77"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "美妆 / 护肤 / 发型 / 穿搭教程：场景路线与 AI 管线",
+      "summary": "产品/实拍 + 讲稿 → 15–60 秒。功效不夸大；试色/效果真实；成分与广告法审核",
+      "url": "https://tvcn.org/finder/s78/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s78"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "心理 / 睡眠 / 正念 / 冥想放松：场景路线与 AI 管线",
+      "summary": "原创脚本/环境声/配乐 → 3–15 分钟。不替代治疗；不做诊断；音乐须无人声或授权；避免伪科学",
+      "url": "https://tvcn.org/finder/s79/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s79"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "运动挑战 / 训练打卡 / 赛事报名系列：场景路线与 AI 管线",
+      "summary": "运动素材 + 计划 → 15–45 秒系列。挑战安全提示；不伪造成绩/报名数据；系列风格统一",
+      "url": "https://tvcn.org/finder/s80/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s80"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "家居收纳 / 清洁 / DIY / 园艺生活：场景路线与 AI 管线",
+      "summary": "实拍 + 步骤 → 30–90 秒。工具/化学品/用电安全；不冒充专业施工；改造效果标示意",
+      "url": "https://tvcn.org/finder/s81/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s81"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "母婴 / 孕期 / 育儿科普（非医疗诊断）：场景路线与 AI 管线",
+      "summary": "专业脚本/实拍 → 30–90 秒。专业审校；不替代产检/儿科诊疗；不制造焦虑；儿童隐私",
+      "url": "https://tvcn.org/finder/s82/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s82"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "简历 / 求职 / 面试 / 个人品牌：场景路线与 AI 管线",
+      "summary": "履历/作品/实拍 → 30–90 秒。履历/项目/数据真实；不伪造雇主/学历/客户",
+      "url": "https://tvcn.org/finder/s83/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s83"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "企业内训 / 入职 / SOP / 合规流程：场景路线与 AI 管线",
+      "summary": "课件/录屏/流程文档 → 1–5 分钟。流程版本/权限/合规信息准确；涉密材料脱敏",
+      "url": "https://tvcn.org/finder/s84/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s84"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "销售 / 咨询 / 法律 / 财税 / 房产经纪专业科普：场景路线与 AI 管线",
+      "summary": "专业脚本/图表 → 30–90 秒。专业内容须执业审校；不构成个案建议；不承诺收益",
+      "url": "https://tvcn.org/finder/s85/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s85"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "会议 / 演讲 / 路演 / PPT 演示视频：场景路线与 AI 管线",
+      "summary": "录音/PPT/讲稿 → 2–10 分钟。发言原意/数据准确；嘉宾授权；不伪造出席/结论",
+      "url": "https://tvcn.org/finder/s86/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s86"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "企业活动 / 开放日 / 校园宣讲 / 雇主品牌：场景路线与 AI 管线",
+      "summary": "实拍/招聘信息 → 45–90 秒。招聘条件/薪酬/地点真实；员工肖像授权；不虚假宣传",
+      "url": "https://tvcn.org/finder/s87/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s87"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "专业服务案例 / 方案汇报 / 投标演示：场景路线与 AI 管线",
+      "summary": "案例资料/数据/实拍 → 60–120 秒。客户授权与脱敏；业绩/资质可核；不泄露商业机密",
+      "url": "https://tvcn.org/finder/s88/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s88"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "职业技能 / 软件培训 / 认证课程宣传：场景路线与 AI 管线",
+      "summary": "课程录屏/讲稿 → 30–90 秒。课程/证书/师资真实；不承诺就业/收入；不冒充官方认证",
+      "url": "https://tvcn.org/finder/s89/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s89"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "行业协会 / 商会 / 论坛 / 社群活动内容：场景路线与 AI 管线",
+      "summary": "活动实拍/嘉宾观点 → 45–90 秒。嘉宾观点不失真；活动/主办信息真实；音乐/肖像授权",
+      "url": "https://tvcn.org/finder/s90/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s90"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "跨境电商 / 外贸工厂 / 多语商品展示：场景路线与 AI 管线",
+      "summary": "产品图/实拍 + 译稿 → 15–45 秒多语版。翻译/规格/认证准确；不伪造产地/工厂/销量；目标市场合规",
+      "url": "https://tvcn.org/finder/s91/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s91"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播带货 / 选品 / 优惠机制 / 复盘切片：场景路线与 AI 管线",
+      "summary": "直播回放/商品资料 → 15–45 秒切片。价格/优惠/时效可核；不造销量/评价/库存；不误导下单",
+      "url": "https://tvcn.org/finder/s92/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s92"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "私域 / 社群 / 会员 / 复购 / 新品预热系列：场景路线与 AI 管线",
+      "summary": "产品/话术/素材 → 15–30 秒系列。不骚扰/不诱导；会员权益/优惠真实；退订与隐私合规",
+      "url": "https://tvcn.org/finder/s93/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s93"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "平台店铺 / 品牌旗舰店 / 大促主视觉视频：场景路线与 AI 管线",
+      "summary": "产品/活动视觉 → 10–30 秒。促销规则/价格/时间真实；音乐/字体/素材授权；不虚假紧迫感",
+      "url": "https://tvcn.org/finder/s94/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s94"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "新品上市 / 众筹预热 / 预约页 / 落地页视频：场景路线与 AI 管线",
+      "summary": "产品实拍/概念 → 15–45 秒。非实机/未量产标概念；参数/众筹信息真实；不伪造背书",
+      "url": "https://tvcn.org/finder/s95/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s95"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "商品详情页 / 规格对比 / 包装说明 / 售后指南：场景路线与 AI 管线",
+      "summary": "产品图/实拍 + 参数 → 15–60 秒。规格/兼容/售后条款准确；不贬低竞品；不虚假对比",
+      "url": "https://tvcn.org/finder/s96/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s96"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "本地团购 / 到店核销 / 套餐说明 / 门店号：场景路线与 AI 管线",
+      "summary": "门店/菜品实拍 + 套餐规则 → 15–45 秒。门店/价格/核销规则逐项核验；不造排队/评价；不伪造菜品",
+      "url": "https://tvcn.org/finder/s97/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s97"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "达人分销 / 联盟素材 / 多版本投放素材包：场景路线与 AI 管线",
+      "summary": "产品素材 + 卖点 → 6–15 秒多版本素材。素材授权链完整；不使用未授权达人肖像/音乐；透明标注广告",
+      "url": "https://tvcn.org/finder/s98/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "finder",
+        "s98"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "动画动态漫画：片型指南 · 看片、学、用 AI 做与验收",
       "summary": "用 2D 动画或动态漫画讲一个 30–90 秒的小故事：靠分镜、限定动作与节奏，而不是逐帧炫技。",
       "url": "https://tvcn.org/formats/animation-comic/",
@@ -1151,8 +2531,8 @@
       "era": []
     },
     {
-      "title": "23 种片型：从叙事短片到公共机构形象片",
-      "summary": "TVCN 23 种视频片型指南：从叙事短片、风景氛围、品牌企业片到本地生活、空间漫游、有声书与游戏实况，每种配片型页。",
+      "title": "24 种片型：从叙事短片到公共机构形象片",
+      "summary": "TVCN 24 种视频片型指南：从叙事短片、风景氛围、品牌企业片到本地生活、空间漫游、有声书与游戏实况，每种配片型页。",
       "url": "https://tvcn.org/formats/",
       "site": "main",
       "siteName": "TVCN 主站",
@@ -1165,6 +2545,27 @@
         "formats"
       ],
       "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "纯器乐配乐 / BGM / LOOP：片型指南 · 看片、学、用 AI 做与验收",
+      "summary": "制作 5 秒–8 分钟的无人声纯器乐、配乐、BGM 或可循环背景：先写清用途、时长、情绪和禁止项，再用四套本地音乐模型盲测择优。",
+      "url": "https://tvcn.org/formats/instrumental-score/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "formats",
+        "instrumental-score"
+      ],
+      "fmt": [
+        "instrumental-score"
+      ],
       "stg": [],
       "era": []
     },

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "lang": "en",
   "site": "main",
-  "total": 151,
+  "total": 224,
   "items": [
     {
       "title": "Topic: Make a Short Drama from Scratch",
@@ -243,8 +243,248 @@
       "era": []
     },
     {
-      "title": "Needs finder: 38 film scenes and 9 asset use cases",
-      "summary": "Filter 38 film scenes across 9 domains, 8 inputs, aspect/length, 5 modes and risk boundaries, plus 9 free asset use cases, linking to formats, AI pipelines…",
+      "title": "Brand & business: domain guide",
+      "summary": "Brand, product, customer stories and data narratives: show real value credibly instead of stacking hype and invented testimonials. Brands, merchants, e-co…",
+      "url": "https://tvcn.org/en/finder/domains/brand-business/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "domains",
+        "brand-business"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "E-commerce growth & cross-border: domain guide",
+      "summary": "E-commerce growth and cross-border content: conversion assets built on real products, prices and promo rules; translations, specs, certifications and ad l…",
+      "url": "https://tvcn.org/en/finder/domains/commerce-growth/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "domains",
+        "commerce-growth"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Culture, narrative & music: domain guide",
+      "summary": "Narrative, animation, documentary, music and audio work: fiction is allowed, but rights, character consistency and AI disclosure must be explicit. Writers…",
+      "url": "https://tvcn.org/en/finder/domains/culture-music/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "domains",
+        "culture-music"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Events & spaces: domain guide",
+      "summary": "Turn live events, spaces, food, museums and destinations into shareable films without faking live sound or facts; space and price details must be verifiab…",
+      "url": "https://tvcn.org/en/finder/domains/event-space/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "domains",
+        "event-space"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Family, kids & learning: domain guide",
+      "summary": "Family memories, children’s stories and parenting education: real records first, with four hard lines — child safety, volume, privacy and rights. Parents,…",
+      "url": "https://tvcn.org/en/finder/domains/family-kids/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "domains",
+        "family-kids"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Games, tech & ACG: domain guide",
+      "summary": "Game, software and tech product content: gameplay and feature evidence first; label concept footage, trailers and self-made demos, and never fake gameplay…",
+      "url": "https://tvcn.org/en/finder/domains/game-tech/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "domains",
+        "game-tech"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Health, fitness & lifestyle: domain guide",
+      "summary": "Health, fitness, food, home and wellbeing content: make methods actionable and safety boundaries clear; no diagnosis, no exaggerated efficacy, no anxiety …",
+      "url": "https://tvcn.org/en/finder/domains/health-lifestyle/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "domains",
+        "health-lifestyle"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Knowledge & dialogue: domain guide",
+      "summary": "Turn scripts, slides, recordings or long drafts into clear knowledge pieces: facts and sources pass first, then delivery, screen capture, diagrams and dia…",
+      "url": "https://tvcn.org/en/finder/domains/knowledge-dialogue/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "domains",
+        "knowledge-dialogue"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Personal records & memory: domain guide",
+      "summary": "Turn real phone footage and photos into 30–120 second pieces or 1–3 minute keepsake films: facts first, originals archived, AI only for labelled illustrat…",
+      "url": "https://tvcn.org/en/finder/domains/personal-memory/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "domains",
+        "personal-memory"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Public & institutions: domain guide",
+      "summary": "Public bodies, policy, charity and safety content: official wording and professional review come first; never let AI invent policy, fake scenes or simulat…",
+      "url": "https://tvcn.org/en/finder/domains/public-institution/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "domains",
+        "public-institution"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Repurpose & growth: domain guide",
+      "summary": "Turn existing long-form content, replays, archives and cross-platform masters into more usable versions: clear source rights, keep meaning in clips, prese…",
+      "url": "https://tvcn.org/en/finder/domains/repurpose/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "domains",
+        "repurpose"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Work & professional services: domain guide",
+      "summary": "Career, corporate training, professional services and association events: resumes and data must be true, advice needs licensed review, and internal materi…",
+      "url": "https://tvcn.org/en/finder/domains/work-career/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "domains",
+        "work-career"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Needs finder: 98 film scenes and 12 asset use cases",
+      "summary": "Filter 98 film scenes across 12 domains, 8 inputs, aspect/length, sound, modes and risk boundaries, plus 12 free asset use cases and 116 real packs.",
       "url": "https://tvcn.org/en/finder/",
       "site": "main",
       "siteName": "TVCN Main",
@@ -794,7 +1034,7 @@
     },
     {
       "title": "Multilingual dubbing / localisation: scene route and AI pipeline",
-      "summary": "Source + licensed translation to multilingual subs/tracks/lip-sync. Reviewed translation and cultural adaptation; lip-sync/dub rights; only tested language",
+      "summary": "Source + licensed translation to multilingual subs/tracks/lip-sync. Reviewed translation and cultural adaptation; lip-sync/dub rights; only tested languag…",
       "url": "https://tvcn.org/en/finder/s29/",
       "site": "main",
       "siteName": "TVCN Main",
@@ -983,6 +1223,1146 @@
       "era": []
     },
     {
+      "title": "Personal oral history / family memory / old-photo story: scene route and AI pipeline",
+      "summary": "Old photos / recordings / text → 1–3 min keepsake film or audio. Do not repaint blurred facial features; do not invent family facts; label illustrative AI…",
+      "url": "https://tvcn.org/en/finder/s39/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s39"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Hobby skills / collections / crafts / instruments / painting showcase: scene route and AI pipeline",
+      "summary": "Work photos / live footage + commentary → 30–90s. Only your own or licensed work; label illustrative AI B-roll.",
+      "url": "https://tvcn.org/en/finder/s40/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s40"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Year in review / everyday atmosphere / life rituals: scene route and AI pipeline",
+      "summary": "Year footage / photos → 30–90s vertical or horizontal. Keep timeline and events truthful; a collage is not a full record.",
+      "url": "https://tvcn.org/en/finder/s41/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s41"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Moving home / new city / life transition record: scene route and AI pipeline",
+      "summary": "Live footage / photos + voice-over → 45–90s. Do not exaggerate the new home or city; label AI scenes as illustrative.",
+      "url": "https://tvcn.org/en/finder/s42/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s42"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Baby growth / pregnancy and postpartum / first birthday / parenting milestones: scene route and AI pipeline",
+      "summary": "Photos / video + notes → 1–3 min. Protect minors’ privacy; never present synthetic frames as a real growth record.",
+      "url": "https://tvcn.org/en/finder/s43/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s43"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Family travel / weekend outdoors / study-trip record: scene route and AI pipeline",
+      "summary": "Live footage + route and learning notes → 45–120s. Route and safety information must be accurate; label AI inserts as illustrative.",
+      "url": "https://tvcn.org/en/finder/s44/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s44"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Family recipes / festival customs / family-tradition oral history: scene route and AI pipeline",
+      "summary": "Live footage / photos / voice-over → 30–90s. Recipes and allergens must be accurate; do not invent the origin of a custom.",
+      "url": "https://tvcn.org/en/finder/s45/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s45"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Kids habits / safety education / emotion literacy / early-learning class: scene route and AI pipeline",
+      "summary": "Original script / illustrations → 30–90s. Follow official safety guidance; never simulate dangerous actions; avoid frightening imagery.",
+      "url": "https://tvcn.org/en/finder/s46/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s46"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Software / SaaS / app tutorial and feature demo: scene route and AI pipeline",
+      "summary": "Screen capture / talk track → 1–5 min. Show real interfaces and working features; never pass concept UI off as shipped.",
+      "url": "https://tvcn.org/en/finder/s47/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s47"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Science / maths / engineering principle visualisation: scene route and AI pipeline",
+      "summary": "Script / diagrams / data → 1–3 min. Verify formulas, units and experimental conditions; do not demonstrate dangerous experiments.",
+      "url": "https://tvcn.org/en/finder/s48/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s48"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Language learning / bilingual scenes / speaking practice: scene route and AI pipeline",
+      "summary": "Script / dialogue → 30–120s or a series. Review translation and pronunciation; do not claim native-speaker certification.",
+      "url": "https://tvcn.org/en/finder/s49/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s49"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Book breakdown / knowledge cards / exam revision: scene route and AI pipeline",
+      "summary": "Book excerpts / notes / talk track → 30–90s series. Cite quotations; do not reproduce long copyrighted passages.",
+      "url": "https://tvcn.org/en/finder/s50/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s50"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Customer story / testimonial / B2B trust film: scene route and AI pipeline",
+      "summary": "Real interviews / data / process → 60–120s. Customer authorisation required; verifiable results; never fake clients or testimonials.",
+      "url": "https://tvcn.org/en/finder/s51/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s51"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Fashion / beauty / styling / colour-swatch showcase: scene route and AI pipeline",
+      "summary": "Product stills / live footage / licensed model → 15–45s. Do not exaggerate swatches or results; clear model and music rights; no false efficacy claims.",
+      "url": "https://tvcn.org/en/finder/s52/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s52"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Annual report / fundraising roadshow / data story: scene route and AI pipeline",
+      "summary": "Report / data / charts → 60–180s. Figures, definitions and periods must be real; label forecasts as assumptions.",
+      "url": "https://tvcn.org/en/finder/s53/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s53"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Prose poem / experimental film / visual essay: scene route and AI pipeline",
+      "summary": "Original text / imagery → 30–120s. Text and images original or licensed; state artistic fiction clearly.",
+      "url": "https://tvcn.org/en/finder/s54/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s54"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Original song demo / lyric video / album teaser: scene route and AI pipeline",
+      "summary": "Original words and music / song → 30–90s. Clear rights for words, music and vocals; do not imitate protected videos or real singers.",
+      "url": "https://tvcn.org/en/finder/s55/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s55"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Instrumental-only music / score / BGM / LOOP: scene route and AI pipeline",
+      "summary": "Music brief / duration / mood → 15s–8min instrumental or loop. No vocals or lyrics; label model licence terms; never claim live performance or copyrighted…",
+      "url": "https://tvcn.org/en/finder/s56/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s56"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Sports event / school sports day / fitness event highlights: scene route and AI pipeline",
+      "summary": "Licensed footage / multi-camera → 45–90s. Rights for footage, likeness and music; real results; never fabricate match action.",
+      "url": "https://tvcn.org/en/finder/s57/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s57"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Conference / forum / product launch / course-event recap: scene route and AI pipeline",
+      "summary": "Live footage / audio / slides → 60–120s. Speaker authorisation; do not distort views; never invent attendance or figures.",
+      "url": "https://tvcn.org/en/finder/s58/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s58"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Performance / music festival / theatre / dance highlights: scene route and AI pipeline",
+      "summary": "Licensed live footage / audio → 45–90s. Performance, music and likeness rights; never fake live sound.",
+      "url": "https://tvcn.org/en/finder/s59/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s59"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Scenic destination / city / village / camping tourism: scene route and AI pipeline",
+      "summary": "Live footage or licensed assets + route → 45–120s. Ticket, price and opening information must be real; label AI scenery as illustrative.",
+      "url": "https://tvcn.org/en/finder/s60/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s60"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Architecture / construction site / factory / campus / industrial tour: scene route and AI pipeline",
+      "summary": "Live footage / CAD / drawings → 60–180s. Safety and confidentiality review; parameters real; no unauthorised site filming.",
+      "url": "https://tvcn.org/en/finder/s61/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s61"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Article / PPT / webpage / PDF to explainer video: scene route and AI pipeline",
+      "summary": "Text / slides / webpage / PDF → 1–5 min. Copyright and citation; never auto-invent data; verify webpage content.",
+      "url": "https://tvcn.org/en/finder/s62/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s62"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Vertical reframe / landscape-to-portrait / multi-platform crops: scene route and AI pipeline",
+      "summary": "Landscape master → 9:16 / 1:1 / 16:9 versions. Do not crop heads or key subjects; keep caption safe zones; preserve original meaning.",
+      "url": "https://tvcn.org/en/finder/s63/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s63"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Live commerce / product picks / promo-mechanics clips: scene route and AI pipeline",
+      "summary": "Livestream replay + product info → 15–45s clips. Verify price, discount and stock validity; never fake sales or reviews.",
+      "url": "https://tvcn.org/en/finder/s64/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s64"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Cross-platform compilation / year-best / series recuts: scene route and AI pipeline",
+      "summary": "Multiple films / series → compilation, recap or column. Re-cut only within each asset’s licence; unify style without passing it off as new footage.",
+      "url": "https://tvcn.org/en/finder/s65/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s65"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Game tutorial / walkthrough / patch notes / developer diary: scene route and AI pipeline",
+      "summary": "Screen capture / talk track / patch notes → 1–5 min. Version, numbers and dates must be accurate; do not pose as official; flag spoilers.",
+      "url": "https://tvcn.org/en/finder/s66/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s66"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Indie game / crowdfunding / store page / pre-order teaser: scene route and AI pipeline",
+      "summary": "Concept / screenshots / gameplay → 30–90s. Crowdfunding and release facts real; label non-gameplay as concept; no fake reviews.",
+      "url": "https://tvcn.org/en/finder/s67/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s67"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "SaaS / AI tool / developer product demo: scene route and AI pipeline",
+      "summary": "Screen capture / talk track / data → 30–120s. Features must be real and reproducible; do not overstate AI capability or comparisons.",
+      "url": "https://tvcn.org/en/finder/s68/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s68"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Esports event / tournament / team promo: scene route and AI pipeline",
+      "summary": "Licensed event / player footage → 45–90s. Rights for event, players and music; real scores and highlights.",
+      "url": "https://tvcn.org/en/finder/s69/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s69"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Government / policy / community notice / service guide: scene route and AI pipeline",
+      "summary": "Official documents / service process → 30–90s. Verify clauses, counters and required documents item by item; do not replace official guidance.",
+      "url": "https://tvcn.org/en/finder/s70/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s70"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Emergency / fire / traffic / anti-fraud / campus safety training: scene route and AI pipeline",
+      "summary": "Official wording / licensed demonstration → 30–90s. Follow official safety wording only; never generate dangerous actions or wrong escape steps.",
+      "url": "https://tvcn.org/en/finder/s71/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s71"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Environment / climate / animal protection / community governance advocacy: scene route and AI pipeline",
+      "summary": "Research / script / licensed assets → 30–90s. Data sources verifiable; no fake disaster or animal-suffering scenes; no staged rescues.",
+      "url": "https://tvcn.org/en/finder/s72/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s72"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Charity fundraising / annual report / volunteer recruitment / project feedback: scene route and AI pipeline",
+      "summary": "Real project assets / data → 60–120s. Verify fundraising licence, spending and amounts; beneficiary privacy; do not exploit hardship.",
+      "url": "https://tvcn.org/en/finder/s73/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s73"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Health literacy / disease prevention / mental-health education: scene route and AI pipeline",
+      "summary": "Professionally reviewed script / diagrams → 30–120s. Professional review required; no diagnosis or medication advice; never pose as a doctor; crisis resou…",
+      "url": "https://tvcn.org/en/finder/s74/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s74"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Fitness / strength / cardio / Pilates / yoga tutorial: scene route and AI pipeline",
+      "summary": "Movement footage + talk track → 30–90s per set. Exercise safety and contraindications need professional review; no dangerous moves; state not medical advi…",
+      "url": "https://tvcn.org/en/finder/s75/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s75"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Running / cycling / hiking / mountaineering / camping log: scene route and AI pipeline",
+      "summary": "Activity footage + route and performance data → 30–90s. Route, weather and safety information real; never encourage unprepared risk; label AI inserts.",
+      "url": "https://tvcn.org/en/finder/s76/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s76"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Nutrition / light meals / family healthy recipes: scene route and AI pipeline",
+      "summary": "Live footage + recipe → 30–90s. Do not exaggerate nutrition, allergens or calories; make no therapeutic claims.",
+      "url": "https://tvcn.org/en/finder/s77/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s77"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Beauty / skincare / hair / styling tutorial: scene route and AI pipeline",
+      "summary": "Product / live footage + script → 15–60s. No exaggerated efficacy; real swatches and results; review ingredients and advertising law.",
+      "url": "https://tvcn.org/en/finder/s78/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s78"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Mind / sleep / mindfulness / meditation relaxation: scene route and AI pipeline",
+      "summary": "Original script / ambience / music → 3–15 min. Not a replacement for therapy; no diagnosis; music instrumental or licensed; avoid pseudoscience.",
+      "url": "https://tvcn.org/en/finder/s79/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s79"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Fitness challenge / training check-in / race-entry series: scene route and AI pipeline",
+      "summary": "Activity assets + training plan → 15–45s series. Include safety notes; never fake results or entries; consistent series look.",
+      "url": "https://tvcn.org/en/finder/s80/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s80"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Home organisation / cleaning / DIY / gardening: scene route and AI pipeline",
+      "summary": "Live footage + steps → 30–90s. Tool, chemical and electrical safety; do not pose as professional construction; label AI makeovers.",
+      "url": "https://tvcn.org/en/finder/s81/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s81"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Maternal and infant / pregnancy / parenting literacy (non-diagnostic): scene route and AI pipeline",
+      "summary": "Professional script / live footage → 30–90s. Professional review; not a substitute for prenatal or paediatric care; avoid anxiety marketing; child privacy.",
+      "url": "https://tvcn.org/en/finder/s82/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s82"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Resume / job search / interview / personal brand: scene route and AI pipeline",
+      "summary": "Resume / work / live footage → 30–90s. Resume, projects and data must be true; never fake employers, degrees or clients.",
+      "url": "https://tvcn.org/en/finder/s83/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s83"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Corporate onboarding / SOP / compliance training: scene route and AI pipeline",
+      "summary": "Slides / screen capture / process documents → 1–5 min. Verify process version, permissions and compliance; redact confidential material.",
+      "url": "https://tvcn.org/en/finder/s84/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s84"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Sales / consulting / legal / tax / real-estate professional explainer: scene route and AI pipeline",
+      "summary": "Professional script / diagrams → 30–90s. Licensed professional review; no case-specific advice; never promise returns.",
+      "url": "https://tvcn.org/en/finder/s85/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s85"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Meeting / talk / roadshow / PPT presentation video: scene route and AI pipeline",
+      "summary": "Audio / slides / script → 2–10 min. Preserve speaker meaning and data; speaker authorisation; never invent attendance or conclusions.",
+      "url": "https://tvcn.org/en/finder/s86/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s86"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Company event / open day / campus talk / employer brand: scene route and AI pipeline",
+      "summary": "Live footage / recruitment information → 45–90s. Job terms, pay and location must be real; employee likeness rights; no false promotion.",
+      "url": "https://tvcn.org/en/finder/s87/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s87"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Professional-service case / proposal / bid presentation: scene route and AI pipeline",
+      "summary": "Case materials / data / live footage → 60–120s. Client authorisation and redaction; verifiable credentials and results; protect trade secrets.",
+      "url": "https://tvcn.org/en/finder/s88/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s88"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Vocational skill / software training / certification course promo: scene route and AI pipeline",
+      "summary": "Course capture / talk track → 30–90s. Course, certificate and faculty facts real; no job or income guarantees; no official-certification claim.",
+      "url": "https://tvcn.org/en/finder/s89/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s89"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Trade association / chamber / forum / community event content: scene route and AI pipeline",
+      "summary": "Event footage / speaker views → 45–90s. Speaker views not distorted; event and organiser facts real; music and likeness rights.",
+      "url": "https://tvcn.org/en/finder/s90/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s90"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Cross-border e-commerce / export factory / multilingual product showcase: scene route and AI pipeline",
+      "summary": "Product stills / live footage + translation → 15–45s multilingual versions. Translation, specs and certifications accurate; never fake origin, factory or …",
+      "url": "https://tvcn.org/en/finder/s91/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s91"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Live commerce / product selection / promo recap clips: scene route and AI pipeline",
+      "summary": "Livestream replay / product info → 15–45s clips. Verify price, discount and timing; never fake sales, reviews or stock; no misleading checkout push.",
+      "url": "https://tvcn.org/en/finder/s92/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s92"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Private community / membership / repurchase / new-launch warm-up series: scene route and AI pipeline",
+      "summary": "Product / talk track / assets → 15–30s series. No harassment or coercion; membership benefits and discounts real; privacy and unsubscribe compliance.",
+      "url": "https://tvcn.org/en/finder/s93/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s93"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Platform store / flagship shop / mega-sale key visual video: scene route and AI pipeline",
+      "summary": "Product / campaign visuals → 10–30s. Promo rules, price and timing real; music, font and asset rights; no fake urgency.",
+      "url": "https://tvcn.org/en/finder/s94/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s94"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "New product launch / crowdfunding warm-up / reservation page / landing-page video: scene route and AI pipeline",
+      "summary": "Product footage / concept → 15–45s. Label concept/non-shipping status; specs and crowdfunding facts real; no fake endorsements.",
+      "url": "https://tvcn.org/en/finder/s95/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s95"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Product detail page / spec comparison / packaging guide / after-sales guide: scene route and AI pipeline",
+      "summary": "Product stills / live footage + specifications → 15–60s. Specs, compatibility and after-sales terms accurate; no competitor smears or false comparison.",
+      "url": "https://tvcn.org/en/finder/s96/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s96"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Local group-buy / in-store redemption / package guide / store number: scene route and AI pipeline",
+      "summary": "Store and dish footage + package rules → 15–45s. Verify store, price and redemption rules; no fake queues or reviews; do not fake dishes.",
+      "url": "https://tvcn.org/en/finder/s97/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s97"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Creator affiliate / alliance assets / multi-version ad asset pack: scene route and AI pipeline",
+      "summary": "Product assets + selling points → 6–15s multi-version pack. Complete asset licence chain; no unauthorised creator likeness or music; disclose advertising.",
+      "url": "https://tvcn.org/en/finder/s98/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "finder",
+        "s98"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "Animation & Motion Comic: format guide · watch, learn, make with AI",
       "summary": "Tell a 30–90 second story through 2D animation or motion comic: storyboard, limited animation and timing matter more than frame-by-frame showmanship.",
       "url": "https://tvcn.org/en/formats/animation-comic/",
@@ -1151,8 +2531,8 @@
       "era": []
     },
     {
-      "title": "23 video formats: from narrative shorts to public-service films",
-      "summary": "TVCN guide to 23 video formats, each with a dedicated page: watch, origin, lessons, AI pipeline and checklist.",
+      "title": "24 video formats: from narrative shorts to public-service films",
+      "summary": "TVCN guide to 24 video formats, each with a dedicated page: watch, origin, lessons, AI pipeline and checklist.",
       "url": "https://tvcn.org/en/formats/",
       "site": "main",
       "siteName": "TVCN Main",
@@ -1165,6 +2545,27 @@
         "formats"
       ],
       "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Instrumental Score / BGM / LOOP: format guide · watch, learn, make with AI",
+      "summary": "Produce 5-second to 8-minute instrumental music, score, BGM or seamless loops: define use, duration, mood and exclusions first, then choose by blind-t",
+      "url": "https://tvcn.org/en/formats/instrumental-score/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "formats",
+        "instrumental-score"
+      ],
+      "fmt": [
+        "instrumental-score"
+      ],
       "stg": [],
       "era": []
     },
