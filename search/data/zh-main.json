@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-30",
   "lang": "zh",
   "site": "main",
-  "total": 224,
+  "total": 225,
   "items": [
     {
       "title": "专题：从零做短剧",
@@ -3349,6 +3349,24 @@
       "tags": [
         "main",
         "zh"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "许可、隐私与免责声明",
+      "summary": "TVCN 全站许可范围、署名格式、AI 生成披露、第三方链接、隐私做法、免责声明与纠错渠道。",
+      "url": "https://tvcn.org/legal/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "legal"
       ],
       "fmt": [],
       "stg": [],

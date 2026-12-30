@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-30",
-  "total": 4396,
+  "total": 4398,
   "items": [
     {
       "title": "职业与接单",
@@ -52691,6 +52691,24 @@
       "era": []
     },
     {
+      "title": "Licences, privacy and disclaimer",
+      "summary": "TVCN licence scope, attribution, AI disclosure, external links, privacy, disclaimer and corrections.",
+      "url": "https://tvcn.org/en/legal/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "legal"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "Learning Paths",
       "summary": "Four cross-site TVCN learning routes in English: first film, live-action short, documentary and career.",
       "url": "https://tvcn.org/en/paths/",
@@ -56799,6 +56817,24 @@
       "tags": [
         "main",
         "zh"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "许可、隐私与免责声明",
+      "summary": "TVCN 全站许可范围、署名格式、AI 生成披露、第三方链接、隐私做法、免责声明与纠错渠道。",
+      "url": "https://tvcn.org/legal/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "legal"
       ],
       "fmt": [],
       "stg": [],

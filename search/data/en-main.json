@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-30",
   "lang": "en",
   "site": "main",
-  "total": 224,
+  "total": 225,
   "items": [
     {
       "title": "Topic: Make a Short Drama from Scratch",
@@ -3349,6 +3349,24 @@
       "tags": [
         "main",
         "en"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Licences, privacy and disclaimer",
+      "summary": "TVCN licence scope, attribution, AI disclosure, external links, privacy, disclaimer and corrections.",
+      "url": "https://tvcn.org/en/legal/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "legal"
       ],
       "fmt": [],
       "stg": [],
