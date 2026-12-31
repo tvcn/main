@@ -2,12 +2,37 @@
   "generatedAt": "2026-12-31",
   "lang": "zh",
   "site": "watch",
-  "total": 280,
+  "total": 333,
   "items": [
     {
+      "title": "直播：CCTV-1 综合",
+      "summary": "中央广播电视总台 · 央视直播 · 央视综合频道官方直播页，新闻联播、晚间新闻与黄金档电视剧、综艺。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv1",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "综合",
+        "新闻联播"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "直播：CCTV-13 新闻",
-      "summary": "中央广播电视总台 · 新闻综合 · 央视新闻频道官方直播页，24 小时新闻与突发事件直播。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/news/#live-cctv13",
+      "summary": "中央广播电视总台 · 央视直播 · 央视新闻频道官方直播页，24 小时新闻与突发事件直播。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv13",
       "site": "watch",
       "siteName": "看视频",
       "type": "live",
@@ -20,7 +45,8 @@
         "中文",
         "央视",
         "新闻",
-        "24小时"
+        "24小时",
+        "央视新闻"
       ],
       "kind": [
         "watch"
@@ -30,9 +56,9 @@
       "era": []
     },
     {
-      "title": "直播：CCTV-1 综合",
-      "summary": "中央广播电视总台 · 新闻综合 · 央视综合频道官方直播页，新闻联播、晚间新闻与重点节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/news/#live-cctv1",
+      "title": "直播：CCTV-5 体育",
+      "summary": "中央广播电视总台 · 央视直播 · 央视体育频道官方直播页，NBA、足球、乒乓球与国内外重大赛事。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv5",
       "site": "watch",
       "siteName": "看视频",
       "type": "live",
@@ -44,7 +70,8 @@
         "中国大陆",
         "中文",
         "央视",
-        "综合"
+        "体育",
+        "NBA"
       ],
       "kind": [
         "watch"
@@ -54,9 +81,9 @@
       "era": []
     },
     {
-      "title": "直播：CCTV-4 中文国际",
-      "summary": "中央广播电视总台 · 新闻综合 · 央视中文国际频道官方直播页，面向全球华人的新闻与专题。 所属机构：中央广播电视总台；语言：中文；覆盖：全球。",
-      "url": "https://watch.tvcn.org/live/category/news/#live-cctv4",
+      "title": "直播：CCTV-2 财经",
+      "summary": "中央广播电视总台 · 央视直播 · 央视财经频道官方直播页，第一时间、经济半小时与全球市场行情。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv2",
       "site": "watch",
       "siteName": "看视频",
       "type": "live",
@@ -65,11 +92,1261 @@
       "tags": [
         "直播",
         "中央广播电视总台",
-        "全球",
+        "中国大陆",
         "中文",
         "央视",
-        "国际",
-        "中文"
+        "财经",
+        "市场"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-6 电影",
+      "summary": "中央广播电视总台 · 央视直播 · 央视电影频道官方直播页，全天电影、佳片有约与电影资讯节目。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv6",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "电影",
+        "影视"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-3 综艺",
+      "summary": "中央广播电视总台 · 央视直播 · 央视综艺频道官方直播页，黄金档综艺、晚会与音乐歌舞节目。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv3",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "综艺",
+        "晚会"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-8 电视剧",
+      "summary": "中央广播电视总台 · 央视直播 · 央视电视剧频道官方直播页，黄金档热播剧与经典电视剧连播。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv8",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "电视剧",
+        "剧场"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-4 中文国际（亚洲）",
+      "summary": "中央广播电视总台 · 央视直播 · 央视中文国际频道亚洲版官方直播页，面向全球华人的新闻与文化节目。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv4",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "中文国际",
+        "亚洲"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-17 农业农村",
+      "summary": "中央广播电视总台 · 央视直播 · 央视农业农村频道官方直播页，三农新闻、农业技术与乡村生活节目。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv17",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "农业农村",
+        "三农"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-12 社会与法",
+      "summary": "中央广播电视总台 · 央视直播 · 央视社会与法频道官方直播页，法治在线、天网与普法节目。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv12",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "法治",
+        "社会"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-10 科教",
+      "summary": "中央广播电视总台 · 央视直播 · 央视科教频道官方直播页，探索发现、百家讲坛与科学文化节目。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv10",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "科教",
+        "探索发现"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-11 戏曲",
+      "summary": "中央广播电视总台 · 央视直播 · 央视戏曲频道官方直播页，京剧、越剧、豫剧等戏曲演出与栏目。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv11",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "戏曲",
+        "京剧"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-15 音乐",
+      "summary": "中央广播电视总台 · 央视直播 · 央视音乐频道官方直播页，音乐现场、民歌与经典金曲节目。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv15",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "音乐",
+        "现场"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-7 国防军事",
+      "summary": "中央广播电视总台 · 央视直播 · 央视国防军事频道官方直播页，军事新闻、国防科普与军事纪录片。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv7",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "国防",
+        "军事"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-14 少儿",
+      "summary": "中央广播电视总台 · 央视直播 · 央视少儿频道官方直播页，动画、益智与亲子节目全天播出。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv14",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "少儿",
+        "动画"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-9 纪录",
+      "summary": "中央广播电视总台 · 央视直播 · 央视纪录频道官方直播页，自然、历史、人文与科学纪录片。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv9",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "纪录",
+        "纪录片"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-16 奥林匹克",
+      "summary": "中央广播电视总台 · 央视直播 · 央视奥林匹克频道官方直播页，奥运赛事、体育专题与奥林匹克文化节目。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv16",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "奥运",
+        "体育"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-5+ 体育赛事",
+      "summary": "中央广播电视总台 · 央视直播 · 央视体育赛事频道官方直播页，网球、篮球、足球等赛事直播与集锦。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctv5plus",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "体育",
+        "赛事"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-4 欧洲版",
+      "summary": "中央广播电视总台 · 央视直播 · CCTV-4 欧洲版官方直播页，面向欧洲华人及观众的新闻与文化节目。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctveurope",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "中文国际",
+        "欧洲"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CCTV-4 美洲版",
+      "summary": "中央广播电视总台 · 央视直播 · CCTV-4 美洲版官方直播页，面向美洲华人及观众的新闻与文化节目。",
+      "url": "https://watch.tvcn.org/live/category/cctv/#live-cctvamerica",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视",
+        "中文国际",
+        "美洲"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：湖南卫视",
+      "summary": "湖南广播电视台 · 地方卫视 · 湖南卫视官方直播入口（央视频），综艺、金鹰独播剧场与芒果台节目。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-hunan",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "湖南广播电视台",
+        "湖南",
+        "中文",
+        "湖南卫视",
+        "卫视",
+        "芒果台"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：浙江卫视",
+      "summary": "浙江广播电视集团 · 地方卫视 · 浙江卫视官方直播入口（央视频），中国蓝综艺、奔跑吧与黄金档剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-zhejiang",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "浙江广播电视集团",
+        "浙江",
+        "中文",
+        "浙江卫视",
+        "卫视",
+        "中国蓝"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：东方卫视",
+      "summary": "上海广播电视台 · 地方卫视 · 东方卫视官方直播入口（央视频），新闻、综艺与东方剧场黄金档。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-dongfang",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "上海广播电视台",
+        "上海",
+        "中文",
+        "东方卫视",
+        "卫视",
+        "上海"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：江苏卫视",
+      "summary": "江苏省广播电视总台 · 地方卫视 · 江苏卫视官方直播入口（央视频），非诚勿扰、荔枝剧场与跨年晚会。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-jiangsu",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "江苏省广播电视总台",
+        "江苏",
+        "中文",
+        "江苏卫视",
+        "卫视",
+        "荔枝台"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：北京卫视",
+      "summary": "北京广播电视台 · 地方卫视 · 北京卫视官方直播入口（央视频），北京新闻、养生堂与品质剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-beijing",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "北京广播电视台",
+        "北京",
+        "中文",
+        "北京卫视",
+        "卫视",
+        "北京"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：广东卫视",
+      "summary": "广东广播电视台 · 地方卫视 · 广东卫视官方直播入口（央视频），广东新闻联播、财经与岭南文化节目。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-guangdong",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "广东广播电视台",
+        "广东",
+        "中文",
+        "广东卫视",
+        "卫视",
+        "广东"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：安徽卫视",
+      "summary": "安徽广播电视台 · 地方卫视 · 安徽卫视官方直播入口（央视频），海豚剧场、综艺与安徽新闻联播。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-anhui",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "安徽广播电视台",
+        "安徽",
+        "中文",
+        "安徽卫视",
+        "卫视",
+        "海豚台"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：山东卫视",
+      "summary": "山东广播电视台 · 地方卫视 · 山东卫视官方直播入口（央视频），山东新闻联播、综艺与黄金档剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-shandong",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "山东广播电视台",
+        "山东",
+        "中文",
+        "山东卫视",
+        "卫视",
+        "山东"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：深圳卫视",
+      "summary": "深圳广播电影电视集团 · 地方卫视 · 深圳卫视官方直播入口（央视频），直播港澳台、热点新闻与都市剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-shenzhen",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "深圳广播电影电视集团",
+        "深圳",
+        "中文",
+        "深圳卫视",
+        "卫视",
+        "深圳"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：河南卫视",
+      "summary": "河南广播电视台 · 地方卫视 · 河南卫视官方直播入口（央视频），唐宫夜宴、武林风与大象剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-henan",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "河南广播电视台",
+        "河南",
+        "中文",
+        "河南卫视",
+        "卫视",
+        "河南"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：湖北卫视",
+      "summary": "湖北广播电视台 · 地方卫视 · 湖北卫视官方直播入口（央视频），湖北新闻、长江新闻号与综艺剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-hubei",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "湖北广播电视台",
+        "湖北",
+        "中文",
+        "湖北卫视",
+        "卫视",
+        "湖北"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：四川卫视",
+      "summary": "四川广播电视台 · 地方卫视 · 四川卫视官方直播入口（央视频），四川新闻、天府综艺与黄金档剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-sichuan",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "四川广播电视台",
+        "四川",
+        "中文",
+        "四川卫视",
+        "卫视",
+        "四川"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：重庆卫视",
+      "summary": "重庆广播电视集团 · 地方卫视 · 重庆卫视官方直播入口（央视频），重庆新闻联播、生活服务与影视剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-chongqing",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "重庆广播电视集团",
+        "重庆",
+        "中文",
+        "重庆卫视",
+        "卫视",
+        "重庆"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：天津卫视",
+      "summary": "天津海河传媒中心 · 地方卫视 · 天津卫视官方直播入口（央视频），天津新闻、非你莫属与相声综艺。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-tianjin",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "天津海河传媒中心",
+        "天津",
+        "中文",
+        "天津卫视",
+        "卫视",
+        "天津"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：河北卫视",
+      "summary": "河北广播电视台 · 地方卫视 · 河北卫视官方直播入口（央视频），河北新闻联播、家政女皇与黄金剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-hebei",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "河北广播电视台",
+        "河北",
+        "中文",
+        "河北卫视",
+        "卫视",
+        "河北"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：福建东南卫视",
+      "summary": "福建省广播影视集团 · 地方卫视 · 东南卫视官方直播入口（央视频），海峡新闻、综艺与东南剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-dongnan",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "福建省广播影视集团",
+        "福建",
+        "中文",
+        "东南卫视",
+        "卫视",
+        "福建"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：黑龙江卫视",
+      "summary": "黑龙江广播电视台 · 地方卫视 · 黑龙江卫视官方直播入口（央视频），黑龙江新闻联播、龙视综艺与剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-heilongjiang",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "黑龙江广播电视台",
+        "黑龙江",
+        "中文",
+        "黑龙江卫视",
+        "卫视",
+        "黑龙江"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：辽宁卫视",
+      "summary": "辽宁广播电视集团 · 地方卫视 · 辽宁卫视官方直播入口（央视频），辽宁新闻、春晚小品与黄金档剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-liaoning",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "辽宁广播电视集团",
+        "辽宁",
+        "中文",
+        "辽宁卫视",
+        "卫视",
+        "辽宁"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：江西卫视",
+      "summary": "江西广播电视台 · 地方卫视 · 江西卫视官方直播入口（央视频），江西新闻联播、金牌调解与剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-jiangxi",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "江西广播电视台",
+        "江西",
+        "中文",
+        "江西卫视",
+        "卫视",
+        "江西"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：广西卫视",
+      "summary": "广西广播电视台 · 地方卫视 · 广西卫视官方直播入口（央视频），广西新闻、壮族文化节目与剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-guangxi",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "广西广播电视台",
+        "广西",
+        "中文",
+        "广西卫视",
+        "卫视",
+        "广西"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：云南卫视",
+      "summary": "云南广播电视台 · 地方卫视 · 云南卫视官方直播入口（央视频），云南新闻、民族风情节目与黄金剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-yunnan",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "云南广播电视台",
+        "云南",
+        "中文",
+        "云南卫视",
+        "卫视",
+        "云南"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：贵州卫视",
+      "summary": "贵州广播电视台 · 地方卫视 · 贵州卫视官方直播入口（央视频），贵州新闻联播、百姓关注与剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-guizhou",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "贵州广播电视台",
+        "贵州",
+        "中文",
+        "贵州卫视",
+        "卫视",
+        "贵州"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：吉林卫视",
+      "summary": "吉林广播电视台 · 地方卫视 · 吉林卫视官方直播入口（央视频），吉林新闻联播、欢乐送与黄金档剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-jilin",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "吉林广播电视台",
+        "吉林",
+        "中文",
+        "吉林卫视",
+        "卫视",
+        "吉林"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：海南卫视",
+      "summary": "海南广播电视总台 · 地方卫视 · 海南卫视官方直播入口（央视频），海南新闻、自贸港资讯与旅游综艺。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-hainan",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "海南广播电视总台",
+        "海南",
+        "中文",
+        "海南卫视",
+        "卫视",
+        "海南"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：新疆卫视",
+      "summary": "新疆广播电视台 · 地方卫视 · 新疆卫视官方直播入口（央视频），新疆新闻、天山南北与民族歌舞节目。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-xinjiang",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "新疆广播电视台",
+        "新疆",
+        "中文",
+        "新疆卫视",
+        "卫视",
+        "新疆"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：中国教育电视台1频道",
+      "summary": "中国教育电视台 · 地方卫视 · 中国教育电视台1频道官方直播入口（央视频），教育新闻、课程与校园节目。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-cetv1",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中国教育电视台",
+        "全国",
+        "中文",
+        "CETV-1",
+        "教育台",
+        "卫视"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：山西卫视",
+      "summary": "山西广播电视台 · 地方卫视 · 山西卫视官方「看电视」页面，山西新闻联播、黄河新闻与晋韵剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-shanxi",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "山西广播电视台",
+        "山西",
+        "中文",
+        "山西卫视",
+        "卫视",
+        "山西"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：内蒙古卫视",
+      "summary": "内蒙古广播电视台 · 地方卫视 · 内蒙古卫视官方直播入口（奔腾融媒），内蒙古新闻联播、蒙语节目与草原文化。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-neimenggu",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "内蒙古广播电视台",
+        "内蒙古",
+        "中文",
+        "内蒙古卫视",
+        "卫视",
+        "内蒙古"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：陕西卫视",
+      "summary": "陕西广电融媒体集团 · 地方卫视 · 陕西卫视官方直播页（陕西网络广播电视台），陕西新闻联播、丝路长安剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-shaanxi",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "陕西广电融媒体集团",
+        "陕西",
+        "中文",
+        "陕西卫视",
+        "卫视",
+        "陕西"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：青海卫视",
+      "summary": "青海广播电视台 · 地方卫视 · 青海卫视官方「看电视」页面（长云网），青海新闻联播、高原纪录片与剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-qinghai",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "青海广播电视台",
+        "青海",
+        "中文",
+        "青海卫视",
+        "卫视",
+        "青海"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：宁夏卫视",
+      "summary": "宁夏广播电视台 · 地方卫视 · 宁夏卫视官方直播页（宁夏网络广播电视台），宁夏新闻联播与黄金档节目。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-ningxia",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "宁夏广播电视台",
+        "宁夏",
+        "中文",
+        "宁夏卫视",
+        "卫视",
+        "宁夏"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：甘肃卫视",
+      "summary": "甘肃省广播电视总台 · 地方卫视 · 甘肃卫视官方「看电视」入口（丝路明珠网），甘肃新闻、丝路栏目与剧场。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-gansu",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "甘肃省广播电视总台",
+        "甘肃",
+        "中文",
+        "甘肃卫视",
+        "卫视",
+        "甘肃"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：西藏卫视",
+      "summary": "西藏广播电视台 · 地方卫视 · 西藏卫视官方入口（中国西藏之声网），进入「视听」看西藏新闻联播与高原节目。",
+      "url": "https://watch.tvcn.org/live/category/satellite/#live-xizang",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "西藏广播电视台",
+        "西藏",
+        "中文",
+        "西藏卫视",
+        "卫视",
+        "西藏"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：央视频·看电视",
+      "summary": "中央广播电视总台 · 看电视 · 总台官方电视聚合页，可切换央视各频道与全国各地卫视直播，手机端也顺手。",
+      "url": "https://watch.tvcn.org/live/category/tvhub/#live-ysp-tv",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "中国大陆",
+        "中文",
+        "央视频",
+        "看电视",
+        "总台"
       ],
       "kind": [
         "watch"
@@ -80,8 +1357,8 @@
     },
     {
       "title": "直播：央视网直播大厅",
-      "summary": "中央广播电视总台 · 新闻综合 · 央视网官方直播总入口，可切换全部央视频道与央视频直播。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/news/#live-cctv-live",
+      "summary": "中央广播电视总台 · 看电视 · 央视网官方直播大全，CCTV 全部频道与重点节目直播一页直达。",
+      "url": "https://watch.tvcn.org/live/category/tvhub/#live-cctv-live",
       "site": "watch",
       "siteName": "看视频",
       "type": "live",
@@ -93,7 +1370,208 @@
         "中国大陆",
         "中文",
         "央视",
-        "总入口"
+        "直播大厅",
+        "看电视"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：芒果TV直播",
+      "summary": "湖南广播电视台 · 看电视 · 芒果TV官方直播频道，湖南卫视与芒果系频道节目同步直播与回看。",
+      "url": "https://watch.tvcn.org/live/category/tvhub/#live-mgtv-live",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "湖南广播电视台",
+        "湖南",
+        "中文",
+        "芒果TV",
+        "湖南卫视",
+        "直播"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：咪咕视频",
+      "summary": "咪咕文化 · 看电视 · 中国移动咪咕视频官方直播，体育赛事、央视与卫视频道聚合观看。",
+      "url": "https://watch.tvcn.org/live/category/tvhub/#live-migu-live",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "咪咕文化",
+        "中国大陆",
+        "中文",
+        "咪咕",
+        "体育",
+        "直播"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：百视TV",
+      "summary": "上海广播电视台 · 看电视 · 上海广播电视台百视TV官方平台，东方卫视等频道与沪上节目直播点播。",
+      "url": "https://watch.tvcn.org/live/category/tvhub/#live-bestv",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "上海广播电视台",
+        "上海",
+        "中文",
+        "百视TV",
+        "东方卫视",
+        "上海"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：看看新闻直播",
+      "summary": "上海广播电视台 · 看电视 · 上海广播电视台看看新闻官方直播，上海本地新闻、东方卫视节目与突发事件。",
+      "url": "https://watch.tvcn.org/live/category/tvhub/#live-kankan",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "上海广播电视台",
+        "上海",
+        "中文",
+        "看看新闻",
+        "上海",
+        "直播"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：荔枝网直播",
+      "summary": "江苏省广播电视总台 · 看电视 · 江苏广电总台官方直播频道，江苏卫视、城市频道与荔枝新闻节目在线看。",
+      "url": "https://watch.tvcn.org/live/category/tvhub/#live-jstv-live",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "江苏省广播电视总台",
+        "江苏",
+        "中文",
+        "荔枝网",
+        "江苏卫视",
+        "直播"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：新蓝网直播",
+      "summary": "浙江广播电视集团 · 看电视 · 浙江广电新蓝网官方直播页，浙江卫视、钱江都市与教科影视频道在线看。",
+      "url": "https://watch.tvcn.org/live/category/tvhub/#live-cztv-live",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "浙江广播电视集团",
+        "浙江",
+        "中文",
+        "新蓝网",
+        "浙江卫视",
+        "直播"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：北京时间直播",
+      "summary": "北京广播电视台 · 看电视 · 北京广播电视台北京时间官方直播，北京卫视、BTV 新闻与城市频道聚合。",
+      "url": "https://watch.tvcn.org/live/category/tvhub/#live-btime-live",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "北京广播电视台",
+        "北京",
+        "中文",
+        "北京时间",
+        "北京卫视",
+        "直播"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：长江云电视直播",
+      "summary": "湖北广播电视台 · 看电视 · 湖北广电长江云官方电视直播，湖北卫视与全省频道在线直播回看。",
+      "url": "https://watch.tvcn.org/live/category/tvhub/#live-hbtv-live",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "湖北广播电视台",
+        "湖北",
+        "中文",
+        "长江云",
+        "湖北卫视",
+        "直播"
       ],
       "kind": [
         "watch"
@@ -104,7 +1582,7 @@
     },
     {
       "title": "直播：CGTN 英语新闻",
-      "summary": "中央广播电视总台 · 新闻综合 · CGTN 官方英文直播页，国际新闻与专题节目。 所属机构：中央广播电视总台；语言：English；覆盖：全球。",
+      "summary": "中央广播电视总台 · 新闻资讯 · CGTN 官方英文直播页，国际新闻与专题节目。",
       "url": "https://watch.tvcn.org/live/category/news/#live-cgtn",
       "site": "watch",
       "siteName": "看视频",
@@ -129,7 +1607,7 @@
     },
     {
       "title": "直播：Al Jazeera English",
-      "summary": "Al Jazeera · 新闻综合 · 半岛电视台英文频道官方直播页，中东与国际新闻见长。 所属机构：Al Jazeera；语言：English；覆盖：全球。",
+      "summary": "Al Jazeera · 新闻资讯 · 半岛电视台英文频道官方直播页，中东与国际新闻见长。",
       "url": "https://watch.tvcn.org/live/category/news/#live-aljazeera",
       "site": "watch",
       "siteName": "看视频",
@@ -154,7 +1632,7 @@
     },
     {
       "title": "直播：NHK WORLD-JAPAN",
-      "summary": "NHK · 新闻综合 · 日本 NHK 国际频道官方英文直播，日本与亚洲新闻、文化节目。 所属机构：NHK；语言：English；覆盖：全球。",
+      "summary": "NHK · 新闻资讯 · 日本 NHK 国际频道官方英文直播，日本与亚洲新闻、文化节目。",
       "url": "https://watch.tvcn.org/live/category/news/#live-nhkworld",
       "site": "watch",
       "siteName": "看视频",
@@ -179,7 +1657,7 @@
     },
     {
       "title": "直播：Sky News",
-      "summary": "Sky · 新闻综合 · 英国 Sky News 官方直播页，突发新闻与英欧资讯。 所属机构：Sky；语言：English；覆盖：全球。",
+      "summary": "Sky · 新闻资讯 · 英国 Sky News 官方直播页，突发新闻与英欧资讯。",
       "url": "https://watch.tvcn.org/live/category/news/#live-skynews",
       "site": "watch",
       "siteName": "看视频",
@@ -204,7 +1682,7 @@
     },
     {
       "title": "直播：Euronews Live",
-      "summary": "Euronews · 新闻综合 · 欧洲新闻台官方直播，多语种欧洲与国际新闻。 所属机构：Euronews；语言：English；覆盖：欧洲/全球。",
+      "summary": "Euronews · 新闻资讯 · 欧洲新闻台官方直播，多语种欧洲与国际新闻。",
       "url": "https://watch.tvcn.org/live/category/news/#live-euronews",
       "site": "watch",
       "siteName": "看视频",
@@ -228,7 +1706,7 @@
     },
     {
       "title": "直播：CBS News Live",
-      "summary": "CBS News · 新闻综合 · CBS News 官方直播频道，美国与全球新闻直播。 所属机构：CBS News；语言：English；覆盖：美国/全球。",
+      "summary": "CBS News · 新闻资讯 · CBS News 官方直播频道，美国与全球新闻直播。",
       "url": "https://watch.tvcn.org/live/category/news/#live-cbsnews",
       "site": "watch",
       "siteName": "看视频",
@@ -252,7 +1730,7 @@
     },
     {
       "title": "直播：NBC News NOW",
-      "summary": "NBC News · 新闻综合 · NBC News 官方流媒体直播，滚动新闻与深度报道。 所属机构：NBC News；语言：English；覆盖：美国/全球。",
+      "summary": "NBC News · 新闻资讯 · NBC News 官方流媒体直播，滚动新闻与深度报道。",
       "url": "https://watch.tvcn.org/live/category/news/#live-nbcnews",
       "site": "watch",
       "siteName": "看视频",
@@ -276,7 +1754,7 @@
     },
     {
       "title": "直播：CNA Live",
-      "summary": "Channel NewsAsia · 新闻综合 · 新加坡新传媒亚洲新闻台官方直播入口，东南亚视角。 所属机构：Channel NewsAsia；语言：English；覆盖：亚洲/全球。",
+      "summary": "Channel NewsAsia · 新闻资讯 · 新加坡新传媒亚洲新闻台官方直播入口，东南亚视角。",
       "url": "https://watch.tvcn.org/live/category/news/#live-cna",
       "site": "watch",
       "siteName": "看视频",
@@ -300,7 +1778,7 @@
     },
     {
       "title": "直播：CBC News Live",
-      "summary": "CBC · 新闻综合 · 加拿大广播公司 CBC 官方直播播放器，加拿大新闻与民生。 所属机构：CBC；语言：English；覆盖：加拿大/全球。",
+      "summary": "CBC · 新闻资讯 · 加拿大广播公司 CBC 官方直播播放器，加拿大新闻与民生。",
       "url": "https://watch.tvcn.org/live/category/news/#live-cbc",
       "site": "watch",
       "siteName": "看视频",
@@ -324,7 +1802,7 @@
     },
     {
       "title": "直播：Global News Live",
-      "summary": "Global News · 新闻综合 · 加拿大 Global News 官方直播页，新闻与公共事务。 所属机构：Global News；语言：English；覆盖：加拿大/全球。",
+      "summary": "Global News · 新闻资讯 · 加拿大 Global News 官方直播页，新闻与公共事务。",
       "url": "https://watch.tvcn.org/live/category/news/#live-globalnews",
       "site": "watch",
       "siteName": "看视频",
@@ -348,7 +1826,7 @@
     },
     {
       "title": "直播：ABC News Australia",
-      "summary": "Australian Broadcasting Corporation · 新闻综合 · 澳大利亚广播公司 ABC 新闻频道官方入口，澳洲与亚太新闻。 所属机构：Australian Broadcasting Corporation；语言：English；覆盖：澳大利亚/全球。",
+      "summary": "Australian Broadcasting Corporation · 新闻资讯 · 澳大利亚广播公司 ABC 新闻频道官方入口，澳洲与亚太新闻。",
       "url": "https://watch.tvcn.org/live/category/news/#live-abcaus",
       "site": "watch",
       "siteName": "看视频",
@@ -371,306 +1849,8 @@
       "era": []
     },
     {
-      "title": "直播：CCTV-5 体育",
-      "summary": "中央广播电视总台 · 体育 · 央视体育频道官方直播页，重点赛事与体育新闻。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/sports/#live-cctv5",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "中央广播电视总台",
-        "中国大陆",
-        "中文",
-        "央视",
-        "体育"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：CCTV-5+ 体育赛事",
-      "summary": "中央广播电视总台 · 体育 · 央视体育赛事频道官方直播页，补充赛事直播。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/sports/#live-cctv5plus",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "中央广播电视总台",
-        "中国大陆",
-        "中文",
-        "央视",
-        "体育",
-        "赛事"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：CCTV-2 财经",
-      "summary": "中央广播电视总台 · 财经 · 央视财经频道官方直播页，财经新闻与市场观察。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/finance/#live-cctv2",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "中央广播电视总台",
-        "中国大陆",
-        "中文",
-        "央视",
-        "财经"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：CNBC Live",
-      "summary": "CNBC · 财经 · CNBC 官方财经直播，美股与全球市场实时评论。 所属机构：CNBC；语言：English；覆盖：美国/全球。",
-      "url": "https://watch.tvcn.org/live/category/finance/#live-cnbc",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "CNBC",
-        "美国/全球",
-        "English",
-        "English",
-        "财经",
-        "美股"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：NASA Live",
-      "summary": "NASA · 科技太空 · NASA 官方直播入口，发射任务、太空行走与新闻发布会。 所属机构：NASA；语言：English；覆盖：全球。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
-      "url": "https://watch.tvcn.org/live/category/tech/#live-nasa",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "NASA",
-        "全球",
-        "English",
-        "English",
-        "航天",
-        "NASA"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：NASA+",
-      "summary": "NASA · 科技太空 · NASA 官方流媒体平台 NASA+，可看直播与点播纪录片。 所属机构：NASA；语言：English；覆盖：全球。",
-      "url": "https://watch.tvcn.org/live/category/tech/#live-nasaplus",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "NASA",
-        "全球",
-        "English",
-        "English",
-        "航天",
-        "点播"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：ESA Web TV",
-      "summary": "European Space Agency · 科技太空 · 欧洲空间局官方网络电视，发射任务与科学节目。 所属机构：European Space Agency；语言：English；覆盖：全球。",
-      "url": "https://watch.tvcn.org/live/category/tech/#live-esa",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "European Space Agency",
-        "全球",
-        "English",
-        "English",
-        "航天",
-        "欧洲"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：explore.org Live Cams",
-      "summary": "Explore.org · 自然探索 · 自然与野生动物慢直播集合，棕熊、鲸鱼、鸟巢等官方摄像头。 所属机构：Explore.org；语言：English；覆盖：全球。",
-      "url": "https://watch.tvcn.org/live/category/nature/#live-explore",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "Explore.org",
-        "全球",
-        "English",
-        "English",
-        "慢直播",
-        "动物"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：Monterey Bay Aquarium Live Cams",
-      "summary": "Monterey Bay Aquarium · 自然探索 · 蒙特雷湾水族馆官方水母、海獭与深海摄像头直播。 所属机构：Monterey Bay Aquarium；语言：English；覆盖：美国。",
-      "url": "https://watch.tvcn.org/live/category/nature/#live-mbari",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "Monterey Bay Aquarium",
-        "美国",
-        "English",
-        "English",
-        "海洋",
-        "慢直播"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：Smithsonian National Zoo Webcams",
-      "summary": "Smithsonian's National Zoo · 自然探索 · 美国史密森尼国家动物园官方动物摄像头，大熊猫、象群等。 所属机构：Smithsonian's National Zoo；语言：English；覆盖：美国。",
-      "url": "https://watch.tvcn.org/live/category/nature/#live-si-zoo",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "Smithsonian's National Zoo",
-        "美国",
-        "English",
-        "English",
-        "动物",
-        "慢直播"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：CCTV-11 戏曲",
-      "summary": "中央广播电视总台 · 文化演出 · 央视戏曲频道官方直播页，京剧、越剧等戏曲节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/culture/#live-cctv11",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "中央广播电视总台",
-        "中国大陆",
-        "中文",
-        "央视",
-        "戏曲",
-        "文化"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：CCTV-15 音乐",
-      "summary": "中央广播电视总台 · 文化演出 · 央视音乐频道官方直播页，音乐节目与演出。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/culture/#live-cctv15",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "中央广播电视总台",
-        "中国大陆",
-        "中文",
-        "央视",
-        "音乐",
-        "文化"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
       "title": "直播：France 24 English",
-      "summary": "France Médias Monde · 新闻综合 · 法国国际新闻频道 English 官方直播页，24 小时国际新闻与专题。 所属机构：France Médias Monde；语言：English；覆盖：法国。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "summary": "France Médias Monde · 新闻资讯 · 法国国际新闻频道 English 官方直播页，24 小时国际新闻与专题。",
       "url": "https://watch.tvcn.org/live/category/news/#live-france24",
       "site": "watch",
       "siteName": "看视频",
@@ -695,7 +1875,7 @@
     },
     {
       "title": "直播：DW News",
-      "summary": "Deutsche Welle · 新闻综合 · 德国之声英语新闻官方直播入口。 所属机构：Deutsche Welle；语言：English；覆盖：德国。",
+      "summary": "Deutsche Welle · 新闻资讯 · 德国之声英语新闻官方直播入口。 所属机构：Deutsche Welle；语言：English；覆盖：德国。",
       "url": "https://watch.tvcn.org/live/category/news/#live-dwnews",
       "site": "watch",
       "siteName": "看视频",
@@ -720,7 +1900,7 @@
     },
     {
       "title": "直播：ABC News Live",
-      "summary": "ABC News · 新闻综合 · 美国 ABC News 官方 24 小时直播流页面。 所属机构：ABC News；语言：English；覆盖：美国。",
+      "summary": "ABC News · 新闻资讯 · 美国 ABC News 官方 24 小时直播流页面。",
       "url": "https://watch.tvcn.org/live/category/news/#live-abclive",
       "site": "watch",
       "siteName": "看视频",
@@ -745,7 +1925,7 @@
     },
     {
       "title": "直播：WION Live",
-      "summary": "WION · 新闻综合 · 印度 WION 英语国际新闻官方直播页。 所属机构：WION；语言：English；覆盖：印度。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "summary": "WION · 新闻资讯 · 印度 WION 英语国际新闻官方直播页。",
       "url": "https://watch.tvcn.org/live/category/news/#live-wion",
       "site": "watch",
       "siteName": "看视频",
@@ -770,7 +1950,7 @@
     },
     {
       "title": "直播：TRT World Live",
-      "summary": "TRT · 新闻综合 · 土耳其 TRT World 英语国际新闻官方直播入口。 所属机构：TRT；语言：English；覆盖：土耳其。",
+      "summary": "TRT · 新闻资讯 · 土耳其 TRT World 英语国际新闻官方直播入口。",
       "url": "https://watch.tvcn.org/live/category/news/#live-trtworld",
       "site": "watch",
       "siteName": "看视频",
@@ -795,7 +1975,7 @@
     },
     {
       "title": "直播：Arirang TV",
-      "summary": "Arirang · 新闻综合 · 韩国阿里郎国际电视台官方直播页。 所属机构：Arirang；语言：English；覆盖：韩国。",
+      "summary": "Arirang · 新闻资讯 · 韩国阿里郎国际电视台官方直播页。 所属机构：Arirang；语言：English；覆盖：韩国。",
       "url": "https://watch.tvcn.org/live/category/news/#live-arirang",
       "site": "watch",
       "siteName": "看视频",
@@ -819,8 +1999,158 @@
       "era": []
     },
     {
+      "title": "直播：CGTN Français",
+      "summary": "中央广播电视总台 · 新闻资讯 · CGTN 法语新闻官方直播页，24 小时国际新闻与专题。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-cgtn-fr",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "全球",
+        "Français",
+        "CGTN",
+        "法语",
+        "国际新闻"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CGTN Español",
+      "summary": "中央广播电视总台 · 新闻资讯 · CGTN 西班牙语新闻官方直播页，覆盖拉美与国际新闻。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-cgtn-es",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "全球",
+        "Español",
+        "CGTN",
+        "西语",
+        "国际新闻"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CGTN العربية",
+      "summary": "中央广播电视总台 · 新闻资讯 · CGTN 阿拉伯语新闻官方直播页，面向中东与全球阿语观众。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-cgtn-ar",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中央广播电视总台",
+        "全球",
+        "العربية",
+        "CGTN",
+        "阿语",
+        "国际新闻"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：NHK ニュースライブ",
+      "summary": "NHK · 新闻资讯 · NHK 日语新闻官方直播页，日本国内新闻与突发事件。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-nhk-jp",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "NHK",
+        "日本",
+        "日本語",
+        "NHK",
+        "日语",
+        "日本新闻"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：DW Español",
+      "summary": "Deutsche Welle · 新闻资讯 · 德国之声西班牙语频道官方入口，新闻直播与专题按官方页面排期。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-dw-es",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Deutsche Welle",
+        "德国",
+        "Español",
+        "DW",
+        "西语",
+        "欧洲新闻"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：الجزيرة مباشر",
+      "summary": "Al Jazeera · 新闻资讯 · 半岛电视台阿拉伯语新闻官方直播页，中东与国际新闻。",
+      "url": "https://watch.tvcn.org/live/category/news/#live-aljazeera-ar",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Al Jazeera",
+        "全球",
+        "العربية",
+        "半岛",
+        "阿语",
+        "中东"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "直播：FIFA+",
-      "summary": "FIFA · 体育 · 国际足联官方免费内容平台，赛事集锦与部分直播以官方排期为准。 所属机构：FIFA；语言：多语言；覆盖：国际。",
+      "summary": "FIFA · 体育 · 国际足联官方免费内容平台，赛事集锦与部分直播以官方排期为准。",
       "url": "https://watch.tvcn.org/live/category/sports/#live-fifaplus",
       "site": "watch",
       "siteName": "看视频",
@@ -845,7 +2175,7 @@
     },
     {
       "title": "直播：Red Bull TV",
-      "summary": "Red Bull · 体育 · Red Bull TV 官方免费极限运动与音乐直播入口。 所属机构：Red Bull；语言：English；覆盖：国际。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "summary": "Red Bull · 体育 · Red Bull TV 官方免费极限运动与音乐直播入口。",
       "url": "https://watch.tvcn.org/live/category/sports/#live-redbulltv",
       "site": "watch",
       "siteName": "看视频",
@@ -860,6 +2190,81 @@
         "极限运动",
         "音乐",
         "直播"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：ESL on Twitch",
+      "summary": "ESL · 体育 · ESL 官方 Twitch 频道，CS 等电竞赛事直播与回放。",
+      "url": "https://watch.tvcn.org/live/category/sports/#live-twitch-esl",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "ESL",
+        "国际",
+        "English",
+        "电竞",
+        "CS",
+        "Twitch"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：BLAST on Twitch",
+      "summary": "BLAST · 体育 · BLAST 官方 Twitch 频道，CS2、Dota 2 等赛事直播。",
+      "url": "https://watch.tvcn.org/live/category/sports/#live-twitch-blast",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "BLAST",
+        "国际",
+        "English",
+        "电竞",
+        "BLAST",
+        "Twitch"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CNBC Live",
+      "summary": "CNBC · 财经 · CNBC 官方财经直播，美股与全球市场实时评论。",
+      "url": "https://watch.tvcn.org/live/category/finance/#live-cnbc",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "CNBC",
+        "美国/全球",
+        "English",
+        "English",
+        "财经",
+        "美股"
       ],
       "kind": [
         "watch"
@@ -895,7 +2300,7 @@
     },
     {
       "title": "直播：Yahoo Finance Live",
-      "summary": "Yahoo Finance · 财经 · Yahoo Finance 官方市场直播与节目入口。 所属机构：Yahoo Finance；语言：English；覆盖：美国。",
+      "summary": "Yahoo Finance · 财经 · Yahoo Finance 官方市场直播与节目入口。",
       "url": "https://watch.tvcn.org/live/category/finance/#live-yahoofinance",
       "site": "watch",
       "siteName": "看视频",
@@ -919,8 +2324,133 @@
       "era": []
     },
     {
+      "title": "直播：第一财经直播",
+      "summary": "第一财经 · 财经 · 第一财经官方直播频道，A 股、宏观与商业新闻直播。",
+      "url": "https://watch.tvcn.org/live/category/finance/#live-yicai-live",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "第一财经",
+        "中国大陆",
+        "中文",
+        "第一财经",
+        "A股",
+        "中文"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：东方财富直播",
+      "summary": "东方财富 · 财经 · 东方财富官方直播大厅，盘前盘后解读与财经访谈。",
+      "url": "https://watch.tvcn.org/live/category/finance/#live-eastmoney-live",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "东方财富",
+        "中国大陆",
+        "中文",
+        "东方财富",
+        "股市",
+        "中文"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：NASA Live",
+      "summary": "NASA · 科技太空 · NASA 官方直播入口，发射任务、太空行走与新闻发布会。",
+      "url": "https://watch.tvcn.org/live/category/tech/#live-nasa",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "NASA",
+        "全球",
+        "English",
+        "English",
+        "航天",
+        "NASA"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：NASA+",
+      "summary": "NASA · 科技太空 · NASA 官方流媒体平台 NASA+，可看直播与点播纪录片。",
+      "url": "https://watch.tvcn.org/live/category/tech/#live-nasaplus",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "NASA",
+        "全球",
+        "English",
+        "English",
+        "航天",
+        "点播"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：ESA Web TV",
+      "summary": "European Space Agency · 科技太空 · 欧洲空间局官方网络电视，发射任务与科学节目。",
+      "url": "https://watch.tvcn.org/live/category/tech/#live-esa",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "European Space Agency",
+        "全球",
+        "English",
+        "English",
+        "航天",
+        "欧洲"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "直播：SpaceX Launch Webcast",
-      "summary": "SpaceX · 科技太空 · SpaceX 官方发射任务页面，直播入口以任务页为准。 所属机构：SpaceX；语言：English；覆盖：美国。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "summary": "SpaceX · 科技太空 · SpaceX 官方发射任务页面，直播入口以任务页为准。",
       "url": "https://watch.tvcn.org/live/category/tech/#live-spacex",
       "site": "watch",
       "siteName": "看视频",
@@ -945,7 +2475,7 @@
     },
     {
       "title": "直播：Blue Origin Live",
-      "summary": "Blue Origin · 科技太空 · Blue Origin 官方任务与直播入口，含发射与试飞。 所属机构：Blue Origin；语言：English；覆盖：美国。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "summary": "Blue Origin · 科技太空 · Blue Origin 官方任务与直播入口，含发射与试飞。",
       "url": "https://watch.tvcn.org/live/category/tech/#live-blueorigin",
       "site": "watch",
       "siteName": "看视频",
@@ -994,408 +2524,8 @@
       "era": []
     },
     {
-      "title": "直播：San Diego Zoo Live Cams",
-      "summary": "San Diego Zoo · 自然探索 · 圣迭戈动物园官方动物摄像头页面，含企鹅、长颈鹿等。 所属机构：San Diego Zoo；语言：English；覆盖：美国。",
-      "url": "https://watch.tvcn.org/live/category/nature/#live-sdzoocams",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "San Diego Zoo",
-        "美国",
-        "English",
-        "动物",
-        "摄像头",
-        "自然"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：Houston Zoo Webcams",
-      "summary": "Houston Zoo · 自然探索 · 休斯敦动物园官方摄像头，含长颈鹿与大象展区。 所属机构：Houston Zoo；语言：English；覆盖：美国。",
-      "url": "https://watch.tvcn.org/live/category/nature/#live-houstonzoo",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "Houston Zoo",
-        "美国",
-        "English",
-        "动物",
-        "摄像头",
-        "自然"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：Katmai Brown Bear Cams",
-      "summary": "explore.org · 自然探索 · explore.org 卡特迈棕熊吃鲑鱼慢直播入口。 所属机构：explore.org；语言：English；覆盖：美国。",
-      "url": "https://watch.tvcn.org/live/category/nature/#live-katmai",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "explore.org",
-        "美国",
-        "English",
-        "棕熊",
-        "慢直播",
-        "自然"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：Boiler Room",
-      "summary": "Boiler Room · 文化演出 · Boiler Room 官方音乐现场与 DJ 演出平台。 所属机构：Boiler Room；语言：English；覆盖：英国。",
-      "url": "https://watch.tvcn.org/live/category/culture/#live-boilerroom",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "Boiler Room",
-        "英国",
-        "English",
-        "音乐",
-        "现场",
-        "DJ"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：Radio France Live",
-      "summary": "Radio France · 文化演出 · 法国广播电台官方直播与点播入口，含音乐与文化频道。 所属机构：Radio France；语言：Français；覆盖：法国。",
-      "url": "https://watch.tvcn.org/live/category/culture/#live-radiofrance",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "Radio France",
-        "法国",
-        "Français",
-        "广播",
-        "音乐",
-        "法国"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：CGTN Français",
-      "summary": "中央广播电视总台 · 新闻综合 · CGTN 法语新闻官方直播页，24 小时国际新闻与专题。 所属机构：中央广播电视总台；语言：Français；覆盖：全球。",
-      "url": "https://watch.tvcn.org/live/category/news/#live-cgtn-fr",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "中央广播电视总台",
-        "全球",
-        "Français",
-        "CGTN",
-        "法语",
-        "国际新闻"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：CGTN Español",
-      "summary": "中央广播电视总台 · 新闻综合 · CGTN 西班牙语新闻官方直播页，覆盖拉美与国际新闻。 所属机构：中央广播电视总台；语言：Español；覆盖：全球。",
-      "url": "https://watch.tvcn.org/live/category/news/#live-cgtn-es",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "中央广播电视总台",
-        "全球",
-        "Español",
-        "CGTN",
-        "西语",
-        "国际新闻"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：CGTN العربية",
-      "summary": "中央广播电视总台 · 新闻综合 · CGTN 阿拉伯语新闻官方直播页，面向中东与全球阿语观众。 所属机构：中央广播电视总台；语言：العربية；覆盖：全球。",
-      "url": "https://watch.tvcn.org/live/category/news/#live-cgtn-ar",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "中央广播电视总台",
-        "全球",
-        "العربية",
-        "CGTN",
-        "阿语",
-        "国际新闻"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：NHK ニュースライブ",
-      "summary": "NHK · 新闻综合 · NHK 日语新闻官方直播页，日本国内新闻与突发事件。 所属机构：NHK；语言：日本語；覆盖：日本。",
-      "url": "https://watch.tvcn.org/live/category/news/#live-nhk-jp",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "NHK",
-        "日本",
-        "日本語",
-        "NHK",
-        "日语",
-        "日本新闻"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：DW Español",
-      "summary": "Deutsche Welle · 新闻综合 · 德国之声西班牙语频道官方入口，新闻直播与专题按官方页面排期。 所属机构：Deutsche Welle；语言：Español；覆盖：德国。",
-      "url": "https://watch.tvcn.org/live/category/news/#live-dw-es",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "Deutsche Welle",
-        "德国",
-        "Español",
-        "DW",
-        "西语",
-        "欧洲新闻"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：الجزيرة مباشر",
-      "summary": "Al Jazeera · 新闻综合 · 半岛电视台阿拉伯语新闻官方直播页，中东与国际新闻。 所属机构：Al Jazeera；语言：العربية；覆盖：全球。",
-      "url": "https://watch.tvcn.org/live/category/news/#live-aljazeera-ar",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "Al Jazeera",
-        "全球",
-        "العربية",
-        "半岛",
-        "阿语",
-        "中东"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：ESL on Twitch",
-      "summary": "ESL · 体育 · ESL 官方 Twitch 频道，CS 等电竞赛事直播与回放。 所属机构：ESL；语言：English；覆盖：国际。",
-      "url": "https://watch.tvcn.org/live/category/sports/#live-twitch-esl",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "ESL",
-        "国际",
-        "English",
-        "电竞",
-        "CS",
-        "Twitch"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：BLAST on Twitch",
-      "summary": "BLAST · 体育 · BLAST 官方 Twitch 频道，CS2、Dota 2 等赛事直播。 所属机构：BLAST；语言：English；覆盖：国际。",
-      "url": "https://watch.tvcn.org/live/category/sports/#live-twitch-blast",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "BLAST",
-        "国际",
-        "English",
-        "电竞",
-        "BLAST",
-        "Twitch"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：第一财经直播",
-      "summary": "第一财经 · 财经 · 第一财经官方直播频道，A 股、宏观与商业新闻直播。 所属机构：第一财经；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/finance/#live-yicai-live",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "第一财经",
-        "中国大陆",
-        "中文",
-        "第一财经",
-        "A股",
-        "中文"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：东方财富直播",
-      "summary": "东方财富 · 财经 · 东方财富官方直播大厅，盘前盘后解读与财经访谈。 所属机构：东方财富；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/finance/#live-eastmoney-live",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "东方财富",
-        "中国大陆",
-        "中文",
-        "东方财富",
-        "股市",
-        "中文"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：ARTE Concert",
-      "summary": "ARTE · 文化演出 · ARTE 官方音乐会与演出频道，古典、爵士与流行现场按官方排期直播/回放。 所属机构：ARTE；语言：Français；覆盖：欧洲/全球。",
-      "url": "https://watch.tvcn.org/live/category/culture/#live-arte-concert",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "ARTE",
-        "欧洲/全球",
-        "Français",
-        "ARTE",
-        "音乐会",
-        "欧洲"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
       "title": "直播：JAXA Live",
-      "summary": "JAXA · 科技太空 · 日本宇宙航空研究开发机构 JAXA 官方入口，发射与任务直播见官方专题页。 所属机构：JAXA；语言：日本語；覆盖：日本。",
+      "summary": "JAXA · 科技太空 · 日本宇宙航空研究开发机构 JAXA 官方入口，发射与任务直播见官方专题页。",
       "url": "https://watch.tvcn.org/live/category/tech/#live-jaxa-live",
       "site": "watch",
       "siteName": "看视频",
@@ -1420,7 +2550,7 @@
     },
     {
       "title": "直播：ISRO Live",
-      "summary": "ISRO · 科技太空 · 印度空间研究组织 ISRO 官方入口，发射与任务直播见官方公告页。 所属机构：ISRO；语言：English；覆盖：印度。",
+      "summary": "ISRO · 科技太空 · 印度空间研究组织 ISRO 官方入口，发射与任务直播见官方公告页。",
       "url": "https://watch.tvcn.org/live/category/tech/#live-isro-live",
       "site": "watch",
       "siteName": "看视频",
@@ -1445,7 +2575,7 @@
     },
     {
       "title": "直播：Arianespace Live",
-      "summary": "Arianespace · 科技太空 · Arianespace 官方直播频道，阿丽亚娜火箭发射直播。 所属机构：Arianespace；语言：English；覆盖：欧洲。",
+      "summary": "Arianespace · 科技太空 · Arianespace 官方直播频道，阿丽亚娜火箭发射直播。",
       "url": "https://watch.tvcn.org/live/category/tech/#live-arianespace-live",
       "site": "watch",
       "siteName": "看视频",
@@ -1469,533 +2599,8 @@
       "era": []
     },
     {
-      "title": "直播：Yellowstone National Park Webcams",
-      "summary": "US National Park Service · 自然探索 · 美国国家公园管理局黄石公园官方网络摄像头，间歇泉与野生动物实时画面。 所属机构：US National Park Service；语言：English；覆盖：美国。",
-      "url": "https://watch.tvcn.org/live/category/nature/#live-nps-yellowstone",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "US National Park Service",
-        "美国",
-        "English",
-        "国家公园",
-        "黄石",
-        "慢直播"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：CCTV-9 纪录",
-      "summary": "中央广播电视总台 · 纪录与科教 · 央视纪录频道官方直播页，自然、历史与社会纪录片。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
-      "url": "https://watch.tvcn.org/live/category/documentary/#live-cctv9",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "中央广播电视总台",
-        "中国大陆",
-        "中文",
-        "央视",
-        "纪录片",
-        "中文"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：CCTV-10 科教",
-      "summary": "中央广播电视总台 · 纪录与科教 · 央视科教频道官方直播页，科普、探索与文化节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/documentary/#live-cctv10",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "中央广播电视总台",
-        "中国大陆",
-        "中文",
-        "央视",
-        "科教",
-        "中文"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：CCTV-14 少儿",
-      "summary": "中央广播电视总台 · 少儿与亲子 · 央视少儿频道官方直播页，动画、益智与亲子节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/kids/#live-cctv14",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "中央广播电视总台",
-        "中国大陆",
-        "中文",
-        "央视",
-        "少儿",
-        "动画"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：CBeebies Live",
-      "summary": "BBC · 少儿与亲子 · BBC CBeebies 官方直播页，学龄前动画与亲子节目；需英国地区与免费账号。 所属机构：BBC；语言：English；覆盖：英国。",
-      "url": "https://watch.tvcn.org/live/category/kids/#live-cbeebies",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "BBC",
-        "英国",
-        "English",
-        "BBC",
-        "少儿",
-        "英语"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：CGTN TV（综合与纪录）",
-      "summary": "CGTN · 纪录与科教 · CGTN 官方电视频道页：新闻、专题与纪录片节目，可与 CGTN 新闻直播对照。 所属机构：CGTN；语言：English；覆盖：国际。",
-      "url": "https://watch.tvcn.org/live/category/documentary/#live-cgtn-tv",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "CGTN",
-        "国际",
-        "English",
-        "CGTN",
-        "纪录片",
-        "英文"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：哔哩哔哩纪录片频道",
-      "summary": "哔哩哔哩 · 纪录与科教 · 哔哩哔哩官方纪录片频道：版权纪录片、自制纪录片与片单集中入口。 所属机构：哔哩哔哩；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/documentary/#live-bili-doc",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "哔哩哔哩",
-        "中国大陆",
-        "中文",
-        "哔哩哔哩",
-        "纪录片",
-        "片单"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：中国纪录片网",
-      "summary": "中国纪录片网 · 纪录与科教 · 国家级纪录片新媒体平台：纪录片片库、展播与行业资讯。 所属机构：中国纪录片网；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/documentary/#live-docuchina",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "中国纪录片网",
-        "中国大陆",
-        "中文",
-        "纪录片",
-        "片库",
-        "中文"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：Curiosity Stream",
-      "summary": "Curiosity Stream · 纪录与科教 · 纪录片与知识类订阅平台：科学、自然、历史与技术专题，部分内容需登录或会员。 所属机构：Curiosity Stream；语言：English；覆盖：国际。",
-      "url": "https://watch.tvcn.org/live/category/documentary/#live-curiosity-stream",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "Curiosity Stream",
-        "国际",
-        "English",
-        "纪录片",
-        "订阅",
-        "科普"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：国家地理频道",
-      "summary": "National Geographic · 纪录与科教 · 国家地理电视频道官网：节目表与片段，部分直播需电视服务商账号。 所属机构：National Geographic；语言：English；覆盖：国际。",
-      "url": "https://watch.tvcn.org/live/category/documentary/#live-natgeo-tv",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "National Geographic",
-        "国际",
-        "English",
-        "国家地理",
-        "自然",
-        "科普"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：史密森尼频道",
-      "summary": "Smithsonian Networks · 纪录与科教 · 史密森尼学会相关纪录片频道：历史、科学、自然与航空纪实。 所属机构：Smithsonian Networks；语言：English；覆盖：国际。",
-      "url": "https://watch.tvcn.org/live/category/documentary/#live-smithsonian-channel",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "Smithsonian Networks",
-        "国际",
-        "English",
-        "史密森尼",
-        "历史",
-        "纪录片"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：YouTube Kids",
-      "summary": "YouTube · 少儿与亲子 · 面向儿童的独立 YouTube 应用与网页，家长可设置内容与观看时长。 所属机构：YouTube；语言：多语言；覆盖：国际。",
-      "url": "https://watch.tvcn.org/live/category/kids/#live-youtubekids",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "YouTube",
-        "国际",
-        "多语言",
-        "少儿",
-        "动画",
-        "家长控制"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：Disney Junior",
-      "summary": "Disney · 少儿与亲子 · Disney Junior 官方站点：学龄前动画剧集与短片，部分地区重定向至 DisneyNOW。 所属机构：Disney；语言：English；覆盖：美国。",
-      "url": "https://watch.tvcn.org/live/category/kids/#live-disneyjr",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "Disney",
-        "美国",
-        "English",
-        "少儿",
-        "学龄前",
-        "动画"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：Nickelodeon",
-      "summary": "Nickelodeon · 少儿与亲子 · Nickelodeon 官方站点：动画剧集片段、游戏与短片。 所属机构：Nickelodeon；语言：English；覆盖：美国/全球。",
-      "url": "https://watch.tvcn.org/live/category/kids/#live-nick",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "Nickelodeon",
-        "美国/全球",
-        "English",
-        "少儿",
-        "动画",
-        "Nickelodeon"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：芝麻街 Sesame Street",
-      "summary": "Sesame Workshop · 少儿与亲子 · 芝麻街官方儿童学习站：动画、儿歌与亲子活动。 所属机构：Sesame Workshop；语言：English；覆盖：国际。",
-      "url": "https://watch.tvcn.org/live/category/kids/#live-sesame-street",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "Sesame Workshop",
-        "国际",
-        "English",
-        "少儿",
-        "启蒙",
-        "芝麻街"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：国家地理儿童版",
-      "summary": "National Geographic · 少儿与亲子 · 国家地理儿童版：动物与科学短视频、趣味知识，适合亲子共看。 所属机构：National Geographic；语言：English；覆盖：国际。",
-      "url": "https://watch.tvcn.org/live/category/kids/#live-natgeo-kids",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "National Geographic",
-        "国际",
-        "English",
-        "少儿",
-        "科普",
-        "动物"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：CCTV-3 综艺",
-      "summary": "中央广播电视总台 · 文化演出 · 央视综艺频道官方直播：晚会、音乐与文艺节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/culture/#live-cctv3",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "中央广播电视总台",
-        "中国大陆",
-        "中文",
-        "央视",
-        "综艺",
-        "文艺"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：国家大剧院古典音乐频道",
-      "summary": "国家大剧院 · 文化演出 · 国家大剧院官方古典音乐频道：音乐会实况、歌剧与导赏。 所属机构：国家大剧院；语言：中文；覆盖：中国大陆。",
-      "url": "https://watch.tvcn.org/live/category/culture/#live-ncpa-classic",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "国家大剧院",
-        "中国大陆",
-        "中文",
-        "古典音乐",
-        "音乐会",
-        "大剧院"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：medici.tv",
-      "summary": "medici.tv · 文化演出 · 古典音乐与爵士直播与点播平台：音乐节、大师班与音乐会实况，部分内容需会员。 所属机构：medici.tv；语言：多语言；覆盖：国际。",
-      "url": "https://watch.tvcn.org/live/category/culture/#live-medici-tv",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "medici.tv",
-        "国际",
-        "多语言",
-        "古典音乐",
-        "爵士",
-        "音乐节"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：OperaVision",
-      "summary": "Opera Europa · 文化演出 · Opera Europa 合作的免费歌剧流媒体：欧洲剧院制作与幕后。 所属机构：Opera Europa；语言：多语言；覆盖：欧洲。",
-      "url": "https://watch.tvcn.org/live/category/culture/#live-operavision",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "Opera Europa",
-        "欧洲",
-        "多语言",
-        "歌剧",
-        "免费",
-        "欧洲"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
-      "title": "直播：柏林爱乐数字音乐厅",
-      "summary": "Berlin Phil Media · 文化演出 · 柏林爱乐官方音乐会直播与档案：单场票或订阅，部分内容需登录。 所属机构：Berlin Phil Media；语言：多语言；覆盖：德国。",
-      "url": "https://watch.tvcn.org/live/category/culture/#live-digital-concert-hall",
-      "site": "watch",
-      "siteName": "看视频",
-      "type": "live",
-      "typeName": "直播入口",
-      "lang": "zh",
-      "tags": [
-        "直播",
-        "Berlin Phil Media",
-        "德国",
-        "多语言",
-        "柏林爱乐",
-        "音乐会",
-        "订阅"
-      ],
-      "kind": [
-        "watch"
-      ],
-      "fmt": [],
-      "stg": [],
-      "era": []
-    },
-    {
       "title": "直播：中国载人航天工程网",
-      "summary": "中国载人航天工程办公室 · 科技太空 · 中国载人航天工程官方网站：任务进展、发射与在轨视频。 所属机构：中国载人航天工程办公室；语言：中文；覆盖：中国大陆。",
+      "summary": "中国载人航天工程办公室 · 科技太空 · 中国载人航天工程官方网站：任务进展、发射与在轨视频。",
       "url": "https://watch.tvcn.org/live/category/tech/#live-cmse",
       "site": "watch",
       "siteName": "看视频",
@@ -2020,7 +2625,7 @@
     },
     {
       "title": "直播：国家航天局",
-      "summary": "国家航天局 · 科技太空 · 国家航天局官方网站：探月、深空探测与发射任务权威发布。 所属机构：国家航天局；语言：中文；覆盖：中国大陆。",
+      "summary": "国家航天局 · 科技太空 · 国家航天局官方网站：探月、深空探测与发射任务权威发布。",
       "url": "https://watch.tvcn.org/live/category/tech/#live-cnsa",
       "site": "watch",
       "siteName": "看视频",
@@ -2044,8 +2649,183 @@
       "era": []
     },
     {
+      "title": "直播：explore.org Live Cams",
+      "summary": "Explore.org · 自然探索 · 自然与野生动物慢直播集合，棕熊、鲸鱼、鸟巢等官方摄像头。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-explore",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Explore.org",
+        "全球",
+        "English",
+        "English",
+        "慢直播",
+        "动物"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：Monterey Bay Aquarium Live Cams",
+      "summary": "Monterey Bay Aquarium · 自然探索 · 蒙特雷湾水族馆官方水母、海獭与深海摄像头直播。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-mbari",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Monterey Bay Aquarium",
+        "美国",
+        "English",
+        "English",
+        "海洋",
+        "慢直播"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：Smithsonian National Zoo Webcams",
+      "summary": "Smithsonian's National Zoo · 自然探索 · 美国史密森尼国家动物园官方动物摄像头，大熊猫、象群等。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-si-zoo",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Smithsonian's National Zoo",
+        "美国",
+        "English",
+        "English",
+        "动物",
+        "慢直播"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：San Diego Zoo Live Cams",
+      "summary": "San Diego Zoo · 自然探索 · 圣迭戈动物园官方动物摄像头页面，含企鹅、长颈鹿等。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-sdzoocams",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "San Diego Zoo",
+        "美国",
+        "English",
+        "动物",
+        "摄像头",
+        "自然"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：Houston Zoo Webcams",
+      "summary": "Houston Zoo · 自然探索 · 休斯敦动物园官方摄像头，含长颈鹿与大象展区。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-houstonzoo",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Houston Zoo",
+        "美国",
+        "English",
+        "动物",
+        "摄像头",
+        "自然"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：Katmai Brown Bear Cams",
+      "summary": "explore.org · 自然探索 · explore.org 卡特迈棕熊吃鲑鱼慢直播入口。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-katmai",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "explore.org",
+        "美国",
+        "English",
+        "棕熊",
+        "慢直播",
+        "自然"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：Yellowstone National Park Webcams",
+      "summary": "US National Park Service · 自然探索 · 美国国家公园管理局黄石公园官方网络摄像头，间歇泉与野生动物实时画面。",
+      "url": "https://watch.tvcn.org/live/category/nature/#live-nps-yellowstone",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "US National Park Service",
+        "美国",
+        "English",
+        "国家公园",
+        "黄石",
+        "慢直播"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "直播：熊猫频道 iPanda",
-      "summary": "央视网 · 自然探索 · 央视网熊猫频道：大熊猫直播与自然短视频，适合亲子一起看。 所属机构：央视网；语言：中文；覆盖：中国大陆。",
+      "summary": "央视网 · 自然探索 · 央视网熊猫频道：大熊猫直播与自然短视频，适合亲子一起看。",
       "url": "https://watch.tvcn.org/live/category/nature/#live-ipanda",
       "site": "watch",
       "siteName": "看视频",
@@ -2095,7 +2875,7 @@
     },
     {
       "title": "直播：Africam 野生动物直播",
-      "summary": "Africam · 自然探索 · 非洲多地野生动物园与水坑的 24 小时直播摄像头。 所属机构：Africam；语言：English；覆盖：国际。",
+      "summary": "Africam · 自然探索 · 非洲多地野生动物园与水坑的 24 小时直播摄像头。",
       "url": "https://watch.tvcn.org/live/category/nature/#live-africam",
       "site": "watch",
       "siteName": "看视频",
@@ -2120,7 +2900,7 @@
     },
     {
       "title": "直播：佐治亚水族馆直播",
-      "summary": "Georgia Aquarium · 自然探索 · 水族馆官方多机位直播：鲸鲨、白鲸、企鹅与水母缸。 所属机构：Georgia Aquarium；语言：English；覆盖：美国。",
+      "summary": "Georgia Aquarium · 自然探索 · 水族馆官方多机位直播：鲸鲨、白鲸、企鹅与水母缸。",
       "url": "https://watch.tvcn.org/live/category/nature/#live-georgia-aquarium",
       "site": "watch",
       "siteName": "看视频",
@@ -2135,6 +2915,481 @@
         "海洋",
         "水族馆",
         "直播"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：Boiler Room",
+      "summary": "Boiler Room · 文化演出 · Boiler Room 官方音乐现场与 DJ 演出平台。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-boilerroom",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Boiler Room",
+        "英国",
+        "English",
+        "音乐",
+        "现场",
+        "DJ"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：Radio France Live",
+      "summary": "Radio France · 文化演出 · 法国广播电台官方直播与点播入口，含音乐与文化频道。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-radiofrance",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Radio France",
+        "法国",
+        "Français",
+        "广播",
+        "音乐",
+        "法国"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：ARTE Concert",
+      "summary": "ARTE · 文化演出 · ARTE 官方音乐会与演出频道，古典、爵士与流行现场按官方排期直播/回放。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-arte-concert",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "ARTE",
+        "欧洲/全球",
+        "Français",
+        "ARTE",
+        "音乐会",
+        "欧洲"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：国家大剧院古典音乐频道",
+      "summary": "国家大剧院 · 文化演出 · 国家大剧院官方古典音乐频道：音乐会实况、歌剧与导赏。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-ncpa-classic",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "国家大剧院",
+        "中国大陆",
+        "中文",
+        "古典音乐",
+        "音乐会",
+        "大剧院"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：medici.tv",
+      "summary": "medici.tv · 文化演出 · 古典音乐与爵士直播与点播平台：音乐节、大师班与音乐会实况，部分内容需会员。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-medici-tv",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "medici.tv",
+        "国际",
+        "多语言",
+        "古典音乐",
+        "爵士",
+        "音乐节"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：OperaVision",
+      "summary": "Opera Europa · 文化演出 · Opera Europa 合作的免费歌剧流媒体：欧洲剧院制作与幕后。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-operavision",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Opera Europa",
+        "欧洲",
+        "多语言",
+        "歌剧",
+        "免费",
+        "欧洲"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：柏林爱乐数字音乐厅",
+      "summary": "Berlin Phil Media · 文化演出 · 柏林爱乐官方音乐会直播与档案：单场票或订阅，部分内容需登录。",
+      "url": "https://watch.tvcn.org/live/category/culture/#live-digital-concert-hall",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Berlin Phil Media",
+        "德国",
+        "多语言",
+        "柏林爱乐",
+        "音乐会",
+        "订阅"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CGTN TV（综合与纪录）",
+      "summary": "CGTN · 纪录科教 · CGTN 官方电视频道页：新闻、专题与纪录片节目，可与 CGTN 新闻直播对照。",
+      "url": "https://watch.tvcn.org/live/category/documentary/#live-cgtn-tv",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "CGTN",
+        "国际",
+        "English",
+        "CGTN",
+        "纪录片",
+        "英文"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：哔哩哔哩纪录片频道",
+      "summary": "哔哩哔哩 · 纪录科教 · 哔哩哔哩官方纪录片频道：版权纪录片、自制纪录片与片单集中入口。",
+      "url": "https://watch.tvcn.org/live/category/documentary/#live-bili-doc",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "哔哩哔哩",
+        "中国大陆",
+        "中文",
+        "哔哩哔哩",
+        "纪录片",
+        "片单"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：中国纪录片网",
+      "summary": "中国纪录片网 · 纪录科教 · 国家级纪录片新媒体平台：纪录片片库、展播与行业资讯。",
+      "url": "https://watch.tvcn.org/live/category/documentary/#live-docuchina",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "中国纪录片网",
+        "中国大陆",
+        "中文",
+        "纪录片",
+        "片库",
+        "中文"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：Curiosity Stream",
+      "summary": "Curiosity Stream · 纪录科教 · 纪录片与知识类订阅平台：科学、自然、历史与技术专题，部分内容需登录或会员。",
+      "url": "https://watch.tvcn.org/live/category/documentary/#live-curiosity-stream",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Curiosity Stream",
+        "国际",
+        "English",
+        "纪录片",
+        "订阅",
+        "科普"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：国家地理频道",
+      "summary": "National Geographic · 纪录科教 · 国家地理电视频道官网：节目表与片段，部分直播需电视服务商账号。",
+      "url": "https://watch.tvcn.org/live/category/documentary/#live-natgeo-tv",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "National Geographic",
+        "国际",
+        "English",
+        "国家地理",
+        "自然",
+        "科普"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：史密森尼频道",
+      "summary": "Smithsonian Networks · 纪录科教 · 史密森尼学会相关纪录片频道：历史、科学、自然与航空纪实。",
+      "url": "https://watch.tvcn.org/live/category/documentary/#live-smithsonian-channel",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Smithsonian Networks",
+        "国际",
+        "English",
+        "史密森尼",
+        "历史",
+        "纪录片"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：CBeebies Live",
+      "summary": "BBC · 少儿亲子 · BBC CBeebies 官方直播页，学龄前动画与亲子节目；需英国地区与免费账号。",
+      "url": "https://watch.tvcn.org/live/category/kids/#live-cbeebies",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "BBC",
+        "英国",
+        "English",
+        "BBC",
+        "少儿",
+        "英语"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：YouTube Kids",
+      "summary": "YouTube · 少儿亲子 · 面向儿童的独立 YouTube 应用与网页，家长可设置内容与观看时长。",
+      "url": "https://watch.tvcn.org/live/category/kids/#live-youtubekids",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "YouTube",
+        "国际",
+        "多语言",
+        "少儿",
+        "动画",
+        "家长控制"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：Disney Junior",
+      "summary": "Disney · 少儿亲子 · Disney Junior 官方站点：学龄前动画剧集与短片，部分地区重定向至 DisneyNOW。",
+      "url": "https://watch.tvcn.org/live/category/kids/#live-disneyjr",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Disney",
+        "美国",
+        "English",
+        "少儿",
+        "学龄前",
+        "动画"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：Nickelodeon",
+      "summary": "Nickelodeon · 少儿亲子 · Nickelodeon 官方站点：动画剧集片段、游戏与短片。",
+      "url": "https://watch.tvcn.org/live/category/kids/#live-nick",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Nickelodeon",
+        "美国/全球",
+        "English",
+        "少儿",
+        "动画",
+        "Nickelodeon"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：芝麻街 Sesame Street",
+      "summary": "Sesame Workshop · 少儿亲子 · 芝麻街官方儿童学习站：动画、儿歌与亲子活动。",
+      "url": "https://watch.tvcn.org/live/category/kids/#live-sesame-street",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "Sesame Workshop",
+        "国际",
+        "English",
+        "少儿",
+        "启蒙",
+        "芝麻街"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "直播：国家地理儿童版",
+      "summary": "National Geographic · 少儿亲子 · 国家地理儿童版：动物与科学短视频、趣味知识，适合亲子共看。",
+      "url": "https://watch.tvcn.org/live/category/kids/#live-natgeo-kids",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "live",
+      "typeName": "直播入口",
+      "lang": "zh",
+      "tags": [
+        "直播",
+        "National Geographic",
+        "国际",
+        "English",
+        "少儿",
+        "科普",
+        "动物"
       ],
       "kind": [
         "watch"
@@ -4470,8 +5725,31 @@
       "era": []
     },
     {
+      "title": "央视直播直播导航",
+      "summary": "中央广播电视总台 CCTV 公开频道：CCTV-1 到 CCTV-17、CCTV-5+ 与 CCTV-4 欧洲/美洲版，按常用度排序，点开即看。 官方直播入口直达，不托管不转播。",
+      "url": "https://watch.tvcn.org/live/category/cctv/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "live",
+        "category",
+        "cctv"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "文化演出直播导航",
-      "summary": "戏曲与音乐频道的官方直播入口，日常也能随时打开看看。 官方直播入口直达，不托管不转播。",
+      "summary": "CCTV-3/6/8/11/15、国家大剧院、medici.tv、OperaVision 与 ARTE Concert 等戏曲、影视、音乐与演出入口。 官方直播入口直达，不托管不转播。",
       "url": "https://watch.tvcn.org/live/category/culture/",
       "site": "watch",
       "siteName": "看视频",
@@ -4493,8 +5771,8 @@
       "era": []
     },
     {
-      "title": "纪录与科教直播导航",
-      "summary": "官方纪录片、科教与文化专题频道，适合系统了解一个主题或当作学习背景。 官方直播入口直达，不托管不转播。",
+      "title": "纪录科教直播导航",
+      "summary": "CCTV-9、CCTV-10、中国纪录片网、哔哩哔哩纪录片与 Curiosity Stream、国家地理等纪录与科教内容。 官方直播入口直达，不托管不转播。",
       "url": "https://watch.tvcn.org/live/category/documentary/",
       "site": "watch",
       "siteName": "看视频",
@@ -4517,7 +5795,7 @@
     },
     {
       "title": "财经直播导航",
-      "summary": "财经资讯与市场直播，关注宏观经济与全球市场。 官方直播入口直达，不托管不转播。",
+      "summary": "CCTV-2、CNBC、Bloomberg、第一财经与东方财富等财经直播，覆盖 A 股、美股与全球市场。 官方直播入口直达，不托管不转播。",
       "url": "https://watch.tvcn.org/live/category/finance/",
       "site": "watch",
       "siteName": "看视频",
@@ -4539,8 +5817,8 @@
       "era": []
     },
     {
-      "title": "少儿与亲子直播导航",
-      "summary": "官方少儿频道与亲子节目入口，内容按官方节目单播出，家长可按年龄选择。 官方直播入口直达，不托管不转播。",
+      "title": "少儿亲子直播导航",
+      "summary": "CCTV-14、CBeebies、Disney Junior、Nickelodeon、芝麻街与 YouTube Kids 等少儿频道与亲子专区。 官方直播入口直达，不托管不转播。",
       "url": "https://watch.tvcn.org/live/category/kids/",
       "site": "watch",
       "siteName": "看视频",
@@ -4563,7 +5841,7 @@
     },
     {
       "title": "自然探索直播导航",
-      "summary": "动物与自然慢直播，官方摄像头页面，适合当作桌面氛围。 官方直播入口直达，不托管不转播。",
+      "summary": "iPanda、explore.org、Monterey Bay、San Diego Zoo 等官方慢直播，适合当桌面背景。 官方直播入口直达，不托管不转播。",
       "url": "https://watch.tvcn.org/live/category/nature/",
       "site": "watch",
       "siteName": "看视频",
@@ -4585,8 +5863,8 @@
       "era": []
     },
     {
-      "title": "新闻综合直播导航",
-      "summary": "中文与国际新闻频道的官方直播入口，适合跟踪全球热点。 官方直播入口直达，不托管不转播。",
+      "title": "新闻资讯直播导航",
+      "summary": "央视新闻以外的主流新闻与国际台多语种直播，跟踪国内外热点。 官方直播入口直达，不托管不转播。",
       "url": "https://watch.tvcn.org/live/category/news/",
       "site": "watch",
       "siteName": "看视频",
@@ -4608,8 +5886,31 @@
       "era": []
     },
     {
+      "title": "地方卫视直播导航",
+      "summary": "全国 31 个省级卫视、深圳卫视与 CETV-1：湖南、浙江、东方、江苏、北京等热门台排最前；25 个走央视频官方源，7 个走各省广电官网。 官方直播入口直达，不托管不转播。",
+      "url": "https://watch.tvcn.org/live/category/satellite/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "live",
+        "category",
+        "satellite"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "体育直播导航",
-      "summary": "央视体育频道的官方直播入口，赛事直播以官方节目单为准。 官方直播入口直达，不托管不转播。",
+      "summary": "CCTV-5、CCTV-5+、CCTV-16 与 FIFA+、Red Bull TV、ESL 等体育和电竞赛事直播入口，赛程以官方节目单为准。 官方直播入口直达，不托管不转播。",
       "url": "https://watch.tvcn.org/live/category/sports/",
       "site": "watch",
       "siteName": "看视频",
@@ -4632,7 +5933,7 @@
     },
     {
       "title": "科技太空直播导航",
-      "summary": "航天机构官方直播与发布会入口，适合看发射与太空行走。 官方直播入口直达，不托管不转播。",
+      "summary": "NASA、ESA、SpaceX、中国载人航天等官方直播与任务页面，发射窗口以官方通知为准。 官方直播入口直达，不托管不转播。",
       "url": "https://watch.tvcn.org/live/category/tech/",
       "site": "watch",
       "siteName": "看视频",
@@ -4654,8 +5955,31 @@
       "era": []
     },
     {
+      "title": "看电视直播导航",
+      "summary": "央视频、央视网直播大厅、芒果TV、咪咕、百视TV 与各省广电官方「看电视」入口，一个页面切遍全国频道。 官方直播入口直达，不托管不转播。",
+      "url": "https://watch.tvcn.org/live/category/tvhub/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "live",
+        "category",
+        "tvhub"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "全球直播导航",
-      "summary": "全球官方直播入口导航：新闻综合、体育、财经、科技太空、自然探索、文化演出、纪录科教与少儿亲子，直达官方页面。",
+      "summary": "官方直播入口导航：央视直播、地方卫视、看电视、新闻资讯、体育、财经、科技太空、自然探索、文化演出、纪录科教与少儿亲子，全部直达官方页面。",
       "url": "https://watch.tvcn.org/live/",
       "site": "watch",
       "siteName": "看视频",

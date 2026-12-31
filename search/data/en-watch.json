@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-31",
   "lang": "en",
   "site": "watch",
-  "total": 30,
+  "total": 32,
   "items": [
     {
       "title": "How to watch concerts and performances online: official streams and schedules · Watch viewing guide",
@@ -216,7 +216,7 @@
     },
     {
       "title": "Watch · English Live TV & International Short Dramas",
-      "summary": "English-language edition of TVCN Watch: 42 official English live streams and 8 official international short-drama platforms with English websites.",
+      "summary": "English-language edition of TVCN Watch: 91 official English live streams and 8 official international short-drama platforms with English websites.",
       "url": "https://watch.tvcn.org/en/",
       "site": "watch",
       "siteName": "Watch",
@@ -236,7 +236,7 @@
     },
     {
       "title": "Music & Performance Live TV · English Edition",
-      "summary": "Live music, DJ sets and concert streams from official culture platforms; schedules and regional availability follow the official page. Official live entries…",
+      "summary": "Free live music and performance: Boiler Room, ARTE Concert, KEXP and NTS. Official live pages only; 4 checked entries.",
       "url": "https://watch.tvcn.org/en/live/category/culture/",
       "site": "watch",
       "siteName": "Watch",
@@ -258,8 +258,31 @@
       "era": []
     },
     {
+      "title": "Documentary & Learning Live TV · English Edition",
+      "summary": "Documentary and learning services — Curiosity Stream, National Geographic TV, Smithsonian Channel, PBS and CGTN Documentary. Official live pages only; 5…",
+      "url": "https://watch.tvcn.org/en/live/category/documentary/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Live · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "live",
+        "category",
+        "documentary"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "Business & Markets Live TV · English Edition",
-      "summary": "Live market coverage from CNBC, Bloomberg and Yahoo Finance — trading hours, sign-in rules and regional availability vary. Official live entries only; 3…",
+      "summary": "US market and business live streams — CNBC, Bloomberg TV and Yahoo Finance. Official live pages only; 3 checked entries.",
       "url": "https://watch.tvcn.org/en/live/category/finance/",
       "site": "watch",
       "siteName": "Watch",
@@ -282,7 +305,7 @@
     },
     {
       "title": "Kids & Family Live TV · English Edition",
-      "summary": "Official children’s programming — check region, parental controls and account requirements before watching with children. Official live entries only; 1…",
+      "summary": "English kids’ channels and safe video hubs — PBS KIDS, CBeebies live, Sesame Street, National Geographic Kids, Disney Junior, Nickelodeon and YouTube Kids…",
       "url": "https://watch.tvcn.org/en/live/category/kids/",
       "site": "watch",
       "siteName": "Watch",
@@ -305,7 +328,7 @@
     },
     {
       "title": "Nature & Wildlife Live TV · English Edition",
-      "summary": "Official animal cams and park webcams — calm, always-on viewing for a desk backdrop or a quiet break. Wildlife is never guaranteed. Official live entries…",
+      "summary": "Official live cams from explore.org, Monterey Bay Aquarium, San Diego Zoo, Smithsonian’s National Zoo, Yellowstone, Africam and Georgia Aquarium. Official…",
       "url": "https://watch.tvcn.org/en/live/category/nature/",
       "site": "watch",
       "siteName": "Watch",
@@ -327,8 +350,8 @@
       "era": []
     },
     {
-      "title": "News & Current Affairs Live TV · English Edition",
-      "summary": "English-language rolling news from public broadcasters and international newsrooms — compare how stories are framed across regions. Official live entries…",
+      "title": "US & World News Live TV · English Edition",
+      "summary": "Free 24/7 US news and weather streams plus world newsrooms in English — CBS, NBC, ABC, CNN, LiveNOW from FOX, FOX Weather, Sky News, Al Jazeera, DW, NHK and…",
       "url": "https://watch.tvcn.org/en/live/category/news/",
       "site": "watch",
       "siteName": "Watch",
@@ -351,7 +374,7 @@
     },
     {
       "title": "Sports & Esports Live TV · English Edition",
-      "summary": "Official leagues, free sports channels and esports streams; schedules, regional rights and blackout rules vary by event. Official live entries only; 4…",
+      "summary": "Free football and action sports (FIFA+, Red Bull TV), esports on Twitch, and US leagues’ streaming subscriptions (ESPN+, NFL+, NBA League Pass, MLB.TV)…",
       "url": "https://watch.tvcn.org/en/live/category/sports/",
       "site": "watch",
       "siteName": "Watch",
@@ -374,7 +397,7 @@
     },
     {
       "title": "Science & Space Live TV · English Edition",
-      "summary": "Space agencies and launch providers — launches, spacewalks, mission briefings and science events, usually with official countdowns. Official live entries…",
+      "summary": "NASA, ESA, JAXA, ISRO, SpaceX, Blue Origin, Rocket Lab and Arianespace — launches, mission broadcasts and space science. Official live pages only; 9 checked…",
       "url": "https://watch.tvcn.org/en/live/category/tech/",
       "site": "watch",
       "siteName": "Watch",
@@ -396,8 +419,31 @@
       "era": []
     },
     {
+      "title": "Live TV & Streaming Live TV · English Edition",
+      "summary": "Free services and paid live-TV plans: Pluto TV, Tubi, Plex, Samsung TV Plus, Roku Channel, Sling Freestream, Xumo, BBC iPlayer, ITVX, CBC Gem, ABC iview —…",
+      "url": "https://watch.tvcn.org/en/live/category/tvhub/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Live · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "live",
+        "category",
+        "tvhub"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "English Live TV Guide · Official Streams",
-      "summary": "Official English-language live TV entries across 7 categories: news, sports and esports, business and markets, science and space, nature, music and…",
+      "summary": "English-language live TV and streaming for US and worldwide viewers: 24/7 news and weather, free and paid live TV services, sports, business, science…",
       "url": "https://watch.tvcn.org/en/live/",
       "site": "watch",
       "siteName": "Watch",
