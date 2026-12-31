@@ -2,8 +2,381 @@
   "generatedAt": "2026-12-31",
   "lang": "en",
   "site": "watch",
-  "total": 32,
+  "total": 93,
   "items": [
+    {
+      "title": "ABC News Australia guide: programmes, official stream and region notes",
+      "summary": "ABC News Australia: Australia’s public broadcaster news channel with domestic, Asia-Pacific and world coverage.",
+      "url": "https://watch.tvcn.org/en/channels/abcaus/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "abcaus"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "ABC News Live guide: programmes, official stream and region notes",
+      "summary": "ABC News Live: ABC News’ 24/7 streaming news channel with breaking coverage, live events and primetime specials.",
+      "url": "https://watch.tvcn.org/en/channels/abclive/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "abclive"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Al Jazeera English guide: programmes, official stream and region notes",
+      "summary": "Al Jazeera English: Al Jazeera’s English news and documentary channel covering world affairs from a Global South perspective.",
+      "url": "https://watch.tvcn.org/en/channels/aljazeera/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "aljazeera"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "BBC One Live guide: programmes, official stream and region notes",
+      "summary": "BBC One Live: BBC’s flagship channel live page on iPlayer, with news, drama, documentaries and entertainment.",
+      "url": "https://watch.tvcn.org/en/channels/bbc-iplayer/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "bbc-iplayer"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "CBC News Live guide: programmes, official stream and region notes",
+      "summary": "CBC News Live: Canada’s public broadcaster news channel with national and international news and analysis.",
+      "url": "https://watch.tvcn.org/en/channels/cbc/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "cbc"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "CBS News 24/7 guide: programmes, official stream and region notes",
+      "summary": "CBS News 24/7: CBS News’ free 24/7 streaming channel, combining live news, anchored shows and breaking coverage.",
+      "url": "https://watch.tvcn.org/en/channels/cbsnews/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "cbsnews"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "CNA Live guide: programmes, official stream and region notes",
+      "summary": "CNA Live: Singapore’s Mediacorp news channel covering Asia, business and world affairs in English.",
+      "url": "https://watch.tvcn.org/en/channels/cna/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "cna"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "CNN Live guide: programmes, official stream and region notes",
+      "summary": "CNN Live: CNN’s live news entry for headline coverage, breaking events and selected anchored programming.",
+      "url": "https://watch.tvcn.org/en/channels/cnn/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "cnn"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "DW News guide: programmes, official stream and region notes",
+      "summary": "DW News: Germany’s international broadcaster in English, covering Europe, world news and explainers.",
+      "url": "https://watch.tvcn.org/en/channels/dwnews/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "dwnews"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Euronews Live guide: programmes, official stream and region notes",
+      "summary": "Euronews Live: European news network with live multilingual coverage and explainers.",
+      "url": "https://watch.tvcn.org/en/channels/euronews/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "euronews"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "France 24 English guide: programmes, official stream and region notes",
+      "summary": "France 24 English: France 24’s English-language international news channel with European and world coverage.",
+      "url": "https://watch.tvcn.org/en/channels/france24/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "france24"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Live Channel Guides: What to Watch and Official Streams",
+      "summary": "16 English live channel guides with positioning, regular programmes and official stream entries.",
+      "url": "https://watch.tvcn.org/en/channels/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "LiveNOW from FOX guide: programmes, official stream and region notes",
+      "summary": "LiveNOW from FOX: Fox’s free live news streaming service focusing on breaking news, live events and raw feeds.",
+      "url": "https://watch.tvcn.org/en/channels/livenowfox/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Live · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "livenowfox"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "NASA Live guide: programmes, official stream and region notes",
+      "summary": "NASA Live: NASA’s official live channel for launches, spacewalks, mission briefings and International Space Station views.",
+      "url": "https://watch.tvcn.org/en/channels/nasa/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "nasa"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "NBC News NOW guide: programmes, official stream and region notes",
+      "summary": "NBC News NOW: NBC News’ free streaming news network with live reporting, explainers and extended coverage.",
+      "url": "https://watch.tvcn.org/en/channels/nbcnews/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "nbcnews"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "NHK WORLD-JAPAN guide: programmes, official stream and region notes",
+      "summary": "NHK WORLD-JAPAN: NHK’s English-language international service with Japan and Asia news, culture and lifestyle.",
+      "url": "https://watch.tvcn.org/en/channels/nhkworld/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "nhkworld"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Sky News guide: programmes, official stream and region notes",
+      "summary": "Sky News: Sky News’ free 24/7 news channel with UK and world news, business and live events.",
+      "url": "https://watch.tvcn.org/en/channels/skynews/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "channels",
+        "skynews"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
     {
       "title": "How to watch concerts and performances online: official streams and schedules · Watch viewing guide",
       "summary": "Live music and performance streams are often one-off events with a short replay window rather than a 24-hour channel. The English edition lists Boile…",
@@ -30,6 +403,50 @@
       "era": []
     },
     {
+      "title": "Documentaries and official YouTube channels: how to verify sources · Watch viewing guide",
+      "summary": "Use official YouTube channels from BBC Earth, DW Documentary, PBS, National Geographic and museums for free documentaries and clips, and verify uploa…",
+      "url": "https://watch.tvcn.org/en/guides/documentary-youtube-guide-en/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "guides",
+        "documentary-youtube-guide-en"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Free TV and FAST channels in English: official entries and limits · Watch viewing guide",
+      "summary": "How to watch free ad-supported TV and public streaming in English: Samsung TV Plus, The Roku Channel, Tubi, Pluto TV, PBS, PBS KIDS and more, with re…",
+      "url": "https://watch.tvcn.org/en/guides/english-free-tv-guide/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "guides",
+        "english-free-tv-guide"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "Viewing Guides: English live TV and international short dramas",
       "summary": "English viewing guides for official English-language live TV, world news, sports rights, concerts and performances, plus vertical short-drama genres…",
       "url": "https://watch.tvcn.org/en/guides/",
@@ -42,6 +459,72 @@
         "watch",
         "en",
         "guides"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "International news in English: global broadcasters and region limits · Watch viewing guide",
+      "summary": "Sky News, Al Jazeera English, France 24 English, DW News, NHK WORLD-JAPAN, CBC News, ABC News Australia, CNA, Euronews and BBC News: free English str…",
+      "url": "https://watch.tvcn.org/en/guides/international-news-live-guide/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "guides",
+        "international-news-live-guide"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Kids video and English learning: safe official entries and age notes · Watch viewing guide",
+      "summary": "CoComelon, Super Simple Songs, Pinkfong, PBS KIDS, CBeebies and BabyBus: choose by age and language, use official sites and apps, and set parental co…",
+      "url": "https://watch.tvcn.org/en/guides/kids-video-guide-en/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "guides",
+        "kids-video-guide-en"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Learning video platforms in English: courses, lectures and official channels · Watch viewing guide",
+      "summary": "How to use YouTube official education channels, university open courses, TED, PBS learning resources and concise explainer channels for structured st…",
+      "url": "https://watch.tvcn.org/en/guides/learning-video-guide-en/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "guides",
+        "learning-video-guide-en"
       ],
       "kind": [
         "watch"
@@ -71,6 +554,50 @@
       "fmt": [
         "game-stream-vtuber"
       ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Live sports in English: official platforms, rights and schedules · Watch viewing guide",
+      "summary": "ESPN, ESPN+, DAZN, NBA League Pass, MLB.TV, NFL+, F1 TV, Tennis TV, UEFA.tv, FIFA+, Olympics.com and FIBA: find the official broadcaster for a match,…",
+      "url": "https://watch.tvcn.org/en/guides/live-sports-guide-en/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Live · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "guides",
+        "live-sports-guide-en"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Public broadcasters and archives: PBS, BBC, CBC, ABC and more · Watch viewing guide",
+      "summary": "PBS, PBS KIDS, BBC iPlayer and BBC News, CBC, ABC Australia, NHK WORLD-JAPAN and DW: what is free, what is country-only, and how to use public archiv…",
+      "url": "https://watch.tvcn.org/en/guides/public-broadcaster-guide/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "guides",
+        "public-broadcaster-guide"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
       "stg": [],
       "era": []
     },
@@ -145,8 +672,8 @@
       "era": []
     },
     {
-      "title": "Where to watch English short dramas: 8 official platforms compared · Watch viewing guide",
-      "summary": "The English edition lists eight official international short-drama platforms: DramaBox, DramaWave, FlareFlow, GoodShort, Kalos TV, NetShort, ReelShor…",
+      "title": "Where to watch English short dramas: 14 official platforms compared · Watch viewing guide",
+      "summary": "The English edition lists fourteen official international short-drama platforms: DramaBox, DramaWave, FlareFlow, GoodShort, Kalos TV, NetShort, ReelS…",
       "url": "https://watch.tvcn.org/en/guides/short-drama-platform-guide/",
       "site": "watch",
       "siteName": "Watch",
@@ -191,8 +718,30 @@
       "era": []
     },
     {
+      "title": "US news live streams: free networks, apps and context · Watch viewing guide",
+      "summary": "ABC News Live, CBS News 24/7, NBC News NOW, LiveNOW from FOX, CNN Live and NewsNation: which US news streams are free, where to watch officially and …",
+      "url": "https://watch.tvcn.org/en/guides/us-news-live-guide/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "guides",
+        "us-news-live-guide"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "How to follow world news live across regions and time zones · Watch viewing guide",
-      "summary": "Seventeen English-language news streams are listed in the English edition, from public broadcasters to international newsrooms across North America, …",
+      "summary": "Twenty-two English-language news streams are listed in the English edition, from public broadcasters to international newsrooms across North America,…",
       "url": "https://watch.tvcn.org/en/guides/world-news-live-guide/",
       "site": "watch",
       "siteName": "Watch",
@@ -216,7 +765,7 @@
     },
     {
       "title": "Watch · English Live TV & International Short Dramas",
-      "summary": "English-language edition of TVCN Watch: 91 official English live streams and 8 official international short-drama platforms with English websites.",
+      "summary": "English-language edition of TVCN Watch: 96 official English live streams and 14 official international short-drama platforms with English websites.",
       "url": "https://watch.tvcn.org/en/",
       "site": "watch",
       "siteName": "Watch",
@@ -484,7 +1033,7 @@
       "era": []
     },
     {
-      "title": "Curated Picks: What to Watch, Documentary, Shot Study and More",
+      "title": "Curated Picks: Easy Viewing After Work, Documentary, Shot Study and More",
       "summary": "8 thematic lists and 51 editor picks with a reason and an official entry.",
       "url": "https://watch.tvcn.org/en/picks/",
       "site": "watch",
@@ -507,8 +1056,296 @@
       "era": []
     },
     {
+      "title": "1905 Movie Network guide: what to watch, access and official site",
+      "summary": "1905 Movie Network: 1905 Movie Network is CCTV-6’s official film site, offering licensed films, trailers, reviews and film news.",
+      "url": "https://watch.tvcn.org/en/platforms/1905/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "1905"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Apple TV+ guide: what to watch, access and official site",
+      "summary": "Apple TV+: Apple TV+ is Apple’s subscription service for original series and films, small in volume but high in original production, availab…",
+      "url": "https://watch.tvcn.org/en/platforms/appletv/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "appletv"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "BabyBus guide: what to watch, access and official site",
+      "summary": "BabyBus: BabyBus is a children’s brand for nursery rhymes, animation and early learning, with official songs, stories and games.",
+      "url": "https://watch.tvcn.org/en/platforms/babybus/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "babybus"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "BBC iPlayer guide: what to watch, access and official site",
+      "summary": "BBC iPlayer: BBC iPlayer is the BBC’s official on-demand and live platform for BBC channels, documentaries, drama and news in the UK.",
+      "url": "https://watch.tvcn.org/en/platforms/bbc-iplayer/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "bbc-iplayer"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Bilibili guide: what to watch, access and official site",
+      "summary": "Bilibili: Bilibili is China’s leading interest-community video platform, known for mid- and long-form knowledge, technology, animation and …",
+      "url": "https://watch.tvcn.org/en/platforms/bilibili/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "bilibili"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Crunchyroll guide: what to watch, access and official site",
+      "summary": "Crunchyroll: Crunchyroll is an anime-focused streaming service with simulcast seasons, classics, anime films and some Asian live-action drama.",
+      "url": "https://watch.tvcn.org/en/platforms/crunchyroll/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "crunchyroll"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Disney+ guide: what to watch, access and official site",
+      "summary": "Disney+: Disney+ is Disney’s subscription service bundling Disney, Pixar, Marvel, Star Wars, National Geographic and Star in some regions,…",
+      "url": "https://watch.tvcn.org/en/platforms/disneyplus/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "disneyplus"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Douyin guide: what to watch, access and official site",
+      "summary": "Douyin: Douyin is the Chinese short-video and live-streaming platform (the sister app of TikTok), best known for trend discovery and live…",
+      "url": "https://watch.tvcn.org/en/platforms/douyin/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "douyin"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "ESPN guide: what to watch, access and official site",
+      "summary": "ESPN: ESPN is a US sports media hub for news, scores, shows and Watch live entries; live viewing usually needs a TV provider login or E…",
+      "url": "https://watch.tvcn.org/en/platforms/espn/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "espn"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Hongguo Short Drama guide: what to watch, access and official site",
+      "summary": "Hongguo Short Drama: Hongguo is ByteDance’s free vertical short-drama platform, offering serialised mini-dramas across romance, period, revenge and ur…",
+      "url": "https://watch.tvcn.org/en/platforms/hongguo/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "hongguo"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Hulu guide: what to watch, access and official site",
+      "summary": "Hulu: Hulu is a US streaming service with current-season TV, films, originals and the Hulu + Live TV package.",
+      "url": "https://watch.tvcn.org/en/platforms/hulu/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "hulu"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "China University MOOC guide: what to watch, access and official site",
+      "summary": "China University MOOC: China University MOOC aggregates university courses and lecture videos for structured study rather than short-form browsing.",
+      "url": "https://watch.tvcn.org/en/platforms/icourse163/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "icourse163"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "Platform Directory: Official Video & Live Sites",
-      "summary": "40 official video, live and short-drama platforms with domain, content types, region, language, access terms and last check date.",
+      "summary": "90 official video, live and short-drama platforms with domain, content types, region, language, access terms and last check date.",
       "url": "https://watch.tvcn.org/en/platforms/",
       "site": "watch",
       "siteName": "Watch",
@@ -530,8 +1367,440 @@
       "era": []
     },
     {
-      "title": "English Short Dramas · 8 Official International Platforms",
-      "summary": "Official international short-drama platforms with English websites: DramaBox, DramaWave, FlareFlow, GoodShort, Kalos TV, NetShort, ReelShort, ShortMax…",
+      "title": "iQIYI guide: what to watch, access and official site",
+      "summary": "iQIYI: iQIYI is a major Chinese streaming platform with dramas, films, variety, anime and sports, known for original series and its Myst…",
+      "url": "https://watch.tvcn.org/en/platforms/iqiyi/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "iqiyi"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Kuaishou guide: what to watch, access and official site",
+      "summary": "Kuaishou: Kuaishou is a short-video and live-streaming platform with a strong focus on everyday life, local communities, talent shows and s…",
+      "url": "https://watch.tvcn.org/en/platforms/kuaishou/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "kuaishou"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Max guide: what to watch, access and official site",
+      "summary": "Max: Max is Warner Bros. Discovery’s streaming service, anchored by HBO originals, Warner films, DC and documentaries.",
+      "url": "https://watch.tvcn.org/en/platforms/max/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "max"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Mango TV guide: what to watch, access and official site",
+      "summary": "Mango TV: Mango TV is Hunan Broadcasting’s streaming platform, built around Hunan Satellite TV variety shows, original series and youth dra…",
+      "url": "https://watch.tvcn.org/en/platforms/mgtv/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "mgtv"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Migu Video guide: what to watch, access and official site",
+      "summary": "Migu Video: Migu Video is China Mobile’s video platform, strong in sports rights, live events and multi-screen access, plus film and TV on de…",
+      "url": "https://watch.tvcn.org/en/platforms/migu/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "migu"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Netflix guide: what to watch, access and official site",
+      "summary": "Netflix: Netflix is a global subscription streaming service known for original series, films, documentaries and reality shows, with librar…",
+      "url": "https://watch.tvcn.org/en/platforms/netflix/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "netflix"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "PBS guide: what to watch, access and official site",
+      "summary": "PBS: PBS is the US public broadcasting service, offering news, documentaries, culture, kids’ content and local station programmes, muc…",
+      "url": "https://watch.tvcn.org/en/platforms/pbs/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "pbs"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Prime Video guide: what to watch, access and official site",
+      "summary": "Prime Video: Prime Video is Amazon’s streaming service with films, series, originals, live sport and optional add-on channels.",
+      "url": "https://watch.tvcn.org/en/platforms/primevideo/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "primevideo"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "TikTok guide: what to watch, access and official site",
+      "summary": "TikTok: TikTok is the international short-video platform from ByteDance, offering vertical videos, live streams and creator content world…",
+      "url": "https://watch.tvcn.org/en/platforms/tiktok/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "tiktok"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Tubi guide: what to watch, access and official site",
+      "summary": "Tubi: Tubi is Fox’s free ad-supported streaming service with films, series, documentaries and live channels, mainly for US viewers.",
+      "url": "https://watch.tvcn.org/en/platforms/tubi/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "tubi"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Twitch guide: what to watch, access and official site",
+      "summary": "Twitch: Twitch is Amazon’s live-streaming platform focused on gaming, esports and creator communities, with chat as a core part of the ex…",
+      "url": "https://watch.tvcn.org/en/platforms/twitch/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "twitch"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Tencent Video guide: what to watch, access and official site",
+      "summary": "Tencent Video: Tencent Video is a major Chinese long-form platform covering dramas, films, variety, anime, documentaries and sports.",
+      "url": "https://watch.tvcn.org/en/platforms/vqq/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "vqq"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Weibo Video guide: what to watch, access and official site",
+      "summary": "Weibo Video: Weibo Video is the official video hub of Weibo, fast for breaking-news clips, entertainment moments and creator videos.",
+      "url": "https://watch.tvcn.org/en/platforms/weibo-video/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "weibo-video"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "WeTV guide: what to watch, access and official site",
+      "summary": "WeTV: WeTV is Tencent Video’s international service for Chinese dramas, variety, animation and selected films, usually with multilingua…",
+      "url": "https://watch.tvcn.org/en/platforms/wetv/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "wetv"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Xiaohongshu (RED) guide: what to watch, access and official site",
+      "summary": "Xiaohongshu (RED): Xiaohongshu (RED) is a lifestyle community where short videos focus on fashion, food, travel, home, study and local visits.",
+      "url": "https://watch.tvcn.org/en/platforms/xiaohongshu/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "xiaohongshu"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Yangshipin guide: what to watch, access and official site",
+      "summary": "Yangshipin: Yangshipin is the official video platform of China Media Group, aggregating CCTV channel live streams, replays and original progr…",
+      "url": "https://watch.tvcn.org/en/platforms/yangshipin/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "yangshipin"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Youku guide: what to watch, access and official site",
+      "summary": "Youku: Youku is Alibaba’s long-form video platform, covering Chinese dramas, films, variety, anime, documentaries and a notable Hong Kon…",
+      "url": "https://watch.tvcn.org/en/platforms/youku/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "youku"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "YouTube guide: what to watch, access and official site",
+      "summary": "YouTube: YouTube is the world’s largest video platform, spanning music, tutorials, news, sport, documentaries and creator content, with av…",
+      "url": "https://watch.tvcn.org/en/platforms/youtube/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "platforms",
+        "youtube"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "documentary-archive"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "English Short Dramas · 14 Official International Platforms",
+      "summary": "Official international short-drama platforms with English websites: DramaBox, DramaWave, DreameShort, FlareFlow, FlexTV, FlickReels, GoodShort, JoyReels…",
       "url": "https://watch.tvcn.org/en/shorts/",
       "site": "watch",
       "siteName": "Watch",
@@ -603,6 +1872,31 @@
       "era": []
     },
     {
+      "title": "DreameShort · English Short-Drama Platform",
+      "summary": "DreameShort is a vertical short-drama platform from CRATER PTE. LTD., with an English website and apps covering romance, fantasy, revenge and urban s…",
+      "url": "https://watch.tvcn.org/en/shorts/platform/dreameshort/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Short dramas · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "shorts",
+        "platform",
+        "dreameshort"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "FlareFlow · English Short-Drama Platform",
       "summary": "An English short-drama service built around one-minute episodes. Official app listings and its English website describe romance, revenge, suspense an…",
       "url": "https://watch.tvcn.org/en/shorts/platform/flareflow/",
@@ -617,6 +1911,56 @@
         "shorts",
         "platform",
         "flareflow"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "FlexTV · English Short-Drama Platform",
+      "summary": "FlexTV is a vertical short-drama service with an English website and mobile apps, offering romance, revenge, fantasy and urban serials in short episo…",
+      "url": "https://watch.tvcn.org/en/shorts/platform/flextv/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Short dramas · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "shorts",
+        "platform",
+        "flextv"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "FlickReels · English Short-Drama Platform",
+      "summary": "FlickReels is a short-drama service with a web catalogue and mobile apps, featuring romance, billionaire, revenge and fantasy mini-series.",
+      "url": "https://watch.tvcn.org/en/shorts/platform/flickreels/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Short dramas · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "shorts",
+        "platform",
+        "flickreels"
       ],
       "kind": [
         "watch"
@@ -653,6 +1997,31 @@
       "era": []
     },
     {
+      "title": "JoyReels · English Short-Drama Platform",
+      "summary": "JoyReels is a short-drama streaming site and app with vertical series across romance, family, revenge and fantasy genres.",
+      "url": "https://watch.tvcn.org/en/shorts/platform/joyreels/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Short dramas · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "shorts",
+        "platform",
+        "joyreels"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "Kalos TV · English Short-Drama Platform",
       "summary": "A short-drama and reels app with an English website. Official app listings describe exclusive original dramas across urban romance, historical fantas…",
       "url": "https://watch.tvcn.org/en/shorts/platform/kalostv/",
@@ -667,6 +2036,31 @@
         "shorts",
         "platform",
         "kalostv"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "MoboReels · English Short-Drama Platform",
+      "summary": "MoboReels is a vertical short-drama service with an English web catalogue and mobile apps, covering romance, billionaire, revenge, werewolf and suspe…",
+      "url": "https://watch.tvcn.org/en/shorts/platform/moboreels/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Short dramas · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "shorts",
+        "platform",
+        "moboreels"
       ],
       "kind": [
         "watch"
@@ -742,6 +2136,31 @@
         "shorts",
         "platform",
         "shortmax"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [
+        "vertical-drama"
+      ],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Stardust TV · English Short-Drama Platform",
+      "summary": "Stardust TV is a short-drama app and website offering serialised vertical dramas, typically in romance, fantasy, revenge and family-conflict genres.",
+      "url": "https://watch.tvcn.org/en/shorts/platform/stardusttv/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Short dramas · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "shorts",
+        "platform",
+        "stardusttv"
       ],
       "kind": [
         "watch"

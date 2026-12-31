@@ -1,12 +1,12 @@
 {
   "generatedAt": "2026-12-31",
-  "total": 4465,
+  "total": 4597,
   "langs": {
     "zh": {
-      "total": 2383,
+      "total": 2454,
       "sites": {
         "main": 226,
-        "watch": 333,
+        "watch": 404,
         "learn": 686,
         "ai": 96,
         "his": 154,
@@ -14,10 +14,10 @@
       }
     },
     "en": {
-      "total": 2082,
+      "total": 2143,
       "sites": {
         "main": 226,
-        "watch": 32,
+        "watch": 93,
         "learn": 686,
         "ai": 96,
         "his": 154,
@@ -204,7 +204,7 @@
       },
       {
         "title": "Watch · English Live TV & International Short Dramas",
-        "summary": "English-language edition of TVCN Watch: 91 official English live streams and 8 official international short-drama platforms with English websites.",
+        "summary": "English-language edition of TVCN Watch: 96 official English live streams and 14 official international short-drama platforms with English websites.",
         "url": "https://watch.tvcn.org/en/",
         "site": "watch",
         "siteName": "Watch",
