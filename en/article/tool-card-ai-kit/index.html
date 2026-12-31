@@ -9,32 +9,37 @@
 <meta http-equiv="refresh" content="0; url=https://learn.tvcn.org/en/article/tool-card-ai-kit/">
 <script>location.replace("https://learn.tvcn.org/en/article/tool-card-ai-kit/");</script>
 <style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#FFF8E8;color:#25213B;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","Microsoft YaHei",sans-serif;text-align:center;padding:24px}
-.box{max-width:560px;background:#fff;border:2px solid #25213B;border-radius:24px;padding:28px;box-shadow:5px 6px 0 rgba(37,33,59,.12)}
-.mascot{width:120px;margin:0 auto 8px}
-a.btn{display:inline-flex;margin-top:10px;padding:10px 20px;border-radius:999px;border:2px solid #25213B;background:#FFC94D;color:#25213B;font-weight:900;text-decoration:none;box-shadow:3px 3px 0 #25213B}
-small{color:#625C7C}
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F6F3EB;color:#171A21;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;text-align:center;padding:24px;line-height:1.65}
+.box{width:min(560px,100%);background:#FFFEFA;border:1px solid rgba(23,26,33,.16);border-radius:16px;padding:30px 28px 26px}
+.mascot{width:112px;margin:0 auto 8px;color:#171A21}
+.mascot svg{display:block;width:100%;height:auto}
+.eyebrow{margin:0 0 6px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#A63A22}
+h1{font-family:"Iowan Old Style","Palatino Linotype","Noto Serif SC","Songti SC",Georgia,serif;font-size:clamp(22px,4vw,28px);line-height:1.25;letter-spacing:-.015em;margin:0 0 12px}
+p{margin:0 0 10px;font-size:14px;color:#3B4250}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;word-break:break-all;color:#171A21}
+a{color:#A63A22}
+.btn{display:inline-flex;align-items:center;justify-content:center;margin:8px 0 12px;padding:10px 18px;border-radius:8px;border:1px solid #171A21;background:#171A21;color:#FFFEFA;font-weight:600;font-size:13.5px;text-decoration:none}
+.btn:hover{background:#2C303A}
+small{display:block;color:#5E6674;font-size:12.5px;margin-top:6px}
+@media (prefers-color-scheme:dark){body{background:#0F1014;color:#F3EFE6}.box{background:#191C23;border-color:rgba(243,239,230,.15)}.mascot{color:#F3EFE6}.eyebrow,a{color:#F0A08B}p{color:#D7D2C8}code{color:#F3EFE6}.btn{background:#F3EFE6;border-color:#F3EFE6;color:#171A21}.btn:hover{background:#FFFEFA}small{color:#ABA59A}}
 </style>
 </head>
 <body>
 <div class="box">
-  <div class="mascot"><svg viewBox="0 0 200 200" role="img" aria-label="Xiaoguang, TVCN’s little sun guide">
-  <g stroke="#25213B" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M100 10v18M156 26l-10 16M190 86l-17 8M180 150l-18-8M128 184l-8-17M72 184l8-17M20 150l18-8M10 86l17 8M44 26l10 16" fill="none"/>
-    <circle cx="100" cy="104" r="60" fill="#FFD66B"/>
-    <circle cx="78" cy="96" r="7.5" fill="#25213B" stroke="none"/>
-    <circle cx="122" cy="96" r="7.5" fill="#25213B" stroke="none"/>
-    <path d="M84 122q16 14 32 0" fill="none"/>
-    <circle cx="61" cy="116" r="9" fill="#FF8FB8" stroke="none" opacity=".85"/>
-    <circle cx="139" cy="116" r="9" fill="#FF8FB8" stroke="none" opacity=".85"/>
-  </g>
-  <path d="M166 44l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#FF6B4A"/>
-</svg></div>
-  <p style="font-weight:900;letter-spacing:.06em;color:#C93B1E">TVCN · Page moved</p>
-  <h1 style="font-size:24px;letter-spacing:-.02em;margin:8px 0">This page has moved to a new section</h1>
+  <div class="mascot"><svg class="v5-sun" viewBox="0 0 64 64" role="img" aria-label="Xiaoguang, TVCN’s little sun guide (Guide)"><g class="v5-r"><path d="M32 11.4v-6M54.8 34h5.8M48.2 50.2l4.1 4.1M32 56.6v6M15.8 50.2l-4.1 4.1M9.2 34h-5.8M15.8 17.8l-4.1 -4.1"/></g><circle cx="32" cy="34" r="16.6" fill="#F2B94B" stroke="#171A21" stroke-width="2.2"/><path d="M22.8 25.9q3.4-3.6 8.2-4.3" fill="none" stroke="#FFE2A0" stroke-width="2" opacity=".9"/>
+    <circle cx="26.4" cy="33.2" r="1.9" fill="#171A21"/>
+    <path d="M34.9 33.2q2.8 2.9 5.6 0" fill="none" stroke="#171A21" stroke-width="2" stroke-linecap="round"/>
+    <path d="M27 39.7Q32 43.7 37 39.7" fill="none" stroke="#171A21" stroke-width="2.1" stroke-linecap="round"/><g fill="#D9694A" opacity=".5"><circle cx="21.8" cy="40.2" r="2.3"/><circle cx="42.2" cy="40.2" r="2.3"/></g>
+    <g fill="none" stroke="#C94A2E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M45.6 17.2L55.4 7.4M48.4 7.4h7v7"/>
+    </g></svg></div>
+  <p class="eyebrow">TVCN · Page moved</p>
+  <h1>This page has moved to a new section</h1>
   <p>Old address: <code>https://tvcn.org/en/article/tool-card-ai-kit/</code><br>New address: <a href="https://learn.tvcn.org/en/article/tool-card-ai-kit/">https://learn.tvcn.org/en/article/tool-card-ai-kit/</a></p>
   <a class="btn" href="https://learn.tvcn.org/en/article/tool-card-ai-kit/">Go to the new page →</a>
-  <p><small>If your browser does not redirect automatically, use the button above.</small></p>
+  <small>If your browser does not redirect automatically, use the button above.</small>
 </div>
 <script>setTimeout(function(){location.replace("https://learn.tvcn.org/en/article/tool-card-ai-kit/");},120);</script>
 </body>
