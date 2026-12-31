@@ -1,26 +1,26 @@
 {
   "generatedAt": "2026-12-31",
-  "total": 4398,
+  "total": 4404,
   "langs": {
     "zh": {
-      "total": 2324,
+      "total": 2327,
       "sites": {
-        "main": 225,
+        "main": 226,
         "watch": 280,
-        "learn": 685,
+        "learn": 686,
         "ai": 93,
-        "his": 153,
+        "his": 154,
         "res": 888
       }
     },
     "en": {
-      "total": 2074,
+      "total": 2077,
       "sites": {
-        "main": 225,
+        "main": 226,
         "watch": 30,
-        "learn": 685,
+        "learn": 686,
         "ai": 93,
-        "his": 153,
+        "his": 154,
         "res": 888
       }
     }
@@ -40,6 +40,9 @@
           "first-film",
           "start",
           "入门友好"
+        ],
+        "kind": [
+          "course"
         ],
         "fmt": [],
         "stg": [
@@ -61,6 +64,10 @@
           "AI",
           "视频"
         ],
+        "kind": [
+          "station",
+          "course"
+        ],
         "fmt": [],
         "stg": [],
         "era": []
@@ -78,6 +85,9 @@
           "watch",
           "zh",
           "shorts"
+        ],
+        "kind": [
+          "watch"
         ],
         "fmt": [
           "vertical-drama"
@@ -99,6 +109,9 @@
           "zh",
           "guides"
         ],
+        "kind": [
+          "asset"
+        ],
         "fmt": [],
         "stg": [],
         "era": []
@@ -116,6 +129,9 @@
           "his",
           "zh",
           "china"
+        ],
+        "kind": [
+          "history"
         ],
         "fmt": [],
         "stg": [],
@@ -135,6 +151,7 @@
           "zh",
           "paths"
         ],
+        "kind": [],
         "fmt": [],
         "stg": [],
         "era": []
@@ -154,6 +171,9 @@
           "first-film",
           "start",
           "入门友好"
+        ],
+        "kind": [
+          "course"
         ],
         "fmt": [],
         "stg": [
@@ -175,6 +195,9 @@
           "AI",
           "视频"
         ],
+        "kind": [
+          "course"
+        ],
         "fmt": [],
         "stg": [],
         "era": []
@@ -191,6 +214,9 @@
         "tags": [
           "watch",
           "en"
+        ],
+        "kind": [
+          "watch"
         ],
         "fmt": [],
         "stg": [],
@@ -210,6 +236,9 @@
           "en",
           "guides"
         ],
+        "kind": [
+          "asset"
+        ],
         "fmt": [],
         "stg": [],
         "era": []
@@ -227,6 +256,9 @@
           "his",
           "en",
           "china"
+        ],
+        "kind": [
+          "history"
         ],
         "fmt": [],
         "stg": [],
@@ -246,6 +278,7 @@
           "en",
           "paths"
         ],
+        "kind": [],
         "fmt": [],
         "stg": [],
         "era": []

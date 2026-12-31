@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-31",
   "lang": "zh",
   "site": "learn",
-  "total": 685,
+  "total": 686,
   "items": [
     {
       "title": "职业与接单",
@@ -17,6 +17,9 @@
         "path-career",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -39,6 +42,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -59,6 +65,9 @@
         "path-documentary",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "documentary-archive"
@@ -83,6 +92,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "product-ecommerce"
       ],
@@ -106,6 +118,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -126,6 +141,9 @@
         "path-literacy",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -148,6 +166,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -168,6 +189,9 @@
         "path-post",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -190,6 +214,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -210,6 +237,9 @@
         "path-producing",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -232,6 +262,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -252,6 +285,9 @@
         "path-story",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -274,6 +310,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -294,6 +333,9 @@
         "first-film",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -316,6 +358,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -336,6 +381,9 @@
         "main-content-calendar-90d",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -358,6 +406,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -378,6 +429,9 @@
         "main-deliver-handover-pack",
         "start",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -401,6 +455,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -421,6 +478,9 @@
         "main-kpi-video-brief",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -443,6 +503,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -463,6 +526,9 @@
         "main-portfolio-case-3",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -485,6 +551,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -505,6 +574,9 @@
         "main-subcontract-crew-pay",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -527,6 +599,9 @@
         "start",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -547,6 +622,9 @@
         "deep-delivery-risk",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -570,6 +648,9 @@
         "start",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -590,6 +671,9 @@
         "deep-first-film",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -612,6 +696,9 @@
         "start",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -630,6 +717,9 @@
         "delivery-gate",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -653,6 +743,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -674,6 +767,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -694,6 +790,9 @@
         "method-ai-consistency",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -717,6 +816,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "keyframes",
@@ -738,6 +840,9 @@
         "method-ai-uncanny",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -761,6 +866,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "sound",
@@ -783,6 +891,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -803,6 +914,9 @@
         "method-budget-overrun",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -826,6 +940,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation",
@@ -847,6 +964,9 @@
         "method-color-cast",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -870,6 +990,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -890,6 +1013,9 @@
         "method-crew-conflict",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -913,6 +1039,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -933,6 +1062,9 @@
         "method-deadline",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -955,6 +1087,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -975,6 +1110,9 @@
         "method-first-client",
         "tools",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -998,6 +1136,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -1018,6 +1159,9 @@
         "method-flat-image",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -1040,6 +1184,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -1060,6 +1207,9 @@
         "method-music-over",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -1082,6 +1232,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -1102,6 +1255,9 @@
         "method-no-budget",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -1125,6 +1281,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -1145,6 +1304,9 @@
         "method-no-light",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -1167,6 +1329,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -1187,6 +1352,9 @@
         "method-one-location",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -1209,6 +1377,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -1229,6 +1400,9 @@
         "method-pacing-flat",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -1251,6 +1425,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -1272,6 +1449,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -1292,6 +1472,9 @@
         "method-portfolio-empty",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -1315,6 +1498,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation",
@@ -1336,6 +1522,9 @@
         "method-scene-boring",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -1359,6 +1548,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -1379,6 +1571,9 @@
         "method-story-slow",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -1401,6 +1596,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation",
@@ -1422,6 +1620,9 @@
         "method-thumbnail-weak",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "motion-graphics-loop"
@@ -1446,6 +1647,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -1466,6 +1670,9 @@
         "method-too-long",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -1488,6 +1695,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -1509,6 +1719,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -1529,6 +1742,9 @@
         "tool-card-accessibility",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "public-service"
@@ -1554,6 +1770,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation",
@@ -1575,6 +1794,9 @@
         "tool-card-audio-kit",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -1599,6 +1821,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation",
@@ -1620,6 +1845,9 @@
         "tool-card-interview-kit",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -1645,6 +1873,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation",
@@ -1666,6 +1897,9 @@
         "tool-card-live-kit",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -1689,6 +1923,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation",
@@ -1710,6 +1947,9 @@
         "tool-card-travel-kit",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "scenery-atmosphere"
@@ -1735,6 +1975,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "brand-corporate"
       ],
@@ -1757,6 +2000,9 @@
         "case-brand-product-composite",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "brand-corporate",
@@ -1782,6 +2028,9 @@
         "start",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "explainer-tutorial"
       ],
@@ -1805,6 +2054,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -1825,6 +2077,9 @@
         "case-community-theatre",
         "start",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "public-service"
@@ -1849,6 +2104,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "brand-corporate"
       ],
@@ -1872,6 +2130,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "scenery-atmosphere"
       ],
@@ -1894,6 +2155,9 @@
         "case-documentary-composite",
         "start",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "documentary-archive",
@@ -1919,6 +2183,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -1940,6 +2207,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -1960,6 +2230,9 @@
         "case-farm-brand-docu",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "scenery-atmosphere",
@@ -1985,6 +2258,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -2005,6 +2281,9 @@
         "case-heritage-craft-series",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "documentary-archive",
@@ -2030,6 +2309,9 @@
         "start",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -2053,6 +2335,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -2073,6 +2358,9 @@
         "case-museum-exhibit-film",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "documentary-archive"
@@ -2097,6 +2385,9 @@
         "start",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "music-video"
       ],
@@ -2119,6 +2410,9 @@
         "case-music-video",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "music-video"
@@ -2144,6 +2438,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "explainer-tutorial"
       ],
@@ -2166,6 +2463,9 @@
         "case-short-drama-composite",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "narrative-short",
@@ -2191,6 +2491,9 @@
         "start",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -2212,6 +2515,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -2232,6 +2538,9 @@
         "case-vertical-series-composite",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "vertical-drama"
@@ -2256,6 +2565,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "scenery-atmosphere"
       ],
@@ -2279,6 +2591,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -2300,6 +2615,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -2320,6 +2638,9 @@
         "spine-course-5m",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "explainer-tutorial"
@@ -2344,6 +2665,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "documentary-archive"
       ],
@@ -2367,6 +2691,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -2388,6 +2715,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -2408,6 +2738,9 @@
         "spine-interview-5m",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -2432,6 +2765,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -2452,6 +2788,9 @@
         "spine-podcast-video-4days",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -2476,6 +2815,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "product-ecommerce"
       ],
@@ -2498,6 +2840,9 @@
         "spine-product-launch-7days",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "product-ecommerce"
@@ -2522,6 +2867,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -2543,6 +2891,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -2563,6 +2914,9 @@
         "spine-talk-60s",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -2587,6 +2941,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "scenery-atmosphere"
       ],
@@ -2610,6 +2967,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -2631,6 +2991,9 @@
         "story",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "script"
@@ -2651,6 +3014,9 @@
         "article-scene-economy",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -2674,6 +3040,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -2694,6 +3063,9 @@
         "story-actor-adjust-verbs",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -2716,6 +3088,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -2736,6 +3111,9 @@
         "story-beat-sheet-10min",
         "story",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -2758,6 +3136,9 @@
         "story-child-actor-direction",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "kids-storybook"
@@ -2782,6 +3163,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story",
@@ -2804,6 +3188,9 @@
         "story",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -2825,6 +3212,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -2845,6 +3235,9 @@
         "story-scene-objective-obstacle",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -2868,6 +3261,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -2888,6 +3284,9 @@
         "deep-scene-object",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -2911,6 +3310,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -2931,6 +3333,9 @@
         "deep-coverage-board",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -2954,6 +3359,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story",
@@ -2976,6 +3384,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -2996,6 +3407,9 @@
         "deep-scene-engine",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -3019,6 +3433,9 @@
         "story",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story",
@@ -3041,6 +3458,9 @@
         "story",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -3061,6 +3481,9 @@
         "actor-adjustment",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -3083,6 +3506,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -3103,6 +3529,9 @@
         "child-actors",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "kids-storybook"
@@ -3127,6 +3556,9 @@
         "story",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -3147,6 +3579,9 @@
         "directing-nonactors",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -3169,6 +3604,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -3189,6 +3627,9 @@
         "notes-to-actor",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -3211,6 +3652,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -3232,6 +3676,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -3252,6 +3699,9 @@
         "interview-questions",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc",
@@ -3275,6 +3725,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -3295,6 +3748,9 @@
         "character-arc",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -3317,6 +3773,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -3337,6 +3796,9 @@
         "conflict",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -3359,6 +3821,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "script",
@@ -3380,6 +3845,9 @@
         "logline",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "narrative-short"
@@ -3404,6 +3872,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -3424,6 +3895,9 @@
         "rewrite-pass",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -3447,6 +3921,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "script",
@@ -3468,6 +3945,9 @@
         "scene-transition-writing",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -3491,6 +3971,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "script",
@@ -3512,6 +3995,9 @@
         "short-drama-script",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "vertical-drama"
@@ -3537,6 +4023,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -3558,6 +4047,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -3578,6 +4070,9 @@
         "three-act",
         "story",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "narrative-short"
@@ -3601,6 +4096,9 @@
         "voice-over",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "kids-storybook",
@@ -3631,6 +4129,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -3651,6 +4152,9 @@
         "midpoint-turn",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -3673,6 +4177,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -3693,6 +4200,9 @@
         "scene-sequence",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -3716,6 +4226,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "narrative-short"
       ],
@@ -3736,6 +4249,9 @@
         "subplot",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -3758,6 +4274,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -3779,6 +4298,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story"
@@ -3799,6 +4321,9 @@
         "animatic-boarding",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -3822,6 +4347,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story",
@@ -3844,6 +4372,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -3862,6 +4393,9 @@
         "sequence-board",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -3885,6 +4419,9 @@
         "story",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "storyboard"
@@ -3905,6 +4442,9 @@
         "storyboard",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "narrative-short",
@@ -3931,6 +4471,9 @@
         "story",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "story",
@@ -3953,6 +4496,9 @@
         "story",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "script"
@@ -3974,6 +4520,9 @@
         "story",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -3992,6 +4541,9 @@
         "case-documentary-interview",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc",
@@ -4015,6 +4567,9 @@
         "story",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -4033,6 +4588,9 @@
         "case-short-drama-pilot",
         "story",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "vertical-drama"
@@ -4055,6 +4613,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4075,6 +4636,9 @@
         "set-dressing",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4097,6 +4661,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4117,6 +4684,9 @@
         "article-wind-sound",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4140,6 +4710,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4161,6 +4734,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4181,6 +4757,9 @@
         "shoot-mic-wind-three-layer",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4204,6 +4783,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4225,6 +4807,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4245,6 +4830,9 @@
         "shoot-practical-window-mix",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4268,6 +4856,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "script",
@@ -4289,6 +4880,9 @@
         "shoot-two-person-interview-2cam",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -4313,6 +4907,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4333,6 +4930,9 @@
         "axis-line",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4355,6 +4955,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4375,6 +4978,9 @@
         "composition",
         "shoot",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4398,6 +5004,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4418,6 +5027,9 @@
         "frame-rate",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4440,6 +5052,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4460,6 +5075,9 @@
         "lens-distance",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4482,6 +5100,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4503,6 +5124,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4523,6 +5147,9 @@
         "shot-size",
         "shoot",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4546,6 +5173,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4567,6 +5197,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4587,6 +5220,9 @@
         "deep-interview-light",
         "shoot",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -4611,6 +5247,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4631,6 +5270,9 @@
         "deep-camera-move",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4653,6 +5295,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4673,6 +5318,9 @@
         "deep-log-exposure",
         "shoot",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4695,6 +5343,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4715,6 +5366,9 @@
         "deep-set-safety",
         "shoot",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "public-service"
@@ -4739,6 +5393,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "sound",
@@ -4761,6 +5418,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4781,6 +5441,9 @@
         "log-footage",
         "shoot",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4803,6 +5466,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4823,6 +5489,9 @@
         "hard-light",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4845,6 +5514,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4865,6 +5537,9 @@
         "mixed-light",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4887,6 +5562,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4907,6 +5585,9 @@
         "practical-light",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4929,6 +5610,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4949,6 +5633,9 @@
         "window-light",
         "shoot",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -4972,6 +5659,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -4992,6 +5682,9 @@
         "handheld",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -5014,6 +5707,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -5034,6 +5730,9 @@
         "multicam-live",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -5056,6 +5755,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -5076,6 +5778,9 @@
         "b-roll",
         "shoot",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -5098,6 +5803,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -5118,6 +5826,9 @@
         "scene-space",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -5141,6 +5852,9 @@
         "shoot",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "storyboard",
@@ -5163,6 +5877,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -5183,6 +5900,9 @@
         "permit",
         "shoot",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -5205,6 +5925,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -5225,6 +5948,9 @@
         "set-safety",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "public-service"
@@ -5249,6 +5975,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "sound",
@@ -5270,6 +5999,9 @@
         "dual-system-sound",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -5293,6 +6025,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "sound",
@@ -5315,6 +6050,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -5335,6 +6073,9 @@
         "led-volume",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -5357,6 +6098,9 @@
         "shoot",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -5377,6 +6121,9 @@
         "history-weather-window",
         "shoot",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -5400,6 +6147,9 @@
         "shoot",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -5421,6 +6171,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "sound"
@@ -5441,6 +6194,9 @@
         "multilingual-subtitles",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "localization-dubbing"
@@ -5465,6 +6221,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "finish"
@@ -5486,6 +6245,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "editing"
@@ -5506,6 +6268,9 @@
         "post-archive-lto-verify",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "documentary-archive"
@@ -5530,6 +6295,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "sound"
@@ -5551,6 +6319,9 @@
         "post",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -5569,6 +6340,9 @@
         "post-deliver-ffmpeg-check",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -5591,6 +6365,9 @@
         "post",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "finish"
@@ -5611,6 +6388,9 @@
         "post-export-bitrate-ladder",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -5633,6 +6413,9 @@
         "post",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "finish"
@@ -5653,6 +6436,9 @@
         "post-loudness-dialogue-first",
         "post",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -5677,6 +6463,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -5695,6 +6484,9 @@
         "post-proxy-crash-recovery",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -5715,6 +6507,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -5733,6 +6528,9 @@
         "post-subtitle-burn-vs-srt",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -5754,6 +6552,9 @@
         "post-titlesafe-thumbnail",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "motion-graphics-loop"
@@ -5778,6 +6579,9 @@
         "post",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "documentary-archive"
       ],
@@ -5801,6 +6605,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "delivery"
@@ -5822,6 +6629,9 @@
         "post",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -5840,6 +6650,9 @@
         "project-structure",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -5860,6 +6673,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -5878,6 +6694,9 @@
         "color",
         "post",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "scenery-atmosphere",
@@ -5904,6 +6723,9 @@
         "post",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "editing"
@@ -5925,6 +6747,9 @@
         "post",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "editing"
@@ -5945,6 +6770,9 @@
         "hdr-workflow",
         "post",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -5968,6 +6796,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "editing"
@@ -5988,6 +6819,9 @@
         "primary-correction",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -6010,6 +6844,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "editing"
@@ -6031,6 +6868,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "editing"
@@ -6051,6 +6891,9 @@
         "deep-dialogue-edit",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -6074,6 +6917,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -6092,6 +6938,9 @@
         "deep-asset-management",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -6114,6 +6963,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "editing"
@@ -6134,6 +6986,9 @@
         "deep-edit-rhythm",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -6156,6 +7011,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "finish"
@@ -6176,6 +7034,9 @@
         "deep-sound-mix",
         "post",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -6198,6 +7059,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "finish"
@@ -6218,6 +7082,9 @@
         "archive",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "documentary-archive"
@@ -6242,6 +7109,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "editing"
@@ -6262,6 +7132,9 @@
         "mastering",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -6284,6 +7157,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "finish"
@@ -6305,6 +7181,9 @@
         "post",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -6323,6 +7202,9 @@
         "cutting-points",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "narrative-short",
@@ -6349,6 +7231,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "editing"
@@ -6370,6 +7255,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "editing"
@@ -6390,6 +7278,9 @@
         "mix-dialogue",
         "post",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -6413,6 +7304,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "editing"
@@ -6434,6 +7328,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -6452,6 +7349,9 @@
         "rough-cut",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "narrative-short",
@@ -6478,6 +7378,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "sound"
@@ -6498,6 +7401,9 @@
         "subtitles",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "public-service",
@@ -6529,6 +7435,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "editing"
@@ -6549,6 +7458,9 @@
         "versioning",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -6571,6 +7483,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "sound"
@@ -6591,6 +7506,9 @@
         "loudness",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "public-service",
@@ -6621,6 +7539,9 @@
         "music-editing",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "scenery-atmosphere",
@@ -6653,6 +7574,9 @@
         "post",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "sound"
@@ -6674,6 +7598,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -6692,6 +7619,9 @@
         "sound-post",
         "post",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -6714,6 +7644,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "sound"
@@ -6734,6 +7667,9 @@
         "title-design",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -6756,6 +7692,9 @@
         "post",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -6775,6 +7714,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -6793,6 +7735,9 @@
         "keying",
         "post",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -6815,6 +7760,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -6835,6 +7783,9 @@
         "tracking",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -6857,6 +7808,9 @@
         "post",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -6878,6 +7832,9 @@
         "post",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -6896,6 +7853,9 @@
         "tool-sound-deliver-check",
         "post",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -6917,6 +7877,9 @@
         "case-dialogue-cleanup",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -6941,6 +7904,9 @@
         "post",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "documentary-archive"
       ],
@@ -6962,6 +7928,9 @@
         "post",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -6980,6 +7949,9 @@
         "case-vertical-drama-post",
         "post",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "vertical-drama"
@@ -7002,6 +7974,9 @@
         "animation",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7023,6 +7998,9 @@
         "animation",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7043,6 +8021,9 @@
         "2d-animation",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic"
@@ -7068,6 +8049,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7091,6 +8075,9 @@
         "2d-compositing",
         "animation",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic"
@@ -7116,6 +8103,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7140,6 +8130,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7163,6 +8156,9 @@
         "loop-cycle",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic",
@@ -7189,6 +8185,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7214,6 +8213,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7238,6 +8240,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7260,6 +8265,9 @@
         "layout",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic"
@@ -7286,6 +8294,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7309,6 +8320,9 @@
         "materials",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic"
@@ -7335,6 +8349,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7360,6 +8377,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7383,6 +8403,9 @@
         "rigging",
         "animation",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic"
@@ -7409,6 +8432,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7434,6 +8460,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7457,6 +8486,9 @@
         "animation-keyframe-spacing",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "kids-storybook",
@@ -7483,6 +8515,9 @@
         "animation",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7506,6 +8541,9 @@
         "animation-loop-seam-fix",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic",
@@ -7532,6 +8570,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7556,6 +8597,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7579,6 +8623,9 @@
         "animation-walk-cycle-12",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic"
@@ -7605,6 +8652,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7630,6 +8680,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7654,6 +8707,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7677,6 +8733,9 @@
         "deep-motion-graphics",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic",
@@ -7703,6 +8762,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7726,6 +8788,9 @@
         "deep-3d-light-material",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic"
@@ -7751,6 +8816,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7774,6 +8842,9 @@
         "deep-blockout-to-animatic",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic"
@@ -7800,6 +8871,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7823,6 +8897,9 @@
         "deep-loop-cycle-design",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic",
@@ -7849,6 +8926,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7874,6 +8954,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -7897,6 +8980,9 @@
         "mg-infographic",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "explainer-tutorial",
@@ -7924,6 +9010,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "game-tech-trailer",
@@ -7950,6 +9039,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "animation-comic"
@@ -7974,6 +9066,9 @@
         "mg-typography",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "motion-graphics-loop",
@@ -8000,6 +9095,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -8024,6 +9122,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -8046,6 +9147,9 @@
         "animation-principles",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic"
@@ -8071,6 +9175,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -8091,6 +9198,9 @@
         "weight",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic"
@@ -8117,6 +9227,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -8142,6 +9255,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -8165,6 +9281,9 @@
         "stop-motion-motion-blur",
         "animation",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic"
@@ -8190,6 +9309,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -8213,6 +9335,9 @@
         "animation-timing",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic"
@@ -8238,6 +9363,9 @@
         "animation",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -8260,6 +9388,9 @@
         "template-mg-storyboard",
         "animation",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "animation-comic",
@@ -8286,6 +9417,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -8310,6 +9444,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "kids-storybook",
         "explainer-tutorial",
@@ -8332,6 +9469,9 @@
         "case-2d-safety-explainer",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "public-service",
@@ -8357,6 +9497,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -8378,6 +9521,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -8398,6 +9544,9 @@
         "case-loop-game-asset",
         "animation",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "game-tech-trailer",
@@ -8424,6 +9573,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "product-ecommerce",
@@ -8449,6 +9601,9 @@
         "animation",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -8472,6 +9627,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -8492,6 +9650,9 @@
         "product-ad",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "product-ecommerce",
@@ -8524,6 +9685,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -8542,6 +9706,9 @@
         "format-brand-film-music-mix",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "brand-corporate"
@@ -8573,6 +9740,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "brand-corporate"
       ],
@@ -8602,6 +9772,9 @@
         "format-course-lesson-6min",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "explainer-tutorial"
@@ -8634,6 +9807,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "explainer-tutorial"
       ],
@@ -8665,6 +9841,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -8683,6 +9862,9 @@
         "format-interview-2cam-rule",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -8713,6 +9895,9 @@
         "format-mini-doc-5min",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "documentary-archive"
@@ -8745,6 +9930,9 @@
         "format-news-video-90",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "public-service",
@@ -8779,6 +9967,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -8808,6 +9999,9 @@
         "format-tutorial-3step",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "explainer-tutorial"
@@ -8839,6 +10033,9 @@
         "format-vertical-cliffhanger",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "vertical-drama"
@@ -8872,6 +10069,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "scenery-atmosphere"
       ],
@@ -8899,6 +10099,9 @@
         "format-vlog-story-turn",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "scenery-atmosphere",
@@ -8929,6 +10132,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -8947,6 +10153,9 @@
         "brand-film-breakdown",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "brand-corporate"
@@ -8978,6 +10187,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "brand-corporate"
       ],
@@ -9007,6 +10219,9 @@
         "brand-film",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "brand-corporate"
@@ -9038,6 +10253,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "brand-corporate"
       ],
@@ -9067,6 +10285,9 @@
         "corporate-video-structure",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "brand-corporate"
@@ -9098,6 +10319,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "brand-corporate"
       ],
@@ -9127,6 +10351,9 @@
         "deep-course-video",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "explainer-tutorial"
@@ -9159,6 +10386,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -9177,6 +10407,9 @@
         "deep-brand-film",
         "formats",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "brand-corporate"
@@ -9207,6 +10440,9 @@
         "deep-documentary",
         "formats",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "documentary-archive"
@@ -9240,6 +10476,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -9258,6 +10497,9 @@
         "deep-music-video",
         "formats",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "music-video",
@@ -9291,6 +10533,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -9322,6 +10567,9 @@
         "documentary",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "documentary-archive",
@@ -9356,6 +10604,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "documentary-archive"
       ],
@@ -9388,6 +10639,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "documentary-archive"
       ],
@@ -9419,6 +10673,9 @@
         "vertical-drama",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "vertical-drama",
@@ -9454,6 +10711,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -9472,6 +10732,9 @@
         "event-structure",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -9492,6 +10755,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -9510,6 +10776,9 @@
         "experimental-breakdown",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -9530,6 +10799,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -9548,6 +10820,9 @@
         "fashion-beauty-video-breakdown",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -9568,6 +10843,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -9586,6 +10864,9 @@
         "fashion-beauty-video-template",
         "formats",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -9606,6 +10887,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -9624,6 +10908,9 @@
         "food-video-structure",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -9644,6 +10931,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -9662,6 +10952,9 @@
         "interview-breakdown",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -9693,6 +10986,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -9722,6 +11018,9 @@
         "interview-template",
         "formats",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -9753,6 +11052,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -9782,6 +11084,9 @@
         "live-podcast-structure",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -9813,6 +11118,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -9842,6 +11150,9 @@
         "music-video-breakdown",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "music-video"
@@ -9873,6 +11184,9 @@
         "music-video-structure",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "music-video",
@@ -9906,6 +11220,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "music-video",
         "instrumental-score"
@@ -9938,6 +11255,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "explainer-tutorial"
       ],
@@ -9968,6 +11288,9 @@
         "news-structure",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "explainer-tutorial"
@@ -10000,6 +11323,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "explainer-tutorial"
       ],
@@ -10031,6 +11357,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "product-ecommerce"
       ],
@@ -10060,6 +11389,9 @@
         "product-ad-template",
         "formats",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "product-ecommerce"
@@ -10091,6 +11423,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "motion-graphics-loop"
       ],
@@ -10120,6 +11455,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -10138,6 +11476,9 @@
         "real-estate-video-structure",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -10158,6 +11499,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -10176,6 +11520,9 @@
         "short-drama-breakdown",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "vertical-drama"
@@ -10209,6 +11556,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -10241,6 +11591,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -10259,6 +11612,9 @@
         "sports-video-structure",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -10279,6 +11635,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -10297,6 +11656,9 @@
         "talking-head",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc",
@@ -10331,6 +11693,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -10361,6 +11726,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -10390,6 +11758,9 @@
         "tutorial-breakdown",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "explainer-tutorial"
@@ -10422,6 +11793,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "explainer-tutorial"
       ],
@@ -10452,6 +11826,9 @@
         "tutorial-template",
         "formats",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "explainer-tutorial"
@@ -10484,6 +11861,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "scenery-atmosphere"
       ],
@@ -10511,6 +11891,9 @@
         "vlog-structure",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "scenery-atmosphere",
@@ -10542,6 +11925,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "scenery-atmosphere"
       ],
@@ -10570,6 +11956,9 @@
         "formats",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -10588,6 +11977,9 @@
         "wedding-structure",
         "formats",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -10608,6 +12000,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -10627,6 +12022,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -10645,6 +12043,9 @@
         "template-series-bible",
         "formats",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "vertical-drama"
@@ -10678,6 +12079,9 @@
         "formats",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "scenery-atmosphere"
       ],
@@ -10705,6 +12109,9 @@
         "case-documentary-episode",
         "formats",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "documentary-archive"
@@ -10738,6 +12145,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -10767,6 +12177,9 @@
         "case-news-explainer-90s",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "explainer-tutorial"
@@ -10799,6 +12212,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -10817,6 +12233,9 @@
         "case-tutorial-series",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "explainer-tutorial"
@@ -10849,6 +12268,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "scenery-atmosphere"
       ],
@@ -10877,6 +12299,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -10897,6 +12322,9 @@
         "audio-position",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -10920,6 +12348,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -10941,6 +12372,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -10961,6 +12395,9 @@
         "deep-lighting-safety",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "public-service"
@@ -10985,6 +12422,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11005,6 +12445,9 @@
         "deep-backup-321",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11028,6 +12471,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11049,6 +12495,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11069,6 +12518,9 @@
         "deep-location-sound-chain",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11092,6 +12544,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11112,6 +12567,9 @@
         "deep-post-workstation",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11134,6 +12592,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation",
@@ -11155,6 +12616,9 @@
         "delivery-specs",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11179,6 +12643,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation",
@@ -11200,6 +12667,9 @@
         "audio-noise-fix",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11223,6 +12693,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation",
@@ -11244,6 +12717,9 @@
         "buy-audio-field",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11267,6 +12743,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "sound",
@@ -11289,6 +12768,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11309,6 +12791,9 @@
         "buy-camera-budget",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11332,6 +12817,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11352,6 +12840,9 @@
         "buy-gimbal-first",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11374,6 +12865,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11394,6 +12888,9 @@
         "buy-lens-zoom",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11416,6 +12913,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11436,6 +12936,9 @@
         "buy-light-led",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11458,6 +12961,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11479,6 +12985,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11499,6 +13008,9 @@
         "buy-nas-raid",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11522,6 +13034,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11542,6 +13057,9 @@
         "buy-storage",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11565,6 +13083,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation",
@@ -11587,6 +13108,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11607,6 +13131,9 @@
         "buy-tripod",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11629,6 +13156,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11649,6 +13179,9 @@
         "buy-used-gear",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11671,6 +13204,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11691,6 +13227,9 @@
         "crew-management",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11714,6 +13253,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation",
@@ -11736,6 +13278,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11756,6 +13301,9 @@
         "overheat-fix",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11778,6 +13326,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11798,6 +13349,9 @@
         "rent-lighting",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11820,6 +13374,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11840,6 +13397,9 @@
         "budget-contingency",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11863,6 +13423,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation",
@@ -11885,6 +13448,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11905,6 +13471,9 @@
         "casting",
         "tools",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11928,6 +13497,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11948,6 +13520,9 @@
         "stripboard",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -11971,6 +13546,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -11992,6 +13570,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12012,6 +13593,9 @@
         "backup-3-2-1",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12035,6 +13619,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "sound",
@@ -12057,6 +13644,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12077,6 +13667,9 @@
         "color-checker",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12100,6 +13693,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12120,6 +13716,9 @@
         "export-h264",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12143,6 +13742,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation",
@@ -12165,6 +13767,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12185,6 +13790,9 @@
         "follow-focus-practice",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12207,6 +13815,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12227,6 +13838,9 @@
         "handheld-brace",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12249,6 +13863,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12269,6 +13886,9 @@
         "lighting-one-light",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12292,6 +13912,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12312,6 +13935,9 @@
         "nd-calculate",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12334,6 +13960,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12354,6 +13983,9 @@
         "proxy-create",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12376,6 +14008,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12396,6 +14031,9 @@
         "room-tone-record",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12419,6 +14057,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12440,6 +14081,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12460,6 +14104,9 @@
         "subtitle-srt",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12483,6 +14130,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12503,6 +14153,9 @@
         "white-balance-gray",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12525,6 +14178,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12545,6 +14201,9 @@
         "storage",
         "tools",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12567,6 +14226,9 @@
         "ai-audio-tool",
         "tools",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12591,6 +14253,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "keyframes",
@@ -12613,6 +14278,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12633,6 +14301,9 @@
         "animation-software",
         "tools",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12656,6 +14327,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "sound",
@@ -12678,6 +14352,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12698,6 +14375,9 @@
         "cine-camera",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12720,6 +14400,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12740,6 +14423,9 @@
         "cob-light",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12762,6 +14448,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12783,6 +14472,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12803,6 +14495,9 @@
         "field-recorder",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12826,6 +14521,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12846,6 +14544,9 @@
         "follow-focus",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12868,6 +14569,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12888,6 +14592,9 @@
         "headphone-monitor",
         "tools",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12911,6 +14618,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12931,6 +14641,9 @@
         "led-panel",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -12953,6 +14666,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -12973,6 +14689,9 @@
         "lto-archive",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "documentary-archive"
@@ -12998,6 +14717,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13019,6 +14741,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13039,6 +14764,9 @@
         "nas",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13062,6 +14790,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13082,6 +14813,9 @@
         "nle-compare",
         "tools",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13105,6 +14839,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13125,6 +14862,9 @@
         "prime-lens",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13147,6 +14887,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13168,6 +14911,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13188,6 +14934,9 @@
         "shotgun-mic",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13211,6 +14960,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13231,6 +14983,9 @@
         "softbox",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13253,6 +15008,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13273,6 +15031,9 @@
         "ssd-raid",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13296,6 +15057,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13316,6 +15080,9 @@
         "tripod",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13338,6 +15105,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13358,6 +15128,9 @@
         "wireless-video",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13380,6 +15153,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13400,6 +15176,9 @@
         "tool-audio-cable-xlr",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13423,6 +15202,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "sound",
@@ -13445,6 +15227,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13465,6 +15250,9 @@
         "tool-budget-trim",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13488,6 +15276,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13508,6 +15299,9 @@
         "tool-crew-rate-calc",
         "tools",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13531,6 +15325,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation",
@@ -13552,6 +15349,9 @@
         "tool-delivery-spec-check",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13575,6 +15375,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13595,6 +15398,9 @@
         "tool-lav-visibility-check",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13617,6 +15423,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13637,6 +15446,9 @@
         "tool-lighting-distance-squares",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13659,6 +15471,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13679,6 +15494,9 @@
         "tool-monitor-brightness-calc",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13701,6 +15519,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13721,6 +15542,9 @@
         "tool-storage-time-calc",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13744,6 +15568,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13765,6 +15592,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -13785,6 +15615,9 @@
         "aspect-calculator",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13809,6 +15642,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation",
@@ -13832,6 +15668,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation",
@@ -13853,6 +15692,9 @@
         "crew-overtime-calculator",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13876,6 +15718,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation",
@@ -13898,6 +15743,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation",
@@ -13919,6 +15767,9 @@
         "loudness-delivery-calculator",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13944,6 +15795,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation",
@@ -13965,6 +15819,9 @@
         "proxy-media-calculator",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -13988,6 +15845,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation",
@@ -14009,6 +15869,9 @@
         "storage-calculator",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -14033,6 +15896,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "sound",
@@ -14055,6 +15921,9 @@
         "subtitle-reading-calculator",
         "tools",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -14079,6 +15948,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation",
@@ -14101,6 +15973,9 @@
         "tools",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -14121,6 +15996,9 @@
         "fov",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -14143,6 +16021,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -14163,6 +16044,9 @@
         "case-shop-anniversary-zero-budget",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "brand-corporate"
@@ -14187,6 +16071,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -14209,6 +16096,9 @@
         "case-band-livehouse",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "music-video"
@@ -14233,6 +16123,9 @@
         "start",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -14253,6 +16146,9 @@
         "case-school-sports-rain",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "explainer-tutorial"
@@ -14277,6 +16173,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -14299,6 +16198,9 @@
         "case-guesthouse-opening",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "brand-corporate"
@@ -14323,6 +16225,9 @@
         "start",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "documentary-archive"
       ],
@@ -14345,6 +16250,9 @@
         "case-night-run",
         "start",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "scenery-atmosphere"
@@ -14369,6 +16277,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -14389,6 +16300,9 @@
         "case-local-ai-bookshop",
         "formats",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "narrative-short"
@@ -14422,6 +16336,9 @@
         "formats",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "product-ecommerce"
       ],
@@ -14451,6 +16368,9 @@
         "case-one-scene-night",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "narrative-short"
@@ -14484,6 +16404,9 @@
         "formats",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -14502,6 +16425,9 @@
         "tool-ai-budget-time",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -14526,6 +16452,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "keyframes",
@@ -14547,6 +16476,9 @@
         "tool-ai-shot-continuity",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -14570,6 +16502,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "keyframes",
@@ -14591,6 +16526,9 @@
         "tool-ai-subtitle-qc",
         "tools",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -14615,6 +16553,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "script",
@@ -14637,6 +16578,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -14657,6 +16601,9 @@
         "path-cinematographer",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -14679,6 +16626,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -14699,6 +16649,9 @@
         "path-editor-colorist",
         "start",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -14721,6 +16674,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -14742,6 +16698,9 @@
         "start",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "initiation"
@@ -14762,6 +16721,9 @@
         "review-unboxing",
         "formats",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "product-ecommerce"
@@ -14792,6 +16754,9 @@
         "video-essay",
         "formats",
         "进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "explainer-tutorial"
@@ -14824,6 +16789,9 @@
         "formats",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "public-service"
       ],
@@ -14855,6 +16823,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "brand-corporate"
       ],
@@ -14885,6 +16856,9 @@
         "formats",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "product-ecommerce"
       ],
@@ -14914,6 +16888,9 @@
         "gameplay-highlight",
         "formats",
         "入门友好"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "game-tech-trailer",
@@ -14946,6 +16923,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -14965,6 +16945,9 @@
         "formats",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -14983,6 +16966,9 @@
         "travel-destination",
         "formats",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "scenery-atmosphere"
@@ -15011,6 +16997,9 @@
         "employer-brand",
         "formats",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "brand-corporate"
@@ -15041,6 +17030,9 @@
         "course-promo",
         "formats",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "explainer-tutorial"
@@ -15073,6 +17065,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "talking-head-ugc",
         "podcast-interview"
@@ -15104,6 +17099,9 @@
         "formats",
         "进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -15134,6 +17132,9 @@
         "post",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -15152,6 +17153,9 @@
         "case-sound-rescue",
         "post",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -15174,6 +17178,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -15195,6 +17202,9 @@
         "tools",
         "入门友好"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -15215,6 +17225,9 @@
         "tool-interview-call-sheet",
         "tools",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -15239,6 +17252,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -15260,6 +17276,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -15280,6 +17299,9 @@
         "tool-release-consent-pack",
         "tools",
         "专业进阶"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [
@@ -15303,6 +17325,9 @@
         "tools",
         "专业进阶"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [
         "generation",
@@ -15311,6 +17336,28 @@
       ],
       "era": [],
       "diff": "advanced"
+    },
+    {
+      "title": "第一条 30 秒片：最小工具链、预算与 4 小时时间表",
+      "summary": "用手机或一台相机、自然窗光、领夹麦和免费剪辑软件，4 小时内走完立项、拍摄、剪辑、导出，并附预算表与验收清单。",
+      "url": "https://learn.tvcn.org/article/first-film-30s-toolchain/",
+      "site": "learn",
+      "siteName": "学视频",
+      "type": "page",
+      "typeName": "学视频",
+      "lang": "zh",
+      "tags": [
+        "learn",
+        "zh",
+        "article",
+        "first-film-30s-toolchain"
+      ],
+      "kind": [
+        "course"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "全部文章索引",
@@ -15325,6 +17372,9 @@
         "learn",
         "zh",
         "articles"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -15343,6 +17393,9 @@
         "learn",
         "zh"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15360,6 +17413,9 @@
         "learn",
         "zh",
         "paths"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -15380,6 +17436,9 @@
         "section",
         "animation"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15398,6 +17457,9 @@
         "zh",
         "section",
         "formats"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -15418,6 +17480,9 @@
         "section",
         "post"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15436,6 +17501,9 @@
         "zh",
         "section",
         "shoot"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -15456,6 +17524,9 @@
         "section",
         "start"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15475,6 +17546,9 @@
         "section",
         "story"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15493,6 +17567,9 @@
         "zh",
         "section",
         "tools"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],

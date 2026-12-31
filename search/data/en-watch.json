@@ -19,6 +19,9 @@
         "guides",
         "culture-live-guide"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "music-video",
         "instrumental-score"
@@ -40,6 +43,9 @@
         "en",
         "guides"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -58,6 +64,9 @@
         "en",
         "guides",
         "live-guide"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "game-stream-vtuber"
@@ -80,6 +89,9 @@
         "guides",
         "short-drama-genres-guide"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -101,6 +113,9 @@
         "guides",
         "short-drama-glossary"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -119,6 +134,9 @@
         "en",
         "guides",
         "short-drama-guide"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -141,6 +159,9 @@
         "guides",
         "short-drama-platform-guide"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -162,6 +183,9 @@
         "guides",
         "sports-live-guide"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -181,6 +205,9 @@
         "guides",
         "world-news-live-guide"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -199,6 +226,9 @@
       "tags": [
         "watch",
         "en"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -220,6 +250,9 @@
         "category",
         "culture"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -239,6 +272,9 @@
         "live",
         "category",
         "finance"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -260,6 +296,9 @@
         "category",
         "kids"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -279,6 +318,9 @@
         "live",
         "category",
         "nature"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -300,6 +342,9 @@
         "category",
         "news"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -319,6 +364,9 @@
         "live",
         "category",
         "sports"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -340,6 +388,9 @@
         "category",
         "tech"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -357,6 +408,9 @@
         "watch",
         "en",
         "live"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -376,6 +430,9 @@
         "en",
         "method"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -393,6 +450,9 @@
         "watch",
         "en",
         "picks"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "narrative-short"
@@ -414,6 +474,9 @@
         "en",
         "platforms"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "documentary-archive"
       ],
@@ -433,6 +496,9 @@
         "watch",
         "en",
         "shorts"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -456,6 +522,9 @@
         "platform",
         "dramabox"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -477,6 +546,9 @@
         "shorts",
         "platform",
         "dramawave"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -500,6 +572,9 @@
         "platform",
         "flareflow"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -521,6 +596,9 @@
         "shorts",
         "platform",
         "goodshort"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -544,6 +622,9 @@
         "platform",
         "kalostv"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -565,6 +646,9 @@
         "shorts",
         "platform",
         "netshort"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -588,6 +672,9 @@
         "platform",
         "reelshort"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -609,6 +696,9 @@
         "shorts",
         "platform",
         "shortmax"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"

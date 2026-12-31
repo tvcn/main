@@ -23,6 +23,9 @@
         "背景",
         "MP4"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "documentary-archive",
@@ -52,6 +55,9 @@
         "循环",
         "延时",
         "MP4"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -83,6 +89,9 @@
         "自然",
         "MP4"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "documentary-archive",
@@ -112,6 +121,9 @@
         "网页",
         "4K",
         "MP4"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -145,6 +157,9 @@
         "JPG",
         "TIFF"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "documentary-archive",
@@ -175,6 +190,9 @@
         "纪录片",
         "MP4",
         "OGV"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -207,6 +225,9 @@
         "MP4",
         "MPEG2"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "documentary-archive",
@@ -238,6 +259,9 @@
         "MP4",
         ".blend"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "documentary-archive",
@@ -267,6 +291,9 @@
         "混合许可",
         "MP4"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "documentary-archive",
@@ -295,6 +322,9 @@
         "实拍",
         "空镜",
         "MP4"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -326,6 +356,9 @@
         "多风格",
         "MP3"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "music-video",
         "narrative-short",
@@ -355,6 +388,9 @@
         "配乐",
         "公共领域",
         "MP3"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "music-video",
@@ -387,6 +423,9 @@
         "MP3",
         "WAV"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "music-video",
         "narrative-short",
@@ -415,6 +454,9 @@
         "配乐",
         "需署名",
         "MP3"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "music-video",
@@ -446,6 +488,9 @@
         "MP3",
         "WAV"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "music-video",
         "narrative-short",
@@ -476,6 +521,9 @@
         "多风格",
         "MP3",
         "FLAC"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "music-video",
@@ -509,6 +557,9 @@
         "WAV",
         "ZIP"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "music-video",
         "narrative-short",
@@ -540,6 +591,9 @@
         "MP3",
         "FLAC"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "music-video",
         "narrative-short",
@@ -569,6 +623,9 @@
         "多来源",
         "MP3"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "music-video",
         "narrative-short",
@@ -597,6 +654,9 @@
         "YouTube",
         "内置",
         "MP3"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "music-video",
@@ -629,6 +689,9 @@
         "WAV",
         "MP3"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "animation-comic",
@@ -659,6 +722,9 @@
         "卡通",
         "MP3",
         "WAV"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -691,6 +757,9 @@
         "WAV",
         "OGG"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "animation-comic",
@@ -721,6 +790,9 @@
         "成套",
         "WAV",
         "OGG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -754,6 +826,9 @@
         "FLAC",
         "MP3"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "animation-comic",
@@ -784,6 +859,9 @@
         "成套",
         "WAV",
         "MP3"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -816,6 +894,9 @@
         "WAV",
         "MP3"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "animation-comic",
@@ -846,6 +927,9 @@
         "WAV",
         "MP3"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "animation-comic",
@@ -875,6 +959,9 @@
         "氛围",
         "拟音",
         "WAV"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -908,6 +995,9 @@
         "FLAC",
         "WAV"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "animation-comic",
@@ -937,6 +1027,9 @@
         "高清",
         "现代",
         "JPG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "photo-memoir",
@@ -968,6 +1061,9 @@
         "高清",
         "JPG",
         "PNG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "photo-memoir",
@@ -1001,6 +1097,9 @@
         "PNG",
         "SVG"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "photo-memoir",
         "documentary-archive",
@@ -1030,6 +1129,9 @@
         "产品",
         "生活方式",
         "JPG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "photo-memoir",
@@ -1061,6 +1163,9 @@
         "室内",
         "JPG"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "photo-memoir",
         "documentary-archive",
@@ -1090,6 +1195,9 @@
         "照片",
         "免署名",
         "JPG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "photo-memoir",
@@ -1121,6 +1229,9 @@
         "插画",
         "JPG",
         "PNG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "photo-memoir",
@@ -1154,6 +1265,9 @@
         "TIFF",
         "GLB"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "photo-memoir",
         "documentary-archive",
@@ -1183,6 +1297,9 @@
         "博物馆",
         "CC0",
         "JPG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "photo-memoir",
@@ -1215,6 +1332,9 @@
         "JPG",
         "TIFF"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "photo-memoir",
         "documentary-archive",
@@ -1245,6 +1365,9 @@
         "亚洲艺术",
         "JPG",
         "TIFF"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "photo-memoir",
@@ -1277,6 +1400,9 @@
         "JPG",
         "TIFF",
         "PDF"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "photo-memoir",
@@ -1311,6 +1437,9 @@
         "PNG",
         "TIFF"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "photo-memoir",
         "documentary-archive",
@@ -1340,6 +1469,9 @@
         "开放许可",
         "JPG",
         "PNG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "photo-memoir",
@@ -1372,6 +1504,9 @@
         "JPG",
         "TIFF"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "photo-memoir",
         "documentary-archive",
@@ -1401,6 +1536,9 @@
         "照片",
         "日常",
         "JPG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "photo-memoir",
@@ -1434,6 +1572,9 @@
         "TTF",
         "OTF"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "brand-corporate",
@@ -1464,6 +1605,9 @@
         "npm",
         "WOFF2",
         "CSS"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "motion-graphics-loop",
@@ -1497,6 +1641,9 @@
         "TTF",
         "WOFF2"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "brand-corporate",
@@ -1528,6 +1675,9 @@
         "OTF",
         "TTF",
         "WOFF2"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "motion-graphics-loop",
@@ -1561,6 +1711,9 @@
         "TTF",
         "WOFF2"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "brand-corporate",
@@ -1592,6 +1745,9 @@
         "OTF",
         "TTF",
         "WOFF2"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "motion-graphics-loop",
@@ -1625,6 +1781,9 @@
         "TTF",
         "WOFF2"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "brand-corporate",
@@ -1655,6 +1814,9 @@
         "OFL",
         "TTF",
         "WOFF2"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "motion-graphics-loop",
@@ -1687,6 +1849,9 @@
         "TTF",
         "WOFF2"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "brand-corporate",
@@ -1717,6 +1882,9 @@
         "免费商用",
         "TTF",
         "OTF"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "motion-graphics-loop",
@@ -1749,6 +1917,9 @@
         "TTF",
         "OTF"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "brand-corporate",
@@ -1780,6 +1951,9 @@
         "BLEND",
         "FBX",
         "PNG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -1817,6 +1991,9 @@
         "WAV",
         "PSD"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "brand-corporate",
@@ -1853,6 +2030,9 @@
         "OGG",
         "ZIP"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "brand-corporate",
@@ -1888,6 +2068,9 @@
         "AEP",
         "PRPROJ"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "brand-corporate",
@@ -1922,6 +2105,9 @@
         "CUBE",
         "3DL"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "brand-corporate",
@@ -1954,6 +2140,9 @@
         "Log",
         "免费包",
         "CUBE"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -1990,6 +2179,9 @@
         "PDF",
         "DOCX"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "brand-corporate",
@@ -2023,6 +2215,9 @@
         "空镜",
         "MP4"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "documentary-archive",
@@ -2053,6 +2248,9 @@
         "公共领域",
         "JPG",
         "TIFF"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "photo-memoir",
@@ -2085,6 +2283,9 @@
         "TTF",
         "OTF"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "brand-corporate",
@@ -2114,6 +2315,9 @@
         "片头",
         "信息图",
         "MP4"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -2147,6 +2351,9 @@
         "剪辑",
         "模板",
         "Kdenlive"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -2183,6 +2390,9 @@
         "FBX",
         "GLTF"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "game-tech-trailer",
         "animation-comic",
@@ -2214,6 +2424,9 @@
         "OBJ",
         "PLY",
         "GLTF"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "game-tech-trailer",
@@ -2247,6 +2460,9 @@
         "3DS",
         "STL"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "game-tech-trailer",
         "animation-comic",
@@ -2279,6 +2495,9 @@
         "FBX",
         "OBJ"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "game-tech-trailer",
         "animation-comic",
@@ -2308,6 +2527,9 @@
         "HDRI",
         "BLEND",
         "FBX"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "game-tech-trailer",
@@ -2340,6 +2562,9 @@
         "PNG",
         "EXR"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "scenery-atmosphere",
@@ -2371,6 +2596,9 @@
         "PNG",
         "EXR"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "scenery-atmosphere",
@@ -2401,6 +2629,9 @@
         "背景",
         "JPG",
         "TIFF"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "motion-graphics-loop",
@@ -2434,6 +2665,9 @@
         "PNG",
         "SVG"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "scenery-atmosphere",
@@ -2463,6 +2697,9 @@
         "游戏",
         "PNG",
         "JPG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "motion-graphics-loop",
@@ -2495,6 +2732,9 @@
         "SVG",
         "PNG"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "explainer-tutorial",
         "motion-graphics-loop",
@@ -2526,6 +2766,9 @@
         "SVG",
         "JS"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "explainer-tutorial",
         "motion-graphics-loop",
@@ -2556,6 +2799,9 @@
         "SVG",
         "PNG"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "explainer-tutorial",
         "motion-graphics-loop",
@@ -2585,6 +2831,9 @@
         "免费商用",
         "SVG",
         "PNG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "explainer-tutorial",
@@ -2617,6 +2866,9 @@
         "SVG",
         "PNG"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "explainer-tutorial",
         "motion-graphics-loop",
@@ -2648,6 +2900,9 @@
         "MP4",
         "WMV"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "documentary-archive",
@@ -2678,6 +2933,9 @@
         "短片",
         "MP4"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "documentary-archive",
@@ -2707,6 +2965,9 @@
         "独立音乐",
         "混音",
         "MP3"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "music-video",
@@ -2739,6 +3000,9 @@
         "MP3",
         "WAV"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "music-video",
         "narrative-short",
@@ -2768,6 +3032,9 @@
         "游戏",
         "批量",
         "WAV"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -2800,6 +3067,9 @@
         "WAV",
         "MP3"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "animation-comic",
@@ -2829,6 +3099,9 @@
         "人物",
         "多元",
         "JPG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "photo-memoir",
@@ -2860,6 +3133,9 @@
         "已停用",
         "SVG",
         "PNG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "photo-memoir",
@@ -2893,6 +3169,9 @@
         "PNG",
         "SVG"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "photo-memoir",
         "documentary-archive",
@@ -2923,6 +3202,9 @@
         "代码",
         "TTF",
         "WOFF2"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "motion-graphics-loop",
@@ -2955,6 +3237,9 @@
         "TTF",
         "WOFF2"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "brand-corporate",
@@ -2985,6 +3270,9 @@
         "品牌",
         "TTF",
         "WOFF2"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "motion-graphics-loop",
@@ -3017,6 +3305,9 @@
         "TTF",
         "OTF"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "brand-corporate",
@@ -3046,6 +3337,9 @@
         "3D 文字",
         "在线",
         "MP4"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -3079,6 +3373,9 @@
         "社媒",
         "版式",
         "MP4"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -3115,6 +3412,9 @@
         "FBX",
         "OBJ"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "game-tech-trailer",
         "animation-comic",
@@ -3147,6 +3447,9 @@
         "FBX",
         "GLTF"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "game-tech-trailer",
         "animation-comic",
@@ -3176,6 +3479,9 @@
         "材质",
         "JPG",
         "PNG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "motion-graphics-loop",
@@ -3207,6 +3513,9 @@
         "SVG",
         "JSON"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "explainer-tutorial",
         "motion-graphics-loop",
@@ -3236,6 +3545,9 @@
         "界面",
         "SVG",
         "TTF"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "explainer-tutorial",
@@ -3267,6 +3579,9 @@
         "SVG",
         "JSX"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "explainer-tutorial",
         "motion-graphics-loop",
@@ -3295,6 +3610,9 @@
         "管弦",
         "需署名",
         "MP3"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "music-video",
@@ -3326,6 +3644,9 @@
         "多风格",
         "MP3"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "music-video",
         "narrative-short",
@@ -3355,6 +3676,9 @@
         "需署名",
         "多风格",
         "MP3"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "music-video",
@@ -3387,6 +3711,9 @@
         "MP3",
         "OGG"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "music-video",
         "narrative-short",
@@ -3416,6 +3743,9 @@
         "需署名",
         "有条件",
         "MP3"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "music-video",
@@ -3447,6 +3777,9 @@
         "场景",
         "MP3"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "music-video",
         "narrative-short",
@@ -3477,6 +3810,9 @@
         "环境声",
         "WAV"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "animation-comic",
@@ -3506,6 +3842,9 @@
         "免署名",
         "UI 音效",
         "WAV"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -3538,6 +3877,9 @@
         "WAV",
         "MP3"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "animation-comic",
@@ -3568,6 +3910,9 @@
         "需署名",
         "MP3",
         "WAV"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -3602,6 +3947,9 @@
         "MP3",
         "FLAC"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "animation-comic",
@@ -3632,6 +3980,9 @@
         "UI",
         "JSON",
         "LOTTIE"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -3668,6 +4019,9 @@
         "SVG",
         "PNG"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "brand-corporate",
@@ -3702,6 +4056,9 @@
         "PPTX",
         "GSLIDES"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "brand-corporate",
@@ -3734,6 +4091,9 @@
         "调色",
         "需署名",
         "CUBE"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -3770,6 +4130,9 @@
         "POTX",
         "GSLIDES"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "brand-corporate",
@@ -3804,6 +4167,9 @@
         "TTF",
         "WOFF2"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "brand-corporate",
@@ -3834,6 +4200,9 @@
         "OFL",
         "TTF",
         "WOFF2"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "motion-graphics-loop",
@@ -3866,6 +4235,9 @@
         "TTF",
         "WOFF2"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "brand-corporate",
@@ -3897,6 +4269,9 @@
         "TTF",
         "WOFF2"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "brand-corporate",
@@ -3927,6 +4302,9 @@
         "逐条核对",
         "GLB"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "game-tech-trailer",
         "animation-comic",
@@ -3956,6 +4334,9 @@
         "博物馆",
         "STL",
         "OBJ"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "game-tech-trailer",
@@ -3989,6 +4370,9 @@
         "GLTF",
         "BIN"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "game-tech-trailer",
         "animation-comic",
@@ -4019,6 +4403,9 @@
         "JPG",
         "PNG"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "scenery-atmosphere",
@@ -4047,6 +4434,9 @@
         "纸张",
         "做旧",
         "JPG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "motion-graphics-loop",
@@ -4077,6 +4467,9 @@
         "PBR",
         "JPG",
         "PNG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "motion-graphics-loop",
@@ -4110,6 +4503,9 @@
         "HDR",
         "EXR"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "scenery-atmosphere",
@@ -4142,6 +4538,9 @@
         "EXR",
         "ZIP"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "motion-graphics-loop",
         "scenery-atmosphere",
@@ -4170,6 +4569,9 @@
         "航拍",
         "自然",
         "MP4"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -4202,6 +4604,9 @@
         "JPG",
         "TIFF"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "photo-memoir",
         "documentary-archive",
@@ -4231,6 +4636,9 @@
         "公版",
         "艺术",
         "JPG"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "photo-memoir",
@@ -4263,6 +4671,9 @@
         "JPG",
         "PDF"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "photo-memoir",
         "documentary-archive",
@@ -4294,6 +4705,9 @@
         "SVG",
         "PNG"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "explainer-tutorial",
         "motion-graphics-loop",
@@ -4323,6 +4737,9 @@
         "UI",
         "SVG",
         "TTF"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "explainer-tutorial",
@@ -4354,6 +4771,9 @@
         "SVG",
         "PNG"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "explainer-tutorial",
         "motion-graphics-loop",
@@ -4384,6 +4804,9 @@
         "SVG",
         "WOFF2"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "explainer-tutorial",
         "motion-graphics-loop",
@@ -4410,6 +4833,9 @@
         "ai-assets",
         "audiobook-ambience"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4429,6 +4855,9 @@
         "ai-assets",
         "clip",
         "V01-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -4450,6 +4879,9 @@
         "clip",
         "V01-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4469,6 +4901,9 @@
         "ai-assets",
         "clip",
         "V01-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -4490,6 +4925,9 @@
         "clip",
         "V01-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4509,6 +4947,9 @@
         "ai-assets",
         "clip",
         "V01-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -4530,6 +4971,9 @@
         "clip",
         "V01-01-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4549,6 +4993,9 @@
         "ai-assets",
         "clip",
         "V01-02-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -4570,6 +5017,9 @@
         "clip",
         "V01-02-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4589,6 +5039,9 @@
         "ai-assets",
         "clip",
         "V01-02-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -4610,6 +5063,9 @@
         "clip",
         "V01-02-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4629,6 +5085,9 @@
         "ai-assets",
         "clip",
         "V01-02-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -4650,6 +5109,9 @@
         "clip",
         "V01-02-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4669,6 +5131,9 @@
         "ai-assets",
         "clip",
         "V01-02-07"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -4690,6 +5155,9 @@
         "clip",
         "V01-02-08"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4709,6 +5177,9 @@
         "ai-assets",
         "clip",
         "V01-03-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -4730,6 +5201,9 @@
         "clip",
         "V01-03-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4749,6 +5223,9 @@
         "ai-assets",
         "clip",
         "V01-03-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -4770,6 +5247,9 @@
         "clip",
         "V01-03-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4789,6 +5269,9 @@
         "ai-assets",
         "clip",
         "V01-03-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -4810,6 +5293,9 @@
         "clip",
         "V01-03-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4829,6 +5315,9 @@
         "ai-assets",
         "clip",
         "V01-03-07"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -4850,6 +5339,9 @@
         "clip",
         "V01-03-08"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4869,6 +5361,9 @@
         "ai-assets",
         "clip",
         "V01-04-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -4890,6 +5385,9 @@
         "clip",
         "V01-04-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4909,6 +5407,9 @@
         "ai-assets",
         "clip",
         "V01-04-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -4930,6 +5431,9 @@
         "clip",
         "V01-04-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4949,6 +5453,9 @@
         "ai-assets",
         "clip",
         "V01-04-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -4970,6 +5477,9 @@
         "clip",
         "V01-04-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4989,6 +5499,9 @@
         "ai-assets",
         "clip",
         "V01-04-07"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5010,6 +5523,9 @@
         "clip",
         "V01-04-08"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5029,6 +5545,9 @@
         "ai-assets",
         "clip",
         "V01-05-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5050,6 +5569,9 @@
         "clip",
         "V01-05-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5069,6 +5591,9 @@
         "ai-assets",
         "clip",
         "V01-05-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5090,6 +5615,9 @@
         "clip",
         "V01-05-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5109,6 +5637,9 @@
         "ai-assets",
         "clip",
         "V01-06-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5130,6 +5661,9 @@
         "clip",
         "V01-06-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5149,6 +5683,9 @@
         "ai-assets",
         "clip",
         "V02-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5170,6 +5707,9 @@
         "clip",
         "V02-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5189,6 +5729,9 @@
         "ai-assets",
         "clip",
         "V02-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5210,6 +5753,9 @@
         "clip",
         "V02-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5229,6 +5775,9 @@
         "ai-assets",
         "clip",
         "V02-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5250,6 +5799,9 @@
         "clip",
         "V02-01-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5269,6 +5821,9 @@
         "ai-assets",
         "clip",
         "V02-01-07"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5290,6 +5845,9 @@
         "clip",
         "V02-02-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5309,6 +5867,9 @@
         "ai-assets",
         "clip",
         "V02-02-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5330,6 +5891,9 @@
         "clip",
         "V02-02-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5349,6 +5913,9 @@
         "ai-assets",
         "clip",
         "V02-02-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5370,6 +5937,9 @@
         "clip",
         "V02-02-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5389,6 +5959,9 @@
         "ai-assets",
         "clip",
         "V02-03-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5410,6 +5983,9 @@
         "clip",
         "V02-03-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5429,6 +6005,9 @@
         "ai-assets",
         "clip",
         "V02-03-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5450,6 +6029,9 @@
         "clip",
         "V02-03-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5469,6 +6051,9 @@
         "ai-assets",
         "clip",
         "V02-03-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5490,6 +6075,9 @@
         "clip",
         "V02-03-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5509,6 +6097,9 @@
         "ai-assets",
         "clip",
         "V02-04-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5530,6 +6121,9 @@
         "clip",
         "V02-04-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5549,6 +6143,9 @@
         "ai-assets",
         "clip",
         "V02-04-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5570,6 +6167,9 @@
         "clip",
         "V02-04-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5589,6 +6189,9 @@
         "ai-assets",
         "clip",
         "V02-05-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5610,6 +6213,9 @@
         "clip",
         "V02-05-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5629,6 +6235,9 @@
         "ai-assets",
         "clip",
         "V02-05-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5650,6 +6259,9 @@
         "clip",
         "V02-05-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5669,6 +6281,9 @@
         "ai-assets",
         "clip",
         "V02-06-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5690,6 +6305,9 @@
         "clip",
         "V02-06-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5709,6 +6327,9 @@
         "ai-assets",
         "clip",
         "V02-06-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5730,6 +6351,9 @@
         "clip",
         "V02-06-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5749,6 +6373,9 @@
         "ai-assets",
         "clip",
         "V03-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5770,6 +6397,9 @@
         "clip",
         "V03-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5789,6 +6419,9 @@
         "ai-assets",
         "clip",
         "V03-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5810,6 +6443,9 @@
         "clip",
         "V03-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5829,6 +6465,9 @@
         "ai-assets",
         "clip",
         "V03-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5850,6 +6489,9 @@
         "clip",
         "V03-01-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5869,6 +6511,9 @@
         "ai-assets",
         "clip",
         "V03-02-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5890,6 +6535,9 @@
         "clip",
         "V03-02-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5909,6 +6557,9 @@
         "ai-assets",
         "clip",
         "V03-02-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5930,6 +6581,9 @@
         "clip",
         "V03-02-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5949,6 +6603,9 @@
         "ai-assets",
         "clip",
         "V03-02-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -5970,6 +6627,9 @@
         "clip",
         "V03-03-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -5989,6 +6649,9 @@
         "ai-assets",
         "clip",
         "V03-03-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6010,6 +6673,9 @@
         "clip",
         "V03-03-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6029,6 +6695,9 @@
         "ai-assets",
         "clip",
         "V03-03-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6050,6 +6719,9 @@
         "clip",
         "V03-03-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6069,6 +6741,9 @@
         "ai-assets",
         "clip",
         "V03-03-06"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6090,6 +6765,9 @@
         "clip",
         "V03-04-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6109,6 +6787,9 @@
         "ai-assets",
         "clip",
         "V03-04-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6130,6 +6811,9 @@
         "clip",
         "V03-04-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6149,6 +6833,9 @@
         "ai-assets",
         "clip",
         "V03-04-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6170,6 +6857,9 @@
         "clip",
         "V03-04-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6189,6 +6879,9 @@
         "ai-assets",
         "clip",
         "V03-05-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6210,6 +6903,9 @@
         "clip",
         "V03-05-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6229,6 +6925,9 @@
         "ai-assets",
         "clip",
         "V03-05-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6250,6 +6949,9 @@
         "clip",
         "V03-05-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6269,6 +6971,9 @@
         "ai-assets",
         "clip",
         "V03-06-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6290,6 +6995,9 @@
         "clip",
         "V03-06-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6309,6 +7017,9 @@
         "ai-assets",
         "clip",
         "V03-06-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6330,6 +7041,9 @@
         "clip",
         "V03-06-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6349,6 +7063,9 @@
         "ai-assets",
         "clip",
         "V04-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6370,6 +7087,9 @@
         "clip",
         "V04-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6389,6 +7109,9 @@
         "ai-assets",
         "clip",
         "V04-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6410,6 +7133,9 @@
         "clip",
         "V04-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6429,6 +7155,9 @@
         "ai-assets",
         "clip",
         "V04-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6450,6 +7179,9 @@
         "clip",
         "V04-01-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6469,6 +7201,9 @@
         "ai-assets",
         "clip",
         "V04-01-07"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6490,6 +7225,9 @@
         "clip",
         "V04-02-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6509,6 +7247,9 @@
         "ai-assets",
         "clip",
         "V04-02-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6530,6 +7271,9 @@
         "clip",
         "V04-02-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6549,6 +7293,9 @@
         "ai-assets",
         "clip",
         "V04-02-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6570,6 +7317,9 @@
         "clip",
         "V04-02-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6589,6 +7339,9 @@
         "ai-assets",
         "clip",
         "V04-03-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6610,6 +7363,9 @@
         "clip",
         "V04-03-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6629,6 +7385,9 @@
         "ai-assets",
         "clip",
         "V04-03-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6650,6 +7409,9 @@
         "clip",
         "V04-03-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6669,6 +7431,9 @@
         "ai-assets",
         "clip",
         "V04-03-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6690,6 +7455,9 @@
         "clip",
         "V04-03-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6709,6 +7477,9 @@
         "ai-assets",
         "clip",
         "V04-03-07"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6730,6 +7501,9 @@
         "clip",
         "V04-03-08"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6749,6 +7523,9 @@
         "ai-assets",
         "clip",
         "V04-04-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6770,6 +7547,9 @@
         "clip",
         "V04-04-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6789,6 +7569,9 @@
         "ai-assets",
         "clip",
         "V04-04-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6810,6 +7593,9 @@
         "clip",
         "V04-04-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6829,6 +7615,9 @@
         "ai-assets",
         "clip",
         "V04-05-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6850,6 +7639,9 @@
         "clip",
         "V04-05-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6869,6 +7661,9 @@
         "ai-assets",
         "clip",
         "V04-05-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6890,6 +7685,9 @@
         "clip",
         "V04-05-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6909,6 +7707,9 @@
         "ai-assets",
         "clip",
         "V04-06-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6930,6 +7731,9 @@
         "clip",
         "V04-06-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6949,6 +7753,9 @@
         "ai-assets",
         "clip",
         "V04-06-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -6970,6 +7777,9 @@
         "clip",
         "V04-06-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -6989,6 +7799,9 @@
         "ai-assets",
         "clip",
         "V05-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7010,6 +7823,9 @@
         "clip",
         "V05-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7029,6 +7845,9 @@
         "ai-assets",
         "clip",
         "V05-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7050,6 +7869,9 @@
         "clip",
         "V05-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7069,6 +7891,9 @@
         "ai-assets",
         "clip",
         "V05-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7090,6 +7915,9 @@
         "clip",
         "V05-01-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7109,6 +7937,9 @@
         "ai-assets",
         "clip",
         "V05-01-07"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7130,6 +7961,9 @@
         "clip",
         "V05-01-08"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7149,6 +7983,9 @@
         "ai-assets",
         "clip",
         "V05-02-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7170,6 +8007,9 @@
         "clip",
         "V05-02-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7189,6 +8029,9 @@
         "ai-assets",
         "clip",
         "V05-02-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7210,6 +8053,9 @@
         "clip",
         "V05-02-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7229,6 +8075,9 @@
         "ai-assets",
         "clip",
         "V05-02-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7250,6 +8099,9 @@
         "clip",
         "V05-02-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7269,6 +8121,9 @@
         "ai-assets",
         "clip",
         "V05-02-07"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7290,6 +8145,9 @@
         "clip",
         "V05-02-08"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7309,6 +8167,9 @@
         "ai-assets",
         "clip",
         "V05-02-09"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7330,6 +8191,9 @@
         "clip",
         "V05-02-10"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7349,6 +8213,9 @@
         "ai-assets",
         "clip",
         "V05-03-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7370,6 +8237,9 @@
         "clip",
         "V05-03-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7389,6 +8259,9 @@
         "ai-assets",
         "clip",
         "V05-03-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7410,6 +8283,9 @@
         "clip",
         "V05-03-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7429,6 +8305,9 @@
         "ai-assets",
         "clip",
         "V05-04-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7450,6 +8329,9 @@
         "clip",
         "V05-04-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7469,6 +8351,9 @@
         "ai-assets",
         "clip",
         "V05-04-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7490,6 +8375,9 @@
         "clip",
         "V05-04-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7509,6 +8397,9 @@
         "ai-assets",
         "clip",
         "V05-04-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7530,6 +8421,9 @@
         "clip",
         "V05-04-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7549,6 +8443,9 @@
         "ai-assets",
         "clip",
         "V05-04-07"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7570,6 +8467,9 @@
         "clip",
         "V05-04-08"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7589,6 +8489,9 @@
         "ai-assets",
         "clip",
         "V05-04-09"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7610,6 +8513,9 @@
         "clip",
         "V05-04-10"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7629,6 +8535,9 @@
         "ai-assets",
         "clip",
         "V05-04-11"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7650,6 +8559,9 @@
         "clip",
         "V05-04-12"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7669,6 +8581,9 @@
         "ai-assets",
         "clip",
         "V05-05-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7690,6 +8605,9 @@
         "clip",
         "V05-05-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7709,6 +8627,9 @@
         "ai-assets",
         "clip",
         "V05-05-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7730,6 +8651,9 @@
         "clip",
         "V05-05-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7749,6 +8673,9 @@
         "ai-assets",
         "clip",
         "V05-05-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7770,6 +8697,9 @@
         "clip",
         "V05-05-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7789,6 +8719,9 @@
         "ai-assets",
         "clip",
         "V05-05-07"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7810,6 +8743,9 @@
         "clip",
         "V05-05-08"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7829,6 +8765,9 @@
         "ai-assets",
         "clip",
         "V05-06-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7850,6 +8789,9 @@
         "clip",
         "V05-06-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7869,6 +8811,9 @@
         "ai-assets",
         "clip",
         "V05-06-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7890,6 +8835,9 @@
         "clip",
         "V05-06-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7909,6 +8857,9 @@
         "ai-assets",
         "clip",
         "V05-06-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7930,6 +8881,9 @@
         "clip",
         "V05-07-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7949,6 +8903,9 @@
         "ai-assets",
         "clip",
         "V05-07-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -7970,6 +8927,9 @@
         "clip",
         "V05-07-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -7989,6 +8949,9 @@
         "ai-assets",
         "clip",
         "V05-07-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8010,6 +8973,9 @@
         "clip",
         "V05-07-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8029,6 +8995,9 @@
         "ai-assets",
         "clip",
         "V05-07-06"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8050,6 +9019,9 @@
         "clip",
         "V05-07-07"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8069,6 +9041,9 @@
         "ai-assets",
         "clip",
         "V05-07-08"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8090,6 +9065,9 @@
         "clip",
         "V05-07-09"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8109,6 +9087,9 @@
         "ai-assets",
         "clip",
         "V05-07-10"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8130,6 +9111,9 @@
         "clip",
         "V05-08-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8149,6 +9133,9 @@
         "ai-assets",
         "clip",
         "V05-08-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8170,6 +9157,9 @@
         "clip",
         "V05-08-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8189,6 +9179,9 @@
         "ai-assets",
         "clip",
         "V05-08-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8210,6 +9203,9 @@
         "clip",
         "V05-08-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8229,6 +9225,9 @@
         "ai-assets",
         "clip",
         "V05-08-06"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8250,6 +9249,9 @@
         "clip",
         "V05-08-07"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8269,6 +9271,9 @@
         "ai-assets",
         "clip",
         "V06-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8290,6 +9295,9 @@
         "clip",
         "V06-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8309,6 +9317,9 @@
         "ai-assets",
         "clip",
         "V06-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8330,6 +9341,9 @@
         "clip",
         "V06-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8349,6 +9363,9 @@
         "ai-assets",
         "clip",
         "V06-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8370,6 +9387,9 @@
         "clip",
         "V06-02-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8389,6 +9409,9 @@
         "ai-assets",
         "clip",
         "V06-02-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8410,6 +9433,9 @@
         "clip",
         "V06-02-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8429,6 +9455,9 @@
         "ai-assets",
         "clip",
         "V06-02-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8450,6 +9479,9 @@
         "clip",
         "V06-02-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8469,6 +9501,9 @@
         "ai-assets",
         "clip",
         "V06-03-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8490,6 +9525,9 @@
         "clip",
         "V06-03-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8509,6 +9547,9 @@
         "ai-assets",
         "clip",
         "V06-03-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8530,6 +9571,9 @@
         "clip",
         "V06-03-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8549,6 +9593,9 @@
         "ai-assets",
         "clip",
         "V06-04-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8570,6 +9617,9 @@
         "clip",
         "V06-04-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8589,6 +9639,9 @@
         "ai-assets",
         "clip",
         "V06-04-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8610,6 +9663,9 @@
         "clip",
         "V06-04-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8629,6 +9685,9 @@
         "ai-assets",
         "clip",
         "V06-05-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8650,6 +9709,9 @@
         "clip",
         "V06-05-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8669,6 +9731,9 @@
         "ai-assets",
         "clip",
         "V06-05-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8690,6 +9755,9 @@
         "clip",
         "V06-05-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8709,6 +9777,9 @@
         "ai-assets",
         "clip",
         "V07-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8730,6 +9801,9 @@
         "clip",
         "V07-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8749,6 +9823,9 @@
         "ai-assets",
         "clip",
         "V07-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8770,6 +9847,9 @@
         "clip",
         "V07-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8789,6 +9869,9 @@
         "ai-assets",
         "clip",
         "V07-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8810,6 +9893,9 @@
         "clip",
         "V07-02-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8829,6 +9915,9 @@
         "ai-assets",
         "clip",
         "V07-02-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8850,6 +9939,9 @@
         "clip",
         "V07-02-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8869,6 +9961,9 @@
         "ai-assets",
         "clip",
         "V07-02-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8890,6 +9985,9 @@
         "clip",
         "V07-02-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8909,6 +10007,9 @@
         "ai-assets",
         "clip",
         "V07-03-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8930,6 +10031,9 @@
         "clip",
         "V07-03-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8949,6 +10053,9 @@
         "ai-assets",
         "clip",
         "V07-03-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -8970,6 +10077,9 @@
         "clip",
         "V07-03-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -8989,6 +10099,9 @@
         "ai-assets",
         "clip",
         "V07-04-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9010,6 +10123,9 @@
         "clip",
         "V07-04-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9029,6 +10145,9 @@
         "ai-assets",
         "clip",
         "V07-04-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9050,6 +10169,9 @@
         "clip",
         "V07-04-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9069,6 +10191,9 @@
         "ai-assets",
         "clip",
         "V07-05-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9090,6 +10215,9 @@
         "clip",
         "V07-05-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9109,6 +10237,9 @@
         "ai-assets",
         "clip",
         "V07-05-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9130,6 +10261,9 @@
         "clip",
         "V07-05-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9149,6 +10283,9 @@
         "ai-assets",
         "clip",
         "V08-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9170,6 +10307,9 @@
         "clip",
         "V08-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9189,6 +10329,9 @@
         "ai-assets",
         "clip",
         "V08-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9210,6 +10353,9 @@
         "clip",
         "V08-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9229,6 +10375,9 @@
         "ai-assets",
         "clip",
         "V08-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9250,6 +10399,9 @@
         "clip",
         "V08-02-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9269,6 +10421,9 @@
         "ai-assets",
         "clip",
         "V08-02-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9290,6 +10445,9 @@
         "clip",
         "V08-02-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9309,6 +10467,9 @@
         "ai-assets",
         "clip",
         "V08-02-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9330,6 +10491,9 @@
         "clip",
         "V08-02-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9349,6 +10513,9 @@
         "ai-assets",
         "clip",
         "V08-02-06"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9370,6 +10537,9 @@
         "clip",
         "V08-03-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9389,6 +10559,9 @@
         "ai-assets",
         "clip",
         "V08-03-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9410,6 +10583,9 @@
         "clip",
         "V08-03-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9429,6 +10605,9 @@
         "ai-assets",
         "clip",
         "V08-03-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9450,6 +10629,9 @@
         "clip",
         "V08-04-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9469,6 +10651,9 @@
         "ai-assets",
         "clip",
         "V08-04-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9490,6 +10675,9 @@
         "clip",
         "V08-04-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9509,6 +10697,9 @@
         "ai-assets",
         "clip",
         "V08-04-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9530,6 +10721,9 @@
         "clip",
         "V08-04-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9549,6 +10743,9 @@
         "ai-assets",
         "clip",
         "V08-05-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9570,6 +10767,9 @@
         "clip",
         "V08-05-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9589,6 +10789,9 @@
         "ai-assets",
         "clip",
         "V08-05-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9610,6 +10813,9 @@
         "clip",
         "V08-05-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9629,6 +10835,9 @@
         "ai-assets",
         "clip",
         "V08-06-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9650,6 +10859,9 @@
         "clip",
         "V08-06-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9669,6 +10881,9 @@
         "ai-assets",
         "clip",
         "V08-06-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9690,6 +10905,9 @@
         "clip",
         "V08-06-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9709,6 +10927,9 @@
         "ai-assets",
         "clip",
         "V09-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9730,6 +10951,9 @@
         "clip",
         "V09-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9749,6 +10973,9 @@
         "ai-assets",
         "clip",
         "V09-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9770,6 +10997,9 @@
         "clip",
         "V09-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9789,6 +11019,9 @@
         "ai-assets",
         "clip",
         "V09-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9810,6 +11043,9 @@
         "clip",
         "V09-02-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9829,6 +11065,9 @@
         "ai-assets",
         "clip",
         "V09-02-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9850,6 +11089,9 @@
         "clip",
         "V09-02-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9869,6 +11111,9 @@
         "ai-assets",
         "clip",
         "V09-02-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9890,6 +11135,9 @@
         "clip",
         "V09-02-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9909,6 +11157,9 @@
         "ai-assets",
         "clip",
         "V09-02-06"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9930,6 +11181,9 @@
         "clip",
         "V09-03-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9949,6 +11203,9 @@
         "ai-assets",
         "clip",
         "V09-03-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -9970,6 +11227,9 @@
         "clip",
         "V09-03-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -9989,6 +11249,9 @@
         "ai-assets",
         "clip",
         "V09-03-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10010,6 +11273,9 @@
         "clip",
         "V09-03-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10029,6 +11295,9 @@
         "ai-assets",
         "clip",
         "V09-04-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10050,6 +11319,9 @@
         "clip",
         "V09-04-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10069,6 +11341,9 @@
         "ai-assets",
         "clip",
         "V09-04-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10090,6 +11365,9 @@
         "clip",
         "V09-04-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10109,6 +11387,9 @@
         "ai-assets",
         "clip",
         "V09-05-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10130,6 +11411,9 @@
         "clip",
         "V09-05-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10149,6 +11433,9 @@
         "ai-assets",
         "clip",
         "V09-05-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10170,6 +11457,9 @@
         "clip",
         "V09-05-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10189,6 +11479,9 @@
         "ai-assets",
         "clip",
         "V09-06-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10210,6 +11503,9 @@
         "clip",
         "V09-06-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10229,6 +11525,9 @@
         "ai-assets",
         "clip",
         "V09-06-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10250,6 +11549,9 @@
         "clip",
         "V09-06-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10269,6 +11571,9 @@
         "ai-assets",
         "clip",
         "V10-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10290,6 +11595,9 @@
         "clip",
         "V10-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10309,6 +11617,9 @@
         "ai-assets",
         "clip",
         "V10-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10330,6 +11641,9 @@
         "clip",
         "V10-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10349,6 +11663,9 @@
         "ai-assets",
         "clip",
         "V10-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10370,6 +11687,9 @@
         "clip",
         "V10-01-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10389,6 +11709,9 @@
         "ai-assets",
         "clip",
         "V10-02-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10410,6 +11733,9 @@
         "clip",
         "V10-02-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10429,6 +11755,9 @@
         "ai-assets",
         "clip",
         "V10-02-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10450,6 +11779,9 @@
         "clip",
         "V10-02-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10469,6 +11801,9 @@
         "ai-assets",
         "clip",
         "V10-02-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10490,6 +11825,9 @@
         "clip",
         "V10-03-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10509,6 +11847,9 @@
         "ai-assets",
         "clip",
         "V10-03-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10530,6 +11871,9 @@
         "clip",
         "V10-03-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10549,6 +11893,9 @@
         "ai-assets",
         "clip",
         "V10-03-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10570,6 +11917,9 @@
         "clip",
         "V10-03-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10589,6 +11939,9 @@
         "ai-assets",
         "clip",
         "V10-04-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10610,6 +11963,9 @@
         "clip",
         "V10-04-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10629,6 +11985,9 @@
         "ai-assets",
         "clip",
         "V10-04-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10650,6 +12009,9 @@
         "clip",
         "V10-04-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10669,6 +12031,9 @@
         "ai-assets",
         "clip",
         "V10-05-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10690,6 +12055,9 @@
         "clip",
         "V10-05-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10709,6 +12077,9 @@
         "ai-assets",
         "clip",
         "V10-05-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10730,6 +12101,9 @@
         "clip",
         "V10-05-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10749,6 +12123,9 @@
         "ai-assets",
         "clip",
         "V11-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10770,6 +12147,9 @@
         "clip",
         "V11-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10789,6 +12169,9 @@
         "ai-assets",
         "clip",
         "V11-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10810,6 +12193,9 @@
         "clip",
         "V11-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10829,6 +12215,9 @@
         "ai-assets",
         "clip",
         "V11-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10850,6 +12239,9 @@
         "clip",
         "V11-02-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10869,6 +12261,9 @@
         "ai-assets",
         "clip",
         "V11-02-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10890,6 +12285,9 @@
         "clip",
         "V11-02-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10909,6 +12307,9 @@
         "ai-assets",
         "clip",
         "V11-02-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10930,6 +12331,9 @@
         "clip",
         "V11-03-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10949,6 +12353,9 @@
         "ai-assets",
         "clip",
         "V11-03-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -10970,6 +12377,9 @@
         "clip",
         "V11-03-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -10989,6 +12399,9 @@
         "ai-assets",
         "clip",
         "V11-03-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11010,6 +12423,9 @@
         "clip",
         "V11-04-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11029,6 +12445,9 @@
         "ai-assets",
         "clip",
         "V11-04-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11050,6 +12469,9 @@
         "clip",
         "V11-04-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11069,6 +12491,9 @@
         "ai-assets",
         "clip",
         "V11-04-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11090,6 +12515,9 @@
         "clip",
         "V11-05-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11109,6 +12537,9 @@
         "ai-assets",
         "clip",
         "V11-05-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11130,6 +12561,9 @@
         "clip",
         "V11-05-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11149,6 +12583,9 @@
         "ai-assets",
         "clip",
         "V12-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11170,6 +12607,9 @@
         "clip",
         "V12-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11189,6 +12629,9 @@
         "ai-assets",
         "clip",
         "V12-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11210,6 +12653,9 @@
         "clip",
         "V12-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11229,6 +12675,9 @@
         "ai-assets",
         "clip",
         "V12-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11250,6 +12699,9 @@
         "clip",
         "V12-02-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11269,6 +12721,9 @@
         "ai-assets",
         "clip",
         "V12-02-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11290,6 +12745,9 @@
         "clip",
         "V12-02-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11309,6 +12767,9 @@
         "ai-assets",
         "clip",
         "V12-02-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11330,6 +12791,9 @@
         "clip",
         "V12-02-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11349,6 +12813,9 @@
         "ai-assets",
         "clip",
         "V12-03-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11370,6 +12837,9 @@
         "clip",
         "V12-03-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11389,6 +12859,9 @@
         "ai-assets",
         "clip",
         "V12-03-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11410,6 +12883,9 @@
         "clip",
         "V12-03-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11429,6 +12905,9 @@
         "ai-assets",
         "clip",
         "V12-03-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11450,6 +12929,9 @@
         "clip",
         "V12-04-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11469,6 +12951,9 @@
         "ai-assets",
         "clip",
         "V12-04-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11490,6 +12975,9 @@
         "clip",
         "V12-04-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11509,6 +12997,9 @@
         "ai-assets",
         "clip",
         "V12-04-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11530,6 +13021,9 @@
         "clip",
         "V12-04-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11549,6 +13043,9 @@
         "ai-assets",
         "clip",
         "V13-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11570,6 +13067,9 @@
         "clip",
         "V13-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11589,6 +13089,9 @@
         "ai-assets",
         "clip",
         "V13-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11610,6 +13113,9 @@
         "clip",
         "V13-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11629,6 +13135,9 @@
         "ai-assets",
         "clip",
         "V13-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11650,6 +13159,9 @@
         "clip",
         "V13-02-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11669,6 +13181,9 @@
         "ai-assets",
         "clip",
         "V13-02-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11690,6 +13205,9 @@
         "clip",
         "V13-02-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11709,6 +13227,9 @@
         "ai-assets",
         "clip",
         "V13-02-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11730,6 +13251,9 @@
         "clip",
         "V13-02-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11749,6 +13273,9 @@
         "ai-assets",
         "clip",
         "V13-03-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11770,6 +13297,9 @@
         "clip",
         "V13-03-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11789,6 +13319,9 @@
         "ai-assets",
         "clip",
         "V13-03-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11810,6 +13343,9 @@
         "clip",
         "V13-03-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11829,6 +13365,9 @@
         "ai-assets",
         "clip",
         "V13-03-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11850,6 +13389,9 @@
         "clip",
         "V13-04-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11869,6 +13411,9 @@
         "ai-assets",
         "clip",
         "V13-04-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11890,6 +13435,9 @@
         "clip",
         "V13-04-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11909,6 +13457,9 @@
         "ai-assets",
         "clip",
         "V13-04-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11930,6 +13481,9 @@
         "clip",
         "V13-04-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11949,6 +13503,9 @@
         "ai-assets",
         "clip",
         "V14-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -11970,6 +13527,9 @@
         "clip",
         "V14-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -11989,6 +13549,9 @@
         "ai-assets",
         "clip",
         "V14-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12010,6 +13573,9 @@
         "clip",
         "V14-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12029,6 +13595,9 @@
         "ai-assets",
         "clip",
         "V14-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12050,6 +13619,9 @@
         "clip",
         "V14-01-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12069,6 +13641,9 @@
         "ai-assets",
         "clip",
         "V14-02-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12090,6 +13665,9 @@
         "clip",
         "V14-02-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12109,6 +13687,9 @@
         "ai-assets",
         "clip",
         "V14-02-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12130,6 +13711,9 @@
         "clip",
         "V14-02-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12149,6 +13733,9 @@
         "ai-assets",
         "clip",
         "V14-02-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12170,6 +13757,9 @@
         "clip",
         "V14-03-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12189,6 +13779,9 @@
         "ai-assets",
         "clip",
         "V14-03-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12210,6 +13803,9 @@
         "clip",
         "V14-03-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12229,6 +13825,9 @@
         "ai-assets",
         "clip",
         "V14-03-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12250,6 +13849,9 @@
         "clip",
         "V14-04-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12269,6 +13871,9 @@
         "ai-assets",
         "clip",
         "V14-04-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12290,6 +13895,9 @@
         "clip",
         "V14-04-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12309,6 +13917,9 @@
         "ai-assets",
         "clip",
         "V14-04-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12330,6 +13941,9 @@
         "clip",
         "V14-05-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12349,6 +13963,9 @@
         "ai-assets",
         "clip",
         "V14-05-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12370,6 +13987,9 @@
         "clip",
         "V14-05-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12389,6 +14009,9 @@
         "ai-assets",
         "clip",
         "V14-05-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12410,6 +14033,9 @@
         "clip",
         "V14-05-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12429,6 +14055,9 @@
         "ai-assets",
         "clip",
         "V15-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12450,6 +14079,9 @@
         "clip",
         "V15-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12469,6 +14101,9 @@
         "ai-assets",
         "clip",
         "V15-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12490,6 +14125,9 @@
         "clip",
         "V15-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12509,6 +14147,9 @@
         "ai-assets",
         "clip",
         "V15-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12530,6 +14171,9 @@
         "clip",
         "V15-01-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12549,6 +14193,9 @@
         "ai-assets",
         "clip",
         "V15-02-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12570,6 +14217,9 @@
         "clip",
         "V15-02-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12589,6 +14239,9 @@
         "ai-assets",
         "clip",
         "V15-02-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12610,6 +14263,9 @@
         "clip",
         "V15-02-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12629,6 +14285,9 @@
         "ai-assets",
         "clip",
         "V15-02-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12650,6 +14309,9 @@
         "clip",
         "V15-02-06"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12669,6 +14331,9 @@
         "ai-assets",
         "clip",
         "V15-03-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12690,6 +14355,9 @@
         "clip",
         "V15-03-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12709,6 +14377,9 @@
         "ai-assets",
         "clip",
         "V15-03-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12730,6 +14401,9 @@
         "clip",
         "V15-03-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12749,6 +14423,9 @@
         "ai-assets",
         "clip",
         "V15-03-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12770,6 +14447,9 @@
         "clip",
         "V15-04-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12789,6 +14469,9 @@
         "ai-assets",
         "clip",
         "V15-04-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12810,6 +14493,9 @@
         "clip",
         "V15-04-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12829,6 +14515,9 @@
         "ai-assets",
         "clip",
         "V15-04-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12850,6 +14539,9 @@
         "clip",
         "V15-04-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12869,6 +14561,9 @@
         "ai-assets",
         "clip",
         "V16-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12890,6 +14585,9 @@
         "clip",
         "V16-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12909,6 +14607,9 @@
         "ai-assets",
         "clip",
         "V16-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12930,6 +14631,9 @@
         "clip",
         "V16-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12949,6 +14653,9 @@
         "ai-assets",
         "clip",
         "V16-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -12970,6 +14677,9 @@
         "clip",
         "V16-02-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -12989,6 +14699,9 @@
         "ai-assets",
         "clip",
         "V16-02-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13010,6 +14723,9 @@
         "clip",
         "V16-02-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13029,6 +14745,9 @@
         "ai-assets",
         "clip",
         "V16-02-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13050,6 +14769,9 @@
         "clip",
         "V16-02-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13069,6 +14791,9 @@
         "ai-assets",
         "clip",
         "V16-03-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13090,6 +14815,9 @@
         "clip",
         "V16-03-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13109,6 +14837,9 @@
         "ai-assets",
         "clip",
         "V16-03-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13130,6 +14861,9 @@
         "clip",
         "V16-03-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13149,6 +14883,9 @@
         "ai-assets",
         "clip",
         "V16-04-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13170,6 +14907,9 @@
         "clip",
         "V16-04-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13189,6 +14929,9 @@
         "ai-assets",
         "clip",
         "V16-04-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13210,6 +14953,9 @@
         "clip",
         "V16-04-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13229,6 +14975,9 @@
         "ai-assets",
         "clip",
         "V16-04-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13250,6 +14999,9 @@
         "clip",
         "V16-05-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13269,6 +15021,9 @@
         "ai-assets",
         "clip",
         "V16-05-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13290,6 +15045,9 @@
         "clip",
         "V16-05-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13309,6 +15067,9 @@
         "ai-assets",
         "clip",
         "V16-05-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13330,6 +15091,9 @@
         "clip",
         "V16-05-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13349,6 +15113,9 @@
         "ai-assets",
         "clip",
         "V17-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13370,6 +15137,9 @@
         "clip",
         "V17-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13389,6 +15159,9 @@
         "ai-assets",
         "clip",
         "V17-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13410,6 +15183,9 @@
         "clip",
         "V17-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13429,6 +15205,9 @@
         "ai-assets",
         "clip",
         "V17-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13450,6 +15229,9 @@
         "clip",
         "V17-02-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13469,6 +15251,9 @@
         "ai-assets",
         "clip",
         "V17-02-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13490,6 +15275,9 @@
         "clip",
         "V17-02-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13509,6 +15297,9 @@
         "ai-assets",
         "clip",
         "V17-02-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13530,6 +15321,9 @@
         "clip",
         "V17-02-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13549,6 +15343,9 @@
         "ai-assets",
         "clip",
         "V17-03-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13570,6 +15367,9 @@
         "clip",
         "V17-03-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13589,6 +15389,9 @@
         "ai-assets",
         "clip",
         "V17-03-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13610,6 +15413,9 @@
         "clip",
         "V17-03-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13629,6 +15435,9 @@
         "ai-assets",
         "clip",
         "V17-03-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13650,6 +15459,9 @@
         "clip",
         "V17-04-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13669,6 +15481,9 @@
         "ai-assets",
         "clip",
         "V17-04-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13690,6 +15505,9 @@
         "clip",
         "V17-04-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13709,6 +15527,9 @@
         "ai-assets",
         "clip",
         "V17-04-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13730,6 +15551,9 @@
         "clip",
         "V17-04-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13749,6 +15573,9 @@
         "ai-assets",
         "clip",
         "V17-05-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13770,6 +15597,9 @@
         "clip",
         "V17-05-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13789,6 +15619,9 @@
         "ai-assets",
         "clip",
         "V17-05-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13810,6 +15643,9 @@
         "clip",
         "V17-05-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13829,6 +15665,9 @@
         "ai-assets",
         "clip",
         "V18-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13850,6 +15689,9 @@
         "clip",
         "V18-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13869,6 +15711,9 @@
         "ai-assets",
         "clip",
         "V18-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13890,6 +15735,9 @@
         "clip",
         "V18-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13909,6 +15757,9 @@
         "ai-assets",
         "clip",
         "V18-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13930,6 +15781,9 @@
         "clip",
         "V18-02-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13949,6 +15803,9 @@
         "ai-assets",
         "clip",
         "V18-02-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -13970,6 +15827,9 @@
         "clip",
         "V18-02-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -13989,6 +15849,9 @@
         "ai-assets",
         "clip",
         "V18-02-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14010,6 +15873,9 @@
         "clip",
         "V18-02-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14029,6 +15895,9 @@
         "ai-assets",
         "clip",
         "V18-03-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14050,6 +15919,9 @@
         "clip",
         "V18-03-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14069,6 +15941,9 @@
         "ai-assets",
         "clip",
         "V18-03-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14090,6 +15965,9 @@
         "clip",
         "V18-03-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14109,6 +15987,9 @@
         "ai-assets",
         "clip",
         "V18-03-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14130,6 +16011,9 @@
         "clip",
         "V18-04-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14149,6 +16033,9 @@
         "ai-assets",
         "clip",
         "V18-04-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14170,6 +16057,9 @@
         "clip",
         "V18-04-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14189,6 +16079,9 @@
         "ai-assets",
         "clip",
         "V18-04-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14210,6 +16103,9 @@
         "clip",
         "V18-04-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14229,6 +16125,9 @@
         "ai-assets",
         "clip",
         "V18-05-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14250,6 +16149,9 @@
         "clip",
         "V18-05-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14269,6 +16171,9 @@
         "ai-assets",
         "clip",
         "V18-05-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14290,6 +16195,9 @@
         "clip",
         "V18-05-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14309,6 +16217,9 @@
         "ai-assets",
         "clip",
         "V19-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14330,6 +16241,9 @@
         "clip",
         "V19-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14349,6 +16263,9 @@
         "ai-assets",
         "clip",
         "V19-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14370,6 +16287,9 @@
         "clip",
         "V19-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14389,6 +16309,9 @@
         "ai-assets",
         "clip",
         "V19-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14410,6 +16333,9 @@
         "clip",
         "V19-02-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14429,6 +16355,9 @@
         "ai-assets",
         "clip",
         "V19-02-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14450,6 +16379,9 @@
         "clip",
         "V19-02-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14469,6 +16401,9 @@
         "ai-assets",
         "clip",
         "V19-02-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14490,6 +16425,9 @@
         "clip",
         "V19-02-05"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14509,6 +16447,9 @@
         "ai-assets",
         "clip",
         "V19-03-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14530,6 +16471,9 @@
         "clip",
         "V19-03-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14549,6 +16493,9 @@
         "ai-assets",
         "clip",
         "V19-03-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14570,6 +16517,9 @@
         "clip",
         "V19-03-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14589,6 +16539,9 @@
         "ai-assets",
         "clip",
         "V19-04-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14610,6 +16563,9 @@
         "clip",
         "V19-04-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14629,6 +16585,9 @@
         "ai-assets",
         "clip",
         "V19-04-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14650,6 +16609,9 @@
         "clip",
         "V19-04-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14669,6 +16631,9 @@
         "ai-assets",
         "clip",
         "V20-01-01"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14690,6 +16655,9 @@
         "clip",
         "V20-01-02"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14709,6 +16677,9 @@
         "ai-assets",
         "clip",
         "V20-01-03"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14730,6 +16701,9 @@
         "clip",
         "V20-01-04"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14749,6 +16723,9 @@
         "ai-assets",
         "clip",
         "V20-01-05"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14770,6 +16747,9 @@
         "clip",
         "V20-02-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14789,6 +16769,9 @@
         "ai-assets",
         "clip",
         "V20-02-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14810,6 +16793,9 @@
         "clip",
         "V20-02-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14829,6 +16815,9 @@
         "ai-assets",
         "clip",
         "V20-02-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14850,6 +16839,9 @@
         "clip",
         "V20-03-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14869,6 +16861,9 @@
         "ai-assets",
         "clip",
         "V20-03-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14890,6 +16885,9 @@
         "clip",
         "V20-03-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14909,6 +16907,9 @@
         "ai-assets",
         "clip",
         "V20-03-04"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14930,6 +16931,9 @@
         "clip",
         "V20-04-01"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14949,6 +16953,9 @@
         "ai-assets",
         "clip",
         "V20-04-02"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -14970,6 +16977,9 @@
         "clip",
         "V20-04-03"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -14988,6 +16998,9 @@
         "zh",
         "ai-assets",
         "commerce-product-bg"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15009,6 +17022,9 @@
         "domain",
         "abstract-fx"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15028,6 +17044,9 @@
         "ai-assets",
         "domain",
         "agriculture-countryside"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15049,6 +17068,9 @@
         "domain",
         "animals-wildlife"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15068,6 +17090,9 @@
         "ai-assets",
         "domain",
         "architecture-interiors"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15089,6 +17114,9 @@
         "domain",
         "cities-settlements"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15108,6 +17136,9 @@
         "ai-assets",
         "domain",
         "everyday-culture"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15129,6 +17160,9 @@
         "domain",
         "food-table"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15148,6 +17182,9 @@
         "ai-assets",
         "domain",
         "heritage-history"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15169,6 +17206,9 @@
         "domain",
         "industry-making"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15188,6 +17228,9 @@
         "ai-assets",
         "domain",
         "macro-micro"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15209,6 +17252,9 @@
         "domain",
         "materials-textures"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15228,6 +17274,9 @@
         "ai-assets",
         "domain",
         "mountains-landforms"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15249,6 +17298,9 @@
         "domain",
         "plants-forests"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15268,6 +17320,9 @@
         "ai-assets",
         "domain",
         "seasons-light"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15289,6 +17344,9 @@
         "domain",
         "sky-weather"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15308,6 +17366,9 @@
         "ai-assets",
         "domain",
         "space-cosmos"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15329,6 +17390,9 @@
         "domain",
         "sports-venues"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15348,6 +17412,9 @@
         "ai-assets",
         "domain",
         "tech-future"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15369,6 +17436,9 @@
         "domain",
         "transport-infrastructure"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15389,6 +17459,9 @@
         "domain",
         "water-ocean"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15407,6 +17480,9 @@
         "zh",
         "ai-assets",
         "event-stage-night"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15427,6 +17503,9 @@
         "ai-assets",
         "game-neon-loop"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15446,6 +17525,9 @@
         "ai-assets",
         "how-it-works"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15463,6 +17545,9 @@
         "res",
         "zh",
         "ai-assets"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15483,6 +17568,9 @@
         "ai-assets",
         "license"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15502,6 +17590,9 @@
         "ai-assets",
         "local-food-atmosphere"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15520,6 +17611,9 @@
         "zh",
         "ai-assets",
         "localization-world-atmosphere"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15541,6 +17635,9 @@
         "mood",
         "energetic"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15560,6 +17657,9 @@
         "ai-assets",
         "mood",
         "epic"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15581,6 +17681,9 @@
         "mood",
         "fresh"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15600,6 +17703,9 @@
         "ai-assets",
         "mood",
         "futuristic"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15621,6 +17727,9 @@
         "mood",
         "healing"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15640,6 +17749,9 @@
         "ai-assets",
         "mood",
         "mysterious"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15661,6 +17773,9 @@
         "mood",
         "nostalgic"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15680,6 +17795,9 @@
         "ai-assets",
         "mood",
         "romantic"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15701,6 +17819,9 @@
         "mood",
         "serene"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15720,6 +17841,9 @@
         "ai-assets",
         "mood",
         "solemn"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15741,6 +17865,9 @@
         "mood",
         "stark"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15760,6 +17887,9 @@
         "ai-assets",
         "mood",
         "warm"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15781,6 +17911,9 @@
         "palette",
         "cool-blue"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15800,6 +17933,9 @@
         "ai-assets",
         "palette",
         "earth-tones"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15821,6 +17957,9 @@
         "palette",
         "minimal-white"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15840,6 +17979,9 @@
         "ai-assets",
         "palette",
         "monochrome"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15861,6 +18003,9 @@
         "palette",
         "muted-morandi"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15880,6 +18025,9 @@
         "ai-assets",
         "palette",
         "natural-color"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15901,6 +18049,9 @@
         "palette",
         "neon-contrast"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15920,6 +18071,9 @@
         "ai-assets",
         "palette",
         "pastel"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15941,6 +18095,9 @@
         "palette",
         "peach"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -15960,6 +18117,9 @@
         "ai-assets",
         "palette",
         "teal-green"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -15981,6 +18141,9 @@
         "palette",
         "violet-dusk"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16000,6 +18163,9 @@
         "ai-assets",
         "palette",
         "warm-gold"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16021,6 +18187,9 @@
         "pipeline",
         "p0"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16040,6 +18209,9 @@
         "ai-assets",
         "pipeline",
         "p1"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16061,6 +18233,9 @@
         "pipeline",
         "p10"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16080,6 +18255,9 @@
         "ai-assets",
         "pipeline",
         "p11"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16101,6 +18279,9 @@
         "pipeline",
         "p12"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16120,6 +18301,9 @@
         "ai-assets",
         "pipeline",
         "p13"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16141,6 +18325,9 @@
         "pipeline",
         "p14"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16160,6 +18347,9 @@
         "ai-assets",
         "pipeline",
         "p15"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16181,6 +18371,9 @@
         "pipeline",
         "p16"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16200,6 +18393,9 @@
         "ai-assets",
         "pipeline",
         "p17"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16221,6 +18417,9 @@
         "pipeline",
         "p18"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16240,6 +18439,9 @@
         "ai-assets",
         "pipeline",
         "p19"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16261,6 +18463,9 @@
         "pipeline",
         "p2"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16280,6 +18485,9 @@
         "ai-assets",
         "pipeline",
         "p20"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16301,6 +18509,9 @@
         "pipeline",
         "p21"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16320,6 +18531,9 @@
         "ai-assets",
         "pipeline",
         "p22"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16341,6 +18555,9 @@
         "pipeline",
         "p23"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16360,6 +18577,9 @@
         "ai-assets",
         "pipeline",
         "p3"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16381,6 +18601,9 @@
         "pipeline",
         "p4"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16400,6 +18623,9 @@
         "ai-assets",
         "pipeline",
         "p5"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16421,6 +18647,9 @@
         "pipeline",
         "p6"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16440,6 +18669,9 @@
         "ai-assets",
         "pipeline",
         "p8"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16461,6 +18693,9 @@
         "pipeline",
         "p9"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16479,6 +18714,9 @@
         "zh",
         "ai-assets",
         "podcast-abstract-light"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16499,6 +18737,9 @@
         "ai-assets",
         "property-light-texture"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16518,6 +18759,9 @@
         "ai-assets",
         "public-good-calm-inserts"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16536,6 +18780,9 @@
         "zh",
         "ai-assets",
         "repurpose-transitions"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16557,6 +18804,9 @@
         "use-cases",
         "brand-commerce-local"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16576,6 +18826,9 @@
         "ai-assets",
         "use-cases",
         "commerce-growth-product-bg"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16597,6 +18850,9 @@
         "use-cases",
         "event-space-atmosphere"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16616,6 +18872,9 @@
         "ai-assets",
         "use-cases",
         "family-kids-background"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16637,6 +18896,9 @@
         "use-cases",
         "game-tech-vtuber-pack"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16656,6 +18918,9 @@
         "ai-assets",
         "use-cases",
         "health-lifestyle-light"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16677,6 +18942,9 @@
         "use-cases",
         "knowledge-podcast-pack"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16696,6 +18964,9 @@
         "ai-assets",
         "use-cases",
         "music-drama-mood"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16717,6 +18988,9 @@
         "use-cases",
         "personal-vlog-travel"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16736,6 +19010,9 @@
         "ai-assets",
         "use-cases",
         "public-good-community"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16757,6 +19034,9 @@
         "use-cases",
         "repurpose-live-pack"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16777,6 +19057,9 @@
         "use-cases",
         "work-career-clean-grid"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16795,6 +19078,9 @@
         "zh",
         "ai-assets",
         "vl-v01-01-dawn-dusk"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16815,6 +19101,9 @@
         "ai-assets",
         "vl-v01-02-clouds-fog"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16833,6 +19122,9 @@
         "zh",
         "ai-assets",
         "vl-v01-03-rain-snow-frost"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16853,6 +19145,9 @@
         "ai-assets",
         "vl-v01-04-optical-phenomena"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16871,6 +19166,9 @@
         "zh",
         "ai-assets",
         "vl-v01-05-wind-atmosphere"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16891,6 +19189,9 @@
         "ai-assets",
         "vl-v01-06-weather-transition"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16909,6 +19210,9 @@
         "zh",
         "ai-assets",
         "vl-v02-01-mountain-ridges"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16929,6 +19233,9 @@
         "ai-assets",
         "vl-v02-02-canyons-cliffs"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16947,6 +19254,9 @@
         "zh",
         "ai-assets",
         "vl-v02-03-plateau-grassland-desert"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -16967,6 +19277,9 @@
         "ai-assets",
         "vl-v02-04-glaciers-cold"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -16985,6 +19298,9 @@
         "zh",
         "ai-assets",
         "vl-v02-05-caves-geology"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17005,6 +19321,9 @@
         "ai-assets",
         "vl-v02-06-islands-coasts"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17023,6 +19342,9 @@
         "zh",
         "ai-assets",
         "vl-v03-01-ocean-waves"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17043,6 +19365,9 @@
         "ai-assets",
         "vl-v03-02-coasts-underwater"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17061,6 +19386,9 @@
         "zh",
         "ai-assets",
         "vl-v03-03-waterfalls-streams"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17081,6 +19409,9 @@
         "ai-assets",
         "vl-v03-04-lakes-stillwater"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17099,6 +19430,9 @@
         "zh",
         "ai-assets",
         "vl-v03-05-rivers-wetlands"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17119,6 +19453,9 @@
         "ai-assets",
         "vl-v03-06-water-macro-light"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17137,6 +19474,9 @@
         "zh",
         "ai-assets",
         "vl-v04-01-forests-groves"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17157,6 +19497,9 @@
         "ai-assets",
         "vl-v04-02-trees-leaves"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17175,6 +19518,9 @@
         "zh",
         "ai-assets",
         "vl-v04-03-flowers-blooms"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17195,6 +19541,9 @@
         "ai-assets",
         "vl-v04-04-meadows-reeds-moss"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17213,6 +19562,9 @@
         "zh",
         "ai-assets",
         "vl-v04-05-succulents-desert-plants"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17233,6 +19585,9 @@
         "ai-assets",
         "vl-v04-06-seeds-growth-seasons"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17251,6 +19606,9 @@
         "zh",
         "ai-assets",
         "vl-v05-01-large-mammals"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17271,6 +19629,9 @@
         "ai-assets",
         "vl-v05-02-medium-small-mammals"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17289,6 +19650,9 @@
         "zh",
         "ai-assets",
         "vl-v05-03-primates-bears"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17309,6 +19673,9 @@
         "ai-assets",
         "vl-v05-04-birds"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17327,6 +19694,9 @@
         "zh",
         "ai-assets",
         "vl-v05-05-marine-animals"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17347,6 +19717,9 @@
         "ai-assets",
         "vl-v05-06-reptiles-amphibians"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17365,6 +19738,9 @@
         "zh",
         "ai-assets",
         "vl-v05-07-insects-arachnids"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17385,6 +19761,9 @@
         "ai-assets",
         "vl-v05-08-farm-companion-animals"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17403,6 +19782,9 @@
         "zh",
         "ai-assets",
         "vl-v06-01-water-ice-macro"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17423,6 +19805,9 @@
         "ai-assets",
         "vl-v06-02-plant-macro"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17441,6 +19826,9 @@
         "zh",
         "ai-assets",
         "vl-v06-03-material-surface-macro"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17461,6 +19849,9 @@
         "ai-assets",
         "vl-v06-04-fluid-micro-imagery"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17479,6 +19870,9 @@
         "zh",
         "ai-assets",
         "vl-v06-05-macro-ecology"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17499,6 +19893,9 @@
         "ai-assets",
         "vl-v07-01-four-seasons"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17517,6 +19914,9 @@
         "zh",
         "ai-assets",
         "vl-v07-02-light-atmosphere"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17537,6 +19937,9 @@
         "ai-assets",
         "vl-v07-03-weather-moods"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17555,6 +19958,9 @@
         "zh",
         "ai-assets",
         "vl-v07-04-natural-shadows"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17575,6 +19981,9 @@
         "ai-assets",
         "vl-v07-05-time-lapse"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17593,6 +20002,9 @@
         "zh",
         "ai-assets",
         "vl-v08-01-skylines-panorama"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17613,6 +20025,9 @@
         "ai-assets",
         "vl-v08-02-streets-neighborhoods"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17631,6 +20046,9 @@
         "zh",
         "ai-assets",
         "vl-v08-03-urban-nature"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17651,6 +20069,9 @@
         "ai-assets",
         "vl-v08-04-towns-villages"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17669,6 +20090,9 @@
         "zh",
         "ai-assets",
         "vl-v08-05-urban-transport-night"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17689,6 +20113,9 @@
         "ai-assets",
         "vl-v08-06-aerial-views"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17707,6 +20134,9 @@
         "zh",
         "ai-assets",
         "vl-v09-01-modern-architecture"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17727,6 +20157,9 @@
         "ai-assets",
         "vl-v09-02-traditional-architecture"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17745,6 +20178,9 @@
         "zh",
         "ai-assets",
         "vl-v09-03-interiors"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17765,6 +20201,9 @@
         "ai-assets",
         "vl-v09-04-windows-details"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17783,6 +20222,9 @@
         "zh",
         "ai-assets",
         "vl-v09-05-public-spaces"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17803,6 +20245,9 @@
         "ai-assets",
         "vl-v09-06-architecture-nature"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17821,6 +20266,9 @@
         "zh",
         "ai-assets",
         "vl-v10-01-roads-bridges"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17841,6 +20289,9 @@
         "ai-assets",
         "vl-v10-02-rail-tunnels"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17859,6 +20310,9 @@
         "zh",
         "ai-assets",
         "vl-v10-03-aviation-ports"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17879,6 +20333,9 @@
         "ai-assets",
         "vl-v10-04-energy-utilities"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17897,6 +20354,9 @@
         "zh",
         "ai-assets",
         "vl-v10-05-transport-light-trails"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17917,6 +20377,9 @@
         "ai-assets",
         "vl-v11-01-fields-terraces"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17935,6 +20398,9 @@
         "zh",
         "ai-assets",
         "vl-v11-02-orchards-gardens"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17955,6 +20421,9 @@
         "ai-assets",
         "vl-v11-03-farm-details"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -17973,6 +20442,9 @@
         "zh",
         "ai-assets",
         "vl-v11-04-countryside-views"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -17993,6 +20465,9 @@
         "ai-assets",
         "vl-v11-05-farming-seasons"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18011,6 +20486,9 @@
         "zh",
         "ai-assets",
         "vl-v12-01-heavy-energy"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18031,6 +20509,9 @@
         "ai-assets",
         "vl-v12-02-smart-production"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18049,6 +20530,9 @@
         "zh",
         "ai-assets",
         "vl-v12-03-craft-making"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18069,6 +20553,9 @@
         "ai-assets",
         "vl-v12-04-industrial-macro"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18087,6 +20574,9 @@
         "zh",
         "ai-assets",
         "vl-v13-01-data-computing"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18107,6 +20597,9 @@
         "ai-assets",
         "vl-v13-02-robotics-ai"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18125,6 +20618,9 @@
         "zh",
         "ai-assets",
         "vl-v13-03-labs-materials"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18145,6 +20641,9 @@
         "ai-assets",
         "vl-v13-04-digital-space"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18163,6 +20662,9 @@
         "zh",
         "ai-assets",
         "vl-v14-01-solar-system"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18183,6 +20685,9 @@
         "ai-assets",
         "vl-v14-02-deep-space"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18201,6 +20706,9 @@
         "zh",
         "ai-assets",
         "vl-v14-03-earth-orbit"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18221,6 +20729,9 @@
         "ai-assets",
         "vl-v14-04-space-exploration"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18239,6 +20750,9 @@
         "zh",
         "ai-assets",
         "vl-v14-05-astronomical-phenomena"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18259,6 +20773,9 @@
         "ai-assets",
         "vl-v15-01-fruits-vegetables"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18277,6 +20794,9 @@
         "zh",
         "ai-assets",
         "vl-v15-02-drinks-temperature"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18297,6 +20817,9 @@
         "ai-assets",
         "vl-v15-03-staples-cooking"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18315,6 +20838,9 @@
         "zh",
         "ai-assets",
         "vl-v15-04-dining-tables"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18335,6 +20861,9 @@
         "ai-assets",
         "vl-v16-01-natural-materials"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18353,6 +20882,9 @@
         "zh",
         "ai-assets",
         "vl-v16-02-engineered-materials"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18373,6 +20905,9 @@
         "ai-assets",
         "vl-v16-03-paper-ink-books"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18391,6 +20926,9 @@
         "zh",
         "ai-assets",
         "vl-v16-04-light-materials"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18411,6 +20949,9 @@
         "ai-assets",
         "vl-v16-05-aged-textures"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18429,6 +20970,9 @@
         "zh",
         "ai-assets",
         "vl-v17-01-light-effects"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18449,6 +20993,9 @@
         "ai-assets",
         "vl-v17-02-fluid-smoke"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18467,6 +21014,9 @@
         "zh",
         "ai-assets",
         "vl-v17-03-geometry-space"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18487,6 +21037,9 @@
         "ai-assets",
         "vl-v17-04-transitions-mattes"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18505,6 +21058,9 @@
         "zh",
         "ai-assets",
         "vl-v17-05-texture-overlays"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18525,6 +21081,9 @@
         "ai-assets",
         "vl-v18-01-everyday-spaces"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18543,6 +21102,9 @@
         "zh",
         "ai-assets",
         "vl-v18-02-festivals-folk"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18563,6 +21125,9 @@
         "ai-assets",
         "vl-v18-03-regional-cultures"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18581,6 +21146,9 @@
         "zh",
         "ai-assets",
         "vl-v18-04-craft-still-life"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18601,6 +21169,9 @@
         "ai-assets",
         "vl-v18-05-street-far-views"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18619,6 +21190,9 @@
         "zh",
         "ai-assets",
         "vl-v19-01-courts-venues"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18639,6 +21213,9 @@
         "ai-assets",
         "vl-v19-02-outdoor-sports"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18657,6 +21234,9 @@
         "zh",
         "ai-assets",
         "vl-v19-03-sports-details"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18677,6 +21257,9 @@
         "ai-assets",
         "vl-v19-04-sports-nature"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18695,6 +21278,9 @@
         "zh",
         "ai-assets",
         "vl-v20-01-ancient-ruins"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18715,6 +21301,9 @@
         "ai-assets",
         "vl-v20-02-heritage-ornament"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18733,6 +21322,9 @@
         "zh",
         "ai-assets",
         "vl-v20-03-museum-time"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18753,6 +21345,9 @@
         "ai-assets",
         "vl-v20-04-heritage-moods"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18771,6 +21366,9 @@
         "zh",
         "ai-assets",
         "wellness-calm-backgrounds"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18791,6 +21389,9 @@
         "ai-assets",
         "work-career-clean-grid"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18808,6 +21409,9 @@
         "res",
         "zh",
         "attribution"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],
@@ -18827,6 +21431,9 @@
         "zh",
         "guides",
         "ai-generated-assets"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "kids-storybook",
@@ -18857,6 +21464,9 @@
         "guides",
         "campus-psa-60s"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "public-service"
       ],
@@ -18877,6 +21487,9 @@
         "zh",
         "guides",
         "cc-attribution-guide"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "narrative-short",
@@ -18910,6 +21523,9 @@
         "guides",
         "event-recap-90s"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "brand-corporate",
         "event-highlight"
@@ -18932,6 +21548,9 @@
         "guides",
         "explainer-45s"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "explainer-tutorial"
       ],
@@ -18952,6 +21571,9 @@
         "zh",
         "guides",
         "font-license-guide"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "brand-corporate",
@@ -18977,6 +21599,9 @@
         "zh",
         "guides"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -18995,6 +21620,9 @@
         "zh",
         "guides",
         "micro-doc-8min"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "documentary-archive"
@@ -19016,6 +21644,9 @@
         "zh",
         "guides",
         "music-content-id-guide"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "vertical-drama",
@@ -19041,6 +21672,9 @@
         "guides",
         "news-explainer-90s"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "talking-head-ugc",
         "explainer-tutorial"
@@ -19062,6 +21696,9 @@
         "zh",
         "guides",
         "product-20s"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "brand-corporate",
@@ -19087,6 +21724,9 @@
         "guides",
         "public-domain-guide"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "kids-storybook",
         "documentary-archive",
@@ -19110,6 +21750,9 @@
         "guides",
         "short-story-32s"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "narrative-short",
         "vertical-drama"
@@ -19131,6 +21774,9 @@
         "zh",
         "guides",
         "stock-license-traps"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "scenery-atmosphere",
@@ -19159,6 +21805,9 @@
         "guides",
         "talking-head-60s"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -19179,6 +21828,9 @@
         "zh",
         "guides",
         "travel-vlog-3min"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [
         "scenery-atmosphere"
@@ -19201,6 +21853,9 @@
         "guides",
         "wedding-highlight-5min"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [
         "event-highlight"
       ],
@@ -19220,6 +21875,9 @@
         "res",
         "zh"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -19238,6 +21896,9 @@
         "zh",
         "license"
       ],
+      "kind": [
+        "asset"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -19255,6 +21916,9 @@
         "res",
         "zh",
         "sources"
+      ],
+      "kind": [
+        "asset"
       ],
       "fmt": [],
       "stg": [],

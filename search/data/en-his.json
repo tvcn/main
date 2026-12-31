@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-31",
   "lang": "en",
   "site": "his",
-  "total": 153,
+  "total": 154,
   "items": [
     {
       "title": "From cel to digital paint: 3 shifts in animation production",
@@ -17,6 +17,9 @@
         "history-cel-to-digital",
         "animation",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "animation-comic"
@@ -41,6 +44,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "narrative-short"
       ],
@@ -64,6 +70,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -83,6 +92,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -101,6 +113,9 @@
         "path-archive-doc",
         "history",
         "入门友好"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "scenery-atmosphere"
@@ -125,6 +140,9 @@
         "literacy",
         "入门友好"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -144,6 +162,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -162,6 +183,9 @@
         "context-archive-retention",
         "history",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "scenery-atmosphere"
@@ -188,6 +212,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -206,6 +233,9 @@
         "context-crowdfunding-rights",
         "literacy",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -226,6 +256,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -244,6 +277,9 @@
         "context-fact-check-video",
         "literacy",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -264,6 +300,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -282,6 +321,9 @@
         "context-influencer-disclosure",
         "literacy",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -302,6 +344,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -320,6 +365,9 @@
         "context-location-permit-guerilla",
         "literacy",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -340,6 +388,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -358,6 +409,9 @@
         "context-music-sync-buyout",
         "literacy",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -378,6 +432,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -396,6 +453,9 @@
         "deep-archive-ethics",
         "history",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "documentary-archive",
@@ -424,6 +484,9 @@
         "history",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "scenery-atmosphere"
       ],
@@ -447,6 +510,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -465,6 +531,9 @@
         "deep-copyright-chain",
         "history",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "scenery-atmosphere"
@@ -491,6 +560,9 @@
         "history",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "photo-memoir"
       ],
@@ -514,6 +586,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -532,6 +607,9 @@
         "animation-history",
         "history",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "animation-comic"
@@ -556,6 +634,9 @@
         "history",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "narrative-short"
       ],
@@ -578,6 +659,9 @@
         "photo-history",
         "history",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "scenery-atmosphere",
@@ -603,6 +687,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -621,6 +708,9 @@
         "contract-scope",
         "literacy",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -641,6 +731,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -659,6 +752,9 @@
         "invoice-tax-cross-border",
         "literacy",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -679,6 +775,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -697,6 +796,9 @@
         "portrait-rights",
         "literacy",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -717,6 +819,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -735,6 +840,9 @@
         "copyright",
         "literacy",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -755,6 +863,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -773,6 +884,9 @@
         "tool-release-check",
         "literacy",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -793,6 +907,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -811,6 +928,9 @@
         "case-crowdfunded-doc",
         "literacy",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -831,6 +951,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -849,6 +972,9 @@
         "case-oral-history-archive",
         "history",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "scenery-atmosphere"
@@ -873,6 +999,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "narrative-short"
       ],
@@ -895,6 +1024,9 @@
         "ai-video-history",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [
@@ -919,6 +1051,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [
@@ -939,6 +1074,9 @@
         "digital-cinema",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "motion-graphics-loop"
@@ -963,6 +1101,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "scenery-atmosphere"
       ],
@@ -985,6 +1126,9 @@
         "edison-kinetoscope",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "photo-memoir"
@@ -1009,6 +1153,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "explainer-tutorial"
       ],
@@ -1031,6 +1178,9 @@
         "history-subtitle-culture",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "explainer-tutorial",
@@ -1063,6 +1213,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "narrative-short",
         "scenery-atmosphere",
@@ -1087,6 +1240,9 @@
         "montage",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "narrative-short"
@@ -1114,6 +1270,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "photo-memoir"
       ],
@@ -1136,6 +1295,9 @@
         "1839",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "photo-memoir"
@@ -1160,6 +1322,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "scenery-atmosphere"
       ],
@@ -1182,6 +1347,9 @@
         "sound-era",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "narrative-short"
@@ -1208,6 +1376,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "localization-dubbing"
       ],
@@ -1230,6 +1401,9 @@
         "technicolor",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "product-ecommerce"
@@ -1256,6 +1430,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "narrative-short"
       ],
@@ -1278,6 +1455,9 @@
         "video-tape",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "music-video",
@@ -1303,6 +1483,9 @@
         "literacy",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -1321,6 +1504,9 @@
         "data-security",
         "literacy",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -1341,6 +1527,9 @@
         "literacy",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -1359,6 +1548,9 @@
         "location-release",
         "literacy",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -1379,6 +1571,9 @@
         "literacy",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -1397,6 +1592,9 @@
         "algorithm-feed",
         "literacy",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -1417,6 +1615,9 @@
         "literacy",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -1435,6 +1636,9 @@
         "deepfake",
         "literacy",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -1455,6 +1659,9 @@
         "literacy",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -1473,6 +1680,9 @@
         "literacy-headline-test",
         "literacy",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -1493,6 +1703,9 @@
         "literacy",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -1511,6 +1724,9 @@
         "news-video",
         "literacy",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -1531,6 +1747,9 @@
         "literacy",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -1549,6 +1768,9 @@
         "source-check",
         "literacy",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -1569,6 +1791,9 @@
         "literacy",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -1588,6 +1813,9 @@
         "literacy",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -1606,6 +1834,9 @@
         "china-cinema-1905",
         "history",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "narrative-short"
@@ -1630,6 +1861,9 @@
         "history",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -1652,6 +1886,9 @@
         "china-left-wing-cinema",
         "history",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "narrative-short"
@@ -1678,6 +1915,9 @@
         "history",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -1700,6 +1940,9 @@
         "china-tv-1958",
         "history",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "talking-head-ugc",
@@ -1727,6 +1970,9 @@
         "history",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "brand-corporate"
       ],
@@ -1749,6 +1995,9 @@
         "china-fifth-generation",
         "history",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "brand-corporate"
@@ -1773,6 +2022,9 @@
         "history",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -1795,6 +2047,9 @@
         "animation-china-sfm",
         "animation",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -1819,6 +2074,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "kids-storybook"
       ],
@@ -1841,6 +2099,9 @@
         "animation-china-havoc-nezha",
         "animation",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -1865,6 +2126,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "kids-storybook"
       ],
@@ -1887,6 +2151,9 @@
         "animation-china-1980s",
         "animation",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "brand-corporate"
@@ -1911,6 +2178,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "brand-corporate"
       ],
@@ -1933,6 +2203,9 @@
         "animation-principles",
         "animation",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "motion-graphics-loop"
@@ -1957,6 +2230,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -1980,6 +2256,9 @@
         "history",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "narrative-short"
       ],
@@ -2002,6 +2281,9 @@
         "china-postwar-classics",
         "history",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -2028,6 +2310,9 @@
         "history",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -2050,6 +2335,9 @@
         "china-tv-series-reform",
         "history",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "brand-corporate"
@@ -2074,6 +2362,9 @@
         "history",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -2096,6 +2387,9 @@
         "china-animation-school",
         "history",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -2120,6 +2414,9 @@
         "history",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "documentary-archive"
       ],
@@ -2142,6 +2439,9 @@
         "china-cinema-market-reform",
         "history",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "animation-comic"
@@ -2168,6 +2468,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "game-tech-trailer"
       ],
@@ -2193,6 +2496,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [
@@ -2213,6 +2519,9 @@
         "china-short-film",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "scenery-atmosphere"
@@ -2237,6 +2546,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2259,6 +2571,9 @@
         "china-dubbing",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "localization-dubbing",
@@ -2283,6 +2598,9 @@
         "surround-sound-tech",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "narrative-short"
@@ -2309,6 +2627,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "brand-corporate"
       ],
@@ -2331,6 +2652,9 @@
         "italian-neorealism",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -2355,6 +2679,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "narrative-short"
       ],
@@ -2378,6 +2705,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -2400,6 +2730,9 @@
         "hollywood-studio-system",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "narrative-short",
@@ -2425,6 +2758,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "brand-corporate"
       ],
@@ -2448,6 +2784,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "narrative-short"
       ],
@@ -2470,6 +2809,9 @@
         "documentary-history",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "documentary-archive",
@@ -2495,6 +2837,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "brand-corporate"
       ],
@@ -2517,6 +2862,9 @@
         "taiwan-new-cinema",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "brand-corporate"
@@ -2541,6 +2889,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -2563,6 +2914,9 @@
         "china-blockbuster-era",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "scenery-atmosphere"
@@ -2587,6 +2941,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "brand-corporate"
       ],
@@ -2609,6 +2966,9 @@
         "china-advertising-mv-history",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "brand-corporate",
@@ -2638,6 +2998,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -2660,6 +3023,9 @@
         "disney-animation-history",
         "animation",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "kids-storybook"
@@ -2684,6 +3050,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -2707,6 +3076,9 @@
         "animation",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "game-tech-trailer"
       ],
@@ -2729,6 +3101,9 @@
         "experimental-animation-history",
         "animation",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "animation-comic",
@@ -2754,6 +3129,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "scenery-atmosphere"
       ],
@@ -2776,6 +3154,9 @@
         "game-engine-cinema",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "game-tech-trailer",
@@ -2800,6 +3181,9 @@
         "short-video-history",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "product-ecommerce",
@@ -2831,6 +3215,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "talking-head-ugc",
         "podcast-interview",
@@ -2858,6 +3245,9 @@
         "history",
         "专业进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [
         "animation-comic"
       ],
@@ -2880,6 +3270,9 @@
         "cinema-exhibition-history",
         "history",
         "专业进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [
         "scenery-atmosphere"
@@ -2904,6 +3297,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -2922,6 +3318,9 @@
         "video-essay-copyright",
         "literacy",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -2942,6 +3341,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -2960,6 +3362,9 @@
         "drone-airspace",
         "literacy",
         "进阶"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -2980,6 +3385,9 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
@@ -2999,10 +3407,35 @@
         "literacy",
         "进阶"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [],
       "diff": "intermediate"
+    },
+    {
+      "title": "Asian, African and Latin American Cinema 1920–1970: Six Tracks World Film History Often Skips",
+      "summary": "Reroute film history from 1920 to 1970 through India, Japan, Chinese-language cinema, Africa, Latin America and the Arab world, with a timeline, common…",
+      "url": "https://his.tvcn.org/en/article/cinema-global-south-1920-1970/",
+      "site": "his",
+      "siteName": "History",
+      "type": "page",
+      "typeName": "Hub page · EN",
+      "lang": "en",
+      "tags": [
+        "his",
+        "en",
+        "article",
+        "cinema-global-south-1920-1970"
+      ],
+      "kind": [
+        "history"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
     },
     {
       "title": "All Articles · Image History English",
@@ -3017,6 +3450,9 @@
         "his",
         "en",
         "articles"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -3036,6 +3472,9 @@
         "en",
         "china"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3054,6 +3493,9 @@
         "en",
         "era",
         "ai-generated-image"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -3076,6 +3518,9 @@
         "era",
         "internet-streaming-microdrama"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [
@@ -3096,6 +3541,9 @@
         "en",
         "era",
         "new-waves-blockbusters"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -3118,6 +3566,9 @@
         "era",
         "photography-moving-image"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [
@@ -3138,6 +3589,9 @@
         "en",
         "era",
         "prehistory-camera-obscura"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -3160,6 +3614,9 @@
         "era",
         "silent-cinema"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [
@@ -3180,6 +3637,9 @@
         "en",
         "era",
         "sound-color-studio"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -3202,6 +3662,9 @@
         "era",
         "television-auteur"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [
@@ -3223,6 +3686,9 @@
         "era",
         "video-digital"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": [
@@ -3241,6 +3707,9 @@
       "tags": [
         "his",
         "en"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],
@@ -3261,6 +3730,9 @@
         "section",
         "animation"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3278,6 +3750,9 @@
         "his",
         "en",
         "section",
+        "history"
+      ],
+      "kind": [
         "history"
       ],
       "fmt": [],
@@ -3299,6 +3774,9 @@
         "section",
         "literacy"
       ],
+      "kind": [
+        "history"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3316,6 +3794,9 @@
         "his",
         "en",
         "timeline"
+      ],
+      "kind": [
+        "history"
       ],
       "fmt": [],
       "stg": [],

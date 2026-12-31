@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-31",
   "lang": "zh",
   "site": "main",
-  "total": 225,
+  "total": 226,
   "items": [
     {
       "title": "专题：从零做短剧",
@@ -22,6 +22,9 @@
         "影像史",
         "素材",
         "看视频"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -46,6 +49,9 @@
         "素材",
         "看视频"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -68,6 +74,9 @@
         "影像史",
         "素材",
         "看视频"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -92,6 +101,9 @@
         "素材",
         "看视频"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -114,6 +126,9 @@
         "影像史",
         "素材",
         "看视频"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -138,6 +153,9 @@
         "素材",
         "看视频"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -160,6 +178,9 @@
         "影像史",
         "素材",
         "看视频"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -184,6 +205,9 @@
         "素材",
         "看视频"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -202,6 +226,7 @@
         "zh",
         "about"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -220,6 +245,7 @@
         "zh",
         "app"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -238,6 +264,7 @@
         "zh",
         "articles"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -258,6 +285,7 @@
         "domains",
         "brand-business"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -278,6 +306,7 @@
         "domains",
         "commerce-growth"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -298,6 +327,7 @@
         "domains",
         "culture-music"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -318,6 +348,7 @@
         "domains",
         "event-space"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -338,6 +369,7 @@
         "domains",
         "family-kids"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -358,6 +390,7 @@
         "domains",
         "game-tech"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -378,6 +411,7 @@
         "domains",
         "health-lifestyle"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -398,6 +432,7 @@
         "domains",
         "knowledge-dialogue"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -418,6 +453,7 @@
         "domains",
         "personal-memory"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -438,6 +474,7 @@
         "domains",
         "public-institution"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -458,6 +495,7 @@
         "domains",
         "repurpose"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -478,6 +516,7 @@
         "domains",
         "work-career"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -496,6 +535,7 @@
         "zh",
         "finder"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -515,6 +555,7 @@
         "finder",
         "s01"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -534,6 +575,7 @@
         "finder",
         "s02"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -553,6 +595,7 @@
         "finder",
         "s03"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -572,6 +615,7 @@
         "finder",
         "s04"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -591,6 +635,7 @@
         "finder",
         "s05"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -610,6 +655,7 @@
         "finder",
         "s06"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -629,6 +675,7 @@
         "finder",
         "s07"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -648,6 +695,7 @@
         "finder",
         "s08"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -667,6 +715,7 @@
         "finder",
         "s09"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -686,6 +735,7 @@
         "finder",
         "s10"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -705,6 +755,7 @@
         "finder",
         "s11"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -724,6 +775,7 @@
         "finder",
         "s12"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -743,6 +795,7 @@
         "finder",
         "s13"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -762,6 +815,7 @@
         "finder",
         "s14"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -781,6 +835,7 @@
         "finder",
         "s15"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -800,6 +855,7 @@
         "finder",
         "s16"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -819,6 +875,7 @@
         "finder",
         "s17"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -838,6 +895,7 @@
         "finder",
         "s18"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -857,6 +915,7 @@
         "finder",
         "s19"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -876,6 +935,7 @@
         "finder",
         "s20"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -895,6 +955,7 @@
         "finder",
         "s21"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -914,6 +975,7 @@
         "finder",
         "s22"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -933,6 +995,7 @@
         "finder",
         "s23"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -952,6 +1015,7 @@
         "finder",
         "s24"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -971,6 +1035,7 @@
         "finder",
         "s25"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -990,6 +1055,7 @@
         "finder",
         "s26"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1009,6 +1075,7 @@
         "finder",
         "s27"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1028,6 +1095,7 @@
         "finder",
         "s28"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1047,6 +1115,7 @@
         "finder",
         "s29"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1066,6 +1135,7 @@
         "finder",
         "s30"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1085,6 +1155,7 @@
         "finder",
         "s31"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1104,6 +1175,7 @@
         "finder",
         "s32"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1123,6 +1195,7 @@
         "finder",
         "s33"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1142,6 +1215,7 @@
         "finder",
         "s34"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1161,6 +1235,7 @@
         "finder",
         "s35"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1180,6 +1255,7 @@
         "finder",
         "s36"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1199,6 +1275,7 @@
         "finder",
         "s37"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1218,6 +1295,7 @@
         "finder",
         "s38"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1237,6 +1315,7 @@
         "finder",
         "s39"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1256,6 +1335,7 @@
         "finder",
         "s40"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1275,6 +1355,7 @@
         "finder",
         "s41"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1294,6 +1375,7 @@
         "finder",
         "s42"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1313,6 +1395,7 @@
         "finder",
         "s43"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1332,6 +1415,7 @@
         "finder",
         "s44"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1351,6 +1435,7 @@
         "finder",
         "s45"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1370,6 +1455,7 @@
         "finder",
         "s46"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1389,6 +1475,7 @@
         "finder",
         "s47"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1408,6 +1495,7 @@
         "finder",
         "s48"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1427,6 +1515,7 @@
         "finder",
         "s49"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1446,6 +1535,7 @@
         "finder",
         "s50"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1465,6 +1555,7 @@
         "finder",
         "s51"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1484,6 +1575,7 @@
         "finder",
         "s52"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1503,6 +1595,7 @@
         "finder",
         "s53"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1522,6 +1615,7 @@
         "finder",
         "s54"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1541,6 +1635,7 @@
         "finder",
         "s55"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1560,6 +1655,7 @@
         "finder",
         "s56"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1579,6 +1675,7 @@
         "finder",
         "s57"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1598,6 +1695,7 @@
         "finder",
         "s58"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1617,6 +1715,7 @@
         "finder",
         "s59"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1636,6 +1735,7 @@
         "finder",
         "s60"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1655,6 +1755,7 @@
         "finder",
         "s61"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1674,6 +1775,7 @@
         "finder",
         "s62"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1693,6 +1795,7 @@
         "finder",
         "s63"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1712,6 +1815,7 @@
         "finder",
         "s64"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1731,6 +1835,7 @@
         "finder",
         "s65"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1750,6 +1855,7 @@
         "finder",
         "s66"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1769,6 +1875,7 @@
         "finder",
         "s67"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1788,6 +1895,7 @@
         "finder",
         "s68"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1807,6 +1915,7 @@
         "finder",
         "s69"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1826,6 +1935,7 @@
         "finder",
         "s70"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1845,6 +1955,7 @@
         "finder",
         "s71"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1864,6 +1975,7 @@
         "finder",
         "s72"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1883,6 +1995,7 @@
         "finder",
         "s73"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1902,6 +2015,7 @@
         "finder",
         "s74"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1921,6 +2035,7 @@
         "finder",
         "s75"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1940,6 +2055,7 @@
         "finder",
         "s76"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1959,6 +2075,7 @@
         "finder",
         "s77"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1978,6 +2095,7 @@
         "finder",
         "s78"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1997,6 +2115,7 @@
         "finder",
         "s79"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2016,6 +2135,7 @@
         "finder",
         "s80"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2035,6 +2155,7 @@
         "finder",
         "s81"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2054,6 +2175,7 @@
         "finder",
         "s82"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2073,6 +2195,7 @@
         "finder",
         "s83"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2092,6 +2215,7 @@
         "finder",
         "s84"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2111,6 +2235,7 @@
         "finder",
         "s85"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2130,6 +2255,7 @@
         "finder",
         "s86"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2149,6 +2275,7 @@
         "finder",
         "s87"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2168,6 +2295,7 @@
         "finder",
         "s88"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2187,6 +2315,7 @@
         "finder",
         "s89"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2206,6 +2335,7 @@
         "finder",
         "s90"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2225,6 +2355,7 @@
         "finder",
         "s91"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2244,6 +2375,7 @@
         "finder",
         "s92"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2263,6 +2395,7 @@
         "finder",
         "s93"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2282,6 +2415,7 @@
         "finder",
         "s94"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2301,6 +2435,7 @@
         "finder",
         "s95"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2320,6 +2455,7 @@
         "finder",
         "s96"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2339,6 +2475,7 @@
         "finder",
         "s97"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2358,6 +2495,7 @@
         "finder",
         "s98"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2376,6 +2514,9 @@
         "zh",
         "formats",
         "animation-comic"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [
         "animation-comic"
@@ -2398,6 +2539,9 @@
         "formats",
         "audiobook-audio-drama"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [
         "audiobook-audio-drama"
       ],
@@ -2418,6 +2562,9 @@
         "zh",
         "formats",
         "brand-corporate"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [
         "brand-corporate"
@@ -2440,6 +2587,9 @@
         "formats",
         "documentary-archive"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [
         "documentary-archive"
       ],
@@ -2460,6 +2610,9 @@
         "zh",
         "formats",
         "event-highlight"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [
         "event-highlight"
@@ -2482,6 +2635,9 @@
         "formats",
         "explainer-tutorial"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [
         "explainer-tutorial"
       ],
@@ -2502,6 +2658,9 @@
         "zh",
         "formats",
         "game-stream-vtuber"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [
         "game-stream-vtuber"
@@ -2524,6 +2683,9 @@
         "formats",
         "game-tech-trailer"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [
         "game-tech-trailer"
       ],
@@ -2544,6 +2706,9 @@
         "zh",
         "formats"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2562,6 +2727,9 @@
         "zh",
         "formats",
         "instrumental-score"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [
         "instrumental-score"
@@ -2584,6 +2752,9 @@
         "formats",
         "kids-storybook"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [
         "kids-storybook"
       ],
@@ -2604,6 +2775,9 @@
         "zh",
         "formats",
         "local-life-food"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [
         "local-life-food"
@@ -2626,6 +2800,9 @@
         "formats",
         "localization-dubbing"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [
         "localization-dubbing"
       ],
@@ -2646,6 +2823,9 @@
         "zh",
         "formats",
         "motion-graphics-loop"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [
         "motion-graphics-loop"
@@ -2668,6 +2848,9 @@
         "formats",
         "music-video"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [
         "music-video"
       ],
@@ -2688,6 +2871,9 @@
         "zh",
         "formats",
         "narrative-short"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [
         "narrative-short"
@@ -2710,6 +2896,9 @@
         "formats",
         "photo-memoir"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [
         "photo-memoir"
       ],
@@ -2730,6 +2919,9 @@
         "zh",
         "formats",
         "podcast-interview"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [
         "podcast-interview"
@@ -2752,6 +2944,9 @@
         "formats",
         "product-ecommerce"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [
         "product-ecommerce"
       ],
@@ -2772,6 +2967,9 @@
         "zh",
         "formats",
         "property-interior"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [
         "property-interior"
@@ -2794,6 +2992,9 @@
         "formats",
         "public-service"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [
         "public-service"
       ],
@@ -2814,6 +3015,9 @@
         "zh",
         "formats",
         "repurpose-clips"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [
         "repurpose-clips"
@@ -2836,6 +3040,9 @@
         "formats",
         "scenery-atmosphere"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [
         "scenery-atmosphere"
       ],
@@ -2856,6 +3063,9 @@
         "zh",
         "formats",
         "talking-head-ugc"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -2878,6 +3088,9 @@
         "formats",
         "vertical-drama"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2899,6 +3112,9 @@
         "glossary",
         "ai"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2917,6 +3133,9 @@
         "zh",
         "glossary",
         "animation"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -2937,6 +3156,9 @@
         "glossary",
         "context"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2956,6 +3178,9 @@
         "glossary",
         "formats"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2974,6 +3199,9 @@
         "zh",
         "glossary"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2991,6 +3219,9 @@
         "main",
         "zh",
         "glossary"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -3011,6 +3242,9 @@
         "glossary",
         "post"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3029,6 +3263,9 @@
         "zh",
         "glossary",
         "shoot"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -3049,6 +3286,9 @@
         "glossary",
         "story"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3067,6 +3307,9 @@
         "zh",
         "glossary",
         "tools"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -3087,6 +3330,7 @@
         "image-credits",
         "10"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3106,6 +3350,7 @@
         "image-credits",
         "11"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3125,6 +3370,7 @@
         "image-credits",
         "12"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3144,6 +3390,7 @@
         "image-credits",
         "13"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3163,6 +3410,7 @@
         "image-credits",
         "14"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3182,6 +3430,7 @@
         "image-credits",
         "2"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3201,6 +3450,7 @@
         "image-credits",
         "3"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3220,6 +3470,7 @@
         "image-credits",
         "4"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3239,6 +3490,7 @@
         "image-credits",
         "5"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3258,6 +3510,7 @@
         "image-credits",
         "6"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3277,6 +3530,7 @@
         "image-credits",
         "7"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3296,6 +3550,7 @@
         "image-credits",
         "8"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3315,6 +3570,7 @@
         "image-credits",
         "9"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3333,6 +3589,7 @@
         "zh",
         "image-credits"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3350,6 +3607,7 @@
         "main",
         "zh"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3368,6 +3626,7 @@
         "zh",
         "legal"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3386,6 +3645,7 @@
         "zh",
         "paths"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3404,6 +3664,7 @@
         "zh",
         "photos"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3422,6 +3683,7 @@
         "zh",
         "recent"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3440,6 +3702,7 @@
         "zh",
         "search"
       ],
+      "kind": [],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3458,6 +3721,10 @@
         "zh",
         "stages",
         "delivery"
+      ],
+      "kind": [
+        "station",
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [
@@ -3480,6 +3747,10 @@
         "stages",
         "editing"
       ],
+      "kind": [
+        "station",
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [
         "editing"
@@ -3500,6 +3771,10 @@
         "zh",
         "stages",
         "finish"
+      ],
+      "kind": [
+        "station",
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [
@@ -3522,6 +3797,10 @@
         "stages",
         "generation"
       ],
+      "kind": [
+        "station",
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [
         "generation"
@@ -3542,6 +3821,10 @@
         "zh",
         "stages"
       ],
+      "kind": [
+        "station",
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3560,6 +3843,10 @@
         "zh",
         "stages",
         "initiation"
+      ],
+      "kind": [
+        "station",
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [
@@ -3582,6 +3869,10 @@
         "stages",
         "keyframes"
       ],
+      "kind": [
+        "station",
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [
         "keyframes"
@@ -3602,6 +3893,10 @@
         "zh",
         "stages",
         "script"
+      ],
+      "kind": [
+        "station",
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [
@@ -3624,6 +3919,10 @@
         "stages",
         "sound"
       ],
+      "kind": [
+        "station",
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [
         "sound"
@@ -3644,6 +3943,10 @@
         "zh",
         "stages",
         "story"
+      ],
+      "kind": [
+        "station",
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [
@@ -3666,6 +3969,10 @@
         "stages",
         "storyboard"
       ],
+      "kind": [
+        "station",
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [
         "storyboard"
@@ -3687,6 +3994,9 @@
         "topics",
         "animation-2d"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3705,6 +4015,9 @@
         "zh",
         "topics",
         "animation-3d"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -3725,6 +4038,9 @@
         "topics",
         "animation-motion"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3743,6 +4059,9 @@
         "zh",
         "topics",
         "animation-principles"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -3763,6 +4082,9 @@
         "topics",
         "context-ai"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3781,6 +4103,9 @@
         "zh",
         "topics",
         "context-history"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -3801,6 +4126,9 @@
         "topics",
         "context-law"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3819,6 +4147,9 @@
         "zh",
         "topics",
         "context-literacy"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -3839,6 +4170,9 @@
         "topics",
         "formats-brand"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3857,6 +4191,9 @@
         "zh",
         "topics",
         "formats-doc"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -3877,6 +4214,9 @@
         "topics",
         "formats-product"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3896,6 +4236,9 @@
         "topics",
         "formats-social"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3913,6 +4256,9 @@
         "main",
         "zh",
         "topics"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -3933,6 +4279,9 @@
         "topics",
         "main-business"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3951,6 +4300,9 @@
         "zh",
         "topics",
         "main-client"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -3971,6 +4323,9 @@
         "topics",
         "main-craft"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3989,6 +4344,9 @@
         "zh",
         "topics",
         "main-firstfilm"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -4009,6 +4367,9 @@
         "topics",
         "post-audio"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4027,6 +4388,9 @@
         "zh",
         "topics",
         "post-color"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -4047,6 +4411,9 @@
         "topics",
         "post-delivery"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4065,6 +4432,9 @@
         "zh",
         "topics",
         "post-edit"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -4085,6 +4455,9 @@
         "topics",
         "post-workflow"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4103,6 +4476,9 @@
         "zh",
         "topics",
         "shoot-exposure"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -4123,6 +4499,9 @@
         "topics",
         "shoot-field"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4141,6 +4520,9 @@
         "zh",
         "topics",
         "shoot-interview"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -4161,6 +4543,9 @@
         "topics",
         "shoot-light"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4179,6 +4564,9 @@
         "zh",
         "topics",
         "shoot-sound"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -4199,6 +4587,9 @@
         "topics",
         "story-dialogue"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4217,6 +4608,9 @@
         "zh",
         "topics",
         "story-structure"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -4237,6 +4631,9 @@
         "topics",
         "story-writing"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4255,6 +4652,9 @@
         "zh",
         "topics",
         "tools-buy"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -4275,6 +4675,9 @@
         "topics",
         "tools-calc"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4293,6 +4696,9 @@
         "zh",
         "topics",
         "tools-camera"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -4313,6 +4719,9 @@
         "topics",
         "tools-light-audio"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4331,6 +4740,9 @@
         "zh",
         "topics",
         "tools-post"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],
@@ -4351,6 +4763,9 @@
         "topics",
         "tools-storage"
       ],
+      "kind": [
+        "encyclopedia"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4369,6 +4784,31 @@
         "zh",
         "topics",
         "tools-support"
+      ],
+      "kind": [
+        "encyclopedia"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "竖屏短剧入门专题：从钩子到分账的 10 个关键概念",
+      "summary": "把竖屏、钩子、反转、付费卡点、完播、投流 ROI、分账等 10 个高频词放回制作与观看场景，逐条给出定义、常见误解和权威长文入口。",
+      "url": "https://tvcn.org/topics/vertical-drama-abc/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "topics",
+        "vertical-drama-abc"
+      ],
+      "kind": [
+        "encyclopedia"
       ],
       "fmt": [],
       "stg": [],

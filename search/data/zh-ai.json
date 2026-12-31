@@ -17,6 +17,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -34,6 +37,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -50,6 +56,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "brand-corporate",
@@ -79,6 +88,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "narrative-short",
@@ -115,6 +127,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -131,6 +146,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "vertical-drama"
@@ -154,6 +172,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -174,6 +195,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "vertical-drama"
@@ -198,6 +222,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -219,6 +246,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -235,6 +265,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "vertical-drama"
@@ -258,6 +291,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -278,6 +314,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "vertical-drama"
@@ -301,6 +340,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -323,6 +365,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "explainer-tutorial",
@@ -351,6 +396,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -367,6 +415,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -385,6 +436,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -401,6 +455,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -419,6 +476,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -435,6 +495,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "explainer-tutorial",
@@ -462,6 +525,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "explainer-tutorial",
         "vertical-drama",
@@ -487,6 +553,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "brand-corporate",
@@ -517,6 +586,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "instrumental-score",
         "music-video",
@@ -544,6 +616,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc",
@@ -573,6 +648,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -589,6 +667,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "narrative-short",
@@ -616,6 +697,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "scenery-atmosphere",
         "narrative-short",
@@ -642,6 +726,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "music-video",
@@ -671,6 +758,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "pipeline"
       ],
       "fmt": [
         "animation-comic"
@@ -702,6 +792,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "pipeline"
+      ],
       "fmt": [
         "audiobook-audio-drama"
       ],
@@ -728,6 +821,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "pipeline"
       ],
       "fmt": [
         "brand-corporate"
@@ -757,6 +853,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "pipeline"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -773,6 +872,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "pipeline"
       ],
       "fmt": [
         "documentary-archive"
@@ -804,6 +906,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "pipeline"
+      ],
       "fmt": [
         "event-highlight"
       ],
@@ -830,6 +935,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "pipeline"
       ],
       "fmt": [
         "explainer-tutorial"
@@ -861,6 +969,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "pipeline"
+      ],
       "fmt": [
         "game-stream-vtuber"
       ],
@@ -888,6 +999,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "pipeline"
       ],
       "fmt": [
         "game-tech-trailer"
@@ -918,6 +1032,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "pipeline"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -934,6 +1051,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "pipeline"
       ],
       "fmt": [
         "instrumental-score"
@@ -963,6 +1083,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "pipeline"
       ],
       "fmt": [
         "kids-storybook"
@@ -994,6 +1117,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "pipeline"
+      ],
       "fmt": [
         "local-life-food"
       ],
@@ -1024,6 +1150,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "pipeline"
+      ],
       "fmt": [
         "localization-dubbing"
       ],
@@ -1049,6 +1178,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "pipeline"
       ],
       "fmt": [
         "motion-graphics-loop"
@@ -1077,6 +1209,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "pipeline"
       ],
       "fmt": [
         "music-video"
@@ -1109,6 +1244,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "pipeline"
+      ],
       "fmt": [
         "narrative-short"
       ],
@@ -1139,6 +1277,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "pipeline"
+      ],
       "fmt": [
         "photo-memoir"
       ],
@@ -1168,6 +1309,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "pipeline"
+      ],
       "fmt": [
         "podcast-interview"
       ],
@@ -1196,6 +1340,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "pipeline"
+      ],
       "fmt": [
         "product-ecommerce"
       ],
@@ -1223,6 +1370,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "pipeline"
       ],
       "fmt": [
         "property-interior"
@@ -1254,6 +1404,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "pipeline"
+      ],
       "fmt": [
         "public-service"
       ],
@@ -1283,6 +1436,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "pipeline"
+      ],
       "fmt": [
         "repurpose-clips"
       ],
@@ -1307,6 +1463,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "pipeline"
       ],
       "fmt": [
         "scenery-atmosphere"
@@ -1334,6 +1493,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "pipeline"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -1363,6 +1525,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "pipeline"
       ],
       "fmt": [
         "vertical-drama"
@@ -1394,6 +1559,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1410,6 +1578,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc",
@@ -1438,6 +1609,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "product-ecommerce",
         "talking-head-ugc"
@@ -1465,6 +1639,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "product-ecommerce",
         "brand-corporate"
@@ -1490,6 +1667,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "product-ecommerce",
@@ -1520,6 +1700,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [
         "product-ecommerce"
       ],
@@ -1546,6 +1729,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc"
@@ -1574,6 +1760,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1590,6 +1779,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -1608,6 +1800,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1624,6 +1819,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -1642,6 +1840,10 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "station",
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1658,6 +1860,10 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "station",
+        "course"
       ],
       "fmt": [
         "narrative-short"
@@ -1680,6 +1886,10 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "station",
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1696,6 +1906,10 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "station",
+        "course"
       ],
       "fmt": [
         "narrative-short"
@@ -1718,6 +1932,10 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "station",
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1734,6 +1952,10 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "station",
+        "course"
       ],
       "fmt": [
         "narrative-short"
@@ -1756,6 +1978,10 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "station",
+        "course"
+      ],
       "fmt": [
         "narrative-short"
       ],
@@ -1777,6 +2003,10 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "station",
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1793,6 +2023,10 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "station",
+        "course"
       ],
       "fmt": [
         "narrative-short"
@@ -1815,6 +2049,10 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "station",
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1832,6 +2070,10 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "station",
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1848,6 +2090,10 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "station",
+        "course"
       ],
       "fmt": [
         "narrative-short"
@@ -1870,6 +2116,10 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "station",
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1886,6 +2136,10 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "station",
+        "course"
       ],
       "fmt": [],
       "stg": [],
@@ -1904,6 +2158,10 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "station",
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1921,6 +2179,10 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "station",
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1937,6 +2199,10 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "station",
+        "course"
       ],
       "fmt": [
         "narrative-short"
@@ -1959,6 +2225,10 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "station",
+        "course"
+      ],
       "fmt": [
         "narrative-short"
       ],
@@ -1979,6 +2249,10 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "station",
+        "course"
       ],
       "fmt": [
         "narrative-short"
@@ -2001,6 +2275,10 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "station",
+        "course"
+      ],
       "fmt": [
         "narrative-short"
       ],
@@ -2021,6 +2299,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "talking-head-ugc",
@@ -2047,6 +2328,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "scenery-atmosphere",
@@ -2075,6 +2359,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2091,6 +2378,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "scenery-atmosphere",
@@ -2121,6 +2411,9 @@
         "AI",
         "视频"
       ],
+      "kind": [
+        "course"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -2137,6 +2430,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "narrative-short",
@@ -2166,6 +2462,9 @@
       "tags": [
         "AI",
         "视频"
+      ],
+      "kind": [
+        "course"
       ],
       "fmt": [
         "narrative-short",

@@ -22,6 +22,9 @@
         "新闻",
         "24小时"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -42,6 +45,9 @@
         "中文",
         "央视",
         "综合"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -65,6 +71,9 @@
         "国际",
         "中文"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -85,6 +94,9 @@
         "中文",
         "央视",
         "总入口"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -108,6 +120,9 @@
         "English",
         "国际"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -129,6 +144,9 @@
         "English",
         "国际",
         "中东"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -152,6 +170,9 @@
         "日本",
         "亚洲"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -174,6 +195,9 @@
         "英国",
         "突发"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -194,6 +218,9 @@
         "English",
         "English",
         "欧洲"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -216,6 +243,9 @@
         "English",
         "美国"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -236,6 +266,9 @@
         "English",
         "English",
         "美国"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -258,6 +291,9 @@
         "English",
         "东南亚"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -278,6 +314,9 @@
         "English",
         "English",
         "加拿大"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -300,6 +339,9 @@
         "English",
         "加拿大"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -321,6 +363,9 @@
         "English",
         "澳大利亚"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -341,6 +386,9 @@
         "中文",
         "央视",
         "体育"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -364,6 +412,9 @@
         "体育",
         "赛事"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -384,6 +435,9 @@
         "中文",
         "央视",
         "财经"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -407,6 +461,9 @@
         "财经",
         "美股"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -428,6 +485,9 @@
         "English",
         "航天",
         "NASA"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -451,6 +511,9 @@
         "航天",
         "点播"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -472,6 +535,9 @@
         "English",
         "航天",
         "欧洲"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -495,6 +561,9 @@
         "慢直播",
         "动物"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -516,6 +585,9 @@
         "English",
         "海洋",
         "慢直播"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -539,6 +611,9 @@
         "动物",
         "慢直播"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -560,6 +635,9 @@
         "央视",
         "戏曲",
         "文化"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -583,6 +661,9 @@
         "音乐",
         "文化"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -604,6 +685,9 @@
         "国际",
         "新闻",
         "英语"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -627,6 +711,9 @@
         "新闻",
         "欧洲"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -648,6 +735,9 @@
         "美国",
         "新闻",
         "英语"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -671,6 +761,9 @@
         "国际",
         "新闻"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -692,6 +785,9 @@
         "国际",
         "新闻",
         "中东"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -715,6 +811,9 @@
         "国际",
         "文化"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -736,6 +835,9 @@
         "足球",
         "赛事",
         "集锦"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -759,6 +861,9 @@
         "音乐",
         "直播"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -780,6 +885,9 @@
         "财经",
         "市场",
         "英语"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -803,6 +911,9 @@
         "美股",
         "直播"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -824,6 +935,9 @@
         "航天",
         "火箭",
         "发射"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -847,6 +961,9 @@
         "火箭",
         "直播"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -868,6 +985,9 @@
         "航天",
         "火箭",
         "新西兰"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -891,6 +1011,9 @@
         "摄像头",
         "自然"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -912,6 +1035,9 @@
         "动物",
         "摄像头",
         "自然"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -935,6 +1061,9 @@
         "慢直播",
         "自然"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -956,6 +1085,9 @@
         "音乐",
         "现场",
         "DJ"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -979,6 +1111,9 @@
         "音乐",
         "法国"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1000,6 +1135,9 @@
         "CGTN",
         "法语",
         "国际新闻"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1023,6 +1161,9 @@
         "西语",
         "国际新闻"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1044,6 +1185,9 @@
         "CGTN",
         "阿语",
         "国际新闻"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1067,6 +1211,9 @@
         "日语",
         "日本新闻"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1088,6 +1235,9 @@
         "DW",
         "西语",
         "欧洲新闻"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1111,6 +1261,9 @@
         "阿语",
         "中东"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1132,6 +1285,9 @@
         "电竞",
         "CS",
         "Twitch"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1155,6 +1311,9 @@
         "BLAST",
         "Twitch"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1176,6 +1335,9 @@
         "第一财经",
         "A股",
         "中文"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1199,6 +1361,9 @@
         "股市",
         "中文"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1220,6 +1385,9 @@
         "ARTE",
         "音乐会",
         "欧洲"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1243,6 +1411,9 @@
         "日本航天",
         "官方"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1264,6 +1435,9 @@
         "ISRO",
         "印度航天",
         "官方"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1287,6 +1461,9 @@
         "欧洲航天",
         "发射"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1308,6 +1485,9 @@
         "国家公园",
         "黄石",
         "慢直播"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1331,6 +1511,9 @@
         "纪录片",
         "中文"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1352,6 +1535,9 @@
         "央视",
         "科教",
         "中文"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1375,6 +1561,9 @@
         "少儿",
         "动画"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1396,6 +1585,9 @@
         "BBC",
         "少儿",
         "英语"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1419,6 +1611,9 @@
         "纪录片",
         "英文"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1440,6 +1635,9 @@
         "哔哩哔哩",
         "纪录片",
         "片单"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1463,6 +1661,9 @@
         "片库",
         "中文"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1484,6 +1685,9 @@
         "纪录片",
         "订阅",
         "科普"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1507,6 +1711,9 @@
         "自然",
         "科普"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1528,6 +1735,9 @@
         "史密森尼",
         "历史",
         "纪录片"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1551,6 +1761,9 @@
         "动画",
         "家长控制"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1572,6 +1785,9 @@
         "少儿",
         "学龄前",
         "动画"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1595,6 +1811,9 @@
         "动画",
         "Nickelodeon"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1616,6 +1835,9 @@
         "少儿",
         "启蒙",
         "芝麻街"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1639,6 +1861,9 @@
         "科普",
         "动物"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1660,6 +1885,9 @@
         "央视",
         "综艺",
         "文艺"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1683,6 +1911,9 @@
         "音乐会",
         "大剧院"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1704,6 +1935,9 @@
         "古典音乐",
         "爵士",
         "音乐节"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1727,6 +1961,9 @@
         "免费",
         "欧洲"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1748,6 +1985,9 @@
         "柏林爱乐",
         "音乐会",
         "订阅"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1771,6 +2011,9 @@
         "中国",
         "任务"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1792,6 +2035,9 @@
         "航天",
         "探月",
         "中国"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1815,6 +2061,9 @@
         "自然",
         "央视网"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1836,6 +2085,9 @@
         "熊猫",
         "直播",
         "慢直播"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -1859,6 +2111,9 @@
         "慢直播",
         "非洲"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1881,6 +2136,9 @@
         "水族馆",
         "直播"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -1902,6 +2160,9 @@
         "奇幻",
         "独孤求败",
         "灶台小王子"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -1927,6 +2188,9 @@
         "陈昊宇",
         "99号"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -1948,6 +2212,9 @@
         "漫剧",
         "漫剧",
         "家庭"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -1973,6 +2240,9 @@
         "秦关",
         "南柔"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -1996,6 +2266,9 @@
         "古装",
         "苏清鸢",
         "萧景珩"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2021,6 +2294,9 @@
         "张旋",
         "黄云云"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2044,6 +2320,9 @@
         "爱情",
         "马秋元",
         "沉思"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2069,6 +2348,9 @@
         "苏休",
         "敲门鬼"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2090,6 +2372,9 @@
         "漫剧",
         "漫剧",
         "奇幻"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2115,6 +2400,9 @@
         "二狗子",
         "沈娘"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2138,6 +2426,9 @@
         "玄幻",
         "叶秋",
         "明月"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2163,6 +2454,9 @@
         "涂山瑶",
         "霍云铮"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2186,6 +2480,9 @@
         "玄幻",
         "殷念",
         "元辛碎"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2211,6 +2508,9 @@
         "贺平生",
         "王敦"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2234,6 +2534,9 @@
         "都市",
         "徐晓莉",
         "王彪"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2259,6 +2562,9 @@
         "沈知意",
         "陆峥"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2282,6 +2588,9 @@
         "古装",
         "韩相宜",
         "傅卿尘"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2307,6 +2616,9 @@
         "苏休",
         "敲门鬼"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2330,6 +2642,9 @@
         "奇幻",
         "南栀",
         "南屿"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2355,6 +2670,9 @@
         "周易",
         "长孙皇后"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2377,6 +2695,9 @@
         "年代",
         "人生转折",
         "年代创业"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2401,6 +2722,9 @@
         "新生成长",
         "奇幻脑洞"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2423,6 +2747,9 @@
         "爱情",
         "都市爱情",
         "日久生情"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2447,6 +2774,9 @@
         "女性成长",
         "命运翻盘"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2469,6 +2799,9 @@
         "成长",
         "女性成长",
         "咎由自取"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2493,6 +2826,9 @@
         "朝堂谋略",
         "恩怨谋略"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2515,6 +2851,9 @@
         "都市",
         "人生转折",
         "日久生情"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2539,6 +2878,9 @@
         "年代风云",
         "势力纷争"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2561,6 +2903,9 @@
         "灾难",
         "末世灾难",
         "奇幻脑洞"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2585,6 +2930,9 @@
         "都市爱情",
         "穿书"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2607,6 +2955,9 @@
         "古装",
         "朝堂谋略",
         "古装传奇"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2631,6 +2982,9 @@
         "人生转折",
         "家庭温情"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2653,6 +3007,9 @@
         "都市",
         "都市日常",
         "正反交锋"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2677,6 +3034,9 @@
         "女性成长",
         "隐藏实力"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2699,6 +3059,9 @@
         "家庭",
         "家庭伦理",
         "隐藏实力"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2723,6 +3086,9 @@
         "年代爱情",
         "家庭温情"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2745,6 +3111,9 @@
         "爱情",
         "年代爱情",
         "高糖甜蜜"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2769,6 +3138,9 @@
         "年代爱情",
         "先婚后爱"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2791,6 +3163,9 @@
         "古装",
         "朝堂谋略",
         "古风爱情"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2815,6 +3190,9 @@
         "警匪刑侦",
         "大男主"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2837,6 +3215,9 @@
         "家庭",
         "家庭伦理",
         "揭露阴谋"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2861,6 +3242,9 @@
         "都市爱情",
         "萌宝助攻"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2883,6 +3267,9 @@
         "动作",
         "火拼对决",
         "打击犯罪"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2907,6 +3294,9 @@
         "家庭温情",
         "正反交锋"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2929,6 +3319,9 @@
         "都市",
         "轻喜剧",
         "隐藏实力"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2953,6 +3346,9 @@
         "都市爱情",
         "故人重逢"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -2975,6 +3371,9 @@
         "爱情",
         "都市爱情",
         "日久生情"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -2999,6 +3398,9 @@
         "奇幻脑洞",
         "玄学"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3021,6 +3423,9 @@
         "爱情",
         "都市爱情",
         "先婚后爱"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3045,6 +3450,9 @@
         "新生成长",
         "自我救赎"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3067,6 +3475,9 @@
         "奇幻",
         "奇幻脑洞",
         "高能生存"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3091,6 +3502,9 @@
         "玄幻仙侠",
         "势力纷争"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3113,6 +3527,9 @@
         "古装",
         "古装传奇",
         "朝堂谋略"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3137,6 +3554,9 @@
         "玄幻仙侠",
         "系统"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3159,6 +3579,9 @@
         "反转",
         "奇幻脑洞",
         "命运翻盘"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3183,6 +3606,9 @@
         "奇幻脑洞",
         "时空穿梭"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3205,6 +3631,9 @@
         "奇幻",
         "奇幻脑洞",
         "时空穿梭"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3229,6 +3658,9 @@
         "奇幻脑洞",
         "能源危机"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3251,6 +3683,9 @@
         "奇幻",
         "奇幻脑洞",
         "末世灾难"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3275,6 +3710,9 @@
         "奇幻脑洞",
         "诡秘冒险"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3297,6 +3735,9 @@
         "爱情",
         "都市爱情",
         "日久生情"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3321,6 +3762,9 @@
         "朝堂谋略",
         "奇幻脑洞"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3343,6 +3787,9 @@
         "爱情",
         "古风爱情",
         "先婚后爱"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3367,6 +3814,9 @@
         "古风爱情",
         "正反交锋"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3389,6 +3839,9 @@
         "家庭",
         "家庭温情",
         "困境突破"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3413,6 +3866,9 @@
         "女性成长",
         "正反交锋"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3435,6 +3891,9 @@
         "年代",
         "年代亲情",
         "奇幻脑洞"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3459,6 +3918,9 @@
         "人生转折",
         "经营奋斗"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3481,6 +3943,9 @@
         "爱情",
         "年代爱情",
         "系统"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3505,6 +3970,9 @@
         "年代爱情",
         "奇幻脑洞"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3527,6 +3995,9 @@
         "爱情",
         "都市爱情",
         "闪婚"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3551,6 +4022,9 @@
         "都市日常",
         "反套路主角"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3573,6 +4047,9 @@
         "年代",
         "年代亲情",
         "年代爱情"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3597,6 +4074,9 @@
         "年代创业",
         "日久生情"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3619,6 +4099,9 @@
         "家庭",
         "家庭伦理",
         "错位人生"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3643,6 +4126,9 @@
         "女性成长",
         "姐妹情"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3665,6 +4151,9 @@
         "家庭",
         "家庭伦理",
         "正反交锋"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3689,6 +4178,9 @@
         "奇幻脑洞",
         "副本闯关"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3711,6 +4203,9 @@
         "悬疑",
         "悬疑推理",
         "时空逆转"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3735,6 +4230,9 @@
         "悬疑推理",
         "大男主"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3755,6 +4253,9 @@
         "zh",
         "guides",
         "culture-live-guide"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "music-video",
@@ -3777,6 +4278,9 @@
         "zh",
         "guides"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3795,6 +4299,9 @@
         "zh",
         "guides",
         "live-guide"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "game-stream-vtuber"
@@ -3817,6 +4324,9 @@
         "guides",
         "short-drama-genres-guide"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3838,6 +4348,9 @@
         "guides",
         "short-drama-glossary"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3856,6 +4369,9 @@
         "zh",
         "guides",
         "short-drama-guide"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -3878,6 +4394,9 @@
         "guides",
         "short-drama-platform-guide"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -3899,6 +4418,9 @@
         "guides",
         "sports-live-guide"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3918,6 +4440,9 @@
         "guides",
         "world-news-live-guide"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "talking-head-ugc"
       ],
@@ -3925,8 +4450,8 @@
       "era": []
     },
     {
-      "title": "看视频 · 全球直播导航与热播短剧推荐",
-      "summary": "全球官方直播入口导航 + 热播短剧分类推荐，按分类找到你想看的直播与短剧，直达官方来源观看。",
+      "title": "看视频 · 直播、平台、短剧官方直达",
+      "summary": "搜直播、平台、短剧和片单，点一下直达官方页面；TVCN 看视频不托管、不转播视频。",
       "url": "https://watch.tvcn.org/",
       "site": "watch",
       "siteName": "看视频",
@@ -3936,6 +4461,9 @@
       "tags": [
         "watch",
         "zh"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -3957,6 +4485,9 @@
         "category",
         "culture"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -3976,6 +4507,9 @@
         "live",
         "category",
         "documentary"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -3997,6 +4531,9 @@
         "category",
         "finance"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4016,6 +4553,9 @@
         "live",
         "category",
         "kids"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -4037,6 +4577,9 @@
         "category",
         "nature"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4056,6 +4599,9 @@
         "live",
         "category",
         "news"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -4077,6 +4623,9 @@
         "category",
         "sports"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4097,6 +4646,9 @@
         "category",
         "tech"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4114,6 +4666,9 @@
         "watch",
         "zh",
         "live"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [],
       "stg": [],
@@ -4133,6 +4688,9 @@
         "zh",
         "method"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [],
       "stg": [],
       "era": []
@@ -4150,6 +4708,9 @@
         "watch",
         "zh",
         "picks"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "narrative-short"
@@ -4170,6 +4731,9 @@
         "watch",
         "zh",
         "platforms"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "documentary-archive"
@@ -4193,6 +4757,9 @@
         "category",
         "action"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4214,6 +4781,9 @@
         "shorts",
         "category",
         "career"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4237,6 +4807,9 @@
         "category",
         "era"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4258,6 +4831,9 @@
         "shorts",
         "category",
         "family"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4281,6 +4857,9 @@
         "category",
         "fantasy"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4302,6 +4881,9 @@
         "shorts",
         "category",
         "growth"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4325,6 +4907,9 @@
         "category",
         "guzhuang"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4346,6 +4931,9 @@
         "shorts",
         "category",
         "romance"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4369,6 +4957,9 @@
         "category",
         "sweet"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4390,6 +4981,9 @@
         "shorts",
         "category",
         "xuanhuan"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4413,6 +5007,9 @@
         "detail",
         "7691182205371960345"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4434,6 +5031,9 @@
         "shorts",
         "detail",
         "7697459724635098174"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4457,6 +5057,9 @@
         "detail",
         "7698294694886788121"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4478,6 +5081,9 @@
         "shorts",
         "detail",
         "7699513062054710296"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4501,6 +5107,9 @@
         "detail",
         "7703596559572667454"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4522,6 +5131,9 @@
         "shorts",
         "detail",
         "7704198280871152664"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4545,6 +5157,9 @@
         "detail",
         "7704199196974255128"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4566,6 +5181,9 @@
         "shorts",
         "detail",
         "7704504409945803801"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4589,6 +5207,9 @@
         "detail",
         "7704577081954274328"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4610,6 +5231,9 @@
         "shorts",
         "detail",
         "7704681967198948414"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4633,6 +5257,9 @@
         "detail",
         "7705824595416190014"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4654,6 +5281,9 @@
         "shorts",
         "detail",
         "7706077062456413209"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4677,6 +5307,9 @@
         "detail",
         "7706160633519033369"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4698,6 +5331,9 @@
         "shorts",
         "detail",
         "7706374619741047832"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4721,6 +5357,9 @@
         "detail",
         "7706535329108347929"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4742,6 +5381,9 @@
         "shorts",
         "detail",
         "7707978318166903833"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4765,6 +5407,9 @@
         "detail",
         "7709043707021904921"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4786,6 +5431,9 @@
         "shorts",
         "detail",
         "7709066952097926168"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4809,6 +5457,9 @@
         "detail",
         "7709512254240066584"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4830,6 +5481,9 @@
         "shorts",
         "detail",
         "7710503618658454553"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4853,6 +5507,9 @@
         "detail",
         "7710529905368239166"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4874,6 +5531,9 @@
         "shorts",
         "detail",
         "7711301764292561944"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4897,6 +5557,9 @@
         "detail",
         "7711686067681758270"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4918,6 +5581,9 @@
         "shorts",
         "detail",
         "7711747072818416665"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4941,6 +5607,9 @@
         "detail",
         "7711923910102502425"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -4962,6 +5631,9 @@
         "shorts",
         "detail",
         "7711953701363010622"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -4985,6 +5657,9 @@
         "detail",
         "7712033187060255768"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5006,6 +5681,9 @@
         "shorts",
         "detail",
         "7712060374287125566"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5029,6 +5707,9 @@
         "detail",
         "7712731937495845913"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5050,6 +5731,9 @@
         "shorts",
         "detail",
         "7712747464637287448"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5073,6 +5757,9 @@
         "detail",
         "7712756416481610777"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5094,6 +5781,9 @@
         "shorts",
         "detail",
         "7712784076955978777"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5117,6 +5807,9 @@
         "detail",
         "7712851756568284185"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5138,6 +5831,9 @@
         "shorts",
         "detail",
         "7712873662495329304"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5161,6 +5857,9 @@
         "detail",
         "7712876502823488536"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5182,6 +5881,9 @@
         "shorts",
         "detail",
         "7713551972216884286"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5205,6 +5907,9 @@
         "detail",
         "7713889777463856153"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5226,6 +5931,9 @@
         "shorts",
         "detail",
         "7713949814647426073"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5249,6 +5957,9 @@
         "detail",
         "7713964856067492926"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5270,6 +5981,9 @@
         "shorts",
         "detail",
         "7714002574868761624"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5293,6 +6007,9 @@
         "detail",
         "7714194373080009752"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5314,6 +6031,9 @@
         "shorts",
         "detail",
         "7714261511379618840"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5337,6 +6057,9 @@
         "detail",
         "7714334117793369112"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5358,6 +6081,9 @@
         "shorts",
         "detail",
         "7714343577165253657"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5381,6 +6107,9 @@
         "detail",
         "7714345386122431512"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5402,6 +6131,9 @@
         "shorts",
         "detail",
         "7714355432025754648"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5425,6 +6157,9 @@
         "detail",
         "7714542672223947801"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5446,6 +6181,9 @@
         "shorts",
         "detail",
         "7714630826830351422"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5469,6 +6207,9 @@
         "detail",
         "7714661157558045720"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5490,6 +6231,9 @@
         "shorts",
         "detail",
         "7714722959281114136"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5513,6 +6257,9 @@
         "detail",
         "7714901876327599128"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5534,6 +6281,9 @@
         "shorts",
         "detail",
         "7714941179023871038"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5557,6 +6307,9 @@
         "detail",
         "7715003027941248025"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5578,6 +6331,9 @@
         "shorts",
         "detail",
         "7715039361833634878"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5601,6 +6357,9 @@
         "detail",
         "7715133848593386521"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5622,6 +6381,9 @@
         "shorts",
         "detail",
         "7715335778825423896"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5645,6 +6407,9 @@
         "detail",
         "7715750212689480728"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5666,6 +6431,9 @@
         "shorts",
         "detail",
         "7715787143934643262"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5689,6 +6457,9 @@
         "detail",
         "7715848793123458073"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5710,6 +6481,9 @@
         "shorts",
         "detail",
         "7716027118269778969"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5733,6 +6507,9 @@
         "detail",
         "7716102616635149374"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5754,6 +6531,9 @@
         "shorts",
         "detail",
         "7716397252754820158"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5777,6 +6557,9 @@
         "detail",
         "7716492726895660094"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5798,6 +6581,9 @@
         "shorts",
         "detail",
         "7716492785905306686"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5821,6 +6607,9 @@
         "detail",
         "7716508242787978264"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5842,6 +6631,9 @@
         "shorts",
         "detail",
         "7716780478744759358"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5865,6 +6657,9 @@
         "detail",
         "7716845865192672318"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5886,6 +6681,9 @@
         "shorts",
         "detail",
         "7717114600717569048"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5909,6 +6707,9 @@
         "detail",
         "7717144511784176702"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5930,6 +6731,9 @@
         "shorts",
         "detail",
         "7717145787175554072"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5953,6 +6757,9 @@
         "detail",
         "7717169493528562750"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -5974,6 +6781,9 @@
         "shorts",
         "detail",
         "7717175195319929918"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -5997,6 +6807,9 @@
         "detail",
         "7717219491817475096"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -6018,6 +6831,9 @@
         "shorts",
         "detail",
         "7717656028162051134"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -6041,6 +6857,9 @@
         "detail",
         "7717682679008742424"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -6062,6 +6881,9 @@
         "shorts",
         "detail",
         "7717711678774709310"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -6085,6 +6907,9 @@
         "detail",
         "7718287829192690750"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -6106,6 +6931,9 @@
         "shorts",
         "detail",
         "7718297401026432062"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -6129,6 +6957,9 @@
         "detail",
         "7718390600701070398"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -6151,6 +6982,9 @@
         "detail",
         "7719033944179493950"
       ],
+      "kind": [
+        "watch"
+      ],
       "fmt": [
         "vertical-drama"
       ],
@@ -6170,6 +7004,9 @@
         "watch",
         "zh",
         "shorts"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
@@ -6191,6 +7028,9 @@
         "zh",
         "shorts",
         "method"
+      ],
+      "kind": [
+        "watch"
       ],
       "fmt": [
         "vertical-drama"
