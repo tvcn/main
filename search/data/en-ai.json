@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-31",
   "lang": "en",
   "site": "ai",
-  "total": 93,
+  "total": 96,
   "items": [
     {
       "title": "About and editorial standards: how we write AI video guides",
@@ -2025,6 +2025,66 @@
       "stg": [
         "keyframes"
       ],
+      "era": []
+    },
+    {
+      "title": "Mainline A run file: Ferry Cold Brew Tea",
+      "summary": "All ten stations from 00 brief to 09 delivery: four anchors, six LTX-2.5 shots, one Chinese VO line and a 24 s original bed assembled locally into a 38 s…",
+      "url": "https://ai.tvcn.org/en/studio/mainlines/product-ecommerce/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "kind": [
+        "course"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Mainline C run file: Xiaodu’s Workbench (45.84 s vertical)",
+      "summary": "Ten stations from 00 to 09: reuse P4’s Qwen-Image 2512 fictional-host anchor, generate eight new lines with local Qwen3-TTS, lay an ACE-Step bed underneath…",
+      "url": "https://ai.tvcn.org/en/studio/mainlines/talking-head-ugc/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "kind": [
+        "course"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Mainline D run file: Echo Post Office (two episodes)",
+      "summary": "All ten stations: four vertical character/set anchors, twelve 5 s LTX-2.5 vertical clips, five local VO lines and a score assembled into two 36 s episodes…",
+      "url": "https://ai.tvcn.org/en/studio/mainlines/vertical-drama/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "kind": [
+        "course"
+      ],
+      "fmt": [],
+      "stg": [],
       "era": []
     },
     {

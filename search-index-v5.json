@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-31",
-  "total": 4404,
+  "total": 4410,
   "items": [
     {
       "title": "职业与接单",
@@ -43863,6 +43863,66 @@
       "era": []
     },
     {
+      "title": "Mainline A run file: Ferry Cold Brew Tea",
+      "summary": "All ten stations from 00 brief to 09 delivery: four anchors, six LTX-2.5 shots, one Chinese VO line and a 24 s original bed assembled locally into a 38 s…",
+      "url": "https://ai.tvcn.org/en/studio/mainlines/product-ecommerce/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "kind": [
+        "course"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Mainline C run file: Xiaodu’s Workbench (45.84 s vertical)",
+      "summary": "Ten stations from 00 to 09: reuse P4’s Qwen-Image 2512 fictional-host anchor, generate eight new lines with local Qwen3-TTS, lay an ACE-Step bed underneath…",
+      "url": "https://ai.tvcn.org/en/studio/mainlines/talking-head-ugc/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "kind": [
+        "course"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Mainline D run file: Echo Post Office (two episodes)",
+      "summary": "All ten stations: four vertical character/set anchors, twelve 5 s LTX-2.5 vertical clips, five local VO lines and a score assembled into two 36 s episodes…",
+      "url": "https://ai.tvcn.org/en/studio/mainlines/vertical-drama/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI · EN",
+      "lang": "en",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "kind": [
+        "course"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "The Ferry Lamp: the 50-second landscape main sample project",
       "summary": "Studio's main sample The Ferry Lamp: 50 s landscape 16:9, 1920×1080, 24 fps, 10 shots × 5 s, five narration lines and no dialogue; two leads (Lao Zhou…",
       "url": "https://ai.tvcn.org/en/studio/project/",
@@ -45977,6 +46037,69 @@
       "stg": [
         "keyframes"
       ],
+      "era": []
+    },
+    {
+      "title": "A · 产品短片实跑档案：渡口冷萃茶",
+      "summary": "从 00 立项到 09 交付走完 10 个工位：4 张锚点、6 条 LTX-2.5 镜头、1 句中文旁白与 24 秒原创配乐，在本机合成为 38 秒完整广告并通过 QC 7 项。",
+      "url": "https://ai.tvcn.org/studio/mainlines/product-ecommerce/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "kind": [
+        "station",
+        "course"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "C · 口播实跑档案：小渡的工作台（45.84 秒竖屏）",
+      "summary": "按 00 立项到 09 交付走完 10 站：复用 P4 的 Qwen-Image 2512 虚构主持人锚点，用本地 Qwen3-TTS 生成 8 句新旁白，ACE-Step 配乐打底，FFmpeg 完成竖屏双构图、字幕与混音，产出 45.84 秒可看的口播成片。",
+      "url": "https://ai.tvcn.org/studio/mainlines/talking-head-ugc/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "kind": [
+        "station",
+        "course"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "D · 竖屏短剧实跑档案：回声邮局（两集）",
+      "summary": "从 00 立项到 09 交付走完 10 站：4 张竖版角色/场景锚点、12 条 LTX-2.5 竖版 5 秒镜头、5 句本地旁白与配乐，剪成《回声邮局》第 1–2 集各 36 秒，两天连续更新并完成混音导出与 QC。",
+      "url": "https://ai.tvcn.org/studio/mainlines/vertical-drama/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "kind": [
+        "station",
+        "course"
+      ],
+      "fmt": [],
+      "stg": [],
       "era": []
     },
     {

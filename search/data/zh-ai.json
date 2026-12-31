@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-31",
   "lang": "zh",
   "site": "ai",
-  "total": 93,
+  "total": 96,
   "items": [
     {
       "title": "关于与编辑标准：我们怎样写 AI 视频教程",
@@ -2034,6 +2034,69 @@
       "stg": [
         "keyframes"
       ],
+      "era": []
+    },
+    {
+      "title": "A · 产品短片实跑档案：渡口冷萃茶",
+      "summary": "从 00 立项到 09 交付走完 10 个工位：4 张锚点、6 条 LTX-2.5 镜头、1 句中文旁白与 24 秒原创配乐，在本机合成为 38 秒完整广告并通过 QC 7 项。",
+      "url": "https://ai.tvcn.org/studio/mainlines/product-ecommerce/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "kind": [
+        "station",
+        "course"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "C · 口播实跑档案：小渡的工作台（45.84 秒竖屏）",
+      "summary": "按 00 立项到 09 交付走完 10 站：复用 P4 的 Qwen-Image 2512 虚构主持人锚点，用本地 Qwen3-TTS 生成 8 句新旁白，ACE-Step 配乐打底，FFmpeg 完成竖屏双构图、字幕与混音，产出 45.84 秒可看的口播成片。",
+      "url": "https://ai.tvcn.org/studio/mainlines/talking-head-ugc/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "kind": [
+        "station",
+        "course"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "D · 竖屏短剧实跑档案：回声邮局（两集）",
+      "summary": "从 00 立项到 09 交付走完 10 站：4 张竖版角色/场景锚点、12 条 LTX-2.5 竖版 5 秒镜头、5 句本地旁白与配乐，剪成《回声邮局》第 1–2 集各 36 秒，两天连续更新并完成混音导出与 QC。",
+      "url": "https://ai.tvcn.org/studio/mainlines/vertical-drama/",
+      "site": "ai",
+      "siteName": "AI 做视频",
+      "type": "ai",
+      "typeName": "AI 页面",
+      "lang": "zh",
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "kind": [
+        "station",
+        "course"
+      ],
+      "fmt": [],
+      "stg": [],
       "era": []
     },
     {
