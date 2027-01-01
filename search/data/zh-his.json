@@ -2,7 +2,7 @@
   "generatedAt": "2027-01-01",
   "lang": "zh",
   "site": "his",
-  "total": 154,
+  "total": 155,
   "items": [
     {
       "title": "从赛璐珞到数码上色：动画制作流程的 3 次迁移",
@@ -3416,6 +3416,32 @@
       "diff": "advanced"
     },
     {
+      "title": "中国动画档案四问：同一部片为什么会有三个年份",
+      "summary": "看中国动画史，最容易被年份、署名、工艺名和版本四件事绕住。这篇档案专题不急着给结论，而是把每一部片放回“谁在什么条件下做、哪一版在放映”的问题里，列出可查的线索与暂时不能确认的说法。",
+      "url": "https://his.tvcn.org/article/china-animation-archive-dossier/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-animation-archive-dossier",
+        "history",
+        "进阶"
+      ],
+      "kind": [
+        "history"
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
+    },
+    {
       "title": "亚洲、非洲与拉美电影 1920–1970：被世界电影史略过的六条支线",
       "summary": "用印度、日本、华语圈、非洲、拉美与阿拉伯世界六条支线重排 1920–1970 年电影史，附时间线、常见误读与观看入口。",
       "url": "https://his.tvcn.org/article/cinema-global-south-1920-1970/",
@@ -3439,7 +3465,7 @@
     },
     {
       "title": "全部文章索引",
-      "summary": "影像史全部 137 篇中文内容索引：影像史长廊、动画史话、素养与合规。",
+      "summary": "影像史全部 138 篇中文内容索引：影像史长廊、动画史话、素养与合规。",
       "url": "https://his.tvcn.org/articles/",
       "site": "his",
       "siteName": "影像史",
@@ -3697,7 +3723,7 @@
     },
     {
       "title": "影像史 · 从暗箱到流媒体",
-      "summary": "影像史：71 个影像史长廊主题、16 个动画史话主题、50 个素养与合规主题，从暗箱到流媒体读懂影像的来路与边界。",
+      "summary": "影像史：72 个影像史长廊主题、16 个动画史话主题、50 个素养与合规主题，从暗箱到流媒体读懂影像的来路与边界。",
       "url": "https://his.tvcn.org/",
       "site": "his",
       "siteName": "影像史",
@@ -3739,7 +3765,7 @@
     },
     {
       "title": "影像史长廊 · 影像史",
-      "summary": "从暗箱、1839、卢米埃尔到流媒体，按时间线理解影像如何走到今天。 共 71 篇，按入门、进阶与专业分级整理。",
+      "summary": "从暗箱、1839、卢米埃尔到流媒体，按时间线理解影像如何走到今天。 共 72 篇，按入门、进阶与专业分级整理。",
       "url": "https://his.tvcn.org/section/history/",
       "site": "his",
       "siteName": "影像史",

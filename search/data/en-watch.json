@@ -2,7 +2,7 @@
   "generatedAt": "2027-01-01",
   "lang": "en",
   "site": "watch",
-  "total": 93,
+  "total": 96,
   "items": [
     {
       "title": "ABC News Australia guide: programmes, official stream and region notes",
@@ -447,6 +447,28 @@
       "era": []
     },
     {
+      "title": "Free official TV for the family set: three steps to the right source · Watch viewing guide",
+      "summary": "Finding an app with the same name in a TV store does not make it official. Check who publishes the app, then go to the official live pages of CCTV, r…",
+      "url": "https://watch.tvcn.org/en/guides/family-big-screen-official-guide/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "guides",
+        "family-big-screen-official-guide"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "Viewing Guides: English live TV and international short dramas",
       "summary": "English viewing guides for official English-language live TV, world news, sports rights, concerts and performances, plus vertical short-drama genres…",
       "url": "https://watch.tvcn.org/en/guides/",
@@ -571,6 +593,50 @@
         "en",
         "guides",
         "live-sports-guide-en"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "How to verify a news live stream: spot the official signal and the edited clip · Watch viewing guide",
+      "summary": "Big news events bring a flood of “live clips”. Find the earliest official account or wire-service page, compare channel bugs, timestamps and reporter…",
+      "url": "https://watch.tvcn.org/en/guides/news-live-verify-guide/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "guides",
+        "news-live-verify-guide"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Watching Chinese-language live TV from abroad: official first, then time zones · Watch viewing guide",
+      "summary": "To watch Chinese-language live TV from abroad, separate international CCTV channels, regional station sites and licensed platforms, then convert prog…",
+      "url": "https://watch.tvcn.org/en/guides/overseas-chinese-live-guide/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "guides",
+        "overseas-chinese-live-guide"
       ],
       "kind": [
         "watch"

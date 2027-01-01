@@ -2,7 +2,7 @@
   "generatedAt": "2027-01-01",
   "lang": "en",
   "site": "main",
-  "total": 226,
+  "total": 229,
   "items": [
     {
       "title": "Topic: Make a Short Drama from Scratch",
@@ -200,6 +200,84 @@
         "cross-site",
         "course-video",
         "Course & Explainer Video",
+        "learn",
+        "history",
+        "resources",
+        "watch"
+      ],
+      "kind": [
+        "encyclopedia"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Topic: Your First Film on a Phone",
+      "summary": "Your first film does not need a camera purchase. A 60–90 second story one person can finish, shot on a phone with daylight and one clean sync track, is enough. This hub connects the pre-shoot questions, four framing rules, the edit-and-deliver path and worked cases into a weekend route: finish first, upgrade gear later.",
+      "url": "https://tvcn.org/en/topic/first-film-phone/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "topic",
+      "typeName": "Cross-site topic",
+      "lang": "en",
+      "tags": [
+        "topic",
+        "cross-site",
+        "first-film-phone",
+        "Your First Film on a Phone",
+        "learn",
+        "history",
+        "resources",
+        "watch"
+      ],
+      "kind": [
+        "encyclopedia"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Topic: The Documentary Author’s Route",
+      "summary": "Documentary is not “just shoot it”. It starts with a shootable question, then moves through the pitch, access, on-location choices, consent and the rough cut before style even comes up. This hub follows the order an author actually works: path and anchor essay first, Chinese documentary history and ethics next, then cases, consent tools and a micro-documentary pack.",
+      "url": "https://tvcn.org/en/topic/documentary-author/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "topic",
+      "typeName": "Cross-site topic",
+      "lang": "en",
+      "tags": [
+        "topic",
+        "cross-site",
+        "documentary-author",
+        "The Documentary Author’s Route",
+        "learn",
+        "history",
+        "resources",
+        "watch"
+      ],
+      "kind": [
+        "encyclopedia"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Topic: Video and Animation for Children",
+      "summary": "Making video for children invites treating “cute” as the whole job: busy pictures, sweet voices, fast cuts. What children actually finish — and parents trust — is clear rhythm, conflict that does not frighten, and bounded screen time. This hub brings together child performers, storybook writing, 2D animation, animation history, viewing and parental controls, with consent and delivery limits.",
+      "url": "https://tvcn.org/en/topic/kids-video-animation/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "topic",
+      "typeName": "Cross-site topic",
+      "lang": "en",
+      "tags": [
+        "topic",
+        "cross-site",
+        "kids-video-animation",
+        "Video and Animation for Children",
         "learn",
         "history",
         "resources",

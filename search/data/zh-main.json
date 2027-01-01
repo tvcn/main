@@ -2,7 +2,7 @@
   "generatedAt": "2027-01-01",
   "lang": "zh",
   "site": "main",
-  "total": 226,
+  "total": 229,
   "items": [
     {
       "title": "专题：从零做短剧",
@@ -200,6 +200,84 @@
         "跨站",
         "course-video",
         "课程与知识视频",
+        "学视频",
+        "影像史",
+        "素材",
+        "看视频"
+      ],
+      "kind": [
+        "encyclopedia"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "专题：用手机拍出第一条片",
+      "summary": "第一条片不需要先买相机。一个 60–90 秒、一个人能拍完的小故事，用手机、自然光和一条能听清的同期声就能成立。这一页把开机前的问题、四个镜头规矩、剪辑交付和真实案例串成一条周末路线；先完成，再谈升级设备。",
+      "url": "https://tvcn.org/topic/first-film-phone/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "topic",
+      "typeName": "跨站专题",
+      "lang": "zh",
+      "tags": [
+        "专题",
+        "跨站",
+        "first-film-phone",
+        "用手机拍出第一条片",
+        "学视频",
+        "影像史",
+        "素材",
+        "看视频"
+      ],
+      "kind": [
+        "encyclopedia"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "专题：纪录片作者路线",
+      "summary": "纪录片不是“拍到就好”。它从一个可拍的问题开始，经过提案、人物接触、现场取舍、伦理同意与粗剪，最后才谈风格。这一页按作者实际推进的顺序编排：先看路径与主文，再读中国纪录片史和伦理，最后用案例、授权工具与微纪录片素材包落地。",
+      "url": "https://tvcn.org/topic/documentary-author/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "topic",
+      "typeName": "跨站专题",
+      "lang": "zh",
+      "tags": [
+        "专题",
+        "跨站",
+        "documentary-author",
+        "纪录片作者路线",
+        "学视频",
+        "影像史",
+        "素材",
+        "看视频"
+      ],
+      "kind": [
+        "encyclopedia"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "专题：给孩子的视频与动画",
+      "summary": "给孩子做内容，最容易把“可爱”当成全部：画面要热闹，声音要甜，节奏要快。可真让孩子愿意看完、家长也放心的，是清楚的节奏、不吓人的冲突和有边界的时间。这一页把儿童出镜、故事绘本、二维动画、动画史、观看与家长控制放在一起，并给出授权与交付底线。",
+      "url": "https://tvcn.org/topic/kids-video-animation/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "topic",
+      "typeName": "跨站专题",
+      "lang": "zh",
+      "tags": [
+        "专题",
+        "跨站",
+        "kids-video-animation",
+        "给孩子的视频与动画",
         "学视频",
         "影像史",
         "素材",

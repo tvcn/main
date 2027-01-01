@@ -2,7 +2,7 @@
   "generatedAt": "2027-01-01",
   "lang": "zh",
   "site": "watch",
-  "total": 404,
+  "total": 407,
   "items": [
     {
       "title": "直播：CCTV-1 综合",
@@ -6289,6 +6289,28 @@
       "era": []
     },
     {
+      "title": "家庭大屏怎么看免费正版：三步找到官方入口 · 看视频观看指南",
+      "summary": "电视应用商店里搜到同名 App，不等于官方正版。先认遥控器上的应用来源，再找央视、卫视或持牌平台的官方直播页；三步把免费频道、点播内容与少儿专区分开找。",
+      "url": "https://watch.tvcn.org/guides/family-big-screen-official-guide/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "guides",
+        "family-big-screen-official-guide"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "免费 FAST 电视怎么选：广告支持频道与公共点播 · 看视频观看指南",
       "summary": "FAST 是“免费 + 广告”的线性频道与点播组合：Samsung TV Plus、Roku Channel、Tubi、Plex、Pluto 等怎么选，哪些地区能用。",
       "url": "https://watch.tvcn.org/guides/free-fast-tv-guide/",
@@ -6311,8 +6333,8 @@
       "era": []
     },
     {
-      "title": "观看指南：16 篇全球直播与热播短剧观看方法",
-      "summary": "看视频站 16 篇观看指南：全球直播的官方入口、时区与排期、体育/新闻/文化细分；热播短剧的榜单口径、十类题材、术语与平台选择。",
+      "title": "观看指南：19 篇全球直播与热播短剧观看方法",
+      "summary": "看视频站 19 篇观看指南：全球直播的官方入口、时区与排期、体育/新闻/文化细分；热播短剧的榜单口径、十类题材、术语与平台选择。",
       "url": "https://watch.tvcn.org/guides/",
       "site": "watch",
       "siteName": "看视频",
@@ -6413,6 +6435,50 @@
         "zh",
         "guides",
         "local-tv-website-guide"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "新闻直播怎么核对来源：三步认出官方信号与剪辑 · 看视频观看指南",
+      "summary": "同一件突发事件会出现大量“直播切片”。先找最早发布的官方账号或通讯社页面，再比对画面台标、时间戳与记者署名，最后看多家独立来源是否互相印证；没有信源的截图不转。",
+      "url": "https://watch.tvcn.org/guides/news-live-verify-guide/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "guides",
+        "news-live-verify-guide"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "海外华人怎么看中文直播：先选官方，再查时区 · 看视频观看指南",
+      "summary": "海外看中文直播，先分清央视国际频道、卫视官网和持牌平台三种入口，再按所在时区换算节目时间；地区受限时换官方频道或等官方回放，不用来路不明的转播源。",
+      "url": "https://watch.tvcn.org/guides/overseas-chinese-live-guide/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "guides",
+        "overseas-chinese-live-guide"
       ],
       "kind": [
         "watch"

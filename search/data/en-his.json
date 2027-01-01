@@ -2,7 +2,7 @@
   "generatedAt": "2027-01-01",
   "lang": "en",
   "site": "his",
-  "total": 154,
+  "total": 155,
   "items": [
     {
       "title": "From cel to digital paint: 3 shifts in animation production",
@@ -3416,6 +3416,32 @@
       "diff": "intermediate"
     },
     {
+      "title": "Four archival questions about Chinese animation: why one film has three years",
+      "summary": "Chinese animation history gets tangled in four places: dates, credits, craft names and versions. This archival dossier does not rush to conclusions; it puts each film back into the questions of who made it under what conditions, and which version audiences actually saw, listing checkable clues and claims that cannot yet be confirmed.",
+      "url": "https://his.tvcn.org/en/article/china-animation-archive-dossier/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "en",
+      "tags": [
+        "china-animation-archive-dossier",
+        "history",
+        "进阶"
+      ],
+      "kind": [
+        "history"
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
+    },
+    {
       "title": "Asian, African and Latin American Cinema 1920–1970: Six Tracks World Film History Often Skips",
       "summary": "Reroute film history from 1920 to 1970 through India, Japan, Chinese-language cinema, Africa, Latin America and the Arab world, with a timeline, common…",
       "url": "https://his.tvcn.org/en/article/cinema-global-south-1920-1970/",
@@ -3439,7 +3465,7 @@
     },
     {
       "title": "All Articles · Image History English",
-      "summary": "All 137 English articles on TVCN Image History: history of the moving image, animation history, literacy and compliance.",
+      "summary": "All 138 English articles on TVCN Image History: history of the moving image, animation history, literacy and compliance.",
       "url": "https://his.tvcn.org/en/articles/",
       "site": "his",
       "siteName": "History",
@@ -3739,7 +3765,7 @@
     },
     {
       "title": "History of the Moving Image · Image History",
-      "summary": "History of the Moving Image: 71 English articles on TVCN Image History.",
+      "summary": "History of the Moving Image: 72 English articles on TVCN Image History.",
       "url": "https://his.tvcn.org/en/section/history/",
       "site": "his",
       "siteName": "History",

@@ -1,6 +1,6 @@
 {
   "generatedAt": "2027-01-01",
-  "total": 4597,
+  "total": 4611,
   "items": [
     {
       "title": "职业与接单",
@@ -41491,6 +41491,58 @@
       "diff": "intermediate"
     },
     {
+      "title": "中国动画档案四问：同一部片为什么会有三个年份",
+      "summary": "看中国动画史，最容易被年份、署名、工艺名和版本四件事绕住。这篇档案专题不急着给结论，而是把每一部片放回“谁在什么条件下做、哪一版在放映”的问题里，列出可查的线索与暂时不能确认的说法。",
+      "url": "https://his.tvcn.org/article/china-animation-archive-dossier/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "zh",
+      "tags": [
+        "china-animation-archive-dossier",
+        "history",
+        "进阶"
+      ],
+      "kind": [
+        "history"
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
+    },
+    {
+      "title": "Four archival questions about Chinese animation: why one film has three years",
+      "summary": "Chinese animation history gets tangled in four places: dates, credits, craft names and versions. This archival dossier does not rush to conclusions; it puts each film back into the questions of who made it under what conditions, and which version audiences actually saw, listing checkable clues and claims that cannot yet be confirmed.",
+      "url": "https://his.tvcn.org/en/article/china-animation-archive-dossier/",
+      "site": "his",
+      "siteName": "影像史",
+      "type": "article",
+      "typeName": "文章",
+      "lang": "en",
+      "tags": [
+        "china-animation-archive-dossier",
+        "history",
+        "进阶"
+      ],
+      "kind": [
+        "history"
+      ],
+      "fmt": [
+        "talking-head-ugc"
+      ],
+      "stg": [],
+      "era": [
+        "television-auteur"
+      ],
+      "diff": "intermediate"
+    },
+    {
       "title": "关于与编辑标准：我们怎样写 AI 视频教程",
       "summary": "AI 做视频站的编辑原则：先过免费商用门槛，再比质量；实跑、规划与示意分开标注；每个数字尽量可复核；英语页面经 AI 辅助编辑但不是母语人工终审。本页公开我们的结构、来源与纠错方式。",
       "url": "https://ai.tvcn.org/about/",
@@ -57268,6 +57320,162 @@
       "era": []
     },
     {
+      "title": "专题：用手机拍出第一条片",
+      "summary": "第一条片不需要先买相机。一个 60–90 秒、一个人能拍完的小故事，用手机、自然光和一条能听清的同期声就能成立。这一页把开机前的问题、四个镜头规矩、剪辑交付和真实案例串成一条周末路线；先完成，再谈升级设备。",
+      "url": "https://tvcn.org/topic/first-film-phone/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "topic",
+      "typeName": "跨站专题",
+      "lang": "zh",
+      "tags": [
+        "专题",
+        "跨站",
+        "first-film-phone",
+        "用手机拍出第一条片",
+        "学视频",
+        "影像史",
+        "素材",
+        "看视频"
+      ],
+      "kind": [
+        "encyclopedia"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Topic: Your First Film on a Phone",
+      "summary": "Your first film does not need a camera purchase. A 60–90 second story one person can finish, shot on a phone with daylight and one clean sync track, is enough. This hub connects the pre-shoot questions, four framing rules, the edit-and-deliver path and worked cases into a weekend route: finish first, upgrade gear later.",
+      "url": "https://tvcn.org/en/topic/first-film-phone/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "topic",
+      "typeName": "Cross-site topic",
+      "lang": "en",
+      "tags": [
+        "topic",
+        "cross-site",
+        "first-film-phone",
+        "Your First Film on a Phone",
+        "learn",
+        "history",
+        "resources",
+        "watch"
+      ],
+      "kind": [
+        "encyclopedia"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "专题：纪录片作者路线",
+      "summary": "纪录片不是“拍到就好”。它从一个可拍的问题开始，经过提案、人物接触、现场取舍、伦理同意与粗剪，最后才谈风格。这一页按作者实际推进的顺序编排：先看路径与主文，再读中国纪录片史和伦理，最后用案例、授权工具与微纪录片素材包落地。",
+      "url": "https://tvcn.org/topic/documentary-author/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "topic",
+      "typeName": "跨站专题",
+      "lang": "zh",
+      "tags": [
+        "专题",
+        "跨站",
+        "documentary-author",
+        "纪录片作者路线",
+        "学视频",
+        "影像史",
+        "素材",
+        "看视频"
+      ],
+      "kind": [
+        "encyclopedia"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Topic: The Documentary Author’s Route",
+      "summary": "Documentary is not “just shoot it”. It starts with a shootable question, then moves through the pitch, access, on-location choices, consent and the rough cut before style even comes up. This hub follows the order an author actually works: path and anchor essay first, Chinese documentary history and ethics next, then cases, consent tools and a micro-documentary pack.",
+      "url": "https://tvcn.org/en/topic/documentary-author/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "topic",
+      "typeName": "Cross-site topic",
+      "lang": "en",
+      "tags": [
+        "topic",
+        "cross-site",
+        "documentary-author",
+        "The Documentary Author’s Route",
+        "learn",
+        "history",
+        "resources",
+        "watch"
+      ],
+      "kind": [
+        "encyclopedia"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "专题：给孩子的视频与动画",
+      "summary": "给孩子做内容，最容易把“可爱”当成全部：画面要热闹，声音要甜，节奏要快。可真让孩子愿意看完、家长也放心的，是清楚的节奏、不吓人的冲突和有边界的时间。这一页把儿童出镜、故事绘本、二维动画、动画史、观看与家长控制放在一起，并给出授权与交付底线。",
+      "url": "https://tvcn.org/topic/kids-video-animation/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "topic",
+      "typeName": "跨站专题",
+      "lang": "zh",
+      "tags": [
+        "专题",
+        "跨站",
+        "kids-video-animation",
+        "给孩子的视频与动画",
+        "学视频",
+        "影像史",
+        "素材",
+        "看视频"
+      ],
+      "kind": [
+        "encyclopedia"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Topic: Video and Animation for Children",
+      "summary": "Making video for children invites treating “cute” as the whole job: busy pictures, sweet voices, fast cuts. What children actually finish — and parents trust — is clear rhythm, conflict that does not frighten, and bounded screen time. This hub brings together child performers, storybook writing, 2D animation, animation history, viewing and parental controls, with consent and delivery limits.",
+      "url": "https://tvcn.org/en/topic/kids-video-animation/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "topic",
+      "typeName": "Cross-site topic",
+      "lang": "en",
+      "tags": [
+        "topic",
+        "cross-site",
+        "kids-video-animation",
+        "Video and Animation for Children",
+        "learn",
+        "history",
+        "resources",
+        "watch"
+      ],
+      "kind": [
+        "encyclopedia"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "关于与编辑标准",
       "summary": "TVCN 关于页：编辑方法、五个分站、更正与 AI 使用说明、开源内容仓与许可隐私摘要。",
       "url": "https://tvcn.org/about/",
@@ -67639,6 +67847,28 @@
       "era": []
     },
     {
+      "title": "Free official TV for the family set: three steps to the right source · Watch viewing guide",
+      "summary": "Finding an app with the same name in a TV store does not make it official. Check who publishes the app, then go to the official live pages of CCTV, r…",
+      "url": "https://watch.tvcn.org/en/guides/family-big-screen-official-guide/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "guides",
+        "family-big-screen-official-guide"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "Viewing Guides: English live TV and international short dramas",
       "summary": "English viewing guides for official English-language live TV, world news, sports rights, concerts and performances, plus vertical short-drama genres…",
       "url": "https://watch.tvcn.org/en/guides/",
@@ -67763,6 +67993,50 @@
         "en",
         "guides",
         "live-sports-guide-en"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "How to verify a news live stream: spot the official signal and the edited clip · Watch viewing guide",
+      "summary": "Big news events bring a flood of “live clips”. Find the earliest official account or wire-service page, compare channel bugs, timestamps and reporter…",
+      "url": "https://watch.tvcn.org/en/guides/news-live-verify-guide/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "guides",
+        "news-live-verify-guide"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Watching Chinese-language live TV from abroad: official first, then time zones · Watch viewing guide",
+      "summary": "To watch Chinese-language live TV from abroad, separate international CCTV channels, regional station sites and licensed platforms, then convert prog…",
+      "url": "https://watch.tvcn.org/en/guides/overseas-chinese-live-guide/",
+      "site": "watch",
+      "siteName": "Watch",
+      "type": "watch",
+      "typeName": "Watch · EN",
+      "lang": "en",
+      "tags": [
+        "watch",
+        "en",
+        "guides",
+        "overseas-chinese-live-guide"
       ],
       "kind": [
         "watch"
@@ -69433,6 +69707,28 @@
       "era": []
     },
     {
+      "title": "家庭大屏怎么看免费正版：三步找到官方入口 · 看视频观看指南",
+      "summary": "电视应用商店里搜到同名 App，不等于官方正版。先认遥控器上的应用来源，再找央视、卫视或持牌平台的官方直播页；三步把免费频道、点播内容与少儿专区分开找。",
+      "url": "https://watch.tvcn.org/guides/family-big-screen-official-guide/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "guides",
+        "family-big-screen-official-guide"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "免费 FAST 电视怎么选：广告支持频道与公共点播 · 看视频观看指南",
       "summary": "FAST 是“免费 + 广告”的线性频道与点播组合：Samsung TV Plus、Roku Channel、Tubi、Plex、Pluto 等怎么选，哪些地区能用。",
       "url": "https://watch.tvcn.org/guides/free-fast-tv-guide/",
@@ -69455,8 +69751,8 @@
       "era": []
     },
     {
-      "title": "观看指南：16 篇全球直播与热播短剧观看方法",
-      "summary": "看视频站 16 篇观看指南：全球直播的官方入口、时区与排期、体育/新闻/文化细分；热播短剧的榜单口径、十类题材、术语与平台选择。",
+      "title": "观看指南：19 篇全球直播与热播短剧观看方法",
+      "summary": "看视频站 19 篇观看指南：全球直播的官方入口、时区与排期、体育/新闻/文化细分；热播短剧的榜单口径、十类题材、术语与平台选择。",
       "url": "https://watch.tvcn.org/guides/",
       "site": "watch",
       "siteName": "看视频",
@@ -69557,6 +69853,50 @@
         "zh",
         "guides",
         "local-tv-website-guide"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "新闻直播怎么核对来源：三步认出官方信号与剪辑 · 看视频观看指南",
+      "summary": "同一件突发事件会出现大量“直播切片”。先找最早发布的官方账号或通讯社页面，再比对画面台标、时间戳与记者署名，最后看多家独立来源是否互相印证；没有信源的截图不转。",
+      "url": "https://watch.tvcn.org/guides/news-live-verify-guide/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "guides",
+        "news-live-verify-guide"
+      ],
+      "kind": [
+        "watch"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "海外华人怎么看中文直播：先选官方，再查时区 · 看视频观看指南",
+      "summary": "海外看中文直播，先分清央视国际频道、卫视官网和持牌平台三种入口，再按所在时区换算节目时间；地区受限时换官方频道或等官方回放，不用来路不明的转播源。",
+      "url": "https://watch.tvcn.org/guides/overseas-chinese-live-guide/",
+      "site": "watch",
+      "siteName": "看视频",
+      "type": "watch",
+      "typeName": "看视频",
+      "lang": "zh",
+      "tags": [
+        "watch",
+        "zh",
+        "guides",
+        "overseas-chinese-live-guide"
       ],
       "kind": [
         "watch"
@@ -111739,7 +112079,7 @@
     },
     {
       "title": "学视频 · 从第一条片到专业交付",
-      "summary": "学视频：7 大栏目、812 组中英对照主题，涵盖故事、拍摄、后期、片型、动画与工具模板，入门友好、专业内容可折叠阅读。",
+      "summary": "学视频：7 大栏目、813 组中英对照主题，涵盖故事、拍摄、后期、片型、动画与工具模板，入门友好、专业内容可折叠阅读。",
       "url": "https://learn.tvcn.org/",
       "site": "learn",
       "siteName": "学视频",
@@ -111956,7 +112296,7 @@
     },
     {
       "title": "全部文章索引",
-      "summary": "影像史全部 137 篇中文内容索引：影像史长廊、动画史话、素养与合规。",
+      "summary": "影像史全部 138 篇中文内容索引：影像史长廊、动画史话、素养与合规。",
       "url": "https://his.tvcn.org/articles/",
       "site": "his",
       "siteName": "影像史",
@@ -112020,7 +112360,7 @@
     },
     {
       "title": "All Articles · Image History English",
-      "summary": "All 137 English articles on TVCN Image History: history of the moving image, animation history, literacy and compliance.",
+      "summary": "All 138 English articles on TVCN Image History: history of the moving image, animation history, literacy and compliance.",
       "url": "https://his.tvcn.org/en/articles/",
       "site": "his",
       "siteName": "History",
@@ -112320,7 +112660,7 @@
     },
     {
       "title": "History of the Moving Image · Image History",
-      "summary": "History of the Moving Image: 71 English articles on TVCN Image History.",
+      "summary": "History of the Moving Image: 72 English articles on TVCN Image History.",
       "url": "https://his.tvcn.org/en/section/history/",
       "site": "his",
       "siteName": "History",
@@ -112601,7 +112941,7 @@
     },
     {
       "title": "影像史 · 从暗箱到流媒体",
-      "summary": "影像史：71 个影像史长廊主题、16 个动画史话主题、50 个素养与合规主题，从暗箱到流媒体读懂影像的来路与边界。",
+      "summary": "影像史：72 个影像史长廊主题、16 个动画史话主题、50 个素养与合规主题，从暗箱到流媒体读懂影像的来路与边界。",
       "url": "https://his.tvcn.org/",
       "site": "his",
       "siteName": "影像史",
@@ -112643,7 +112983,7 @@
     },
     {
       "title": "影像史长廊 · 影像史",
-      "summary": "从暗箱、1839、卢米埃尔到流媒体，按时间线理解影像如何走到今天。 共 71 篇，按入门、进阶与专业分级整理。",
+      "summary": "从暗箱、1839、卢米埃尔到流媒体，按时间线理解影像如何走到今天。 共 72 篇，按入门、进阶与专业分级整理。",
       "url": "https://his.tvcn.org/section/history/",
       "site": "his",
       "siteName": "影像史",
