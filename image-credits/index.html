@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="../assets/article.css?v=42ce0323">
 <link rel="stylesheet" href="../assets/reading.css?v=6e1519ad">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0E0F1C':'#F7F9F4');}catch(e){}})();</script>
-<link rel="stylesheet" href="../assets/v5.css?v=1f4379f4">
+<link rel="stylesheet" href="../assets/v5.css?v=da3a574a">
 <link rel="icon" href="../assets/favicon.ico" sizes="any">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
@@ -81,19 +81,20 @@
       <p>纠错：如发现署名、许可或图片来源有误，请在项目仓库提交 issue，并写明页面 URL 与资产 ID；我们会在核实后更正或按《图片来源与许可规范》下架（24 小时内移除引用）。</p>
       <p><a href="../assets/media/registry.json" download>下载图片登记表（JSON）</a></p>
     </section>
-  </div>
-<section class="v5-section" id="unified-ledger"><div class="v5-section-head"><div><p class="v5-eyebrow">统一媒体版权台账</p><h2>统一媒体与版权台账（2026-12-27）</h2></div></div>
+  <section class="v5-section" id="unified-ledger"><div class="v5-section-head"><div><p class="v5-eyebrow">统一媒体版权台账</p><h2>统一媒体与版权台账（2026-12-27）</h2></div></div>
 <p>本台账把旧媒体登记库与摄影台账合并为一份可查清单：共 <strong>2,884</strong> 项，缺必填字段 0 项，覆盖原创图解、图库实拍与 AI 示意图；每一项登记作者、许可、来源、许可核对日期与文件，完整机读台账见 <a href="ledger.json">JSON 下载</a>。</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>类别</th><th>条目数</th><th>说明</th></tr></thead><tbody><tr><td>原创图解</td><td>1,652</td><td>SVG 图解，TVCN 原创，CC BY-SA 4.0</td></tr><tr><td>图库实拍</td><td>1,101</td><td>Wikimedia Commons 等可商用授权照片，逐张记许可与来源</td></tr><tr><td>AI 示意图</td><td>12</td><td>AI 辅助示意图，不冒充历史现场</td></tr><tr><td>AI 编辑配图</td><td>119</td><td>AI 课程配图，逐张登记作者、许可与 SHA-256</td></tr></tbody></table></div>
 <p class="v5-small v5-muted">台账是署名与来源记录，不构成法律意见；许可条款可能变化，复用前请核对来源页现行条款。</p></section>
+</div>
 </main>
 <footer class="static-footer v5-footer v5-footer-compact">
   <div class="v5-footer-inner">
-    <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#v5-sun-sun"/></svg></span><span class="v5-footer-name">TVCN</span></div>
+    <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#v5-sun-sun"/></svg></span><span class="v5-footer-name">TVCN</span><a class="v5-footer-domain" href="https://tvcn.org/">tvcn.org</a></div>
+    <span class="v5-footer-slogan">看视频 · 学视频 · AI 做视频</span>
     <nav class="v5-footer-links" aria-label="站点信息">
-      <a href="https://tvcn.org/about/">关于</a>
-      <a href="https://tvcn.org/legal/" aria-label="许可与隐私"><span class="v5-footer-label-full">许可与隐私</span><span class="v5-footer-label-short" aria-hidden="true">许可与隐私</span></a>
-      <a href="https://github.com/tvcn/local-ai-video-production/issues" target="_blank" rel="noopener">反馈与纠错</a>
+      <a href="https://tvcn.org/about/"><span class="v5-footer-link-full">关于</span><span class="v5-footer-link-short" aria-hidden="true">关于</span></a>
+      <a href="https://tvcn.org/legal/" aria-label="许可与隐私"><span class="v5-footer-label-full">许可与隐私</span><span class="v5-footer-label-short" aria-hidden="true">许可</span></a>
+      <a href="https://github.com/tvcn/local-ai-video-production/issues" target="_blank" rel="noopener"><span class="v5-footer-link-full">反馈与纠错</span><span class="v5-footer-link-short" aria-hidden="true">反馈</span></a>
     </nav>
     <p class="v5-footer-copy"><span class="v5-footer-copy-full">文字 CC BY-SA 4.0 · AI 素材 CC BY 4.0 · 代码 MIT</span><span class="v5-footer-copy-short" aria-hidden="true">CC BY-SA 4.0 · CC BY 4.0 · MIT</span></p>
   </div>
