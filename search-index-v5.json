@@ -60763,8 +60763,8 @@
       "era": []
     },
     {
-      "title": "Real Photo Library & Licence Ledger",
-      "summary": "TVCN real photo library: 119 individually verified commercial-use photographs with author, source, licence, verification date and SHA-256, all locally hosted.",
+      "title": "Image Library & Licence Ledger",
+      "summary": "TVCN image library: 119 individually verified commercial-use images (mostly documentary and archival photographs, plus one storyboard concept drawing) with…",
       "url": "https://tvcn.org/en/photos/",
       "site": "main",
       "siteName": "TVCN Main",
@@ -65253,7 +65253,7 @@
     },
     {
       "title": "TVCN · 看视频、学视频、AI 做视频、影像史与免费素材",
-      "summary": "TVCN 视频知识门户：看视频（136 路官方直播、90 个平台、80 部热播短剧）、学视频（675 组双语主题）、AI 做视频（实战片场 10 工位本地出片）、影像史与免费可商用素材，一站直达。",
+      "summary": "TVCN 视频知识门户：看视频（136 路官方直播、90 个平台、80 部热播短剧）、学视频（675 组双语主题）、AI 做视频（实战片场 10 工位本地出片）、影像史与免费素材库（按许可分级），一站直达。",
       "url": "https://tvcn.org/",
       "site": "main",
       "siteName": "TVCN 主站",
@@ -65308,8 +65308,8 @@
       "era": []
     },
     {
-      "title": "真实图片库与版权台账",
-      "summary": "TVCN 真实图片库：119 张逐张核验的可商用真实照片，记录作者、来源、许可、核验日期与文件校验值，全部本地托管。",
+      "title": "图片库与版权台账",
+      "summary": "TVCN 图片库：119 张逐张核验的可商用图片（以实拍与档案影像为主，含 1 张分镜概念手稿），记录作者、来源、许可、核验日期与文件校验值，全部本地托管。",
       "url": "https://tvcn.org/photos/",
       "site": "main",
       "siteName": "TVCN 主站",
@@ -106326,7 +106326,7 @@
       "era": []
     },
     {
-      "title": "AI-generated assets licence guide: can you use the output commercially? · Free commercial-use sourcing guide",
+      "title": "AI-generated assets licence guide: can you use the output commercially? · Free sourcing guide",
       "summary": "Before using AI to generate pictures, voice or music, separate three things: the tool's terms, the rights in your input…",
       "url": "https://res.tvcn.org/en/guides/ai-generated-assets/",
       "site": "res",
@@ -106358,7 +106358,7 @@
       "era": []
     },
     {
-      "title": "60-second campus PSA pack · Free commercial-use sourcing guide",
+      "title": "60-second campus PSA pack · Free sourcing guide",
       "summary": "A 60-second campus PSA: live footage, captions, free fonts and music, with a checklist for filming minors and audio lic…",
       "url": "https://res.tvcn.org/en/guides/campus-psa-60s/",
       "site": "res",
@@ -106382,7 +106382,7 @@
       "era": []
     },
     {
-      "title": "Creative Commons licences and how to write credit · Free commercial-use sourcing guide",
+      "title": "Creative Commons licences and how to write credit · Free sourcing guide",
       "summary": "BY, BY-SA and CC0 compared; how share-alike affects finished video, how to mark changes and where to place credit on ea…",
       "url": "https://res.tvcn.org/en/guides/cc-attribution-guide/",
       "site": "res",
@@ -106417,7 +106417,7 @@
       "era": []
     },
     {
-      "title": "90-second event recap pack · Free commercial-use sourcing guide",
+      "title": "90-second event recap pack · Free sourcing guide",
       "summary": "A 90-second event recap: multi-camera coverage, music beats, ambience and lower thirds, focusing on music licensing and…",
       "url": "https://res.tvcn.org/en/guides/event-recap-90s/",
       "site": "res",
@@ -106442,7 +106442,7 @@
       "era": []
     },
     {
-      "title": "45-second explainer asset pack · Free commercial-use sourcing guide",
+      "title": "45-second explainer asset pack · Free sourcing guide",
       "summary": "A 45-second explainer or principle demo: public-domain footage, open-access images, 3D models, unobtrusive backing musi…",
       "url": "https://res.tvcn.org/en/guides/explainer-45s/",
       "site": "res",
@@ -106466,7 +106466,7 @@
       "era": []
     },
     {
-      "title": "How to check font licences for commercial use · Free commercial-use sourcing guide",
+      "title": "How to check font licences for commercial use · Free sourcing guide",
       "summary": "Free download does not mean commercial use: separate personal, company, embedding, video-cover and print uses, with lic…",
       "url": "https://res.tvcn.org/en/guides/font-license-guide/",
       "site": "res",
@@ -106515,7 +106515,7 @@
       "era": []
     },
     {
-      "title": "8-minute micro-documentary pack · Free commercial-use sourcing guide",
+      "title": "8-minute micro-documentary pack · Free sourcing guide",
       "summary": "An 8-minute micro-documentary: interview, environment B-roll, archival footage and stills organised around verifiable s…",
       "url": "https://res.tvcn.org/en/guides/micro-doc-8min/",
       "site": "res",
@@ -106539,7 +106539,7 @@
       "era": []
     },
     {
-      "title": "Music licensing, Content ID and platform appeals · Free commercial-use sourcing guide",
+      "title": "Music licensing, Content ID and platform appeals · Free sourcing guide",
       "summary": "Royalty-free, CC and platform libraries compared; how Content ID matches videos, why claims happen and how to document …",
       "url": "https://res.tvcn.org/en/guides/music-content-id-guide/",
       "site": "res",
@@ -106566,7 +106566,7 @@
       "era": []
     },
     {
-      "title": "90-second news explainer pack · Free commercial-use sourcing guide",
+      "title": "90-second news explainer pack · Free sourcing guide",
       "summary": "A 90-second news explainer: maps, charts, archival visuals, captions and voice-over, stressing source checks and archiv…",
       "url": "https://res.tvcn.org/en/guides/news-explainer-90s/",
       "site": "res",
@@ -106591,7 +106591,7 @@
       "era": []
     },
     {
-      "title": "20-second product ad asset pack · Free commercial-use sourcing guide",
+      "title": "20-second product ad asset pack · Free sourcing guide",
       "summary": "A 20-second product spot for social feeds: product shots, lifestyle B-roll, upbeat music, clean UI sounds, commercial f…",
       "url": "https://res.tvcn.org/en/guides/product-20s/",
       "site": "res",
@@ -106618,7 +106618,7 @@
       "era": []
     },
     {
-      "title": "How to confirm public-domain assets · Free commercial-use sourcing guide",
+      "title": "How to confirm public-domain assets · Free sourcing guide",
       "summary": "How to judge whether a work is in the public domain by author, publication year, country, version and scan; how to read…",
       "url": "https://res.tvcn.org/en/guides/public-domain-guide/",
       "site": "res",
@@ -106644,7 +106644,7 @@
       "era": []
     },
     {
-      "title": "32-second vertical short-story asset pack · Free commercial-use sourcing guide",
+      "title": "32-second vertical short-story asset pack · Free sourcing guide",
       "summary": "A 32-second vertical short film with one location, one character and one twist: footage, music, sound effects, subtitle…",
       "url": "https://res.tvcn.org/en/guides/short-story-32s/",
       "site": "res",
@@ -106669,7 +106669,7 @@
       "era": []
     },
     {
-      "title": "Stock and asset-site licence traps · Free commercial-use sourcing guide",
+      "title": "Stock and asset-site licence traps · Free sourcing guide",
       "summary": "Royalty-free is not attribution-free; no resale, no template redistribution, portrait/building/brand rights, account sh…",
       "url": "https://res.tvcn.org/en/guides/stock-license-traps/",
       "site": "res",
@@ -106699,7 +106699,7 @@
       "era": []
     },
     {
-      "title": "60-second talking-head asset pack · Free commercial-use sourcing guide",
+      "title": "60-second talking-head asset pack · Free sourcing guide",
       "summary": "A 60-second vertical talking-head video or interview clip: B-roll cutaways, room tone and transition sounds, a music be…",
       "url": "https://res.tvcn.org/en/guides/talking-head-60s/",
       "site": "res",
@@ -106723,7 +106723,7 @@
       "era": []
     },
     {
-      "title": "3-minute travel vlog asset pack · Free commercial-use sourcing guide",
+      "title": "3-minute travel vlog asset pack · Free sourcing guide",
       "summary": "A 3-minute travel film: route B-roll, people, ambience, music and vertical reframe, sourced by shooting schedule and li…",
       "url": "https://res.tvcn.org/en/guides/travel-vlog-3min/",
       "site": "res",
@@ -106747,7 +106747,7 @@
       "era": []
     },
     {
-      "title": "5-minute wedding highlight pack · Free commercial-use sourcing guide",
+      "title": "5-minute wedding highlight pack · Free sourcing guide",
       "summary": "A wedding highlight film: ceremony, guests, detail inserts and layered music/ambience, with portrait consent and asset …",
       "url": "https://res.tvcn.org/en/guides/wedding-highlight-5min/",
       "site": "res",
@@ -106771,8 +106771,8 @@
       "era": []
     },
     {
-      "title": "Free Commercial-Use Video Resources · 5-Step Finder",
-      "summary": "Free commercial-use video resources: footage, music, sound effects, images, fonts and templates with A/B/C/D license levels and a 5-step finder.",
+      "title": "Free Video Resources · Licence Levels · 5-Step Finder",
+      "summary": "Free video resources: 141 footage, music, sound effect, image, font and template sources with A/B/C/D license levels (140 commercial-use, 1 non-commercial…",
       "url": "https://res.tvcn.org/en/",
       "site": "res",
       "siteName": "Resources",
@@ -110909,7 +110909,7 @@
     },
     {
       "title": "License Guide: A/B/C/D Levels & Attribution",
-      "summary": "A/B/C/D license levels for free commercial-use resources, attribution template and common copyright pitfalls.",
+      "summary": "A/B/C/D license levels for free video resources (one non-commercial only), attribution template and common copyright pitfalls.",
       "url": "https://res.tvcn.org/en/license/",
       "site": "res",
       "siteName": "Resources",
@@ -110930,7 +110930,7 @@
     },
     {
       "title": "All Resource Sources",
-      "summary": "All free commercial-use video resource sources, filterable by category, license level and keyword.",
+      "summary": "All 141 video resource sources (one non-commercial only), filterable by category, license level and keyword.",
       "url": "https://res.tvcn.org/en/sources/",
       "site": "res",
       "siteName": "Resources",
@@ -110950,7 +110950,7 @@
       "era": []
     },
     {
-      "title": "AI 生成素材许可指南：画面、配音与配乐能不能商用 · 免费可商用素材选材指南",
+      "title": "AI 生成素材许可指南：画面、配音与配乐能不能商用 · 免费素材选材指南",
       "summary": "用 AI 生成画面、配音或配乐前，先分清三件事：工具条款、输入素材的权利、生成物的标注义务。本页给出一张排查表、六步流程和一条推荐路线：优先本地模型。",
       "url": "https://res.tvcn.org/guides/ai-generated-assets/",
       "site": "res",
@@ -110982,7 +110982,7 @@
       "era": []
     },
     {
-      "title": "60 秒校园公益片素材包 · 免费可商用素材选材指南",
+      "title": "60 秒校园公益片素材包 · 免费素材选材指南",
       "summary": "60 秒校园公益宣传片：实拍、字幕、免费字体与音乐，重点列出未成年人出镜与音频许可检查。",
       "url": "https://res.tvcn.org/guides/campus-psa-60s/",
       "site": "res",
@@ -111006,7 +111006,7 @@
       "era": []
     },
     {
-      "title": "CC 协议与署名怎么写 · 免费可商用素材选材指南",
+      "title": "CC 协议与署名怎么写 · 免费素材选材指南",
       "summary": "BY / BY-SA / CC0 的区别，SA 对成片的影响，改编标记与不同平台的署名位置，附可直接复制的 TASL 格式。",
       "url": "https://res.tvcn.org/guides/cc-attribution-guide/",
       "site": "res",
@@ -111041,7 +111041,7 @@
       "era": []
     },
     {
-      "title": "90 秒活动快剪素材包 · 免费可商用素材选材指南",
+      "title": "90 秒活动快剪素材包 · 免费素材选材指南",
       "summary": "90 秒活动回顾：多机位现场、音乐节拍、环境声与字幕条，重点处理音乐授权和现场收音。",
       "url": "https://res.tvcn.org/guides/event-recap-90s/",
       "site": "res",
@@ -111066,7 +111066,7 @@
       "era": []
     },
     {
-      "title": "45 秒知识解说素材包 · 免费可商用素材选材指南",
+      "title": "45 秒知识解说素材包 · 免费素材选材指南",
       "summary": "一条 45 秒知识解说或原理演示：公共领域影像、开放馆藏图片、3D 模型、不抢旁白的垫乐与少量提示音，旁白优先自己录或用本地语音。",
       "url": "https://res.tvcn.org/guides/explainer-45s/",
       "site": "res",
@@ -111090,7 +111090,7 @@
       "era": []
     },
     {
-      "title": "字体商用许可怎么查 · 免费可商用素材选材指南",
+      "title": "字体商用许可怎么查 · 免费素材选材指南",
       "summary": "免费下载不等于可商用：区分个人/公司/嵌入/短视频封面/印刷，给出常见许可类型、核对步骤与替代字体表。",
       "url": "https://res.tvcn.org/guides/font-license-guide/",
       "site": "res",
@@ -111139,7 +111139,7 @@
       "era": []
     },
     {
-      "title": "8 分钟微纪录片素材包 · 免费可商用素材选材指南",
+      "title": "8 分钟微纪录片素材包 · 免费素材选材指南",
       "summary": "8 分钟微纪录片：采访、环境空镜、历史资料与档案图片，按“可核来源 + 许可留证”组织素材。",
       "url": "https://res.tvcn.org/guides/micro-doc-8min/",
       "site": "res",
@@ -111163,7 +111163,7 @@
       "era": []
     },
     {
-      "title": "音乐授权、Content ID 与平台申诉 · 免费可商用素材选材指南",
+      "title": "音乐授权、Content ID 与平台申诉 · 免费素材选材指南",
       "summary": "免版税/CC/平台曲库的区别，Content ID 怎么匹配、为什么会被下架或限流，商用视频的授权链与申诉步骤。",
       "url": "https://res.tvcn.org/guides/music-content-id-guide/",
       "site": "res",
@@ -111190,7 +111190,7 @@
       "era": []
     },
     {
-      "title": "90 秒新闻解说素材包 · 免费可商用素材选材指南",
+      "title": "90 秒新闻解说素材包 · 免费素材选材指南",
       "summary": "90 秒新闻信息流：地图/图表、资料画面、字幕与配音，强调来源核验和资料画面许可。",
       "url": "https://res.tvcn.org/guides/news-explainer-90s/",
       "site": "res",
@@ -111215,7 +111215,7 @@
       "era": []
     },
     {
-      "title": "20 秒产品广告素材包 · 免费可商用素材选材指南",
+      "title": "20 秒产品广告素材包 · 免费素材选材指南",
       "summary": "一条 20 秒产品种草或信息流广告：产品镜头、场景空镜、轻快配乐、干净的 UI 音效、可商用字体与统一调色，全部优先免署名来源。",
       "url": "https://res.tvcn.org/guides/product-20s/",
       "site": "res",
@@ -111242,7 +111242,7 @@
       "era": []
     },
     {
-      "title": "公共领域素材怎么确认 · 免费可商用素材选材指南",
+      "title": "公共领域素材怎么确认 · 免费素材选材指南",
       "summary": "怎么判断作品是否进入公共领域：作者/出版年/国家/版本/扫描件；博物馆开放数据标签怎么读，公共领域不等于无肖像权。",
       "url": "https://res.tvcn.org/guides/public-domain-guide/",
       "site": "res",
@@ -111268,7 +111268,7 @@
       "era": []
     },
     {
-      "title": "32 秒竖屏短故事素材包 · 免费可商用素材选材指南",
+      "title": "32 秒竖屏短故事素材包 · 免费素材选材指南",
       "summary": "一个地点、一个角色、一次反转的 32 秒竖屏短片：画面、配乐、音效、字幕与调色五类素材按镜头表配齐，优先 A 级免署名来源。",
       "url": "https://res.tvcn.org/guides/short-story-32s/",
       "site": "res",
@@ -111293,7 +111293,7 @@
       "era": []
     },
     {
-      "title": "图库与素材站条款避坑 · 免费可商用素材选材指南",
+      "title": "图库与素材站条款避坑 · 免费素材选材指南",
       "summary": "免版税≠免署名、禁止转售、禁止模板再分发、人物/建筑/品牌肖像、账号共享与平台终止条款，结合现有来源给真实对照表。",
       "url": "https://res.tvcn.org/guides/stock-license-traps/",
       "site": "res",
@@ -111323,7 +111323,7 @@
       "era": []
     },
     {
-      "title": "60 秒口播素材包 · 免费可商用素材选材指南",
+      "title": "60 秒口播素材包 · 免费素材选材指南",
       "summary": "一条 60 秒竖屏口播或访谈切片：B-roll 补画面、环境底噪与转场音、压得住的垫乐、高对比关键词大字、清晰字幕与一套线条图标。",
       "url": "https://res.tvcn.org/guides/talking-head-60s/",
       "site": "res",
@@ -111347,7 +111347,7 @@
       "era": []
     },
     {
-      "title": "3 分钟旅行 Vlog 素材包 · 免费可商用素材选材指南",
+      "title": "3 分钟旅行 Vlog 素材包 · 免费素材选材指南",
       "summary": "一条 3 分钟旅行短片：路线空镜、人物、环境声、配乐与竖版重构，按拍摄日程和许可等级选材。",
       "url": "https://res.tvcn.org/guides/travel-vlog-3min/",
       "site": "res",
@@ -111371,7 +111371,7 @@
       "era": []
     },
     {
-      "title": "5 分钟婚礼高光素材包 · 免费可商用素材选材指南",
+      "title": "5 分钟婚礼高光素材包 · 免费素材选材指南",
       "summary": "一场婚礼的高光短片：仪式/亲友/细节空镜、音乐与环境声分层，强调肖像授权和素材许可。",
       "url": "https://res.tvcn.org/guides/wedding-highlight-5min/",
       "site": "res",
@@ -111395,8 +111395,8 @@
       "era": []
     },
     {
-      "title": "免费可商用视频素材库 · 五步筛选",
-      "summary": "免费可商用视频素材库：视频、配乐、音效、图片、字体与模板，A/B/C/D 许可分级，五步筛选找到合适来源。",
+      "title": "免费视频素材库 · 按许可分级 · 五步筛选",
+      "summary": "免费视频素材库：141 条视频、配乐、音效、图片、字体与模板来源，A/B/C/D 许可分级（140 条可商用、1 条仅非商用），五步筛选找到合适来源。",
       "url": "https://res.tvcn.org/",
       "site": "res",
       "siteName": "素材",
@@ -111416,7 +111416,7 @@
     },
     {
       "title": "许可指南：A/B/C/D 分级与署名方法",
-      "summary": "免费可商用素材的 A/B/C/D 许可分级说明、署名模板与常见版权坑。",
+      "summary": "免费素材来源的 A/B/C/D 许可分级说明（含 1 条仅非商用）、署名模板与常见版权坑。",
       "url": "https://res.tvcn.org/license/",
       "site": "res",
       "siteName": "素材",
@@ -111437,7 +111437,7 @@
     },
     {
       "title": "全部素材来源",
-      "summary": "全部免费可商用视频素材来源列表，可按类别、许可等级与关键词筛选。",
+      "summary": "全部 141 条视频素材来源列表（含 1 条仅非商用），可按类别、许可等级与关键词筛选。",
       "url": "https://res.tvcn.org/sources/",
       "site": "res",
       "siteName": "素材",
