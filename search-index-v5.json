@@ -42471,8 +42471,8 @@
       "era": []
     },
     {
-      "title": "Model Atlas: 42 commercial candidates, licence terms and local readiness",
-      "summary": "AI Video model atlas: licence register, flagship licence boundaries, local weight readiness and use across 23 pipelines.",
+      "title": "Model Atlas: 43 commercial candidates, licence terms and local readiness",
+      "summary": "AI Video model atlas: licence register, flagship licence boundaries, local weight readiness and use across 24 pipelines.",
       "url": "https://ai.tvcn.org/en/models/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -42677,7 +42677,7 @@
     },
     {
       "title": "Comparison &amp; branch centre: LTX-2.5 vs Wan 2.2 5B and image models on the same scene",
-      "summary": "LTX-2.5 / Wan 2.2 5B same-scene video A/B, image-model storyboard comparisons and multi-branch samples across 23 pipelines.",
+      "summary": "LTX-2.5 / Wan 2.2 5B same-scene video A/B, image-model storyboard comparisons and multi-branch samples across 24 pipelines.",
       "url": "https://ai.tvcn.org/en/pipelines/compare/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -44639,8 +44639,8 @@
       "era": []
     },
     {
-      "title": "模型全景：42 个可商用候选、许可条件与本机就绪状态",
-      "summary": "AI 做视频模型全景：许可登记唯一真源、双旗舰许可边界、本机权重就绪与 23 条管线引用情况。",
+      "title": "模型全景：43 个可商用候选、许可条件与本机就绪状态",
+      "summary": "AI 做视频模型全景：许可登记唯一真源、双旗舰许可边界、本机权重就绪与 24 条管线引用情况。",
       "url": "https://ai.tvcn.org/models/",
       "site": "ai",
       "siteName": "AI 做视频",
@@ -44845,7 +44845,7 @@
     },
     {
       "title": "管线对照与分支中心：LTX-2.5 vs Wan 2.2 5B 与图像模型同场景对照",
-      "summary": "23 条管线的 LTX-2.5 / Wan 2.2 5B 同场景视频 A/B、图像模型分镜对照（真实样图/缺权重标注）与多分支样片。",
+      "summary": "24 条管线的 LTX-2.5 / Wan 2.2 5B 同场景视频 A/B、图像模型分镜对照（真实样图/缺权重标注）与多分支样片。",
       "url": "https://ai.tvcn.org/pipelines/compare/",
       "site": "ai",
       "siteName": "AI 做视频",
