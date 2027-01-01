@@ -841,8 +841,8 @@
       "era": []
     },
     {
-      "title": "管线对照与分支中心：LTX-2.5 vs MiniMax H3 与图像模型同场景对照",
-      "summary": "23 条管线的双旗舰视频 A/B、图像模型分镜对照（真实样图/缺权重标注）与多分支样片。",
+      "title": "管线对照与分支中心：LTX-2.5 vs Wan 2.2 5B 与图像模型同场景对照",
+      "summary": "23 条管线的 LTX-2.5 / Wan 2.2 5B 同场景视频 A/B、图像模型分镜对照（真实样图/缺权重标注）与多分支样片。",
       "url": "https://ai.tvcn.org/pipelines/compare/",
       "site": "ai",
       "siteName": "AI 做视频",

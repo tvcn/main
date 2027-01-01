@@ -841,8 +841,8 @@
       "era": []
     },
     {
-      "title": "Comparison &amp; branch centre: LTX-2.5 vs MiniMax H3 and image models on the same scene",
-      "summary": "Dual-flagship video A/B, image-model storyboard comparisons and multi-branch samples across 23 pipelines.",
+      "title": "Comparison &amp; branch centre: LTX-2.5 vs Wan 2.2 5B and image models on the same scene",
+      "summary": "LTX-2.5 / Wan 2.2 5B same-scene video A/B, image-model storyboard comparisons and multi-branch samples across 23 pipelines.",
       "url": "https://ai.tvcn.org/en/pipelines/compare/",
       "site": "ai",
       "siteName": "AI 做视频",
