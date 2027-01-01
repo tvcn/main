@@ -28,7 +28,7 @@
 <meta name="twitter:image" content="https://tvcn.org/assets/og-cover-main.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"TVCN · Watch, learn, make with AI, and explore image history","description":"TVCN English entry: Watch (96 live channels, 90 platforms, 14 short-drama sites), Learn Video (675 paired topics), AI filmmaking, Image History and 141 free…","url":"https://tvcn.org/en/","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"TVCN","url":"https://tvcn.org/"}}</script>
 <link rel="stylesheet" href="../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../assets/v5.css?v=da7a04d2">
+<link rel="stylesheet" href="../assets/v5.css?v=9f5376ae">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 </head>
@@ -71,46 +71,14 @@
     <a class="v5-home-live-card" href="https://www.bbc.co.uk/iplayer/live/bbcone" target="_blank" rel="noopener noreferrer nofollow"><b>BBC One Live</b></a>
   </div>
 </section>
-<section class="v5-hero v5-home-hero">
-  <div class="v5-home-hero-grid">
-    <div>
-      <h1>Watch, learn, make — <em>start here</em></h1>
-      <p class="v5-hero-deck">Live TV, lessons, an AI studio, image history and free assets.</p>
-    </div>
-    <div>
-      <form class="v5-home-search" action="search/" method="get" role="search">
-        <label class="v5-small" for="home-q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search TVCN</label>
-        <input id="home-q" type="search" name="q" placeholder="Search formats, lessons, assets…" autocomplete="off">
-        <button class="v5-btn v5-btn-primary" type="submit">Search</button>
-      </form>
-    </div>
-  </div>
-  <div class="v5-task-grid">
-    <div class="v5-task" data-main-task="01">
-      <a class="v5-task-link" href="https://watch.tvcn.org/en/">
-        <span class="v5-purpose-no">01</span>
-        <span class="v5-purpose-title">Watch</span>
-        <span class="v5-purpose-sub">Live TV · platforms · short dramas · picks</span>
-        <span class="v5-purpose-arrow">Open →</span>
-      </a>
-    </div>
-    <div class="v5-task" data-main-task="02">
-      <a class="v5-task-link" href="https://learn.tvcn.org/en/">
-        <span class="v5-purpose-no">02</span>
-        <span class="v5-purpose-title">Learn</span>
-        <span class="v5-purpose-sub">675 paired topics · 6 routes</span>
-        <span class="v5-purpose-arrow">Start →</span>
-      </a>
-    </div>
-    <div class="v5-task" data-main-task="03">
-      <a class="v5-task-link" href="https://ai.tvcn.org/en/studio/">
-        <span class="v5-purpose-no">03</span>
-        <span class="v5-purpose-title">Make with AI</span>
-        <span class="v5-purpose-sub">10 stations · 24 pipelines · local studio</span>
-        <span class="v5-purpose-arrow">Studio →</span>
-      </a>
-    </div>
-  </div>
+<section class="v5-home-search-strip" aria-label="Search TVCN">
+  <h1 class="v5-sr-only">TVCN · video knowledge index</h1>
+  <form class="v5-home-search" action="search/" method="get" role="search">
+    <label class="v5-small" for="home-q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search TVCN</label>
+    <span class="v5-home-search-ico" aria-hidden="true">🔍</span>
+    <input id="home-q" type="search" name="q" placeholder="Search formats, lessons, assets…" autocomplete="off">
+    <button class="v5-btn v5-btn-primary" type="submit">Search</button>
+  </form>
 </section>
 <section class="v5-section v5-home-featured" id="home-featured">
   <div class="v5-section-head"><h2>Picks: Learn · History · Resources</h2></div>
@@ -264,56 +232,22 @@
     <a class="v5-home-format-card" href="formats/music-video/"><span class="v5-sticker">P8 · 30–60 seconds</span><strong>Music Video</strong><span class="v5-small v5-muted">Make a 30–60 second song visible</span></a>
     <a class="v5-home-format-card" href="formats/kids-storybook/"><span class="v5-sticker">P6 · 30–90 seconds</span><strong>Kids Storybook</strong><span class="v5-small v5-muted">A 30–90 second picture-book animation or narrated sto…</span></a>
   </div>
-  <div class="v5-row" style="margin-top:12px"><a class="v5-btn v5-btn-primary" href="https://ai.tvcn.org/en/studio/">Open AI Studio →</a><a class="v5-btn" href="formats/">All 24 formats →</a><a class="v5-btn" href="stages/">10 stages →</a></div>
+  <div class="v5-row" style="margin-top:12px"><a class="v5-btn v5-btn-primary" href="https://ai.tvcn.org/en/studio/">Open AI Studio →</a><a class="v5-btn" href="formats/">All 24 formats →</a><a class="v5-btn" href="stages/">10 stages →</a><a class="v5-btn v5-btn-ghost" href="/en/finder/">Find a route by need →</a></div>
 </section>
-<section class="v5-section v5-home-band" id="open-source" aria-label="More ways in">
-  <div class="v5-band-line" id="topics"><span class="v5-band-label">Topic hubs</span><a href="topic/short-drama/">Make a Short Drama from Scratch</a><a href="topic/local-ai/">Local AI Filmmaking</a><a href="topic/interview-talking-head/">Interviews &amp; Talking Head</a><a href="topic/wedding-video/">Wedding Films</a><a href="topic/documentary/">Documentary</a><a href="topic/brand-advertising/">Brand &amp; Advertising Video</a><a href="topic/travel-vlog/">Travel Vlog</a><a href="topic/course-video/">Course &amp; Explainer Video</a></div>
-  <div class="v5-band-line"><span class="v5-band-label">Tools</span><a href="https://learn.tvcn.org/en/section/tools/">All 214 tools &amp; templates →</a><a href="https://ai.tvcn.org/en/models/">Model licence register →</a><a href="https://learn.tvcn.org/en/article/path-local-ai-film/">Local AI foundation path →</a></div>
-  <div class="v5-band-line"><span class="v5-band-label">Open source</span><a href="about/#open-source">About</a><a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">Learn</a><a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">AI Video</a><a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">History</a><a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">Watch</a><a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">Resources</a></div>
-  <div class="v5-band-line" id="recent-updates"><span class="v5-band-label">Recently reviewed</span><a href="https://learn.tvcn.org/en/article/path-cinematographer/" title="Learn · 2026-12-27">Cinematographer path:…</a><a href="https://learn.tvcn.org/en/article/course-promo/" title="Learn · 2026-12-27">Course promo: show wh…</a><a href="https://learn.tvcn.org/en/article/path-director/" title="Learn · 2026-12-27">Director path: from o…</a><a href="https://his.tvcn.org/en/article/ad-law-extremes/" title="History · 2026-12-27">Advertising complianc…</a><a class="v5-band-more" href="recent/">All updates →</a></div>
+<section class="v5-section v5-home-topics" id="topics" aria-label="Topic hubs">
+  <div class="v5-home-topics-row"><span class="v5-home-topics-label">✦ Topic hubs</span><a href="topic/short-drama/">Make a Short Drama from Scratch</a><a href="topic/local-ai/">Local AI Filmmaking</a><a href="topic/interview-talking-head/">Interviews &amp; Talking Head</a><a href="topic/wedding-video/">Wedding Films</a><a href="topic/documentary/">Documentary</a><a href="topic/brand-advertising/">Brand &amp; Advertising Video</a><a href="topic/travel-vlog/">Travel Vlog</a><a href="topic/course-video/">Course &amp; Explainer Video</a><a class="v5-home-topics-more" href="topics/">All topic hubs →</a></div>
 </section>
 </div>
 </main>
-<footer class="static-footer v5-footer">
-  <div class="v5-footer-grid">
-    <div>
-      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#v5-sun-sun"/></svg></span><span>TVCN</span></div>
-      <p class="v5-small v5-muted" style="margin:0;line-height:1.65;max-width:34ch">One calm place to watch, learn, make and understand video.</p>
-    </div>
-    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
-    <div><h3>Learn & Tools</h3><ul>
-      <li><a href="https://tvcn.org/en/finder/">Needs finder</a></li>
-      <li><a href="https://tvcn.org/en/formats/">Formats</a></li>
-      <li><a href="https://tvcn.org/en/stages/">Stages</a></li>
-      <li><a href="https://res.tvcn.org/en/ai-assets/">Free AI assets</a></li>
-      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
-      <li><a href="https://learn.tvcn.org/en/paths/">Paths</a></li>
-      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools</a></li>
-      <li><a href="https://ai.tvcn.org/en/">AI library</a></li>
-    </ul></div>
-    <div><h3>About & Help</h3><ul>
-      <li><a href="https://tvcn.org/en/about/">About</a></li>
-      <li><a href="https://tvcn.org/en/glossary/">Glossary</a></li>
-      <li><a href="https://tvcn.org/en/topics/">Topics</a></li>
-      <li><a href="https://tvcn.org/en/recent/">Recent</a></li>
-      <li><a href="https://tvcn.org/en/articles/">Articles</a></li>
-      <li><a href="https://tvcn.org/en/search/">Search</a></li>
-      <li><a href="https://tvcn.org/en/photos/">Photo library</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Legacy credits</a></li>
-      <li><a href="https://tvcn.org/en/legal/">Licences & privacy</a></li>
-      <li><a href="https://github.com/tvcn/main/issues" target="_blank" rel="noopener">Feedback</a></li>
-    </ul></div>
-  </div>
-  <div class="v5-footer-repos">
-    <strong>Five open content repos</strong>
-    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">Learn</a>
-    <a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">AI Video</a>
-    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">History</a>
-    <a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">Watch</a>
-    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">Resources</a>
-  </div>
-  <div class="v5-footer-note">
-    <span>Text CC BY-SA 4.0 · AI assets CC BY 4.0 · Code MIT · <a href="https://tvcn.org/en/legal/">Licences & privacy</a></span>
+<footer class="static-footer v5-footer v5-footer-compact">
+  <div class="v5-footer-inner">
+    <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#v5-sun-sun"/></svg></span><span>TVCN</span></div>
+    <nav class="v5-footer-links" aria-label="Site information">
+      <a href="https://tvcn.org/en/about/">About</a>
+      <a href="https://tvcn.org/en/legal/">Licences & privacy</a>
+      <a href="https://github.com/tvcn/main/issues" target="_blank" rel="noopener">Feedback</a>
+    </nav>
+    <p class="v5-footer-copy">Text CC BY-SA 4.0 · AI assets CC BY 4.0 · Code MIT</p>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab is-active" href="https://tvcn.org/en/" aria-current="page" aria-label="Home"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></b><span>Learn</span></a><a class="v5-tab" href="https://ai.tvcn.org/en/" aria-label="AI Video"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></b><span>Resources</span></a></nav>

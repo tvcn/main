@@ -28,7 +28,7 @@
 <meta name="twitter:image" content="https://tvcn.org/assets/og-cover-main.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"TVCN","url":"https://tvcn.org/","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":"https://tvcn.org/search/?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
 <link rel="stylesheet" href="./assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="./assets/v5.css?v=da7a04d2">
+<link rel="stylesheet" href="./assets/v5.css?v=9f5376ae">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 </head>
@@ -71,46 +71,14 @@
     <a class="v5-home-live-card" href="https://www.yangshipin.cn/tv/home?pid=600002309" target="_blank" rel="noopener noreferrer nofollow"><b>北京卫视</b></a>
   </div>
 </section>
-<section class="v5-hero v5-home-hero">
-  <div class="v5-home-hero-grid">
-    <div>
-      <h1>看视频、学视频、做视频，<em>从这里开始</em></h1>
-      <p class="v5-hero-deck">直播、课程、AI 片场、影像史与素材。</p>
-    </div>
-    <div>
-      <form class="v5-home-search" action="search/" method="get" role="search">
-        <label class="v5-small" for="home-q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索全站</label>
-        <input id="home-q" type="search" name="q" placeholder="搜片型、课程、素材…" autocomplete="off">
-        <button class="v5-btn v5-btn-primary" type="submit">搜索全站</button>
-      </form>
-    </div>
-  </div>
-  <div class="v5-task-grid">
-    <div class="v5-task" data-main-task="01">
-      <a class="v5-task-link" href="https://watch.tvcn.org/">
-        <span class="v5-purpose-no">01</span>
-        <span class="v5-purpose-title">看视频</span>
-        <span class="v5-purpose-sub">直播 · 平台 · 短剧 · 片单</span>
-        <span class="v5-purpose-arrow">进入 →</span>
-      </a>
-    </div>
-    <div class="v5-task" data-main-task="02">
-      <a class="v5-task-link" href="https://learn.tvcn.org/">
-        <span class="v5-purpose-no">02</span>
-        <span class="v5-purpose-title">学视频</span>
-        <span class="v5-purpose-sub">675 组双语主题 · 6 条路线</span>
-        <span class="v5-purpose-arrow">开始 →</span>
-      </a>
-    </div>
-    <div class="v5-task" data-main-task="03">
-      <a class="v5-task-link" href="https://ai.tvcn.org/studio/">
-        <span class="v5-purpose-no">03</span>
-        <span class="v5-purpose-title">AI 做视频</span>
-        <span class="v5-purpose-sub">10 工位 · 24 条管线 · 本地出片</span>
-        <span class="v5-purpose-arrow">进片场 →</span>
-      </a>
-    </div>
-  </div>
+<section class="v5-home-search-strip" aria-label="搜索全站">
+  <h1 class="v5-sr-only">TVCN · 视频知识索引</h1>
+  <form class="v5-home-search" action="search/" method="get" role="search">
+    <label class="v5-small" for="home-q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索全站</label>
+    <span class="v5-home-search-ico" aria-hidden="true">🔍</span>
+    <input id="home-q" type="search" name="q" placeholder="搜片型、课程、素材…" autocomplete="off">
+    <button class="v5-btn v5-btn-primary" type="submit">搜索全站</button>
+  </form>
 </section>
 <section class="v5-section v5-home-featured" id="home-featured">
   <div class="v5-section-head"><h2>精选：学视频 · 影像史 · 素材</h2></div>
@@ -264,56 +232,22 @@
     <a class="v5-home-format-card" href="formats/music-video/"><span class="v5-sticker">P8 · 30–60 秒</span><strong>音乐 MV</strong><span class="v5-small v5-muted">让一首 30–60 秒的音乐被看见</span></a>
     <a class="v5-home-format-card" href="formats/kids-storybook/"><span class="v5-sticker">P6 · 30–90 秒</span><strong>亲子绘本</strong><span class="v5-small v5-muted">给孩子看的 30–90 秒绘本动画或旁白故事</span></a>
   </div>
-  <div class="v5-row" style="margin-top:12px"><a class="v5-btn v5-btn-primary" href="https://ai.tvcn.org/studio/">进入 AI 片场 →</a><a class="v5-btn" href="formats/">全部 24 片型 →</a><a class="v5-btn" href="stages/">10 个工位 →</a></div>
+  <div class="v5-row" style="margin-top:12px"><a class="v5-btn v5-btn-primary" href="https://ai.tvcn.org/studio/">进入 AI 片场 →</a><a class="v5-btn" href="formats/">全部 24 片型 →</a><a class="v5-btn" href="stages/">10 个工位 →</a><a class="v5-btn v5-btn-ghost" href="/finder/">按需求找路线 →</a></div>
 </section>
-<section class="v5-section v5-home-band" id="open-source" aria-label="更多入口">
-  <div class="v5-band-line" id="topics"><span class="v5-band-label">跨站专题</span><a href="topic/short-drama/">从零做短剧</a><a href="topic/local-ai/">本地 AI 出片</a><a href="topic/interview-talking-head/">采访与口播</a><a href="topic/wedding-video/">婚礼视频</a><a href="topic/documentary/">纪录片</a><a href="topic/brand-advertising/">品牌与广告视频</a><a href="topic/travel-vlog/">旅行 Vlog</a><a href="topic/course-video/">课程与知识视频</a></div>
-  <div class="v5-band-line"><span class="v5-band-label">常用工具</span><a href="https://learn.tvcn.org/article/method-phone-only/">只有手机</a><a href="https://learn.tvcn.org/article/tool-card-basic-kit/">最低设备组合</a><a href="https://learn.tvcn.org/article/tool-card-lighting-kit/">单灯组合</a><a href="https://learn.tvcn.org/article/nle-compare/">剪辑软件怎么选：项目先定</a><a href="https://learn.tvcn.org/article/davinci-node/">达芬奇节点：节点不是滤镜</a><a href="https://learn.tvcn.org/article/ai-video-tool/">AI 视频工具：先看可控性</a><a href="https://his.tvcn.org/article/tool-release-check/">发布前版权与授权自检表：12 项逐条过</a><a href="https://learn.tvcn.org/article/method-ai-rights/">AI 素材与商用权利核对</a><a class="v5-band-more" href="https://learn.tvcn.org/section/tools/">全部 214 条 →</a></div>
-  <div class="v5-band-line"><span class="v5-band-label">开源仓库</span><a href="about/#open-source">说明</a><a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">学视频</a><a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">AI 做视频</a><a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">影像史</a><a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">看视频</a><a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">素材</a></div>
-  <div class="v5-band-line" id="recent-updates"><span class="v5-band-label">最近复核</span><a href="https://learn.tvcn.org/article/path-local-ai-film/" title="学视频 · 2026-12-27">本地 AI 片场之路：把传统拍片流程接到本…</a><a href="https://learn.tvcn.org/article/path-screenwriter/" title="学视频 · 2026-12-27">编剧成长路径：把想法写成能拍、能演的剧本</a><a href="https://learn.tvcn.org/article/path-director/" title="学视频 · 2026-12-27">导演成长路径：从一句话到能交的成片</a><a href="https://his.tvcn.org/article/german-expressionism/" title="影像史 · 2026-12-27">德国表现主义电影：把心理画在布景上</a><a class="v5-band-more" href="recent/">全部记录 →</a></div>
+<section class="v5-section v5-home-topics" id="topics" aria-label="跨站专题">
+  <div class="v5-home-topics-row"><span class="v5-home-topics-label">✦ 跨站专题</span><a href="topic/short-drama/">从零做短剧</a><a href="topic/local-ai/">本地 AI 出片</a><a href="topic/interview-talking-head/">采访与口播</a><a href="topic/wedding-video/">婚礼视频</a><a href="topic/documentary/">纪录片</a><a href="topic/brand-advertising/">品牌与广告视频</a><a href="topic/travel-vlog/">旅行 Vlog</a><a href="topic/course-video/">课程与知识视频</a><a class="v5-home-topics-more" href="topics/">专题索引 →</a></div>
 </section>
 </div>
 </main>
-<footer class="static-footer v5-footer">
-  <div class="v5-footer-grid">
-    <div>
-      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#v5-sun-sun"/></svg></span><span>TVCN</span></div>
-      <p class="v5-small v5-muted" style="margin:0;line-height:1.65;max-width:34ch">一个入口，看懂视频、学会拍片、玩转 AI</p>
-    </div>
-    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
-    <div><h3>学习与工具</h3><ul>
-      <li><a href="https://tvcn.org/finder/">按需求找</a></li>
-      <li><a href="https://tvcn.org/formats/">按片型找</a></li>
-      <li><a href="https://tvcn.org/stages/">按工位找</a></li>
-      <li><a href="https://res.tvcn.org/ai-assets/">免费 AI 素材</a></li>
-      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
-      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
-      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
-      <li><a href="https://ai.tvcn.org/">AI 工作库</a></li>
-    </ul></div>
-    <div><h3>关于与帮助</h3><ul>
-      <li><a href="https://tvcn.org/about/">关于与标准</a></li>
-      <li><a href="https://tvcn.org/glossary/">术语表</a></li>
-      <li><a href="https://tvcn.org/topics/">主题索引</a></li>
-      <li><a href="https://tvcn.org/recent/">近期更新</a></li>
-      <li><a href="https://tvcn.org/articles/">全部文章</a></li>
-      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/photos/">真实图片库</a></li>
-      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
-      <li><a href="https://tvcn.org/legal/">许可与隐私</a></li>
-      <li><a href="https://github.com/tvcn/main/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
-    </ul></div>
-  </div>
-  <div class="v5-footer-repos">
-    <strong>五个开源内容仓</strong>
-    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">学视频</a>
-    <a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">AI 做视频</a>
-    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">影像史</a>
-    <a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">看视频</a>
-    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">素材</a>
-  </div>
-  <div class="v5-footer-note">
-    <span>文字 CC BY-SA 4.0 · AI 素材 CC BY 4.0 · 代码 MIT · <a href="https://tvcn.org/legal/">许可与隐私</a></span>
+<footer class="static-footer v5-footer v5-footer-compact">
+  <div class="v5-footer-inner">
+    <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#v5-sun-sun"/></svg></span><span>TVCN</span></div>
+    <nav class="v5-footer-links" aria-label="站点信息">
+      <a href="https://tvcn.org/about/">关于</a>
+      <a href="https://tvcn.org/legal/">许可与隐私</a>
+      <a href="https://github.com/tvcn/main/issues" target="_blank" rel="noopener">反馈与纠错</a>
+    </nav>
+    <p class="v5-footer-copy">文字 CC BY-SA 4.0 · AI 素材 CC BY 4.0 · 代码 MIT</p>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab is-active" href="./" aria-current="page" aria-label="首页"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></b><span>素材库</span></a></nav>
