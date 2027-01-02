@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01",
-  "total": 4611,
+  "generatedAt": "2027-01-02",
+  "total": 4635,
   "items": [
     {
       "title": "职业与接单",
@@ -60952,8 +60952,28 @@
       "era": []
     },
     {
+      "title": "Your First Film in 7 Days · Learning Path",
+      "summary": "No gear purchase first: a phone and a 60–90 second story you can finish, from idea to delivery in seven days. One job p…",
+      "url": "https://tvcn.org/en/paths/first-film/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "paths",
+        "first-film"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "Learning Paths",
-      "summary": "Four cross-site TVCN learning routes in English: first film, live-action short, documentary and career.",
+      "summary": "Six cross-site TVCN learning routes in English: first film, live-action short, documentary, career, vertical short drama and local AI filmmaking.",
       "url": "https://tvcn.org/en/paths/",
       "site": "main",
       "siteName": "TVCN Main",
@@ -60964,6 +60984,106 @@
         "main",
         "en",
         "paths"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Local AI Filmmaking · Learning Path",
+      "summary": "Do not buy a GPU or top up cloud credit first: decide cloud, local or hybrid, then use ten stations to finish your firs…",
+      "url": "https://tvcn.org/en/paths/local-ai/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "paths",
+        "local-ai"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Career and Freelance Work · Learning Path",
+      "summary": "Turn video skills into paid work: client kickoff, quote scope, revision terms, delivery pack and font and music clearan…",
+      "url": "https://tvcn.org/en/paths/path-career/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "paths",
+        "path-career"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "The Documentary Author’s Path · Learning Path",
+      "summary": "From a shootable question to a five-minute rough cut: find a person and a change, then handle interviews, ethics, archi…",
+      "url": "https://tvcn.org/en/paths/path-documentary/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "paths",
+        "path-documentary"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "A 14-Day Live-Action Short Film · Learning Path",
+      "summary": "A live-action short with cast, location and sync sound: storyboard, lighting, dual-system sound and music clearance on …",
+      "url": "https://tvcn.org/en/paths/path-live-film/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "paths",
+        "path-live-film"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Vertical Short Drama: Script to Finished Film · Learning Path",
+      "summary": "Break a 90-second vertical episode into executable steps: platform and genre first, then the hook script, shots, assets…",
+      "url": "https://tvcn.org/en/paths/short-drama/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "paths",
+        "short-drama"
       ],
       "kind": [],
       "fmt": [],
@@ -65497,8 +65617,28 @@
       "era": []
     },
     {
+      "title": "7 天第一条片 · 学习路线",
+      "summary": "不用先买设备：用手机和一个 60–90 秒能拍完的小故事，七天走完从定题到交片。每一步只做一件事。",
+      "url": "https://tvcn.org/paths/first-film/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "paths",
+        "first-film"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "学习路径",
-      "summary": "TVCN 4 条跨站学习路线：7 天第一条片、14 天真人短片、纪录片作者路径、职业与接单。",
+      "summary": "TVCN 6 条跨站学习路线：7 天第一条片、14 天真人短片、纪录片作者路径、职业与接单、竖屏短剧、本地 AI 出片。",
       "url": "https://tvcn.org/paths/",
       "site": "main",
       "siteName": "TVCN 主站",
@@ -65509,6 +65649,106 @@
         "main",
         "zh",
         "paths"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "本地 AI 出片 · 学习路线",
+      "summary": "不先买显卡，也不先充值云额度：先判断该走云、本地还是混合，再用 10 个工位跑出第一支可交付的 AI 短片。",
+      "url": "https://tvcn.org/paths/local-ai/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "paths",
+        "local-ai"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "职业与接单 · 学习路线",
+      "summary": "把会做视频变成能接单：从客户启动会、报价范围、修改条款到交付包与字体音乐授权。",
+      "url": "https://tvcn.org/paths/path-career/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "paths",
+        "path-career"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "纪录片作者路径 · 学习路线",
+      "summary": "从一句可拍的问题到 5 分钟粗剪：先找人物与变化，再处理采访、伦理、档案空镜和素材许可。",
+      "url": "https://tvcn.org/paths/path-documentary/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "paths",
+        "path-documentary"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "14 天真人短片 · 学习路线",
+      "summary": "有演员、有场景、有同期声的真人短片：从分镜、布光到双系统录音和配乐授权，按 14 天排期推进。",
+      "url": "https://tvcn.org/paths/path-live-film/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "paths",
+        "path-live-film"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "竖屏短剧：从剧本到成片 · 学习路线",
+      "summary": "把 90 秒一集的竖屏短剧拆成可执行步骤：先看平台与题材，再写钩子剧本，最后做镜头、素材与交付。",
+      "url": "https://tvcn.org/paths/short-drama/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "paths",
+        "short-drama"
       ],
       "kind": [],
       "fmt": [],
@@ -87599,6 +87839,29 @@
       "era": []
     },
     {
+      "title": "8 分钟微纪录片：让事实自己站住：成片长配方、镜头表与许可",
+      "summary": "8 分钟的容量只够讲清一件事：一个人、一件旧物、一条街的变化。下面按“物件—背景—证词—反证—现场—代价—收束”七段排时间码，并写明素材空镜只能补哪里、绝不能假装哪里。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/micro-doc-8min/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "micro-doc-8min"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "M05 音乐 MV / 短剧情绪镜头：免费 AI 原创素材用途",
       "summary": "情绪空镜、回忆/梦境、歌曲可视化背景 主题：雨夜霓虹、回忆/梦境、森林雾、列车窗、海面、空房间。素材按 CC BY 4.0 署名免费商用。",
       "url": "https://res.tvcn.org/ai-assets/use-cases/music-drama-mood/",
@@ -87645,6 +87908,29 @@
       "era": []
     },
     {
+      "title": "20 秒产品片：先让人看清，再让人想要：成片长配方、镜头表与许可",
+      "summary": "20 秒装不下品牌历史，只够回答三件事：这是什么、好在哪里、现在做什么。下面把 20 秒拆成 5 段，每段标明产品实拍与氛围素材的边界，并给 30 秒与 60 秒的扩展剪法。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/product-20s/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "product-20s"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "M09 公益 / 公共机构 / 安全宣传空镜与背景：免费 AI 原创素材用途",
       "summary": "公益宣传、学校/社区/机构内容缺自然空镜、数据纹理与温和中性背景 主题：环保自然、城市清晨、抽象数据纹理、温暖中性静帧与循环。素材按 CC BY 4.0 署名免费商用。",
       "url": "https://res.tvcn.org/ai-assets/use-cases/public-good-community/",
@@ -87682,6 +87968,98 @@
         "ai-assets",
         "use-cases",
         "repurpose-live-pack"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "32 秒竖屏短故事：一个地点，一次反转：成片长配方、镜头表与许可",
+      "summary": "32 秒的竖屏故事只放得下一个人物、一个愿望和一次反转。下面按 5 拍排时间码，说明每拍给观众什么信息、哪些镜头能用素材补、哪些不能，并给 15 秒与 60 秒的改法。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/short-story-32s/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "short-story-32s"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "60 秒口播：一个观点，一个证据，一个动作：成片长配方、镜头表与许可",
+      "summary": "口播不是对着镜头念稿。60 秒只装得下一个观点；先把结论、证据和动作压进三句话，再安排镜头、字幕与补空。下面给时间码、三种剪法和许可写法。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/talking-head-60s/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "talking-head-60s"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "3 分钟旅行 Vlog：给一个地方一个理由：成片长配方、镜头表与许可",
+      "summary": "旅行 Vlog 不是把 40 条漂亮空镜排在一起，而是回答“为什么来这里”。这张镜头表用 6 段把路程、经历和情绪排好，没有拍到的镜头给了诚实替代，也给出 30 秒与 60 秒的抽法。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/travel-vlog-3min/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "travel-vlog-3min"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "5 分钟婚礼高光：先保仪式，再加气氛：成片长配方、镜头表与许可",
+      "summary": "婚礼片最容易剪坏的地方，是把誓词切成背景音乐。下面这张表把 5 分钟拆成 6 段，每段都写清镜头任务、时长与没有实拍时的替代画面；30 秒版和 60 秒版从同一张表里抽镜头，不另起炉灶。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/wedding-highlight-5min/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "wedding-highlight-5min"
       ],
       "kind": [
         "asset"
@@ -104198,6 +104576,29 @@
       "era": []
     },
     {
+      "title": "Eight-minute micro-documentary: let the facts stand: shot sheet, three cuts and licence",
+      "summary": "Eight minutes is enough for one thing only: a person, an object, a street that changed. The sheet orders seven passages — object, context, testimony,",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/micro-doc-8min/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "micro-doc-8min"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "M05 Music video / drama mood shots: free AI original asset use case",
       "summary": "Mood inserts, memory/dream visuals, song visualiser backdrops Themes: neon rain night, memory/dream, misty forest, train window, sea surface, empty room…",
       "url": "https://res.tvcn.org/en/ai-assets/use-cases/music-drama-mood/",
@@ -104244,6 +104645,29 @@
       "era": []
     },
     {
+      "title": "Twenty-second product film: make it clear before making it desirable: shot sheet, three cuts and licence",
+      "summary": "Twenty seconds cannot hold a brand history. It answers three things: what this is, why it is good, and what to do now. The sheet splits twenty seconds",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/product-20s/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "product-20s"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "M09 Public-good, institution and safety inserts & backgrounds: free AI original asset use case",
       "summary": "Public-interest, school, community and institution pieces lack nature inserts, data textures and calm neutral backgrounds Themes: environment and nature…",
       "url": "https://res.tvcn.org/en/ai-assets/use-cases/public-good-community/",
@@ -104281,6 +104705,98 @@
         "ai-assets",
         "use-cases",
         "repurpose-live-pack"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Thirty-two-second vertical story: one place, one turn: shot sheet, three cuts and licence",
+      "summary": "A thirty-two-second vertical story fits one character, one want and one turn. The sheet lays out five beats, says what each beat gives the viewer, whe",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/short-story-32s/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "short-story-32s"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Sixty-second talking head: one claim, one proof, one action: shot sheet, three cuts and licence",
+      "summary": "A talking-head video is not a script read to camera. Sixty seconds holds one claim; compress it into three sentences — claim, proof, action — then pla",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/talking-head-60s/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "talking-head-60s"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Three-minute travel vlog: give the place a reason: shot sheet, three cuts and licence",
+      "summary": "A travel vlog is not forty pretty clips in a row; it answers “why here”. This sheet orders six passages around journey, experience and mood, offers ho",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/travel-vlog-3min/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "travel-vlog-3min"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Five-minute wedding highlight: protect the ceremony first, then add atmosphere: shot sheet, three cuts and licence",
+      "summary": "Wedding films are most often broken by cutting vows into background music. This sheet splits five minutes into six passages, each with a picture job,",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/wedding-highlight-5min/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "wedding-highlight-5min"
       ],
       "kind": [
         "asset"

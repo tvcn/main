@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-02",
   "lang": "en",
   "site": "res",
-  "total": 888,
+  "total": 894,
   "items": [
     {
       "title": "Audiobook & storybook: rain on leaves and fireplace embers: CC BY 4.0 free asset pack",
@@ -14136,6 +14136,29 @@
       "era": []
     },
     {
+      "title": "Eight-minute micro-documentary: let the facts stand: shot sheet, three cuts and licence",
+      "summary": "Eight minutes is enough for one thing only: a person, an object, a street that changed. The sheet orders seven passages — object, context, testimony,",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/micro-doc-8min/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "micro-doc-8min"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "M05 Music video / drama mood shots: free AI original asset use case",
       "summary": "Mood inserts, memory/dream visuals, song visualiser backdrops Themes: neon rain night, memory/dream, misty forest, train window, sea surface, empty room…",
       "url": "https://res.tvcn.org/en/ai-assets/use-cases/music-drama-mood/",
@@ -14182,6 +14205,29 @@
       "era": []
     },
     {
+      "title": "Twenty-second product film: make it clear before making it desirable: shot sheet, three cuts and licence",
+      "summary": "Twenty seconds cannot hold a brand history. It answers three things: what this is, why it is good, and what to do now. The sheet splits twenty seconds",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/product-20s/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "product-20s"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "M09 Public-good, institution and safety inserts & backgrounds: free AI original asset use case",
       "summary": "Public-interest, school, community and institution pieces lack nature inserts, data textures and calm neutral backgrounds Themes: environment and nature…",
       "url": "https://res.tvcn.org/en/ai-assets/use-cases/public-good-community/",
@@ -14219,6 +14265,98 @@
         "ai-assets",
         "use-cases",
         "repurpose-live-pack"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Thirty-two-second vertical story: one place, one turn: shot sheet, three cuts and licence",
+      "summary": "A thirty-two-second vertical story fits one character, one want and one turn. The sheet lays out five beats, says what each beat gives the viewer, whe",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/short-story-32s/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "short-story-32s"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Sixty-second talking head: one claim, one proof, one action: shot sheet, three cuts and licence",
+      "summary": "A talking-head video is not a script read to camera. Sixty seconds holds one claim; compress it into three sentences — claim, proof, action — then pla",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/talking-head-60s/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "talking-head-60s"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Three-minute travel vlog: give the place a reason: shot sheet, three cuts and licence",
+      "summary": "A travel vlog is not forty pretty clips in a row; it answers “why here”. This sheet orders six passages around journey, experience and mood, offers ho",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/travel-vlog-3min/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "travel-vlog-3min"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Five-minute wedding highlight: protect the ceremony first, then add atmosphere: shot sheet, three cuts and licence",
+      "summary": "Wedding films are most often broken by cutting vows into background music. This sheet splits five minutes into six passages, each with a picture job,",
+      "url": "https://res.tvcn.org/en/ai-assets/use-cases/wedding-highlight-5min/",
+      "site": "res",
+      "siteName": "Resources",
+      "type": "resource",
+      "typeName": "Resources · EN",
+      "lang": "en",
+      "tags": [
+        "res",
+        "en",
+        "ai-assets",
+        "use-cases",
+        "wedding-highlight-5min"
       ],
       "kind": [
         "asset"

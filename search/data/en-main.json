@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-02",
   "lang": "en",
   "site": "main",
-  "total": 229,
+  "total": 235,
   "items": [
     {
       "title": "Topic: Make a Short Drama from Scratch",
@@ -3710,8 +3710,28 @@
       "era": []
     },
     {
+      "title": "Your First Film in 7 Days · Learning Path",
+      "summary": "No gear purchase first: a phone and a 60–90 second story you can finish, from idea to delivery in seven days. One job p…",
+      "url": "https://tvcn.org/en/paths/first-film/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "paths",
+        "first-film"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "Learning Paths",
-      "summary": "Four cross-site TVCN learning routes in English: first film, live-action short, documentary and career.",
+      "summary": "Six cross-site TVCN learning routes in English: first film, live-action short, documentary, career, vertical short drama and local AI filmmaking.",
       "url": "https://tvcn.org/en/paths/",
       "site": "main",
       "siteName": "TVCN Main",
@@ -3722,6 +3742,106 @@
         "main",
         "en",
         "paths"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Local AI Filmmaking · Learning Path",
+      "summary": "Do not buy a GPU or top up cloud credit first: decide cloud, local or hybrid, then use ten stations to finish your firs…",
+      "url": "https://tvcn.org/en/paths/local-ai/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "paths",
+        "local-ai"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Career and Freelance Work · Learning Path",
+      "summary": "Turn video skills into paid work: client kickoff, quote scope, revision terms, delivery pack and font and music clearan…",
+      "url": "https://tvcn.org/en/paths/path-career/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "paths",
+        "path-career"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "The Documentary Author’s Path · Learning Path",
+      "summary": "From a shootable question to a five-minute rough cut: find a person and a change, then handle interviews, ethics, archi…",
+      "url": "https://tvcn.org/en/paths/path-documentary/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "paths",
+        "path-documentary"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "A 14-Day Live-Action Short Film · Learning Path",
+      "summary": "A live-action short with cast, location and sync sound: storyboard, lighting, dual-system sound and music clearance on …",
+      "url": "https://tvcn.org/en/paths/path-live-film/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "paths",
+        "path-live-film"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "Vertical Short Drama: Script to Finished Film · Learning Path",
+      "summary": "Break a 90-second vertical episode into executable steps: platform and genre first, then the hook script, shots, assets…",
+      "url": "https://tvcn.org/en/paths/short-drama/",
+      "site": "main",
+      "siteName": "TVCN Main",
+      "type": "page",
+      "typeName": "Main page",
+      "lang": "en",
+      "tags": [
+        "main",
+        "en",
+        "paths",
+        "short-drama"
       ],
       "kind": [],
       "fmt": [],

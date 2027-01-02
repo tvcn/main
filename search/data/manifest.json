@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2027-01-01",
-  "total": 4611,
+  "generatedAt": "2027-01-02",
+  "total": 4635,
   "langs": {
     "zh": {
-      "total": 2461,
+      "total": 2473,
       "sites": {
-        "main": 229,
+        "main": 235,
         "watch": 407,
         "learn": 686,
         "ai": 96,
         "his": 155,
-        "res": 888
+        "res": 894
       }
     },
     "en": {
-      "total": 2150,
+      "total": 2162,
       "sites": {
-        "main": 229,
+        "main": 235,
         "watch": 96,
         "learn": 686,
         "ai": 96,
         "his": 155,
-        "res": 888
+        "res": 894
       }
     }
   },
@@ -139,7 +139,7 @@
       },
       {
         "title": "学习路径",
-        "summary": "TVCN 4 条跨站学习路线：7 天第一条片、14 天真人短片、纪录片作者路径、职业与接单。",
+        "summary": "TVCN 6 条跨站学习路线：7 天第一条片、14 天真人短片、纪录片作者路径、职业与接单、竖屏短剧、本地 AI 出片。",
         "url": "https://tvcn.org/paths/",
         "site": "main",
         "siteName": "TVCN 主站",
@@ -266,7 +266,7 @@
       },
       {
         "title": "Learning Paths",
-        "summary": "Four cross-site TVCN learning routes in English: first film, live-action short, documentary and career.",
+        "summary": "Six cross-site TVCN learning routes in English: first film, live-action short, documentary, career, vertical short drama and local AI filmmaking.",
         "url": "https://tvcn.org/en/paths/",
         "site": "main",
         "siteName": "TVCN Main",

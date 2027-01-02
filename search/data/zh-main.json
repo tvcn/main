@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-02",
   "lang": "zh",
   "site": "main",
-  "total": 229,
+  "total": 235,
   "items": [
     {
       "title": "专题：从零做短剧",
@@ -3710,8 +3710,28 @@
       "era": []
     },
     {
+      "title": "7 天第一条片 · 学习路线",
+      "summary": "不用先买设备：用手机和一个 60–90 秒能拍完的小故事，七天走完从定题到交片。每一步只做一件事。",
+      "url": "https://tvcn.org/paths/first-film/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "paths",
+        "first-film"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "学习路径",
-      "summary": "TVCN 4 条跨站学习路线：7 天第一条片、14 天真人短片、纪录片作者路径、职业与接单。",
+      "summary": "TVCN 6 条跨站学习路线：7 天第一条片、14 天真人短片、纪录片作者路径、职业与接单、竖屏短剧、本地 AI 出片。",
       "url": "https://tvcn.org/paths/",
       "site": "main",
       "siteName": "TVCN 主站",
@@ -3722,6 +3742,106 @@
         "main",
         "zh",
         "paths"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "本地 AI 出片 · 学习路线",
+      "summary": "不先买显卡，也不先充值云额度：先判断该走云、本地还是混合，再用 10 个工位跑出第一支可交付的 AI 短片。",
+      "url": "https://tvcn.org/paths/local-ai/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "paths",
+        "local-ai"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "职业与接单 · 学习路线",
+      "summary": "把会做视频变成能接单：从客户启动会、报价范围、修改条款到交付包与字体音乐授权。",
+      "url": "https://tvcn.org/paths/path-career/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "paths",
+        "path-career"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "纪录片作者路径 · 学习路线",
+      "summary": "从一句可拍的问题到 5 分钟粗剪：先找人物与变化，再处理采访、伦理、档案空镜和素材许可。",
+      "url": "https://tvcn.org/paths/path-documentary/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "paths",
+        "path-documentary"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "14 天真人短片 · 学习路线",
+      "summary": "有演员、有场景、有同期声的真人短片：从分镜、布光到双系统录音和配乐授权，按 14 天排期推进。",
+      "url": "https://tvcn.org/paths/path-live-film/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "paths",
+        "path-live-film"
+      ],
+      "kind": [],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "竖屏短剧：从剧本到成片 · 学习路线",
+      "summary": "把 90 秒一集的竖屏短剧拆成可执行步骤：先看平台与题材，再写钩子剧本，最后做镜头、素材与交付。",
+      "url": "https://tvcn.org/paths/short-drama/",
+      "site": "main",
+      "siteName": "TVCN 主站",
+      "type": "page",
+      "typeName": "主站页面",
+      "lang": "zh",
+      "tags": [
+        "main",
+        "zh",
+        "paths",
+        "short-drama"
       ],
       "kind": [],
       "fmt": [],

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-02",
   "lang": "zh",
   "site": "res",
-  "total": 888,
+  "total": 894,
   "items": [
     {
       "title": "素材：Pexels Videos",
@@ -18950,6 +18950,29 @@
       "era": []
     },
     {
+      "title": "8 分钟微纪录片：让事实自己站住：成片长配方、镜头表与许可",
+      "summary": "8 分钟的容量只够讲清一件事：一个人、一件旧物、一条街的变化。下面按“物件—背景—证词—反证—现场—代价—收束”七段排时间码，并写明素材空镜只能补哪里、绝不能假装哪里。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/micro-doc-8min/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "micro-doc-8min"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "M05 音乐 MV / 短剧情绪镜头：免费 AI 原创素材用途",
       "summary": "情绪空镜、回忆/梦境、歌曲可视化背景 主题：雨夜霓虹、回忆/梦境、森林雾、列车窗、海面、空房间。素材按 CC BY 4.0 署名免费商用。",
       "url": "https://res.tvcn.org/ai-assets/use-cases/music-drama-mood/",
@@ -18996,6 +19019,29 @@
       "era": []
     },
     {
+      "title": "20 秒产品片：先让人看清，再让人想要：成片长配方、镜头表与许可",
+      "summary": "20 秒装不下品牌历史，只够回答三件事：这是什么、好在哪里、现在做什么。下面把 20 秒拆成 5 段，每段标明产品实拍与氛围素材的边界，并给 30 秒与 60 秒的扩展剪法。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/product-20s/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "product-20s"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
       "title": "M09 公益 / 公共机构 / 安全宣传空镜与背景：免费 AI 原创素材用途",
       "summary": "公益宣传、学校/社区/机构内容缺自然空镜、数据纹理与温和中性背景 主题：环保自然、城市清晨、抽象数据纹理、温暖中性静帧与循环。素材按 CC BY 4.0 署名免费商用。",
       "url": "https://res.tvcn.org/ai-assets/use-cases/public-good-community/",
@@ -19033,6 +19079,98 @@
         "ai-assets",
         "use-cases",
         "repurpose-live-pack"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "32 秒竖屏短故事：一个地点，一次反转：成片长配方、镜头表与许可",
+      "summary": "32 秒的竖屏故事只放得下一个人物、一个愿望和一次反转。下面按 5 拍排时间码，说明每拍给观众什么信息、哪些镜头能用素材补、哪些不能，并给 15 秒与 60 秒的改法。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/short-story-32s/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "short-story-32s"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "60 秒口播：一个观点，一个证据，一个动作：成片长配方、镜头表与许可",
+      "summary": "口播不是对着镜头念稿。60 秒只装得下一个观点；先把结论、证据和动作压进三句话，再安排镜头、字幕与补空。下面给时间码、三种剪法和许可写法。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/talking-head-60s/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "talking-head-60s"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "3 分钟旅行 Vlog：给一个地方一个理由：成片长配方、镜头表与许可",
+      "summary": "旅行 Vlog 不是把 40 条漂亮空镜排在一起，而是回答“为什么来这里”。这张镜头表用 6 段把路程、经历和情绪排好，没有拍到的镜头给了诚实替代，也给出 30 秒与 60 秒的抽法。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/travel-vlog-3min/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "travel-vlog-3min"
+      ],
+      "kind": [
+        "asset"
+      ],
+      "fmt": [],
+      "stg": [],
+      "era": []
+    },
+    {
+      "title": "5 分钟婚礼高光：先保仪式，再加气氛：成片长配方、镜头表与许可",
+      "summary": "婚礼片最容易剪坏的地方，是把誓词切成背景音乐。下面这张表把 5 分钟拆成 6 段，每段都写清镜头任务、时长与没有实拍时的替代画面；30 秒版和 60 秒版从同一张表里抽镜头，不另起炉灶。",
+      "url": "https://res.tvcn.org/ai-assets/use-cases/wedding-highlight-5min/",
+      "site": "res",
+      "siteName": "素材",
+      "type": "resource",
+      "typeName": "素材",
+      "lang": "zh",
+      "tags": [
+        "res",
+        "zh",
+        "ai-assets",
+        "use-cases",
+        "wedding-highlight-5min"
       ],
       "kind": [
         "asset"

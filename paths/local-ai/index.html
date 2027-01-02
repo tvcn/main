@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F7F9F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E0F1C" media="(prefers-color-scheme: dark)">
+<title>本地 AI 出片 · 学习路线 · TVCN</title>
+<meta name="description" content="不先买显卡，也不先充值云额度：先判断该走云、本地还是混合，再用 10 个工位跑出第一支可交付的 AI 短片。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/favicon.ico" sizes="any">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://tvcn.org/paths/local-ai/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="website">
+<meta property="og:title" content="本地 AI 出片 · 学习路线 · TVCN">
+<meta property="og:description" content="不先买显卡，也不先充值云额度：先判断该走云、本地还是混合，再用 10 个工位跑出第一支可交付的 AI 短片。">
+<meta property="og:url" content="https://tvcn.org/paths/local-ai/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://tvcn.org/assets/og-cover-main.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN 小光品牌分享封面">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tvcn.org/assets/og-cover-main.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"本地 AI 出片 · 学习路线 · TVCN","description":"不先买显卡，也不先充值云额度：先判断该走云、本地还是混合，再用 10 个工位跑出第一支可交付的 AI 短片。","url":"https://tvcn.org/paths/local-ai/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"TVCN","url":"https://tvcn.org/"}}</script>
+<link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../assets/v5.css?v=215b3e3f">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0E0F1C':'#F7F9F4');}catch(e){}})();</script>
+
+</head>
+<body class="v5-page v5-standalone v5-site-main ">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <svg style="display:none" aria-hidden="true"><symbol id="v5-i-main" viewBox="0 0 256 256"><path fill="currentColor" d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></symbol><symbol id="v5-i-watch" viewBox="0 0 256 256"><path fill="currentColor" d="M216,64H147.31l34.35-34.34a8,8,0,1,0-11.32-11.32L128,60.69,85.66,18.34A8,8,0,0,0,74.34,29.66L108.69,64H40A16,16,0,0,0,24,80V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V80A16,16,0,0,0,216,64ZM40,80H144V200H40ZM216,200H160V80h56V200Zm-16-84a12,12,0,1,1-12-12A12,12,0,0,1,200,116Zm0,48a12,12,0,1,1-12-12A12,12,0,0,1,200,164Z"/></symbol><symbol id="v5-i-learn" viewBox="0 0 256 256"><path fill="currentColor" d="M251.76,88.94l-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216a130,130,0,0,0,48-8.76V240a8,8,0,0,0,16,0V199.51a115.63,115.63,0,0,0,27.94-22.57A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12ZM128,200c-43.27,0-68.72-21.14-80-33.71V126.4l76.24,40.66a8,8,0,0,0,7.52,0L176,143.47v46.34C163.4,195.69,147.52,200,128,200Zm80-33.75a97.83,97.83,0,0,1-16,14.25V134.93l16-8.53ZM188,118.94l-.22-.13-56-29.87a8,8,0,0,0-7.52,14.12L171,128l-43,22.93L25,96,128,41.07,231,96Z"/></symbol><symbol id="v5-i-ai" viewBox="0 0 256 256"><path fill="currentColor" d="M200,48H136V16a8,8,0,0,0-16,0V48H56A32,32,0,0,0,24,80V192a32,32,0,0,0,32,32H200a32,32,0,0,0,32-32V80A32,32,0,0,0,200,48Zm16,144a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V80A16,16,0,0,1,56,64H200a16,16,0,0,1,16,16Zm-52-56H92a28,28,0,0,0,0,56h72a28,28,0,0,0,0-56Zm-24,16v24H116V152ZM80,164a12,12,0,0,1,12-12h8v24H92A12,12,0,0,1,80,164Zm84,12h-8V152h8a12,12,0,0,1,0,24ZM72,108a12,12,0,1,1,12,12A12,12,0,0,1,72,108Zm88,0a12,12,0,1,1,12,12A12,12,0,0,1,160,108Z"/></symbol><symbol id="v5-i-his" viewBox="0 0 256 256"><path fill="currentColor" d="M24,104H48v64H32a8,8,0,0,0,0,16H224a8,8,0,0,0,0-16H208V104h24a8,8,0,0,0,4.19-14.81l-104-64a8,8,0,0,0-8.38,0l-104,64A8,8,0,0,0,24,104Zm40,0H96v64H64Zm80,0v64H112V104Zm48,64H160V104h32ZM128,41.39,203.74,88H52.26ZM248,208a8,8,0,0,1-8,8H16a8,8,0,0,1,0-16H240A8,8,0,0,1,248,208Z"/></symbol><symbol id="v5-i-res" viewBox="0 0 256 256"><path fill="currentColor" d="M220.27,158.54a8,8,0,0,0-7.7-.46,20,20,0,1,1,0-36.16A8,8,0,0,0,224,114.69V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36.11,36.11,0,0,0-11.36-26.24,36,36,0,0,0-60.55,23.62,36.56,36.56,0,0,0,.14,6.62H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36.12,36.12,0,0,0-26.24,11.36,35.7,35.7,0,0,0-9.69,27,36.08,36.08,0,0,0,33.31,33.6,35.68,35.68,0,0,0,6.62-.14V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V165.31A8,8,0,0,0,220.27,158.54ZM208,208H64V165.31a8,8,0,0,0-11.43-7.23,20,20,0,1,1,0-36.16A8,8,0,0,0,64,114.69V72h46.69a8,8,0,0,0,7.23-11.43,20,20,0,1,1,36.16,0A8,8,0,0,0,161.31,72H208v32.23a35.68,35.68,0,0,0-6.62-.14A36,36,0,0,0,204,176a35.36,35.36,0,0,0,4-.22Z"/></symbol><symbol id="v5-i-search" viewBox="0 0 256 256"><path fill="currentColor" d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></symbol><symbol id="v5-i-moon" viewBox="0 0 256 256"><path fill="currentColor" d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></symbol></svg><svg hidden><symbol id="v5-sun-sun" viewBox="0 0 64 64"><g class="v5-r"><path d="M32 11.4v-6M54.8 34h5.8M48.2 50.2l4.1 4.1M32 56.6v6M15.8 50.2l-4.1 4.1M9.2 34h-5.8M15.8 17.8l-4.1 -4.1"/></g><circle cx="32" cy="34" r="16.6" fill="#F2B94B" stroke="#171A21" stroke-width="2.2"/><circle cx="26.4" cy="33.2" r="1.9" fill="#171A21"/><circle cx="37.6" cy="33.2" r="1.9" fill="#171A21"/><path d="M27 39.4Q32 43.4 37 39.4" fill="none" stroke="#171A21" stroke-width="2.1" stroke-linecap="round"/><g fill="#D9694A" opacity=".5"><circle cx="21.8" cy="38.6" r="2.3"/><circle cx="42.2" cy="38.6" r="2.3"/></g><path class="v5-c" d="M51.5 9.3L52.81 13.19L56.7 14.5L52.81 15.81L51.5 19.7L50.19 15.81L46.3 14.5L50.19 13.19L51.5 9.3Z"/></symbol></svg>
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN 首页">
+      <span class="v5-brand-badge" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#v5-sun-sun"/></svg></span>
+      <span class="v5-brand-text">TVCN<small>一个入口，看懂视频、学会拍片、玩转 AI</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/" aria-current="page"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="../../search/" aria-label="搜索全站"><span aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-search"/></svg></span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="https://tvcn.org/en/paths/local-ai/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true"><svg class="v5-ico ic-moon" aria-hidden="true"><use href="#v5-i-moon"/></svg><svg class="v5-ico ic-sun" aria-hidden="true"><use href="#v5-i-main"/></svg></span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap">
+<div class="v5-breadcrumb-line"><a href="../../">首页</a><span>/</span><a href="../">学习路线</a><span>/</span><span>本地 AI 出片</span></div>
+<section class="v5-watch-hero v5-path-hero">
+  <p class="v5-eyebrow">完整路线 · PATH</p>
+  <h1>本地 AI 出片</h1>
+  <p class="v5-hero-deck">不先买显卡，也不先充值云额度：先判断该走云、本地还是混合，再用 10 个工位跑出第一支可交付的 AI 短片。</p>
+  <div class="v5-filter-bar"><span class="v5-chip is-active">6 步</span><span class="v5-chip">跨 4 个分站</span><span class="v5-chip">进度保存在本机</span></div>
+  <div class="v5-path-progress" data-path-progress><span data-path-progress-text>已完成 0 / 6</span><span class="v5-path-bar" aria-hidden="true"><i data-path-progress-bar></i></span></div>
+</section>
+<section class="v5-section" style="padding-top:8px"><div class="v5-card v5-path-outcome"><p class="v5-eyebrow" style="margin:0 0 4px">走完这条路线，你会有</p><p style="margin:0;line-height:1.85">一份硬件与模型选型单、一条 30–50 秒本地 AI 样片、一份许可与交付清单。</p></div></section>
+<section class="v5-section" aria-label="路线步骤"><ol class="v5-path-steps">
+<li class="v5-path-step">
+  <div class="v5-path-step-head"><span class="v5-path-no">01</span><span class="v5-tag">AI 做视频</span><label class="v5-path-check"><input type="checkbox" data-path-check="local-ai-1" aria-label="标记第 1 步完成"><span>已完成</span></label></div>
+  <h2><a href="https://ai.tvcn.org/start/route/">先判断你该走云、本地还是混合</a> <span class="v5-path-go" aria-hidden="true">→</span></h2>
+  <p>按预算、隐私、时长和硬件条件选路线，不为了“本地”而本地。</p>
+  <p class="v5-path-out"><b>这一站交什么：</b>一张路线判断单</p>
+</li>
+<li class="v5-path-step">
+  <div class="v5-path-step-head"><span class="v5-path-no">02</span><span class="v5-tag">AI 做视频</span><label class="v5-path-check"><input type="checkbox" data-path-check="local-ai-2" aria-label="标记第 2 步完成"><span>已完成</span></label></div>
+  <h2><a href="https://ai.tvcn.org/studio/choose/">5 步拿到你的本地推荐栈</a> <span class="v5-path-go" aria-hidden="true">→</span></h2>
+  <p>用选择器按显存与系统筛模型和工具，避免装了一堆跑不动的权重。</p>
+  <p class="v5-path-out"><b>这一站交什么：</b>一份硬件与模型清单</p>
+</li>
+<li class="v5-path-step">
+  <div class="v5-path-step-head"><span class="v5-path-no">03</span><span class="v5-tag">AI 做视频</span><label class="v5-path-check"><input type="checkbox" data-path-check="local-ai-3" aria-label="标记第 3 步完成"><span>已完成</span></label></div>
+  <h2><a href="https://ai.tvcn.org/studio/">按 10 个工位跑通 50 秒主样片</a> <span class="v5-path-go" aria-hidden="true">→</span></h2>
+  <p>从立项、故事、分镜、关键帧到声音、镜头、剪辑和交付，一次跑完整条链。</p>
+  <p class="v5-path-out"><b>这一站交什么：</b>一条 30–50 秒试片与工程记录</p>
+</li>
+<li class="v5-path-step">
+  <div class="v5-path-step-head"><span class="v5-path-no">04</span><span class="v5-tag">学视频</span><label class="v5-path-check"><input type="checkbox" data-path-check="local-ai-4" aria-label="标记第 4 步完成"><span>已完成</span></label></div>
+  <h2><a href="https://learn.tvcn.org/article/post-deliver-ffmpeg-check/">导出前用 FFmpeg 参数查成片</a> <span class="v5-path-go" aria-hidden="true">→</span></h2>
+  <p>AI 生成容易在帧率、音轨和码率上出小毛病，交付前用四条命令体检。</p>
+  <p class="v5-path-out"><b>这一站交什么：</b>一份技术自检结果</p>
+</li>
+<li class="v5-path-step">
+  <div class="v5-path-step-head"><span class="v5-path-no">05</span><span class="v5-tag">素材</span><label class="v5-path-check"><input type="checkbox" data-path-check="local-ai-5" aria-label="标记第 5 步完成"><span>已完成</span></label></div>
+  <h2><a href="https://res.tvcn.org/guides/ai-generated-assets/">核对 AI 画面、配音与配乐的商用许可</a> <span class="v5-path-go" aria-hidden="true">→</span></h2>
+  <p>模型能出片不等于能商用；把画面、声音和音乐分别登记，保留生成记录。</p>
+  <p class="v5-path-out"><b>这一站交什么：</b>一份 AI 素材许可台账</p>
+</li>
+<li class="v5-path-step">
+  <div class="v5-path-step-head"><span class="v5-path-no">06</span><span class="v5-tag">影像史</span><label class="v5-path-check"><input type="checkbox" data-path-check="local-ai-6" aria-label="标记第 6 步完成"><span>已完成</span></label></div>
+  <h2><a href="https://his.tvcn.org/article/ai-video-history/">看懂 AI 影像前史与可追溯生成</a> <span class="v5-path-go" aria-hidden="true">→</span></h2>
+  <p>理解自动化影像从抠像、稳定到生成的变化，知道今天该向观众披露什么。</p>
+  <p class="v5-path-out"><b>这一站交什么：</b>3 条 AI 披露与来源记录</p>
+</li>
+</ol></section>
+<div class="v5-row v5-path-foot"><a class="v5-btn v5-btn-primary" href="../first-film/">下一条路线：7 天第一条片 →</a><a class="v5-btn" href="../">全部 6 条路线</a><a class="v5-btn v5-btn-ghost" href="https://tvcn.org/">回主站首页</a></div>
+</div>
+</main>
+<footer class="static-footer v5-footer v5-footer-compact">
+  <div class="v5-footer-inner">
+    <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#v5-sun-sun"/></svg></span><span class="v5-footer-name">TVCN</span><a class="v5-footer-domain" href="https://tvcn.org/">tvcn.org</a></div>
+    <span class="v5-footer-slogan">看视频 · 学视频 · AI 做视频</span>
+    <nav class="v5-footer-links" aria-label="站点信息">
+      <a href="https://tvcn.org/about/"><span class="v5-footer-link-full">关于</span><span class="v5-footer-link-short" aria-hidden="true">关于</span></a>
+      <a href="https://tvcn.org/legal/" aria-label="许可与隐私"><span class="v5-footer-label-full">许可与隐私</span><span class="v5-footer-label-short" aria-hidden="true">许可</span></a>
+      <a href="https://github.com/tvcn/local-ai-video-production/issues" target="_blank" rel="noopener"><span class="v5-footer-link-full">反馈与纠错</span><span class="v5-footer-link-short" aria-hidden="true">反馈</span></a>
+    </nav>
+    <p class="v5-footer-copy"><span class="v5-footer-copy-full">文字 CC BY-SA 4.0 · AI 素材 CC BY 4.0 · 代码 MIT</span><span class="v5-footer-copy-short" aria-hidden="true">CC BY-SA 4.0 · CC BY 4.0 · MIT</span></p>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab is-active" href="../../" aria-current="page" aria-label="首页"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js?v=2a7a2b54" defer></script>
+<script>(function(){var key='tvcn-path-local-ai';var boxes=[].slice.call(document.querySelectorAll('[data-path-check]'));var text=document.querySelector('[data-path-progress-text]');var bar=document.querySelector('[data-path-progress-bar]');var saved={};try{saved=JSON.parse(localStorage.getItem(key)||'{}')||{};}catch(e){}function sync(){var n=0;boxes.forEach(function(b){if(b.checked)n++;});if(text)text.textContent="已完成 "+n+" / "+boxes.length+"";if(bar)bar.style.width=(boxes.length?Math.round(n/boxes.length*100):0)+'%';var o={};boxes.forEach(function(b){if(b.checked)o[b.getAttribute('data-path-check')]=1;});try{localStorage.setItem(key,JSON.stringify(o));}catch(e){}}boxes.forEach(function(b){if(saved[b.getAttribute('data-path-check')])b.checked=true;b.addEventListener('change',sync);});sync();})();</script>
+</body>
+</html>
